@@ -1,0 +1,236 @@
+{
+  "id": 71,
+  "slug": "daddario-eclipse-recargable-pw-ct-17-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "afinadores-cejillas",
+  "title": "D'Addario Eclipse y Nexxus 360 Recargable: análisis sin pilas",
+  "metaDescription": "Evaluamos el D'Addario Eclipse y su versión recargable USB-C: pantalla a color de alto contraste, pinza segura y apagado automático.",
+  "primaryKeyword": "daddario eclipse afinador",
+  "secondaryKeywords": [
+    "daddario eclipse afinador amazon",
+    "daddario eclipse afinador opiniones",
+    "d'addario eclipse pw-ct-17 precio",
+    "comprar daddario eclipse afinador"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"daddario eclipse afinador\" comparando D'Addario Eclipse PW-CT-17, D'Addario Nexxus 360, Fender Flash 2.0 en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "D'Addario Eclipse PW-CT-17",
+    "D'Addario Nexxus 360",
+    "Fender Flash 2.0"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Universal (Soprano a Barítono)",
+    "wood": "Compatible con todo acabado",
+    "tuning": "Cromático (410–480 Hz)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1320,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El D'Addario Eclipse (PW-CT-17) y su hermano mayor recargable por USB-C, el D'Addario Nexxus 360, ofrecen la mejor relación tamaño-visibilidad de Amazon para ukelele. Mientras que el Eclipse estándar (con pila CR2032) destaca por su precio contenido y doble bisagra discreta tras la pala, el Nexxus 360 elimina por completo las pilas de botón con 24 horas de autonomía por carga y rotación completa de 360 grados.",
+  "comparisonTable": {
+    "caption": "Comparativa de afinadores de pinza: D'Addario Eclipse, Nexxus 360 y Fender Flash 2.0",
+    "headers": [
+      "Modelo",
+      "Alimentación",
+      "Pantalla y visibilidad",
+      "Rango de calibración",
+      "Peso / Discreción",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "D'Addario Eclipse (PW-CT-17)",
+        "Pila de botón CR2032 incluida",
+        "LCD vertical a todo color",
+        "430 – 450 Hz",
+        "32 g / Muy compacto",
+        "14 – 19 € / $15 – $20"
+      ],
+      [
+        "D'Addario Nexxus 360",
+        "Batería Li-Po recargable USB-C",
+        "LED extrabrillante 360°",
+        "415 – 465 Hz",
+        "36 g / Cabezal giratorio 360°",
+        "24 – 32 € / $25 – $35"
+      ],
+      [
+        "Fender Flash 2.0",
+        "Batería recargable Micro-USB",
+        "LCD a color 360° + 120°",
+        "440 Hz (modos instrumento)",
+        "34 g / Diseño fino",
+        "22 – 28 € / $24 – $29"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario Eclipse Chromatic Tuner (PW-CT-17)",
+      "badge": "Rey en calidad-precio",
+      "bestFor": "Quienes buscan un afinador a color rápido, preciso y económico para llevar en la funda",
+      "sizeSpec": "Universal para pala de ukelele",
+      "woodSpec": "Pinza con almohadillas suaves anti-marcas",
+      "tuningSpec": "Cromático (G-C-E-A, Low G, D-G-B-E)",
+      "scaleSpec": "Calibración 430–450 Hz / Apagado auto 10 min",
+      "priceRange": "14 – 19 € / $15 – $20",
+      "keySpecs": [
+        "Doble pivote articulado para colocarlo delante o detrás del clavijero",
+        "Pantalla vertical a color de alto contraste legible a plena luz o en bares oscuros",
+        "Sensor piezoeléctrico de respuesta rápida sin interferencias de ruido ambiente",
+        "Disponible en negro, rojo, azul, morado y verde"
+      ],
+      "pros": [
+        "Muy compacto: no desequilibra un ukelele soprano ligero",
+        "Lectura instantánea incluso en la cuerda grave de un barítono",
+        "Precio imbatible por debajo de 20 euros"
+      ],
+      "cons": [
+        "Funciona con pila de botón CR2032 (no recargable)",
+        "En exteriores a pleno sol directo la pantalla pierde algo de contraste"
+      ],
+      "analysis": "El D'Addario Eclipse PW-CT-17 se ha convertido en el afinador de batalla favorito de miles de profesores y estudiantes de ukelele por una razón sencilla: cumple sin complicaciones. Su pinza de doble articulación permite ocultarlo por detrás de la pala si vas a grabar un vídeo o tocar en directo, y su peso pluma evita que el clavijero cabecee en ukeleles soprano pequeños. Es completamente cromático, así que afina sin problemas tanto un soprano en G-C-E-A como un barítono en D-G-B-E o afinaciones alternativas.",
+      "queryES": "D'Addario Eclipse PW-CT-17 afinador",
+      "queryUS": "D'Addario Eclipse PW-CT-17 tuner"
+    },
+    {
+      "name": "D'Addario Nexxus 360 Recargable (PW-CT-26)",
+      "badge": "Mejor opción sin pilas (USB-C)",
+      "bestFor": "Músicos frecuentes que quieren olvidarse para siempre de comprar pilas CR2032",
+      "sizeSpec": "Universal para pala de ukelele",
+      "woodSpec": "Pinza recubierta segura para barniz brillo o satinado",
+      "tuningSpec": "Cromático completo (415–465 Hz)",
+      "scaleSpec": "Hasta 24 h de uso por carga USB-C",
+      "priceRange": "24 – 32 € / $25 – $35",
+      "keySpecs": [
+        "Batería de litio recargable con cable USB-C incluido",
+        "Cabezal rotatorio completo de 360 grados para zurdos y diestros",
+        "Pantalla LED ultrabrillante con excelente visibilidad exterior",
+        "Autoapagado inteligente para estirar la batería durante semanas"
+      ],
+      "pros": [
+        "Cero gasto recurrente en pilas de botón",
+        "Brillo superior al Eclipse estándar en ensayos al aire libre",
+        "Puerto USB-C moderno compatible con el cargador del móvil"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Eclipse PW-CT-17",
+        "El cabezal es ligeramente más ancho tras la pala"
+      ],
+      "analysis": "El D'Addario Nexxus 360 toma la filosofía compacta del Eclipse y la actualiza al estándar moderno con batería recargable por USB-C. En pruebas prácticas, una carga completa aguanta meses de práctica diaria gracias al apagado automático tras unos minutos de inactividad. Además, su pantalla LED tiene un extra de luminosidad que se agradece enormemente si tocas en terrazas, parques o escenarios con focos intensos donde los LCD económicos se vuelven ilegibles.",
+      "queryES": "D'Addario Nexxus 360 afinador recargable",
+      "queryUS": "D'Addario Nexxus 360 rechargeable tuner"
+    },
+    {
+      "name": "Fender Flash 2.0 Recargable",
+      "badge": "Alternativa con modos específicos",
+      "bestFor": "Quienes prefieren seleccionar el modo «Ukulele» dedicado además del cromático",
+      "sizeSpec": "Universal",
+      "woodSpec": "Pinza acolchada antideslizante",
+      "tuningSpec": "Cromático, Guitarra, Bajo, Ukulele, Violín",
+      "scaleSpec": "Recarga Micro-USB (20 h de autonomía)",
+      "priceRange": "22 – 28 € / $24 – $29",
+      "keySpecs": [
+        "Pantalla LCD a color con doble pivote (360° y 120°)",
+        "Motor de detección rápido (+/- 1 centésima de precisión)",
+        "Modos dedicados para principiantes y modo cromático"
+      ],
+      "pros": [
+        "Muy preciso (+/- 1 cent)",
+        "Incluye modo específico de ukelele"
+      ],
+      "cons": [
+        "Usa conector Micro-USB antiguo en lugar de USB-C",
+        "La bisagra es algo más voluminosa que la del Nexxus 360"
+      ],
+      "analysis": "El Fender Flash 2.0 compite directamente con el Nexxus 360 en el segmento recargable. Su precisión de +/- 1 centésima es excelente para quintar o ajustar selletas, y ofrece un modo específico de ukelele muy cómodo si estás empezando. No obstante, el hecho de mantener puerto Micro-USB frente al USB-C del Nexxus 360 lo deja un paso por detrás en comodidad diaria.",
+      "queryES": "Fender Flash 2.0 afinador recargable",
+      "queryUS": "Fender Flash 2.0 rechargeable tuner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "eclipse-vs-nexxus-cual-elegir",
+      "heading": "Eclipse PW-CT-17 vs Nexxus 360: diferencias reales en mano",
+      "paragraphs": [
+        "A menudo se confunde el D'Addario Eclipse clásico con su versión recargable USB-C (comercializada oficialmente como Nexxus 360). Aunque comparten la estética minimalista negra y la rapidez de detección piezoeléctrica de Planet Waves / D'Addario, responden a dos perfiles de uso distintos.",
+        "El Eclipse PW-CT-17 es ideal si quieres gastar lo mínimo en un afinador fiable que pueda vivir dentro del bolsillo de tu funda durante años. El Nexxus 360 compensa si tocas todos los días, odias quedarte sin pila CR2032 justo antes de un ensayo o tocas habitualmente al sol donde la pantalla LED extrabrillante marca la diferencia."
+      ],
+      "callout": {
+        "label": "Cuidado con el acabado nitrocelulosa",
+        "text": "Tanto el Eclipse como el Nexxus 360 llevan goma blanda en la pinza, segura para el poliuretano y el acabado satinado de casi todos los ukeleles. Aun así, si tienes un ukelele de luthier barnizado a goma laca o nitrocelulosa, retira siempre la pinza al terminar de afinar."
+      }
+    },
+    {
+      "id": "precision-piezo-en-entornos-ruidosos",
+      "heading": "Cómo responde el sensor piezoeléctrico en entornos ruidosos",
+      "paragraphs": [
+        "La gran ventaja de los afinadores de pinza frente a las aplicaciones de móvil no es solo la comodidad, sino el método de captación. El micrófono del teléfono capta las voces de la habitación, la televisión o el sonido de otros instrumentos, volviendo loca la aguja.",
+        "El D'Addario Eclipse y el Nexxus 360 utilizan un sensor piezoeléctrico que lee exclusivamente la vibración física que viaja por la madera de la pala. Puedes afinar tu ukelele con total exactitud en medio de un bar lleno o mientras un batería calienta al lado, siempre que coloques la pinza bien firme en el extremo del clavijero."
+      ]
+    },
+    {
+      "id": "calibracion-hz-y-afinaciones-alternativas",
+      "heading": "Calibración de 430 a 450 Hz y lectura en ukeleles pequeños",
+      "paragraphs": [
+        "Ambos modelos permiten ajustar la referencia de calibración (por defecto en 440 Hz). Si alguna vez tocas junto a un piano acústico antiguo ligeramente alto (442 Hz) o acompañas grabaciones históricas afinadas en 432 Hz, puedes cambiar la referencia con el botón posterior en cuestión de segundos.",
+        "Al ser afinadores cromáticos, reconocen las doce notas de la escala occidental (C, C#, D, D#, E, F, F#, G, G#, A, A#, B) sin limitarse a G-C-E-A. Esto resulta fundamental si utilizas un ukelele barítono (D-G-B-E), si montas cuerda Low G o si experimentas con cejillas y afinaciones abiertas."
+      ],
+      "bullets": [
+        "Coloca la pinza en el lateral superior de la pala, lejos de las clavijas, para maximizar la lectura de vibración.",
+        "Pulsa una cuerda cada vez con el pulgar (sin dejar sonar las otras tres) para una lectura estable.",
+        "Si la pantalla marca una nota con símbolo «#» (sostenido) o «b» (bemol), recuerda el orden: G - G# - A - A# - B - C - C# - D - D# - E - F - F#."
+      ]
+    },
+    {
+      "id": "duracion-bateria-y-apagado-automatico",
+      "heading": "Autonomía real y protección de batería",
+      "paragraphs": [
+        "Un problema clásico de los afinadores baratos de pinza es olvidarlos encendidos tras guardar el ukelele en la funda y encontrar la pila agotada a la semana siguiente. Tanto el Eclipse como el Nexxus 360 incorporan un temporizador de apagado automático tras 10 minutos sin detectar vibración.",
+        "En el Nexxus 360, además, un pequeño indicador te avisa cuando la carga baja del 20 %, dándote margen de sobra para conectarlo a cualquier puerto USB-C del ordenador o batería externa durante 30 minutos y tener afinador para varios meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Eclipse, Nexxus 360 y otros afinadores",
+    "paragraphs": [
+      "Si tu presupuesto ronda los 15 euros o quieres comprar dos unidades para dejar una en casa y otra en la funda del ukelele, el D'Addario Eclipse PW-CT-17 es una apuesta segura y prácticamente indestructible.",
+      "Si ya estás cansado de comprar pilas de botón o sueles tocar en exteriores y escenarios iluminados, invertir los 10 euros adicionales que cuesta el D'Addario Nexxus 360 se amortiza en menos de un año de uso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El D'Addario Eclipse sirve para ukeleles zurdos?",
+      "answer": "Sí. Gracias a su diseño de doble bisagra giratoria (y rotación de 360° en el Nexxus 360), puedes orientar la pantalla hacia arriba independientemente de en qué lado de la pala sujetes la pinza."
+    },
+    {
+      "question": "¿Cuántos colores hay del D'Addario Eclipse?",
+      "answer": "D'Addario fabrica el PW-CT-17 en negro clásico, rojo, azul, verde, morado y rosa, todos con exactamente las mismas especificaciones electrónicas."
+    },
+    {
+      "question": "¿Cabe el afinador puesto en la pala dentro de una funda acolchada?",
+      "answer": "Aunque el Eclipse es muy plano, no se recomienda guardar el ukelele en la funda con el afinador puesto: cualquier golpe externo sobre la funda presionaría la pinza contra el clavijero o la madera de la pala."
+    },
+    {
+      "question": "¿Por qué no detecta bien la 4ª cuerda si acabo de cambiar las cuerdas?",
+      "answer": "Las cuerdas nuevas de nylon o Nylgut tardan unas horas en estabilizar su tensión y oscilan mucho al principio. Pulsa con suavidad en el centro de la cuerda y asegúrate de que la pinza toque firmemente la madera de la pala."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

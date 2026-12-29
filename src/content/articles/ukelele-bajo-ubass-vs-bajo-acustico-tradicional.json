@@ -1,0 +1,167 @@
+{
+  "id": 242,
+  "slug": "ukelele-bajo-ubass-vs-bajo-acustico-tradicional",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Bajo ukelele (U-Bass) vs bajo acústico convencional: volumen y uso real",
+  "metaDescription": "Aclaramos cuánto suena un U-Bass desenchufado en casa y por qué requiere un amplificador pequeño al tocar con guitarras.",
+  "primaryKeyword": "ubass vs bajo acustico",
+  "secondaryKeywords": [
+    "ubass vs bajo acustico paso a paso",
+    "ubass vs bajo acustico principiantes",
+    "guia ubass vs bajo acustico"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"ubass vs bajo acustico\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "U-Bass 20\"-21\" vs Bajo 30\"-34\"",
+    "wood": "Caoba, abeto o fresno",
+    "tuning": "E-A-D-G (Mi-La-Re-Sol, 41.2 Hz)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ukelele bajo (U-Bass) de 20 pulgadas suena en la misma octava grave que un bajo eléctrico estándar (Mi1 a 41,2 Hz), pero su caja diminuta apenas proyecta 55–62 dB desenchufado: suficiente para estudiar solo en una habitación silenciosa, pero queda totalmente tapado por una guitarra acústica o dos ukeleles rasgueados. Frente a un bajo acústico tradicional de 32–34 pulgadas, el U-Bass gana en portabilidad y timbre de contrabajo al enchufarse, pero depende de un amplificador.",
+  "comparisonTable": {
+    "caption": "Comparativa física y acústica entre un U-Bass (20\"–21\") y un bajo acústico convencional (30\"–34\")",
+    "headers": [
+      "Parámetro técnico",
+      "Ukelele Bajo (U-Bass)",
+      "Bajo Acústico Tradicional"
+    ],
+    "rows": [
+      [
+        "Longitud de escala (tiro)",
+        "510 – 535 mm (20\" – 21\")",
+        "762 – 864 mm (30\" – 34\")"
+      ],
+      [
+        "Longitud total aproximada",
+        "74 – 78 cm",
+        "115 – 122 cm"
+      ],
+      [
+        "Material de cuerdas habitual",
+        "Poliuretano (Pahoehoe) o roundwound núcleo nylon",
+        "Acero entorchado en bronce fosforado"
+      ],
+      [
+        "Volumen desenchufado a 1 m",
+        "Bajo (55 – 62 dB), solo práctica individual",
+        "Medio (68 – 74 dB), resiste 1 guitarra suave"
+      ],
+      [
+        "Carácter sonoro amplificado",
+        "Cálido, cercano al contrabajo (upright)",
+        "Metálico, definido y con más brillo de púa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala Nomad Mahogany U-Bass",
+      "badge": "Estándar de entrada U-Bass",
+      "bestFor": "Bajistas viajeros y ukelelistas que quieren grabar graves reales",
+      "sizeSpec": "U-Bass 20.875\"",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "E1-A1-D2-G2",
+      "scaleSpec": "530 mm (20.875\")",
+      "priceRange": "240 € – 310 €",
+      "keySpecs": [
+        "Cuerdas Kala Aquila Thundergut de poliuretano",
+        "Previo activo Kala UK-500B con afinador y EQ de 3 bandas",
+        "Alma ajustable (truss rod) en el mástil",
+        "Incluye funda acolchada a medida"
+      ],
+      "pros": [
+        "Timbre sorprendentemente profundo conectado a un ampli de bajo",
+        "Cabe en el compartimento superior de un avión sin facturar",
+        "Tensión blanda muy amable con los dedos"
+      ],
+      "cons": [
+        "Volumen acústico insuficiente para tocar con guitarras sin enchufar",
+        "Las cuerdas de goma requieren un periodo de adaptación al tacto"
+      ],
+      "analysis": "El Kala Nomad U-Bass democratizó el formato diseñado originalmente por Road Toad y Kala. Aunque su caja tiene el tamaño aproximado de un ukelele barítono, sus cuerdas gruesas de poliuretano vibran con una frecuencia fundamental idéntica a la de un Fender Jazz Bass (41,2 Hz en la cuarta cuerda). Desenchufado sirve para ensayar líneas de bajo en el sofá sin molestar a los vecinos, pero en cuanto lo conectas mediante su previo activo UK-500B a un pequeño combo de 15W o 25W, llena la sala con una pegada orgánica que recuerda muchísimo a un contrabajo pizzicato.",
+      "queryES": "Kala U-Bass bajo ukelele",
+      "queryUS": "Kala U-Bass ukulele bass"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-volumen-acustico",
+      "heading": "La física del volumen desenchufado: por qué el tamaño manda en los graves",
+      "paragraphs": [
+        "Para mover aire a frecuencias graves de 41 a 82 Hz (las notas más bajas de un bajo afinado en E-A-D-G), una caja acústica necesita mucho volumen interno de aire y una tapa armónica amplia. Incluso un bajo acústico convencional de 120 cm de largo con caja jumbo sufre para competir en volumen puro con una guitarra dreadnought rasgueada con púa.",
+        "Un U-Bass tiene una caja de apenas 30 cm de largo y 7–8 cm de fondo. Por pura física acústica, es imposible que suene fuerte sin electricidad. Muchos compradores primerizos esperan que suene como un guitarrón mexicano en miniatura, pero la realidad es que desenchufado entrega un sonido íntimo, apagado y percusivo, ideal para estudiar de noche."
+      ],
+      "callout": {
+        "label": "Regla práctica de ensayo",
+        "text": "Si vas a tocar en una fogata sin enchufes frente a dos guitarras acústicas y un cajón flamenco, ni el U-Bass ni la mayoría de bajos acústicos baratos se escucharán bien. Para eso necesitas amplificación portátil a batería."
+      }
+    },
+    {
+      "id": "tacto-y-cuerdas-poliuretano",
+      "heading": "Cuerdas de poliuretano frente a bronce fosforado",
+      "paragraphs": [
+        "La magia del U-Bass reside en sus cuerdas: las clásicas de poliuretano (como las Aquila Thundergut o Pahoehoe) tienen un diámetro enorme, cercano a los 4 o 5 mm en la cuarta cuerda, y una textura ligeramente gomosa. No cortan las yemas de los dedos y producen un ataque redondo, sin el ruido metálico de los trastes.",
+        "Si vienes del bajo eléctrico y ese tacto elástico te frena al hacer ligados rápidos o slap, existen cuerdas roundwound específicas para U-Bass (como las Kala Metal Roundwound) con núcleo de nailon y entorchado metálico fino. Dan un ataque más brillante y un tacto familiar, aunque pierden parte de ese timbre a contrabajo acústico."
+      ]
+    },
+    {
+      "id": "amplificador-necesario",
+      "heading": "Qué amplificador necesitas para tocar con guitarras y ukeleles",
+      "paragraphs": [
+        "Un error típico es enchufar un U-Bass en un amplificador de guitarra eléctrica o en un altavoz Bluetooth barato por entrada auxiliar. Las frecuencias de 41 Hz hacen distorsionar o incluso pueden dañar conos pequeños no preparados para excursiones largas de graves.",
+        "Basta con un combo específico de bajo de 15 a 30 vatios con cono de 8 pulgadas (como un Fender Rumble 15/25 o un Roland Micro Cube Bass RX a pilas) para equilibrar perfectamente el volumen frente a dos o tres ukeleles y una guitarra acústica en un salón o terraza."
+      ]
+    },
+    {
+      "id": "ergonomia-y-portabilidad",
+      "heading": "Comodidad en la mano izquierda y transporte diario",
+      "paragraphs": [
+        "En un bajo acústico tradicional de escala larga (864 mm / 34 pulgadas), abrir los dedos entre el traste 1 y el 4 exige un estiramiento notable y un cuerpo voluminoso que cansa el hombro derecho si tocas sentado mucho tiempo. En el U-Bass, la escala corta de 510–530 mm reduce las distancias a casi la mitad.",
+        "Esto permite digitar líneas rápidas de walking bass o patrones de cumbia y bossa nova con muy poco esfuerzo en la muñeca izquierda. Además, con un peso inferior a 1,6 kg, cabe en cualquier maletero o cabina de avión sin riesgo de roturas por exceso de equipaje."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-uno",
+      "heading": "Cuándo elegir un U-Bass y cuándo un bajo acústico grande",
+      "paragraphs": [
+        "Elige el bajo acústico convencional únicamente si tocas en casa sin querer encender ningún amplificador y solo te acompaña una guitarra suave o una voz, o si prefieres la estética y el tacto tenso del bronce fosforado.",
+        "Elige el U-Bass si viajas con frecuencia, grabas maquetas conectado directo a tu tarjeta de sonido (donde suena espectacular con cero ruido de fondo), tienes manos pequeñas o buscas ese sonido cálido de contrabajo para acompañar ukeleles en directo con un ampli compacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El U-Bass se afina igual que un ukelele o igual que un bajo eléctrico?",
+      "answer": "Se afina exactamente igual que un bajo eléctrico o contrabajo estándar de 4 cuerdas: E-A-D-G (Mi-La-Re-Sol), en la misma octava grave."
+    },
+    {
+      "question": "¿Se puede tocar un U-Bass en la calle sin amplificador?",
+      "answer": "Solo si tocas completamente solo en un entorno muy silencioso. En cuanto se sume una guitarra acústica, un ukelele tenor rasgueado o ruido ambiente de terraza, el volumen desenchufado del U-Bass quedará tapado y necesitarás un pequeño ampli a batería."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar las cuerdas de poliuretano de un U-Bass?",
+      "answer": "A diferencia del bronce que se oxida en pocos meses, las cuerdas de poliuretano duran años manteniendo su tono grave. Solo conviene cambiarlas si se resecan, pierden elasticidad o se cortan en la zona de la selleta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

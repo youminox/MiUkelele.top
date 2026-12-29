@@ -1,0 +1,174 @@
+{
+  "id": 218,
+  "slug": "como-grabar-ukelele-con-movil-redes-sociales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cómo grabar tu ukelele con el móvil sin saturación para YouTube y TikTok",
+  "metaDescription": "Distancia ideal, ángulo lateral para equilibrar voz e instrumento, control de eco en habitaciones vacías y apps gratuitas.",
+  "primaryKeyword": "grabar ukelele con el movil",
+  "secondaryKeywords": [
+    "grabar ukelele con el movil paso a paso",
+    "grabar ukelele con el movil principiantes",
+    "guia grabar ukelele con el movil"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"grabar ukelele con el movil\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Cualquier ukelele acústico",
+    "tuning": "Audio limpio sin clipping (44.1 / 48 kHz)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un ukelele con el móvil sin que sature ni suene a lata, coloca el teléfono entre 60 y 90 centímetros de distancia, nunca pegado frente a la boca del instrumento. Orienta el micrófono ligeramente hacia el traste 12 en un ángulo de 45 grados para equilibrar los agudos del rasgueo con tu voz, graba en una habitación con cortinas, alfombras o armarios abiertos para absorber la reverberación y desactiva el audio automático agresivo usando apps con control de ganancia manual.",
+  "comparisonTable": {
+    "caption": "Configuración óptima de distancia, ángulo y entorno según el formato de grabación con smartphone",
+    "headers": [
+      "Formato / Uso",
+      "Distancia al móvil",
+      "Ángulo del micrófono",
+      "Ajuste clave para evitar saturación"
+    ],
+    "rows": [
+      [
+        "Solo ukelele instrumental (YouTube / Reels)",
+        "50 – 70 cm",
+        "Apuntando al traste 12–14",
+        "Evitar apuntar directo al agujero (boca) para no captar aire ni graves sucios"
+      ],
+      [
+        "Voz + ukelele en directo (TikTok / Covers)",
+        "75 – 100 cm",
+        "Altura del pecho-mentón, leve inclinación hacia arriba",
+        "Bajar ligeramente la intensidad del rasgueo en estribillos"
+      ],
+      [
+        "Tutorial hablado con demostración",
+        "60 – 80 cm",
+        "Frontal a 30° lateral",
+        "Activar modo 'Audio original' o desactivar supresión de ruido de voz"
+      ],
+      [
+        "Con micrófono externo de pinza / USB-C",
+        "30 – 50 cm (micrófono)",
+        "Cardioide hacia el puente/traste 12",
+        "Ajustar ganancia de entrada entre -12 dB y -6 dB en picos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rode VideoMic Me-C / Me-L (Micrófono direccional para móvil)",
+      "badge": "Salto de Calidad Pro",
+      "bestFor": "Creadores de covers en TikTok, Instagram y YouTube que quieren audio cálido sin cables ni interfaces",
+      "sizeSpec": "Ultracompacto (73 x 20 x 25 mm); peso 27 g",
+      "woodSpec": "Cuerpo metálico con antiviento de pelo (deadcat) incluido",
+      "tuningSpec": "Patrón cardioide que rechaza el eco lateral de la habitación",
+      "scaleSpec": "Conexión directa USB-C (Android / iPhone 15+) o Lightning",
+      "priceRange": "59 € – 79 €",
+      "keySpecs": [
+        "Cápsula de condensador direccional muy superior al micrófono MEMS del teléfono",
+        "Salida trasera de auriculares de 3,5 mm para monitorizar en tiempo real",
+        "Incluye pinza de sujeción firme para que no baile al mover el trípode",
+        "Plug & Play sin baterías ni configuraciones complejas"
+      ],
+      "pros": [
+        "Elimina el sonido metálico y lejano típico de las grabaciones de móvil",
+        "El antiviento incluido permite grabar en exteriores o parques sin ruido de viento"
+      ],
+      "cons": [
+        "No incluye cable extensor si quieres alejar la cámara pero dejar el micro cerca del ukelele"
+      ],
+      "analysis": "Los micrófonos integrados en los smartphones modernos están optimizados para llamadas de voz: aplican compresión automática y cortan frecuencias agudas y graves, haciendo que el ukelele suene fino o 'a caja de cartón'. Añadir un micrófono direccional compacto como el Rode VideoMic Me-C (USB-C) o Me-L (Lightning) cambia radicalmente la textura de tus vídeos. Al ser cardioide, capta con calidez las cuerdas de nylon y tu voz mientras reduce el eco molesto de las paredes de tu dormitorio.",
+      "queryES": "rode videomic me-c microfono movil",
+      "queryUS": "rode videomic me-c smartphone microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-satura-movil",
+      "heading": "Por qué los micrófonos del teléfono distorsionan el rasgueo",
+      "paragraphs": [
+        "El ukelele tiene un ataque percusivo muy rápido: cuando rasgueas un acorde con energía, los primeros milisegundos generan un pico de presión sonora elevado. La mayoría de aplicaciones de cámara nativas utilizan Control Automático de Ganancia (AGC): suben el volumen al máximo cuando hay silencio y, al primer acorde fuerte, sufren un recorte (clipping) antes de bajar el nivel de golpe.",
+        "Ese efecto de 'bombeo' es el responsable de que tus vídeos suenen distorsionados al principio del estribillo y demasiado bajos en los arpegios suaves. La solución empieza por alejar el móvil al menos 60 cm y evitar colocarlo justo delante de la boca de resonancia, donde la presión de aire es máxima."
+      ]
+    },
+    {
+      "id": "truco-traste-12",
+      "heading": "El truco del traste 12 para equilibrar voz e instrumento",
+      "paragraphs": [
+        "Si apuntas el teléfono directamente a la boca del ukelele, captarás un exceso de frecuencias medias-graves resonantes y demasiado ruido de uña o púa. En cambio, si orientas el móvil apuntando hacia la zona donde el mástil se une con el cuerpo (entre los trastes 12 y 14), obtendrás un sonido mucho más dulce, equilibrado y natural.",
+        "Cuando además cantas mientras tocas, coloca el teléfono ligeramente por encima de la altura del ukelele (aproximadamente a la altura de tu barbilla o pecho alto) e inclínalo un poco hacia abajo. De este modo, tu voz entra con claridad sin quedar sepultada por un rasgueo demasiado cercano al micrófono."
+      ],
+      "callout": {
+        "label": "Prueba rápida de 10 segundos",
+        "text": "Antes de grabar una toma entera, haz un clip de prueba tocando la parte más fuerte de la canción y escúchalo con auriculares. Es la única forma fiable de detectar si la voz queda tapada o si el móvil está vibrando sobre la mesa."
+      }
+    },
+    {
+      "id": "acustica-casera-sin-gastar",
+      "heading": "Cómo quitar el eco de tu habitación gratis en 2 minutos",
+      "paragraphs": [
+        "Grabar en un dormitorio con paredes desnudas, suelo de baldosa y techo alto crea una reverberación metálica que ningún filtro de edición puede arreglar después. No necesitas comprar paneles acústicos profesionales: basta con rodearte de superficies blandas que rompan las ondas sonoras.",
+        "Graba frente a un armario abierto lleno de ropa (funciona como una trampa de sonido excelente), corre las cortinas gruesas, coloca un edredón o manta sobre la cama si estás en el dormitorio y pon una alfombra bajo la silla. También ayuda mucho sentarte ligeramente en diagonal respecto a las esquinas de la habitación para evitar rebotes paralelos."
+      ]
+    },
+    {
+      "id": "apps-y-ajustes-movil",
+      "heading": "Apps gratuitas y ajustes de cámara que marcan la diferencia",
+      "paragraphs": [
+        "En iPhone y Android, la app nativa de TikTok o Instagram suele aplicar filtros agresivos de reducción de ruido pensados para voces habladas, lo que provoca que las notas sostenidas de tu ukelele desaparezcan o suenen acuosas. Graba siempre con la app de cámara nativa (o mejor aún, con una app con control manual de audio) y sube el archivo ya terminado a la red social.",
+        "Apps gratuitas como Dolby On (disponible en iOS y Android) o BandLab permiten ajustar el nivel de entrada, aplicar un limitador suave anti-saturación y exportar audio mucho más limpio que la cámara estándar."
+      ],
+      "bullets": [
+        "Graba vídeo a 1080p y 30 fps (o 60 fps) con audio estéreo o mono a 48 kHz.",
+        "Quita fundas gruesas del móvil si tapan parcialmente el orificio del micrófono inferior.",
+        "Usa un trípode de mesa estable en lugar de apoyar el móvil sobre el mismo escritorio donde golpeas con el pie."
+      ]
+    },
+    {
+      "id": "cuando-dar-salto-micro-externo",
+      "heading": "Cuándo merece la pena invertir en un micrófono externo",
+      "paragraphs": [
+        "Si publicas vídeos cada semana o quieres grabar arreglos instrumentales de fingerpicking donde los matices suaves son protagonistas, el micrófono interno del smartphone se quedará corto pronto. Un micrófono direccional USB-C o Lightning de entre 50 y 80 euros multiplica la profundidad del ukelele y te permite monitorizar con auriculares.",
+        "Para quienes ya tienen ordenador y quieren mezclar varias pistas (por ejemplo, un ukelele rítmico, un punteo y coros), el siguiente paso natural sería una interfaz USB de audio con micrófono de condensador de diafragma pequeño, aunque para redes sociales verticales un micro compacto acoplado al móvil es mucho más ágil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor grabar audio y vídeo por separado o todo junto en el móvil?",
+      "answer": "Para TikTok, Reels y covers espontáneos, grabar todo junto con buena colocación (70–90 cm) es mucho más rápido y natural. Para producciones cuidadas de YouTube, grabar el audio en una app como Dolby On o BandLab con auriculares y sincronizarlo luego mejora el resultado."
+    },
+    {
+      "question": "¿Por qué TikTok hace que mi ukelele suene entrecortado?",
+      "answer": "Porque el algoritmo de audio de TikTok activa por defecto un supresor de ruido de fondo que interpreta el sustain suave del ukelele como si fuera ruido ambiental y lo recorta. Graba fuera de la app y sube el vídeo terminado."
+    },
+    {
+      "question": "¿Qué ángulo de cámara favorece más al grabar tutoriales de ukelele?",
+      "answer": "Un plano medio horizontal o vertical desde la cintura hasta la cabeza, ligeramente elevado (a la altura de los ojos), permite ver claramente tanto los acordes de tu mano izquierda como el patrón de rasgueo de tu mano derecha."
+    },
+    {
+      "question": "¿Sirven los micrófonos inalámbricos de solapa baratos para ukelele?",
+      "answer": "Sirven para tutoriales hablados, pero su respuesta en frecuencia está recortada para la voz humana y suelen comprimir demasiado el rasgueo musical. Para música, es preferible un micrófono cardioide direccional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

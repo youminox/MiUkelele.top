@@ -1,0 +1,183 @@
+{
+  "id": 260,
+  "slug": "tecnica-clawhammer-ukelele-estilo-banjo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Técnica Clawhammer en ukelele: el ritmo folk antiguo en 4 cuerdas",
+  "metaDescription": "Aprende el patrón básico 'bum-ditty' golpeando hacia abajo con la uña y pulsando la 4ª cuerda aguda con el pulgar.",
+  "primaryKeyword": "clawhammer ukelele tecnica",
+  "secondaryKeywords": [
+    "clawhammer ukelele tecnica paso a paso",
+    "clawhammer ukelele tecnica principiantes",
+    "guia clawhammer ukelele tecnica"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"clawhammer ukelele tecnica\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Kala KA-15T",
+    "Gold Tone Banjolele"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Concierto / Tenor (High-G)",
+    "wood": "Caoba / Arce / Banjolele",
+    "tuning": "G-C-E-A (Sol agudo reentrante)",
+    "level": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica Clawhammer en ukelele adapta el estilo tradicional del banjo 'old-time' aprovechando la afinación reentrante High-G (donde la 4ª cuerda es aguda, igual que la 5ª cuerda bordón del banjo). Su patrón fundamental, llamado 'bum-ditty', consiste en tres movimientos rítmicos: golpear hacia abajo una cuerda melódica con la uña del dedo índice o medio, rasguear las cuerdas hacia abajo en el segundo tiempo y enganchar la 4ª cuerda (Sol) con el pulgar en la contraparte.",
+  "comparisonTable": {
+    "caption": "Desglose rítmico del patrón básico 'Bum-Ditty' en compás de 4/4 (corcheas)",
+    "headers": [
+      "Pulso / Subdivisión",
+      "Sílaba mnemotécnica",
+      "Dedo de la mano derecha",
+      "Dirección del movimiento",
+      "Cuerda(s) objetivo"
+    ],
+    "rows": [
+      [
+        "Tiempo 1 (fuerte)",
+        "BUM",
+        "Uña del índice o dedo medio",
+        "Golpe descendente (strike)",
+        "1 cuerda melódica (ej. 2ª o 1ª)"
+      ],
+      [
+        "Tiempo 1 y (aire)",
+        "(pausa breve)",
+        "La mano se prepara sobre las cuerdas",
+        "El pulgar descansa sobre la 4ª cuerda",
+        "Silencio rítmico de corchea"
+      ],
+      [
+        "Tiempo 2 (fuerte)",
+        "DIT-",
+        "Uña del índice o medio (o varios dedos)",
+        "Rasgueo descendente (brush)",
+        "Cuerdas 3ª, 2ª y 1ª juntas"
+      ],
+      [
+        "Tiempo 2 y (débil)",
+        "-TY",
+        "Pulgar (yema lateral)",
+        "Tira hacia fuera/abajo tras descansar en ella",
+        "4ª cuerda al aire (Sol agudo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15T Tenor (Caoba Satinada)",
+      "badge": "Ideal para Clawhammer",
+      "bestFor": "Practicar clawhammer con comodidad de espacio entre cuerdas y buena proyección",
+      "sizeSpec": "Tenor (26\" / 66 cm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (High-G imprescindible)",
+      "scaleSpec": "432 mm / 18 trastes",
+      "priceRange": "105 – 125 € / $109 – $129",
+      "keySpecs": [
+        "Escala tenor que ofrece mayor tensión de cuerdas para el rebote de la uña",
+        "Afinación reentrante High-G de fábrica con Aquila Super Nylgut",
+        "Boca amplia y diapasón cómodo para alternar golpes sobre el mástil y la tapa",
+        "Cejuela Graph Tech NuBone con buena separación inicial"
+      ],
+      "pros": [
+        "La mayor tensión del tenor hace que la uña rebote con más control que en un soprano",
+        "Timbre cálido en medios que evita que el rasgueo percusivo suene chillón",
+        "Relación calidad-precio excelente para empezar en el estilo"
+      ],
+      "cons": [
+        "No tiene el ataque metálico de un banjolele si buscas sonido 100 % banjo",
+        "No incluye funda de serie"
+      ],
+      "analysis": "Aunque el clawhammer nació en el banjo, funciona de maravilla en un ukelele tenor estándar como el Kala KA-15T siempre que mantengas la afinación reentrante High-G. Gracias a sus 432 mm de escala, las cuerdas ofrecen la firmeza justa para que la parte exterior de la uña del dedo medio golpee la cuerda hacia abajo sin hundirse demasiado, mientras el pulgar descansa con naturalidad sobre la cuarta cuerda.",
+      "queryES": "Kala KA-15T ukelele tenor",
+      "queryUS": "Kala KA-15T Tenor Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-en-ukelele",
+      "heading": "Por qué la afinación High-G del ukelele es el secreto del Clawhammer",
+      "paragraphs": [
+        "A diferencia de la guitarra o el ukelele barítono, donde las cuerdas se ordenan de grave a aguda, el ukelele tradicional en afinación reentrante (G-C-E-A) tiene una cuarta cuerda aguda (Sol4) situada arriba del todo, justo debajo de tu pulgar. Esa misma peculiaridad física es la que define al banjo de cinco cuerdas con su famoso 'drone' agudo.",
+        "Al aplicar la técnica clawhammer al ukelele, esa cuarta cuerda aguda se convierte en un acompañamiento hipnótico y constante entre las notas de la melodía. Por este motivo, el clawhammer auténtico no funciona igual con una cuerda Low-G: perderías ese efecto de campana aguda tan característico del folk apalache."
+      ]
+    },
+    {
+      "id": "postura-mano-garra",
+      "heading": "La postura de la mano en 'garra' y el golpe con la parte trasera de la uña",
+      "paragraphs": [
+        "El nombre 'clawhammer' (martillo en garra) describe la forma relajada de tu mano derecha. Cierra suavemente los dedos hacia la palma como si sostuvieras una pelota de tenis imaginaria o una taza pequeña, sin tensar los nudillos. No vas a tirar de las cuerdas hacia arriba como en el fingerpicking clásico; en clawhammer casi todo el movimiento empuja hacia el suelo.",
+        "Gira ligeramente la muñeca para que la parte exterior de la uña del dedo índice o del dedo medio (elige el que te resulte más natural) golpee la cuerda elegida en dirección al suelo, pasando a través de ella con el movimiento de todo el antebrazo y la muñeca, nunca doblando solo la falange del dedo."
+      ],
+      "callout": {
+        "label": "La clave del movimiento del pulgar",
+        "text": "Tu pulgar nunca espera en el aire. En el mismo instante en que tu dedo medio golpea hacia abajo en el tiempo 'BUM' o rasguea en el 'DIT-', tu pulgar debe caer y apoyarse firmemente sobre la 4ª cuerda (Sol). Luego, al levantar el antebrazo, el pulgar simplemente resbala hacia fuera haciendo sonar la cuerda."
+      }
+    },
+    {
+      "id": "paso-a-paso-bum-ditty",
+      "heading": "Cómo dominar el patrón 'Bum-Ditty' en 10 minutos al día",
+      "paragraphs": [
+        "Antes de intentar tocar canciones rápidas de folk o bluegrass, dedica los primeros días a automatizar la mecánica en cuerdas al aire formando un simple acorde de Do mayor (C: 0-0-0-3). Repite este ciclo muy despacio hasta que el movimiento sea fluido:"
+      ],
+      "bullets": [
+        "Paso 1 (BUM): golpea hacia abajo la 3ª cuerda (Do) con la uña de tu dedo medio mientras tu pulgar aterriza en reposo sobre la 4ª cuerda (Sol).",
+        "Paso 2 (DIT-): realiza un rasgueo suave y descendente con la uña sobre las cuerdas 3ª, 2ª y 1ª, manteniendo el pulgar pegado a la 4ª cuerda.",
+        "Paso 3 (-TY): al devolver la mano hacia arriba para reiniciar el ciclo, tira brevemente de la 4ª cuerda con el pulgar para que suene limpia y aguda."
+      ]
+    },
+    {
+      "id": "donde-tocar-y-tipo-cuerdas",
+      "heading": "Dónde golpear las cuerdas y qué ukelele o cuerdas responden mejor",
+      "paragraphs": [
+        "A diferencia del rasgueo pop que suele hacerse sobre la boca del ukelele, muchos intérpretes de clawhammer prefieren tocar justo sobre el borde donde el diapasón se une a la tapa (alrededor del traste 12 al 14). Ahí la madera sólida del diapasón ofrece un fondo firme si el dedo pasa ligeramente de largo, y el sonido resulta más dulce y redondo.",
+        "En cuanto a cuerdas, el fluorocarbono de tensión media o alta y el Aquila Nylgut responden mejor que el nailon blando tradicional, porque ofrecen resistencia firme al golpe de la uña sin generar chasquidos excesivos contra los trastes. Si además quieres llevar el sonido al terreno 100 % banjo, un banjolele (ukelele con parche de banjo) multiplica la pegada percusiva."
+      ]
+    },
+    {
+      "id": "recursos-tecnicos-avanzados",
+      "heading": "Adornos clásicos: Drop Thumb, Hammer-on y Pull-off",
+      "paragraphs": [
+        "Una vez que el patrón 'bum-ditty' sale sin pensar mientras conversas, el estilo clawhammer abre un mundo expresivo enorme mediante dos recursos clásicos. El primero son los ligados de mano izquierda (hammer-on y pull-off) justo en la segunda corchea del primer tiempo, rellenando el hueco rítmico sin mover la mano derecha.",
+        "El segundo recurso estrella es el 'drop thumb': en lugar de dejar caer el pulgar siempre sobre la 4ª cuerda aguda, lo bajas momentáneamente para pulsar la 3ª o la 2ª cuerda en el contratiempo, tejiendo melodías continuas de corcheas con un groove irresistible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito tener las uñas largas para tocar clawhammer en ukelele?",
+      "answer": "Ayuda tener apenas 1 o 2 milímetros de uña sobresaliendo en el dedo índice o medio para lograr un ataque claro y brillante. Si tienes las uñas muy cortas o mordidas, puedes tocar perfectamente con la piel firme del borde del dedo (sonará más cálido y suave) o usar una púa de dedo invertida."
+    },
+    {
+      "question": "¿Se puede tocar clawhammer con un ukelele soprano o concierto?",
+      "answer": "Sí, funciona en cualquier tamaño afinado en High-G (soprano, concierto o tenor). El soprano da un timbre muy ágil y antiguo, mientras que el tenor ofrece más tensión de cuerda y separación entre cuerdas para que el pulgar trabaje más cómodo."
+    },
+    {
+      "question": "¿Sirve esta técnica si tengo puesta una cuerda Low-G?",
+      "answer": "Técnicamente puedes hacer el movimiento, pero sonará como un arpegio descendente con bajo grave en lugar de sonar a clawhammer folk tradicional. La magia del estilo depende del zumbido agudo constante de la 4ª cuerda High-G."
+    },
+    {
+      "question": "¿Qué diferencia hay entre clawhammer y frailing?",
+      "answer": "En la práctica moderna suelen usarse como sinónimos para describir la misma técnica de golpe descendente con uña y pulgar en la cuerda superior. Históricamente, 'frailing' suele referirse a un estilo con más rasgueo de acordes de acompañamiento y 'clawhammer' a un punteo melódico más preciso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

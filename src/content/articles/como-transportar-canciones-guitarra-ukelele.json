@@ -1,0 +1,177 @@
+{
+  "id": 190,
+  "slug": "como-transportar-canciones-guitarra-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Cómo adaptar canciones de guitarra a ukelele sin cejillas imposibles",
+  "metaDescription": "Tabla de equivalencias por tonalidad para transformar canciones llenas de F#m o B en progresiones cómodas de Do, Sol o Fa.",
+  "primaryKeyword": "transportar acordes guitarra a ukelele",
+  "secondaryKeywords": [
+    "transportar acordes guitarra a ukelele paso a paso",
+    "transportar acordes guitarra a ukelele principiantes",
+    "guia transportar acordes guitarra a ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"transportar acordes guitarra a ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano (21\"), Concierto (23\") y Tenor (26\")",
+    "wood": "Compatible con cualquier madera",
+    "tuning": "G-C-E-A (equivalente a guitarra con cejilla en traste 5)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para adaptar canciones de guitarra a ukelele sin cejillas difíciles tienes dos métodos: tocar exactamente los mismos acordes escritos (sonando en el tono original pero cambiando las digitaciones) o transportar la canción entera a una tonalidad amiga del ukelele como Do mayor (C), Sol mayor (G) o Fa mayor (F). Si una canción original está en Mi mayor (E, B, C#m, A), bajarla 4 semitonos a Do mayor (C, G, Am, F) elimina todas las cejillas y mantiene intacta la melodía relativa.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de transporte de tonalidades incómodas de guitarra a tonalidades cómodas en ukelele",
+    "headers": [
+      "Tonalidad original (guitarra)",
+      "Acordes típicos difíciles en ukelele",
+      "Tonalidad destino ideal",
+      "Semitonos a mover",
+      "Acordes resultantes (ukelele)"
+    ],
+    "rows": [
+      [
+        "Mi mayor (E)",
+        "E, B, C#m, G#m, A",
+        "Do mayor (C)",
+        "-4 semitonos (o cejilla traste 4)",
+        "C, G, Am, Em, F"
+      ],
+      [
+        "La mayor (A)",
+        "A, E, F#m, D",
+        "Sol mayor (G) o Do mayor (C)",
+        "-2 semitonos / +3 semitonos",
+        "G, D, Em, C  /  C, G, Am, F"
+      ],
+      [
+        "Si mayor (B)",
+        "B, F#, G#m, E",
+        "Sol mayor (G)",
+        "-4 semitonos (o cejilla traste 4)",
+        "G, D, Em, C"
+      ],
+      [
+        "Re mayor (D)",
+        "D, A, Bm, G, F#m",
+        "Do mayor (C)",
+        "-2 semitonos (o cejilla traste 2)",
+        "C, G, Am, F, Em"
+      ],
+      [
+        "Mi bemol (Eb)",
+        "Eb, Bb, Cm, Ab",
+        "Do mayor (C) o Fa mayor (F)",
+        "-3 semitonos / +2 semitonos",
+        "C, G, Am, F  /  F, C, Dm, Bb"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Córdoba 15CM Ukelele Concierto",
+      "badge": "Comodidad para Acordes Transportados",
+      "bestFor": "Guitarristas y aficionados que adaptan repertorio pop/rock en ukelele y necesitan 18 trastes y buena claridad",
+      "sizeSpec": "Concierto 23 pulgadas (escala 375 mm, 18 trastes)",
+      "woodSpec": "Tapa, aros y fondo de caoba laminada con ribete crema ABS",
+      "tuningSpec": "Clavijero plateado con botones perlados, afinación G-C-E-A",
+      "scaleSpec": "Diapasón de pau ferro/nogal, cejuela de 35 mm y cuerdas Aquila Nylgut",
+      "priceRange": "95 – 120 € / $99 – $119",
+      "keySpecs": [
+        "18 trastes que permiten usar cejilla en los trastes 2, 4 o 5 sin quedarte sin mástil",
+        "Caja concierto de 23\" con mayor equilibrio entre medios y agudos que un soprano",
+        "Roseta de abulón auténtico y acabados muy limpios en trastes y puente",
+        "Incluye cuerdas Aquila Nylgut de fábrica"
+      ],
+      "pros": [
+        "Transición muy natural para quien viene de la guitarra acústica",
+        "Mantiene la afinación con gran estabilidad al colocar una cejilla (capotasto)",
+        "Sonido redondo que no chirría en progresiones rápidas"
+      ],
+      "cons": [
+        "No incluye funda acolchada en su formato básico",
+        "La cejuela de 35 mm es estándar (no extra ancha)"
+      ],
+      "analysis": "Cuando adaptas canciones de guitarra al ukelele, un modelo de tamaño concierto como el Córdoba 15CM te da dos ventajas inmediatas frente a un soprano básico: una escala ligeramente más espaciosa (375 mm) para digitar acordes con varias notas como Si menor (Bm) o Re7 (D7), y 18 trastes disponibles si decides poner una cejilla en el traste 2 o 4 para igualar la tonalidad original de la canción. Su construcción en caoba laminada ofrece un timbre cálido muy agradecido para acompañar voz, sin la estridencia metálica de algunos instrumentos baratos cuando rasgueas progresiones pop.",
+      "queryES": "Cordoba 15CM ukelele concierto",
+      "queryUS": "Cordoba 15CM concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "parentesco-guitarra-ukelele",
+      "heading": "El truco de las cuatro cuerdas agudas: por qué las formas cambian de nombre",
+      "paragraphs": [
+        "El ukelele estándar afinado en Sol-Do-Mi-La (G-C-E-A) tiene exactamente los mismos intervalos relativos que las cuatro cuerdas agudas de una guitarra (Re-Sol-Si-Mi) si le colocas una cejilla en el quinto traste. Eso explica por qué una digitación que en guitarra conoces como Re mayor (D) en el ukelele suena y se llama Sol mayor (G), y la forma de La menor (Am) de guitarra suena como Re menor (Dm).",
+        "Cuando buscas acordes de una canción en internet pensados para guitarra, puedes leer directamente las letras de los acordes (C, G, Am, F) y tocar esas mismas armonías en el ukelele. El problema aparece cuando el tema original está pensado para las cuerdas al aire de la guitarra —por ejemplo en Mi mayor (E) o La mayor (A)— y al pasarlo tal cual al ukelele te obliga a encadenar acordes incómodos como E, B, C#m y G#m."
+      ]
+    },
+    {
+      "id": "metodo-transporte-paso-a-paso",
+      "heading": "Cómo transportar cualquier canción paso a paso usando la escala cromática",
+      "paragraphs": [
+        "Transportar consiste en subir o bajar todos los acordes de la canción exactamente la misma distancia en semitonos. Para hacerlo sin errores, escribe en un papel los doce sonidos de la escala cromática: C – C# – D – D# – E – F – F# – G – G# – A – A# – B (Do – Do# – Re – Re# – Mi – Fa – Fa# – Sol – Sol# – La – La# – Si).",
+        "Supongamos que una canción de guitarra lleva la secuencia E – B – C#m – A (Mi – Si – Do#m – La). Queremos llevar el primer acorde (E) hasta Do (C), que es la tonalidad más cómoda del ukelele. Contamos hacia atrás desde E hasta C: D# (1), D (2), C# (3), C (4). Hemos bajado 4 semitonos. Ahora aplicamos exactamente esos mismos 4 semitonos hacia atrás a cada acorde restante sin cambiar si es mayor, menor o séptima: B baja 4 a G; C#m baja 4 a Am; A baja 4 a F. Así obtienes la rueda universal C – G – Am – F."
+      ],
+      "callout": {
+        "label": "Regla de oro del transporte",
+        "text": "Nunca cambies la cualidad del acorde al transportar: si un acorde era menor (m), séptima (7) o suspendido (sus4), tras moverlo los semitonos correspondientes sigue siendo menor, séptima o suspendido."
+      }
+    },
+    {
+      "id": "cuando-usar-cejilla-capotasto",
+      "heading": "Cómo recuperar el tono original con un capotasto (cejilla mecánica)",
+      "paragraphs": [
+        "Si tocas solo y cantas, bajar una canción a Do mayor (C) o Sol mayor (G) suele ser suficiente e incluso más cómodo para voces medias. Pero si vas a tocar encima de la grabación original de Spotify o junto a un amigo guitarrista, necesitas sonar exactamente en la misma tonalidad que ellos.",
+        "Aquí entra el capotasto o cejilla para ukelele. Si bajaste la canción 2 semitonos (de Re mayor a Do mayor), coloca la cejilla en el traste 2 del ukelele y toca las formas fáciles de C – G – Am – F: estarás sonando en Re mayor (D – A – Bm – G) sin hacer ni una sola cejilla con el dedo índice. Si la bajaste 4 semitonos (de Mi mayor a Do mayor), pon la cejilla en el traste 4."
+      ],
+      "bullets": [
+        "Cejilla en traste 1: convierte formas de C en Db (Do#), y formas de G en Ab (Sol#).",
+        "Cejilla en traste 2: convierte formas de C en D (Re), y formas de G en A (La).",
+        "Cejilla en traste 3: convierte formas de C en Eb (Mib), y formas de G en Bb (Sib).",
+        "Cejilla en traste 4: convierte formas de C en E (Mi), y formas de G en B (Si)."
+      ]
+    },
+    {
+      "id": "adaptar-bajos-y-arpegios",
+      "heading": "Qué pasa con los acordes con bajo invertido (tipo G/B o C/G)",
+      "paragraphs": [
+        "Las partituras de guitarra suelen incluir acordes con barra como G/B (Sol con bajo en Si) o D/F# (Re con bajo en Fa#), pensados para crear una línea descendente en las cuerdas graves sexta y quinta. En un ukelele con afinación estándar High G (Sol agudo), la cuarta cuerda es más aguda que la tercera, así que intentar reproducir un bajo grave literal no tiene sentido acústico.",
+        "Cuando veas un acorde con barra al adaptar un tema de guitarra, ignora la nota tras la barra y toca simplemente el acorde principal (G en lugar de G/B, D en lugar de D/F#). Si usas un ukelele tenor con cuarta cuerda grave (Low G), entonces sí puedes buscar digitaciones que respeten esa nota en la cuarta cuerda para mantener el movimiento melódico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los acordes de guitarra y ukelele tienen el mismo nombre aunque se pisen distinto?",
+      "answer": "Sí. Un acorde de Do mayor (C) suena igual en ambos instrumentos, pero en guitarra se pisa en tres trastes distintos (x32010) y en ukelele solo pisas el tercer traste de la primera cuerda (0003). Lo que cambia es la forma de los dedos, no el nombre musical del acorde."
+    },
+    {
+      "question": "¿Qué hago si la canción tiene cejilla indicada en guitarra?",
+      "answer": "Si una tablatura de guitarra dice 'Capo 2' y usa acordes C, G, Am, F, la tonalidad real es Re mayor (D, A, Bm, G). Puedes tocar directamente C, G, Am, F poniendo una cejilla en el traste 2 de tu ukelele para sonar exactamente igual que el guitarrista."
+    },
+    {
+      "question": "¿Cuál es la mejor tonalidad para cantar y tocar fácil en ukelele?",
+      "answer": "Do mayor (C, F, G, Am, Dm, Em) y Sol mayor (G, C, D, Em, Am) son las dos tonalidades más cómodas porque evitan cejillas completas y dejan varias cuerdas al aire con gran resonancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

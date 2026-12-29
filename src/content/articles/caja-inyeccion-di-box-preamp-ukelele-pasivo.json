@@ -1,0 +1,212 @@
+{
+  "id": 162,
+  "slug": "caja-inyeccion-di-box-preamp-ukelele-pasivo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Caja de inyección directa (DI Box) y preamp acústico para ukelele pasivo",
+  "metaDescription": "Por qué una pastilla piezo pasiva suena delgada directa a mesa y cómo un preamplificador de alta impedancia devuelve el cuerpo.",
+  "primaryKeyword": "di box preamplificador ukelele",
+  "secondaryKeywords": [
+    "di box preamplificador ukelele paso a paso",
+    "di box preamplificador ukelele principiantes",
+    "guia di box preamplificador ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"di box preamplificador ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "LR Baggs Para Acoustic D.I.",
+    "Fishman Platinum Stage"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Cualquier ukelele con piezo pasivo",
+    "tuning": "G-C-E-A o D-G-B-E",
+    "level": "Intermedio / Directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ukelele con pastilla piezoeléctrica pasiva necesita un preamplificador o DI Box activa con impedancia de entrada igual o superior a 1 MΩ (idealmente entre 5 MΩ y 10 MΩ). Si lo enchufas directamente a una entrada de línea o micrófono de mesa (2 kΩ a 47 kΩ), se produce un desajuste eléctrico que actúa como un filtro paso alto: desaparecen los graves por debajo de 250 Hz y el sonido queda metálico, nasal y con ruido de fondo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de etapas para amplificar un ukelele pasivo",
+    "headers": [
+      "Dispositivo",
+      "Impedancia de entrada",
+      "Alimentación",
+      "Control de tono / EQ",
+      "Resultado en piezo pasivo"
+    ],
+    "rows": [
+      [
+        "Entrada directa a mesa (XLR / Línea)",
+        "1,5 kΩ – 47 kΩ",
+        "No requiere",
+        "Solo en canal de mesa",
+        "Sonido delgado, nasal y pérdida severa de graves"
+      ],
+      [
+        "DI Box Pasiva (transformador)",
+        "50 kΩ – 140 kΩ",
+        "No requiere",
+        "Pad -20 dB y Ground Lift",
+        "Insuficiente para piezo pasivo; sigue sonando agudo"
+      ],
+      [
+        "DI Box Activa estándar",
+        "1 MΩ",
+        "Phantom +48V o pila 9V",
+        "Ninguno o corte de graves",
+        "Correcto; recupera cuerpo y balancea señal XLR"
+      ],
+      [
+        "Preamp + DI Acústica (Piezo-ready)",
+        "5 MΩ – 10 MΩ",
+        "Pila 9V, 9V DC o +48V",
+        "EQ paramétrica, Notch, Fase",
+        "Óptimo; graves naturales, sin acoples y señal limpia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LR Baggs Para Acoustic D.I.",
+      "badge": "Estándar de estudio y directo",
+      "bestFor": "Ukeleles pasivos de gama media/alta que buscan fidelidad orgánica sin acoples",
+      "sizeSpec": "Carcasa metálica compacta (142 x 91 x 48 mm)",
+      "woodSpec": "Entrada FET discreta clase A de 10 MΩ",
+      "tuningSpec": "Compatible con High G, Low G y Barítono (40 Hz – 20 kHz)",
+      "scaleSpec": "Salida XLR balanceada + Jack 1/4\" + Bucle FX",
+      "priceRange": "195 – 235 € / $189 – $219",
+      "keySpecs": [
+        "Impedancia de entrada de 10 Megaohmios diseñada para piezos pasivos",
+        "Ecualizador de 5 bandas con medios y filtro Notch barrible",
+        "Inversor de fase y control de ganancia hasta +24 dB",
+        "Funciona con pila de 9V o alimentación Phantom +48V de la mesa"
+      ],
+      "pros": [
+        "Devuelve instantáneamente la calidez de la madera al piezo más seco",
+        "El filtro Notch elimina acoples (feedback) en salas reverberantes",
+        "Construcción blindada prácticamente indestructible para giras"
+      ],
+      "cons": [
+        "Precio elevado frente a pedales básicos",
+        "No incluye afinador integrado ni fuente de alimentación de 9V"
+      ],
+      "analysis": "El LR Baggs Para Acoustic D.I. lleva más de dos décadas siendo el referente entre lutieres e ingenieros de sonido para instrumentos acústicos pasivos. Su secreto técnico reside en la etapa de entrada FET de 10 MΩ: al presentar una resistencia tan alta frente al cristal piezoeléctrico del puente, evita que las frecuencias bajas (entre 100 Hz y 261 Hz en un ukelele con Low G o barítono) se atenúen antes de llegar a la mesa. Además, su banda de presencia y el selector Notch permiten recortar con precisión quirúrgica el pico nasal alrededor de 1,5 kHz típico de los piezos bajo selleta, logrando que un ukelele de concierto o tenor suene casi como si tuviera un micrófono de condensador delante.",
+      "queryES": "LR Baggs Para Acoustic DI",
+      "queryUS": "LR Baggs Para Acoustic DI"
+    },
+    {
+      "name": "Behringer ADI21 V-Tone Acoustic",
+      "badge": "Opción económica de acceso",
+      "bestFor": "Primeros directos en bares y ensayos con presupuesto ajustado",
+      "sizeSpec": "Pedal compacto (127 x 100 x 50 mm)",
+      "woodSpec": "Impedancia de entrada de 4,7 MΩ",
+      "tuningSpec": "Modelado de micro + EQ de 3 bandas con medios barriles",
+      "scaleSpec": "Salida XLR balanceada + Jack 1/4\"",
+      "priceRange": "28 – 38 € / $29 – $39",
+      "keySpecs": [
+        "Entrada de alta impedancia de 4,7 MΩ apta para pastillas pasivas",
+        "Emulación de micrófono de condensador mediante control Blend",
+        "Ecualizador activo de 3 bandas con frecuencia de medios ajustable",
+        "Interruptor Ground Lift para eliminar zumbidos de tierra"
+      ],
+      "pros": [
+        "Relación prestaciones-precio imbatible para salir del paso",
+        "Impedancia real alta que corrige el sonido fino del piezo",
+        "Salida XLR directa a mesa sin necesitar otra caja DI"
+      ],
+      "cons": [
+        "Carcasa de plástico ABS menos resistente a pisotones intensivos",
+        "Algo más de ruido de fondo si se abusa del control de ganancia"
+      ],
+      "analysis": "Para quienes acaban de instalar una pastilla pasiva económica (como una KNA UK-1 o un disco piezo bajo tapa) y no quieren gastar 200 euros en un previo profesional, el Behringer ADI21 cumple la función eléctrica esencial. Su impedancia de entrada de 4,7 MΩ resuelve el problema físico de carga capacitiva del piezo, devolviendo el cuerpo al acorde de Do mayor (C) y suavizando el chasquido del rasgueo. El potenciómetro Blend mezcla la señal directa con una curva de ecualización que imita la captación de un micrófono frente a la boca del ukelele, aunque conviene usarlo con moderación para no perder definición en mezcla.",
+      "queryES": "Behringer ADI21 V-Tone Acoustic",
+      "queryUS": "Behringer ADI21 V-Tone Acoustic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suena-mal-piezo-pasivo",
+      "heading": "Por qué una pastilla pasiva suena delgada sin preamplificador",
+      "paragraphs": [
+        "Una pastilla piezoeléctrica pasiva (ya sea una tira bajo la selleta del puente o un disco adherido a la tapa armónica) funciona mediante un cristal cerámico que genera voltaje cuando la vibración de la madera lo comprime. Eléctricamente, ese cristal se comporta como un condensador de muy baja capacitancia (alrededor de 500 pF a 2.000 pF) con una impedancia de salida altísima.",
+        "Cuando conectas ese ukelele directamente a una mesa de mezclas o a una interfaz de audio estándar mediante un cable jack largo, la impedancia de entrada del receptor (normalmente entre 10 kΩ y 47 kΩ en línea, o 2 kΩ en micrófono) forma un filtro paso alto junto con la capacitancia del piezo. El resultado audible es implacable: todas las frecuencias fundamentales por debajo de 300 Hz caen en picado, dejando un sonido estridente, plástico y sin resonancia de caja."
+      ],
+      "callout": {
+        "label": "Regla de oro del técnico de sonido",
+        "text": "Para mantener una respuesta plana hasta los 60 Hz sin pérdida de graves, la impedancia de entrada del preamp o DI Box debe ser al menos 10 veces mayor que la del piezo. En la práctica, busca siempre especificaciones de 1 MΩ mínimo, siendo 5 MΩ a 10 MΩ el estándar ideal."
+      }
+    },
+    {
+      "id": "diferencia-di-pasiva-activa-preamp",
+      "heading": "DI Box pasiva, DI activa y preamplificador acústico: qué necesitas",
+      "paragraphs": [
+        "Mucha gente compra una caja de inyección (DI Box) pasiva de 30 € pensando que resolverá el problema, pero ocurre justo lo contrario. Una DI pasiva contiene únicamente un transformador de audio que convierte señal no balanceada (Jack TS) en señal balanceada (XLR) para tiradas largas de cable. Su impedancia de entrada rara vez supera los 140 kΩ, por lo que carga todavía más al ukelele pasivo.",
+        "La solución real pasa por dos caminos: una DI Box activa con circuito buffer FET (mínimo 1 MΩ) alimentada por pila de 9V o Phantom +48V, o bien un preamplificador acústico con salida DI integrada. El preamp dedicado no solo adapta la impedancia hasta 10 MΩ, sino que añade ganancia limpia (+15 a +24 dB) y herramientas de control de tono imprescindibles en directo."
+      ],
+      "bullets": [
+        "DI Pasiva: útil solo para ukeleles electroacústicos que ya llevan previo activo con pila en el aro.",
+        "DI Activa: adapta impedancia a 1 MΩ y balancea la señal; ideal si el técnico ecualiza desde la mesa.",
+        "Preamp + DI Acústica: solución todo en uno con impedancia de 5–10 MΩ, ecualizador e inversor de fase."
+      ]
+    },
+    {
+      "id": "controles-clave-en-preamp-ukelele",
+      "heading": "Controles imprescindibles para domar un ukelele en directo",
+      "paragraphs": [
+        "El ukelele tiene un rango fundamental agudo: en afinación estándar High G (G4-C4-E4-A4), la nota más grave es el Do central (C4) a 261,63 Hz, aunque el cuerpo de madera resuena entre 180 Hz y 240 Hz. En afinación Low G (G3 a 196 Hz) o en ukelele barítono (D3 a 146,8 Hz), la gestión de graves cobra aún más importancia.",
+        "Un buen previo acústico debe incluir tres herramientas clave. Primero, un control de medios paramétricos (o semi-paramétricos) para atenuar entre 800 Hz y 2 kHz, donde los piezos suelen sonar duros o 'quack'. Segundo, un filtro pasa-altos (HPF) alrededor de 80–100 Hz para limpiar golpes accidentales en la tapa. Tercero, un botón de inversión de fase (Phase) y un filtro Notch estrecho para cortar acoples al instante si tocas cerca de un monitor de suelo."
+      ]
+    },
+    {
+      "id": "longitud-cable-capacitancia",
+      "heading": "El peligro oculto del cable largo entre el ukelele y la DI",
+      "paragraphs": [
+        "En un instrumento pasivo, el cable jack que va desde el ukelele hasta el preamplificador forma parte del circuito resonante. Cada metro de cable de instrumento estándar añade entre 80 pF y 130 pF de capacitancia parásita. Si usas un cable de 6 metros antes de entrar al preamp, perderás agudos naturales y nivel de salida antes de que la señal siquiera se amplifique.",
+        "Por ello, los músicos de sesión usan un cable corto y de baja capacitancia (entre 1,5 y 3 metros máximo) desde el ukelele hasta el preamp o DI activa en el suelo o enganchado al cinturón. A partir de la salida XLR balanceada de la DI, ya puedes tirar 30 o 50 metros de manguera hasta la mesa de sonido sin ninguna pérdida de frecuencia ni interferencias electromagnéticas."
+      ]
+    },
+    {
+      "id": "cadena-senal-recomendada",
+      "heading": "Cómo conectar paso a paso tu ukelele pasivo a la mesa o interfaz",
+      "paragraphs": [
+        "Para obtener el mejor sonido en vivo o grabando en casa, sigue este orden estricto de conexión: Ukelele pasivo -> Cable jack TS corto (máx. 3 m) -> Entrada de alta impedancia del Preamp/DI -> Cable XLR balanceado hacia la mesa de mezclas o interfaz de audio.",
+        "Si la mesa de mezclas tiene alimentación Phantom (+48V) activada para alimentar tu DI activa, recuerda desactivar la ganancia de entrada del canal antes de enchufar o desenchufar cables para evitar chasquidos en los altavoces. Ajusta la ganancia en el preamp primero para que el LED de pico solo parpadee en los rasgueos más fuertes, y luego regula el fader de la mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito una DI Box si mi ukelele ya tiene ecualizador con pila en el lateral?",
+      "answer": "Si tu ukelele es activo (lleva pila de 9V o pilas de botón CR2032), ya incorpora un preamplificador interno que adapta la impedancia. En ese caso no necesitas un preamp externo para recuperar graves, pero sí te conviene usar una DI Box (incluso pasiva) si vas a tirar más de 5 metros de cable hasta la mesa para convertir la señal a XLR balanceado y evitar ruidos."
+    },
+    {
+      "question": "¿Puedo conectar un ukelele con pastilla pasiva a un pedal de guitarra eléctrica?",
+      "answer": "La mayoría de pedales de guitarra eléctrica tienen una impedancia de entrada de entre 500 kΩ y 1 MΩ (como los pedales Boss con buffer). Funcionará mucho mejor que enchufarlo directo a una mesa de 10 kΩ, aunque un preamp acústico dedicado de 5–10 MΩ siempre ofrecerá mayor calidez y menos dureza en los agudos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre usar pila de 9V o alimentación Phantom +48V en una DI?",
+      "answer": "A nivel de sonido no hay diferencia perceptible en la mayoría de modelos, aunque la alimentación Phantom de 48V suele ofrecer ligeramente mayor margen dinámico (headroom) antes de saturar en algunas DI activas. Lo importante es saber que nunca debes activar +48V en un cable jack si estás usando una pastilla pasiva sin DI intermedia."
+    },
+    {
+      "question": "¿Sirve el mismo preamp si toco ukelele soprano, tenor y barítono?",
+      "answer": "Sí, completamente. Un preamp acústico con entrada de 5 MΩ a 10 MΩ y ecualizador de 3 o 5 bandas sirve para cualquier tamaño de ukelele, guitarra acústica, mandolina o violín con pastilla piezoeléctrica. Solo tendrás que ajustar ligeramente el filtro de graves según uses afinación High G, Low G o barítono D-G-B-E."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

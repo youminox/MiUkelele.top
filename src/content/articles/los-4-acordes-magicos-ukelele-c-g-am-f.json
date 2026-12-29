@@ -1,0 +1,182 @@
+{
+  "id": 40,
+  "slug": "los-4-acordes-magicos-ukelele-c-g-am-f",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Los 4 acordes mágicos del ukelele (C, G, Am, F / Do, Sol, Lam, Fa)",
+  "metaDescription": "Guía paso a paso de la progresión I-V-vi-IV para tocar decenas de canciones pop desde el primer día con transiciones limpias.",
+  "primaryKeyword": "4 acordes basicos ukelele",
+  "secondaryKeywords": [
+    "4 acordes basicos ukelele paso a paso",
+    "4 acordes basicos ukelele principiantes",
+    "guia 4 acordes basicos ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"4 acordes basicos ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier tapa (laminada o maciza)",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante absoluto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los 4 acordes mágicos del ukelele corresponden a la progresión armónica I–V–vi–IV en tonalidad de Do mayor: C (Do mayor: 0-0-0-3), G (Sol mayor: 0-2-3-2), Am (La menor: 2-0-0-0) y F (Fa mayor: 2-0-1-0). Con estas cuatro pisadas en afinación estándar G-C-E-A puedes acompañar más de un centenar de éxitos pop, rock e indie sin mover la mano más allá del tercer traste.",
+  "comparisonTable": {
+    "caption": "Digitación exacta de los 4 acordes básicos del ukelele (cuerdas 4ª a 1ª: G-C-E-A)",
+    "headers": [
+      "Acorde (Americano / Latino)",
+      "Grado armónico",
+      "Digitación (4-3-2-1)",
+      "Dedos recomendados",
+      "Nota fundamental"
+    ],
+    "rows": [
+      [
+        "C / Do mayor",
+        "I (Tónica)",
+        "0 - 0 - 0 - 3",
+        "Anular (3) en traste 3 de la 1ª cuerda",
+        "Do4 (261,6 Hz)"
+      ],
+      [
+        "G / Sol mayor",
+        "V (Dominante)",
+        "0 - 2 - 3 - 2",
+        "Índice (1) en 3ª, Anular (3) en 2ª, Medio (2) en 1ª",
+        "Sol4 (392,0 Hz)"
+      ],
+      [
+        "Am / La menor",
+        "vi (Relativo menor)",
+        "2 - 0 - 0 - 0",
+        "Medio (2) en traste 2 de la 4ª cuerda",
+        "La4 (440,0 Hz)"
+      ],
+      [
+        "F / Fa mayor",
+        "IV (Subdominante)",
+        "2 - 0 - 1 - 0",
+        "Medio (2) en 4ª (traste 2), Índice (1) en 2ª (traste 1)",
+        "Fa4 (349,2 Hz)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cordoba 15CM Concierto",
+      "badge": "Ideal para Aprender",
+      "bestFor": "Principiantes que buscan trastes cómodos para dominar C, G, Am y F sin fatiga",
+      "category": "Ukelele Concierto",
+      "sizeSpec": "Concierto (23 pulgadas / 58 cm)",
+      "woodSpec": "Caoba laminada satinada con ribete crema",
+      "tuningSpec": "G-C-E-A (afinación estándar)",
+      "scaleSpec": "Escala de 375 mm (14,75 pulgadas) y 18 trastes",
+      "priceRange": "95 – 120 € / $99 – $129",
+      "keySpecs": [
+        "Ancho de cejuela de 35 mm que da aire a los dedos en el acorde de Sol (G)",
+        "Cuerdas Aquila New Nylgut de serie con tensión equilibrada",
+        "Clavijero de engranaje abierto estable para ensayos diarios",
+        "Acabado satinado fino que no frena el desplazamiento de la mano"
+      ],
+      "pros": [
+        "Más espacio entre trastes que un soprano para formar el triángulo de G",
+        "Acción de fábrica baja y cómoda en los primeros cuatro trastes",
+        "Proyección cálida y equilibrada para cantar encima"
+      ],
+      "cons": [
+        "No incluye funda acolchada en el paquete básico",
+        "Tapa laminada con menor proyección que una tapa maciza"
+      ],
+      "analysis": "Aprender los cuatro acordes mágicos sobre un ukelele soprano muy estrecho suele frustrar al principiante cuando intenta colocar tres dedos juntos en el acorde de Sol mayor (G). El Cordoba 15CM resuelve ese atasco gracias a su escala concierto de 375 mm y una cejuela de 35 mm que separa las cuerdas lo justo para evitar rozar la vecina al aire. Su mástil de caoba con perfil en C delgado permite que el dedo medio alcance la cuarta cuerda en Am y F sin doblar en exceso la muñeca. Además, viene montado con cuerdas Aquila New Nylgut, cuyo tacto ligeramente poroso ayuda a que la yema no resbale mientras desarrollas callo en las primeras semanas.",
+      "queryES": "Cordoba 15CM ukelele concierto",
+      "queryUS": "Cordoba 15CM concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funcionan-los-4-acordes",
+      "heading": "Por qué la progresión I–V–vi–IV suena en cientos de canciones",
+      "paragraphs": [
+        "La magia de encadenar C, G, Am y F no es casualidad: responde a la tensión y reposo naturales de la escala mayor de Do. Empiezas en casa (C, primer grado), generas impulso hacia delante (G, quinto grado), introduces un matiz melancólico (Am, sexto grado menor) y preparas el regreso suave (F, cuarto grado). El oído occidental lleva décadas entrenado para anticipar ese ciclo.",
+        "En el ukelele, esta secuencia tiene una ventaja física enorme frente a la guitarra: ninguno de los cuatro acordes exige cejilla completa ni estiramientos de cuatro trastes. Todas las notas se concentran entre el traste 1 y el traste 3, lo que permite memorizar las formas en menos de una tarde y centrarse enseguida en el ritmo de la mano derecha."
+      ],
+      "callout": {
+        "label": "Dato armónico clave",
+        "text": "Si rotas el punto de partida a Am–F–C–G (vi–IV–I–V), obtienes la progresión pop menor más utilizada desde los años noventa usando exactamente las mismas cuatro posiciones."
+      }
+    },
+    {
+      "id": "como-colocar-cada-acorde-sin-apagar-cuerdas",
+      "heading": "Cómo pisar C, G, Am y F sin apagar las cuerdas al aire",
+      "paragraphs": [
+        "El error número uno al empezar es tumbar las falanges sobre la madera. En el ukelele necesitas atacar con la punta del dedo, formando un ángulo cercano a los 75–90 grados respecto al diapasón. En C (0-0-0-3), usa el dedo anular justo detrás de la varilla metálica del tercer traste, nunca encima del metal ni pegado al segundo traste.",
+        "Para Am (2-0-0-0) y F (2-0-1-0), aprovecha el dedo pivote: deja fijo el dedo medio en el segundo traste de la cuarta cuerda y simplemente apoya o levanta el índice en el primer traste de la segunda cuerda. Ese anclaje reduce a la mitad el esfuerzo de transición. En G (0-2-3-2), gira ligeramente la muñeca hacia el clavijero para que los tres dedos formen un triángulo compacto sin tocar la cuarta cuerda al aire."
+      ],
+      "bullets": [
+        "Pulgar trasero: apóyalo en el centro de la parte posterior del mástil, a la altura del segundo traste, nunca asomando por arriba.",
+        "Presión mínima: pulsa cada cuerda por separado (arpegio lento) para comprobar que ninguna suena sorda antes de rasguear.",
+        "Distancia al traste: coloca la yema unos 2 milímetros antes de la barra metálica para evitar trasteos."
+      ]
+    },
+    {
+      "id": "transiciones-rapidas-entre-acordes",
+      "heading": "El truco de las transiciones limpias: el cambio más difícil es F a G",
+      "paragraphs": [
+        "Casi todo el mundo pasa sin problemas de C a G usando el dedo anular como guía, o de Am a F gracias al dedo medio compartido. El cuello de botella real aparece al saltar de F (2-0-1-0) a G (0-2-3-2) o de C a G. Para superarlo, practica el cambio en silencio durante dos minutos diarios a 60 pulsaciones por minuto (BPM) con metrónomo.",
+        "Un recurso muy útil consiste en aprovechar el último rasgueo ascendente del compás mientras levantas los dedos un milímetro: esas cuerdas al aire apenas duran una corchea y actúan como puente natural mientras aterrizas en el nuevo acorde. Nunca detengas la mano derecha para esperar a la izquierda; el pulso rítmico manda siempre sobre la perfección armónica."
+      ]
+    },
+    {
+      "id": "rasgueos-esenciales-para-acompanar",
+      "heading": "Dos patrones de rasgueo para sonar musical desde el día uno",
+      "paragraphs": [
+        "No necesitas diez ritmos distintos para estrenar estos acordes. Empieza con cuatro golpes hacia abajo por acorde (1 - 2 - 3 - 4) usando la uña del dedo índice a la altura de la unión entre el mástil y el cuerpo, donde el ukelele proyecta su timbre más dulce. Cuando los cambios salgan fluidos, pasa al célebre rasgueo isleño (Island Strum): Abajo, Abajo, Arriba, Arriba, Abajo, Arriba.",
+        "En este patrón sincopado, el secreto está en mantener el brazo en movimiento pendular constante aunque no toques las cuerdas en el tercer golpe hacia arriba (fantasma). Si tu muñeca sube y baja como un péndulo regular, el ritmo sonará sólido incluso cuando cambies de velocidad."
+      ]
+    },
+    {
+      "id": "repertorio-inmediato-con-los-4-acordes",
+      "heading": "Canciones reales que puedes tocar hoy mismo con C, G, Am y F",
+      "paragraphs": [
+        "Una vez que encadenas los cuatro acordes a 80–95 BPM, tienes acceso directo a clásicos transversales: «Let It Be» de The Beatles (C–G–Am–F), «I'm Yours» de Jason Mraz (en su versión transportada a Do mayor), «Riptide» de Vance Joy usando Am–G–C con el mismo repertorio de formas, o «With or Without You» de U2.",
+        "Si alguna canción original suena demasiado grave o aguda para tu voz en Do mayor, coloca una cejilla o capotasto en el segundo o tercer traste y sigue tocando exactamente las mismas cuatro digitaciones. El ukelele mantiene la sonoridad brillante y tú cantas en tu registro cómodo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me suena apagada la primera cuerda cuando toco el acorde de F (Fa mayor)?",
+      "answer": "Ocurre porque la parte carnosa del dedo índice (que pisa el traste 1 de la 2ª cuerda) roza por debajo la 1ª cuerda al aire (La). Arquea más el índice atacando de punta y baja ligeramente el pulgar detrás del mástil para ganar espacio."
+    },
+    {
+      "question": "¿Es mejor usar el dedo anular o el meñique para el acorde de C (Do mayor)?",
+      "answer": "El dedo anular (3) es la opción estándar porque deja el índice y el medio libres para saltar rápidamente a F o Am, y sirve de guía hacia el segundo traste de la 2ª cuerda al pasar a G."
+    },
+    {
+      "question": "¿Cuánto tiempo se tarda en dominar los cambios entre C, G, Am y F?",
+      "answer": "Con sesiones cortas de 15 minutos diarios enfocadas en las transiciones limpias a ritmo lento (60 BPM), la mayoría de principiantes logra encadenar la rueda completa sin pausas en 7 a 10 días."
+    },
+    {
+      "question": "¿Estos 4 acordes sirven igual para ukelele soprano, concierto y tenor?",
+      "answer": "Sí. Los tres tamaños utilizan la misma afinación estándar G-C-E-A, por lo que las digitaciones (0-0-0-3, 0-2-3-2, 2-0-0-0 y 2-0-1-0) son idénticas. Solo cambia el tamaño del instrumento y la separación entre trastes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

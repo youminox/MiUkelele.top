@@ -1,0 +1,170 @@
+{
+  "id": 60,
+  "slug": "trasteo-ukelele-fret-buzz-causas-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Trasteo en ukelele (fret buzz): 6 causas reales y cómo diagnosticarlo",
+  "metaDescription": "Cómo distinguir un fallo de técnica de mano izquierda frente a cuerdas desgastadas, selleta baja, sequedad o un traste levantado.",
+  "primaryKeyword": "trasteo ukelele solucion",
+  "secondaryKeywords": [
+    "trasteo ukelele solucion paso a paso",
+    "trasteo ukelele solucion principiantes",
+    "guia trasteo ukelele solucion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"trasteo ukelele solucion\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Diagnóstico de acción, trastes y cejuela",
+    "tuning": "Acción estándar 2,5–3,0 mm en traste 12",
+    "level": "Principiante a Lutier aficionado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El trasteo o 'fret buzz' en un ukelele aparece cuando una cuerda vibrante golpea contra la varilla metálica del traste siguiente. Para solucionarlo, comprueba primero si estás pisando demasiado lejos de la varilla metálica o con poca fuerza; si el zumbido persiste al aire o en un único traste, la causa suele ser una cuerda vieja desgastada, sequedad ambiental (< 35 % HR), una ranura de cejuela demasiado profunda o un traste levantado.",
+  "comparisonTable": {
+    "caption": "Tabla de diagnóstico rápido para localizar el origen exacto del trasteo en tu ukelele",
+    "headers": [
+      "Dónde suena el trasteo",
+      "Causa más probable",
+      "Solución práctica"
+    ],
+    "rows": [
+      [
+        "Solo al pulsar acordes difíciles (F, G, B)",
+        "Técnica: dedo en el centro del traste o poca presión",
+        "Acercar la yema justo detrás de la varilla metálica"
+      ],
+      [
+        "En una cuerda al aire (sin pisar)",
+        "Ranura de cejuela demasiado baja o desgaste",
+        "Calzar la cejuela con papel/bicarbonato o cambiarla"
+      ],
+      [
+        "Solo en los trastes 1 al 4 de varias cuerdas",
+        "Mástil recto en exceso o madera reseca (< 35 % HR)",
+        "Rehidratar el ukelele 10 días al 50 % HR"
+      ],
+      [
+        "En un único traste concreto (ej. traste 7)",
+        "Traste siguiente (el 8) ligeramente levantado",
+        "Asentar con martillo de goma o nivelar con lima"
+      ],
+      [
+        "Zumbido sordo en todo el mástil de golpe",
+        "Cuerdas viejas con muescas en los trastes",
+        "Cambiar el juego completo de cuerdas"
+      ],
+      [
+        "Solo al rasguear muy fuerte",
+        "Acción demasiado baja en la selleta del puente",
+        "Poner una tira fina bajo la selleta para subir 0,5 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario EJ65S / EJ65C / EJ65T Pro-Arté Nylon (y Kit Cuidado)",
+      "badge": "Recambio de Cuerdas",
+      "bestFor": "Descartar trasteos provocados por cuerdas viejas deformadas o con muescas tras meses de uso",
+      "category": "Cuerdas para Ukelele",
+      "sizeSpec": "Versiones específicas Soprano (S), Concierto (C) y Tenor (T)",
+      "woodSpec": "Nylon rectificado con láser para diámetro uniforme",
+      "tuningSpec": "G-C-E-A estándar de tensión equilibrada",
+      "scaleSpec": "Calibres consistentes que evitan vibraciones irregulares",
+      "priceRange": "8 – 12 € / $9 – $13",
+      "keySpecs": [
+        "Superficie rectificada sin irregularidades que eliminan falsos armónicos",
+        "Tensión media ideal para mantener una vibración limpia sin golpear trastes",
+        "Fáciles de anudar en puente tradicional o de ranura",
+        "Excelente estabilidad de afinación tras las primeras 24 horas"
+      ],
+      "pros": [
+        "Resuelven al instante el trasteo causado por surcos en cuerdas gastadas",
+        "Precio muy económico para mantenimiento periódico cada 3–6 meses",
+        "Tacto suave muy cómodo para principiantes"
+      ],
+      "cons": [
+        "Tardan un par de días en estirar del todo si se instalan desde cero",
+        "No corrigen un traste físicamente levantado ni una selleta rota"
+      ],
+      "analysis": "Antes de lijar nada ni llevar el ukelele al taller por un zumbido molesto, cambia las cuerdas. Es sorprendente cuántos supuestos 'fallos de fabricación' desaparecen al sustituir unas cuerdas viejas: con el paso de los meses, el roce contra las varillas metálicas aplasta el nylon formando pequeñas muescas en los trastes 2 y 3, lo que altera la elipse de vibración de la cuerda y genera un chasquido metálico imposible de quitar afinando. Las D'Addario Pro-Arté rectificadas con láser ofrecen un grosor perfectamente cilíndrico de cejuela a puente.",
+      "queryES": "D'Addario EJ65 cuerdas ukelele",
+      "queryUS": "D'Addario EJ65 ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causa-1-tecnica-mano-izquierda",
+      "heading": "Causa 1 y 2: Técnica de pisada y cuerdas desgastadas (el 70 % de los casos)",
+      "paragraphs": [
+        "Si estás empezando y solo te trastea la 2ª o 3ª cuerda cuando haces acordes como G o Dm, casi seguro que tu dedo está pisando en la mitad trasera del traste (lejos de la varilla metálica). La cuerda necesita apoyarse con firmeza justo detrás de la barrita de metal del traste objetivo; si pisas atrás, la cuerda vibra contra la propia varilla y produce ese sonido de mosca.",
+        "La segunda causa más frecuente es tocar con cuerdas que llevan más de seis meses puestas. Pasa la yema del dedo por debajo de la 1ª y 2ª cuerda a la altura de los trastes 1, 2 y 3: si notas pequeños escalones o zonas planas, la cuerda está deformada y su vibración es errática. Un cambio de cuerdas devuelve la limpieza en diez minutos."
+      ]
+    },
+    {
+      "id": "causa-3-sequedad-madera",
+      "heading": "Causa 3: Sequedad ambiental y pérdida de altura en la tapa",
+      "paragraphs": [
+        "Cuando llega el invierno y la humedad de casa cae por debajo del 35 %, la tapa armónica del ukelele se contrae y desciende apenas medio milímetro. Como la selleta del puente descansa sobre la tapa, las cuatro cuerdas bajan al unísono acercándose demasiado a los trastes 1 al 5.",
+        "Si tu ukelele sonaba perfecto en octubre y en enero empieza a zumbar en todas las cuerdas, no limes la cejuela ni toques el puente: mide la humedad con un higrómetro e hidrata el instrumento en su estuche durante una semana. En cuanto la madera recupere el 45 %–55 % HR, la acción volverá a su altura original."
+      ]
+    },
+    {
+      "id": "causa-4-cejuela-o-selleta-baja",
+      "heading": "Causa 4 y 5: Cejuela demasiado profunda o selleta excesivamente rebajada",
+      "paragraphs": [
+        "Para comprobar si el fallo está en la cejuela (la pieza blanca junto a las clavijas), pulsa la cuerda con el dedo en el traste 3 y observa la distancia entre la cuerda y la varilla del traste 1: debería quedar un hueco diminuto, como el grosor de una hoja de papel. Si la cuerda toca directamente el primer traste, la ranura de la cejuela es demasiado honda y la cuerda zumbará al tocarla al aire.",
+        "La solución casera reversible para la cejuela (si no quieres cambiarla) es colocar una tira estrecha de cartulina fina o chapa de aluminio debajo de ella para elevarla medio milímetro. Lo mismo aplica si la acción general es demasiado baja en todo el mástil (menos de 2,0 mm en el traste 12): puedes añadir una lámina fina de madera o plástico debajo de la selleta del puente."
+      ],
+      "callout": {
+        "label": "Medida de referencia en el traste 12",
+        "text": "Mide la altura desde la parte superior de la varilla del traste 12 hasta la parte inferior de la cuerda: entre 2,5 mm y 3,0 mm es la zona cómoda estándar sin trasteos. Por debajo de 2,0 mm casi cualquier rasgueo alegre zumbará."
+      }
+    },
+    {
+      "id": "causa-6-traste-levantado-o-vibracion-interna",
+      "heading": "Causa 6: Traste levantado o vibración simpática de piezas sueltas",
+      "paragraphs": [
+        "Si el trasteo ocurre únicamente al pisar un traste concreto (por ejemplo, pisas el traste 5 de la 3ª cuerda y suena sucio, pero en el 6 suena limpio), apoya una tarjeta de crédito rígida sobre tres trastes seguidos (5, 6 y 7). Si la tarjeta bascula como un balancín sobre el traste 6, esa varilla metálica se ha salido ligeramente de su ranura y frena la cuerda cuando pisas el 5.",
+        "Por último, asegúrate de que el zumbido no sea una vibración simpática: a veces una tuerca floja en las clavijas de afinación, la pila suelta dentro de un previo electroacústico o el extremo sobrante de una cuerda tocando la tapa producen un ruido idéntico al trasteo."
+      ],
+      "bullets": [
+        "Aprieta suavemente las arandelas de las clavijas con una llave de 10 mm si notas un tintineo metálico.",
+        "Recorta las puntas sobrantes de las cuerdas en el puente y en la pala para que no rocen la madera.",
+        "Si un traste está levantado, un lutier puede asentarlo o nivelarlo en minutos; no lo golpees con un martillo de hierro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal un poco de trasteo si rasgueo muy fuerte?",
+      "answer": "Sí. Un ukelele ajustado con acción baja y cómoda (2,3–2,5 mm) puede rozar ligeramente si atacas las cuerdas con mucha agresividad. Para tocar muy fuerte conviene una acción algo más alta (2,8–3,2 mm) o cuerdas de tensión alta."
+    },
+    {
+      "question": "¿El trasteo estropea el ukelele o solo molesta al oído?",
+      "answer": "No daña el instrumento, pero mata el sustain de la nota afectada y hace que los acordes suenen sucios. Diagnosticar si es técnica, cuerdas o ajuste te ahorra frustración."
+    },
+    {
+      "question": "¿Puedo arreglar una ranura de cejuela demasiado baja sin comprar otra pieza?",
+      "answer": "Sí, es un truco clásico de taller: quita la cuerda, rellena el fondo de la ranura con una pizca de bicarbonato sódico y una gota minúscula de cianoacrilato (superglue), deja secar y vuelve a hacer el surco con una lima fina o la propia cuerda entorchada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

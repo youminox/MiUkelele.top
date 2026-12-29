@@ -1,0 +1,181 @@
+{
+  "id": 154,
+  "slug": "ukelele-afina-aire-desafina-trastes-quintaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Por qué mi ukelele afina al aire pero desafina al pisar los trastes",
+  "metaDescription": "Explicación clara de cejuela demasiado alta, cuerdas viejas estiradas de forma irregular y compensación de selleta (intonación).",
+  "primaryKeyword": "ukelele desafina al pisar trastes",
+  "secondaryKeywords": [
+    "ukelele desafina al pisar trastes paso a paso",
+    "ukelele desafina al pisar trastes principiantes",
+    "guia ukelele desafina al pisar trastes"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"ukelele desafina al pisar trastes\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Diagnóstico válido para cualquier madera",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un ukelele afina perfecto al aire (G-C-E-A) pero suena agudo o desafinado al pisar los trastes, las causas principales son cuatro: ranuras de cejuela demasiado altas en los primeros trastes, cuerdas viejas deformadas por el uso, exceso de presión con los dedos o una selleta mal compensada (problema de quintaje/entonación en el traste 12).",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según dónde desafina el ukelele al pisar",
+    "headers": [
+      "Síntoma detectado",
+      "Causa más probable",
+      "Desviación típica",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Desafina agudo en trastes 1, 2 y 3",
+        "Ranuras de cejuela demasiado altas",
+        "+10 a +25 cents",
+        "Rebajar ranuras de cejuela o ajustar acción"
+      ],
+      [
+        "Desafina distinto en cada traste sin patrón",
+        "Cuerdas viejas con surcos o desgaste irregular",
+        "Variable (±15 cents)",
+        "Cambiar el juego completo de cuerdas"
+      ],
+      [
+        "Traste 12 suena más agudo que armónico 12",
+        "Selleta muy adelantada o acción alta",
+        "+8 a +20 cents",
+        "Bajar selleta o compensar apoyo trasero"
+      ],
+      [
+        "Traste 12 suena más grave que armónico 12",
+        "Puente pegado demasiado atrás de la escala",
+        "-8 a -20 cents",
+        "Adelantar punto de apoyo en la selleta"
+      ],
+      [
+        "Sube de tono solo cuando tocas fuerte",
+        "Presión excesiva de la mano izquierda",
+        "+10 a +20 cents",
+        "Pisar más cerca del traste con menos fuerza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario Micro Headstock Tuner (PW-CT-12)",
+      "badge": "Herramienta de diagnóstico",
+      "bestFor": "Medir con precisión el quintaje en el traste 12 y comprobar desviaciones en los trastes 1 al 5",
+      "sizeSpec": "Ultracompacto (32 x 30 mm), queda oculto tras la pala",
+      "woodSpec": "Pinza suave con giro de 360 grados para cualquier grosor de pala",
+      "tuningSpec": "Modo cromático calibrado de 410 a 480 Hz (440 Hz estándar)",
+      "scaleSpec": "Compatible con soprano, concierto, tenor y barítono",
+      "priceRange": "18 – 23 € / $18 – $23",
+      "keySpecs": [
+        "Sensor piezoeléctrico de vibración rápida insensible al ruido ambiente",
+        "Pantalla LCD multicolor de alta precisión para detectar desviaciones de pocos cents",
+        "Incluye metrónomo visual integrado para estudio"
+      ],
+      "pros": [
+        "Muy preciso para comprobar la diferencia exacta entre nota al aire y traste 12",
+        "Apenas pesa 20 gramos y no se nota en la pala",
+        "Pantalla legible en habitaciones oscuras o al sol"
+      ],
+      "cons": [
+        "Usa pila de botón CR2032 en lugar de batería recargable USB",
+        "Botones pequeños para dedos muy grandes"
+      ],
+      "analysis": "Para saber si tu ukelele tiene un problema real de quintaje o simplemente estás apretando demasiado con el dedo, necesitas un afinador cromático sensible y estable. El D'Addario PW-CT-12 detecta variaciones mínimas con gran rapidez y te permite comprobar en dos minutos si la nota del traste 12 coincide con el armónico natural o si se desvía hacia el verde/rojo por una cejuela o selleta mal ajustadas.",
+      "queryES": "afinador daddario micro headstock pw-ct-12",
+      "queryUS": "D'Addario Micro Headstock Tuner PW-CT-12"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cejuela-alta-primeros-trastes",
+      "heading": "1. Cejuela demasiado alta: el culpable oculto de los trastes 1 al 3",
+      "paragraphs": [
+        "Si tu ukelele afina perfecto al aire pero acordes básicos como F (Fa) o C (Do) suenan ligeramente agudos y chillones, el primer sospechoso es la altura de la cejuela (nut). En muchos instrumentos de serie, los fabricantes dejan las ranuras de la cejuela un poco altas para evitar trasteos en tienda, obligando a la cuerda a recorrer demasiada distancia vertical hasta tocar el primer traste.",
+        "Para comprobarlo, pisa la cuerda en el traste 3 y observa el hueco que queda entre la parte inferior de la cuerda y la corona metálica del traste 1. Ese espacio debe ser mínimo, apenas el grosor de una hoja de papel (unos 0.2 a 0.3 mm). Si cabe una tarjeta de crédito o ves un hueco evidente, cada vez que pises el traste 1 o 2 estarás estirando la cuerda como un arco y subiendo la nota."
+      ]
+    },
+    {
+      "id": "cuerdas-viejas-deformadas",
+      "heading": "2. Cuerdas gastadas, gruesas o deformadas por los trastes",
+      "paragraphs": [
+        "Antes de limar nada en la madera o el hueso, revisa el estado físico de las cuerdas. Con los meses de uso, las varillas metálicas de los trastes van aplastando y marcando pequeños surcos en la cara inferior del nailon o del fluorocarbono. Esa pérdida de uniformidad cambia la masa vibrante de la cuerda en distintos puntos del mástil.",
+        "Unas cuerdas viejas pueden afinar sin problemas al aire y desafinar de forma errática al pisar el traste 2, el 5 o el 7. Cambiar a un juego nuevo de calidad —especialmente de fluorocarbono fino como Martin M600 o Worth Clear— suele eliminar de golpe hasta la mitad de los problemas de entonación en ukeleles económicos."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de ajustar",
+        "text": "Nunca midas ni ajustes la selleta de un ukelele con cuerdas que lleven más de cuatro meses puestas. Instala primero un juego nuevo, déjalo asentar 48 horas y solo entonces evalúa el quintaje con el afinador."
+      }
+    },
+    {
+      "id": "como-medir-quintaje-traste-12",
+      "heading": "3. Cómo comprobar el quintaje real en el traste 12 (prueba de entonación)",
+      "paragraphs": [
+        "El quintaje (intonation) mide si la longitud de la escala está bien compensada para que la octava del traste 12 suene exactamente una octava por encima de la cuerda al aire. Para medirlo, coloca tu afinador cromático, afina las cuatro cuerdas al aire con exactitud y realiza esta comparación en cada cuerda:",
+        "Toca suavemente el armónico natural sobre la varilla del traste 12 (rozando la cuerda sin pisarla contra la madera) y anota qué marca el afinador. Acto seguido, pisa la cuerda en el traste 12 con la presión justa —sin apretar de más— y vuelve a pulsar. Si la nota pisada se va hacia el lado agudo (+), la cuerda es ligeramente corta o la acción es demasiado alta; si se va hacia el grave (-), la selleta está demasiado atrás."
+      ],
+      "bullets": [
+        "Desviación inferior a ±5 cents: excelente entonación para un ukelele acústico.",
+        "Desviación de +6 a +12 cents: aceptable en gama básica, mejorable bajando un poco la selleta.",
+        "Desviación superior a +15 cents: audible en acordes altos; conviene revisar acción y compensación."
+      ]
+    },
+    {
+      "id": "presion-excesiva-dedos",
+      "heading": "4. Exceso de presión con la mano izquierda y técnica de pisada",
+      "paragraphs": [
+        "El ukelele tiene trastes estrechos y cuerdas blandas de baja tensión. Si vienes de tocar guitarra acústica o eléctrica, o si todavía aprietas con demasiada fuerza por miedo a que trastee, literalmente estás haciendo un micro-bending hacia el diapasón cada vez que pones un acorde.",
+        "Haz la prueba con el afinador encendido: pisa la 1ª cuerda en el traste 2 con la fuerza mínima necesaria para que suene limpia y mira la aguja; ahora aprieta con fuerza contra la madera y verás cómo sube entre 10 y 20 cents al instante. Colocar la yema justo detrás de la varilla metálica te permite sonar limpio con la mitad de esfuerzo."
+      ]
+    },
+    {
+      "id": "soluciones-practicas-selleta",
+      "heading": "5. Cuándo rebajar la selleta y cuándo acudir a un lutier",
+      "paragraphs": [
+        "Si tras cambiar cuerdas y comprobar tu presión sigues teniendo una acción alta en el traste 12 (más de 3.0 mm medidos desde la corona del traste hasta la base de la cuerda), puedes rebajar ligeramente la base plana de la selleta del puente. Saca la selleta tras aflojar las cuerdas y líjala sobre una lija de grano 320 apoyada en un cristal o mesa totalmente plana.",
+        "Recuerda la regla proporcional: para bajar 0.5 mm la altura de las cuerdas en el traste 12, debes lijar 1.0 mm de la base de la selleta. En cambio, si el problema está en las ranuras de la cejuela, es preferible acudir a un lutier con limas calibradas para evitar pasarte y provocar trasteos permanentes al aire."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que un ukelele barato desafine un poco en los trastes altos?",
+      "answer": "Un margen de ±5 a 8 cents a partir del traste 7 es habitual en instrumentos económicos con selleta recta sin compensar. Sin embargo, si suena claramente desafinado en los trastes 1 al 5, suele ser un problema corregible de cejuela alta o cuerdas gastadas."
+    },
+    {
+      "question": "¿Puedo arreglar el quintaje cambiando a cuerdas de fluorocarbono?",
+      "answer": "Muchas veces mejora notablemente. Al ser más finas que el nailon o el Nylgut estándar, las cuerdas de fluorocarbono sufren menos estiramiento lateral al pisarlas contra el diapasón."
+    },
+    {
+      "question": "¿Qué altura de cuerdas es la ideal en el traste 12 de un ukelele?",
+      "answer": "Entre 2.2 mm y 2.6 mm desde la parte superior de la varilla del traste 12 hasta la parte inferior de la cuerda suele ofrecer el mejor equilibrio entre comodidad, afinación limpia y ausencia de trasteos."
+    },
+    {
+      "question": "¿Por qué la tercera cuerda (Do / C) suele desafinar más que las demás?",
+      "answer": "Porque es la cuerda más gruesa en afinación reentrante High G y la que mayor rigidez tiene al doblarse sobre la cejuela y la selleta. Una selleta con compensación específica en la 3ª cuerda corrige ese desfase."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": 114,
+  "slug": "como-ecualizar-ukelele-electroacustico-en-directo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Cómo ecualizar un ukelele electroacústico en directo sin acoples (feedback)",
+  "metaDescription": "Ajustes de filtro paso alto a 100 Hz, control de resonancia de caja en 300-450 Hz y eliminación del quack piezoeléctrico.",
+  "primaryKeyword": "como ecualizar ukelele directo",
+  "secondaryKeywords": [
+    "como ecualizar ukelele directo paso a paso",
+    "como ecualizar ukelele directo principiantes",
+    "guia como ecualizar ukelele directo"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como ecualizar ukelele directo\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono EQ",
+    "wood": "Cualquier electroacústico con piezo",
+    "tuning": "High G, Low G o D-G-B-E",
+    "level": "Intermedio / Escenario"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ecualizar un ukelele electroacústico en directo sin acoples, activa primero un filtro paso alto (HPF) entre 100 Hz y 130 Hz (150 Hz en High G) para limpiar graves inútiles. Después recorta entre 2 y 4 dB la banda de 300–450 Hz si la caja retumba, suaviza ligeramente el «quack» plástico del piezo entre 2 y 3 kHz y utiliza un tapón de goma anti-feedback si tocas a volumen alto.",
+  "comparisonTable": {
+    "caption": "Mapa de frecuencias clave para ecualizar un ukelele electroacústico en directo",
+    "headers": [
+      "Banda de frecuencia",
+      "Qué ocurre en el ukelele",
+      "Ajuste recomendado (Mesa / Previo)",
+      "Objetivo sonoro"
+    ],
+    "rows": [
+      [
+        "20 – 120 Hz (Subgraves)",
+        "Solo ruido de golpes en la tapa y acoples graves",
+        "Filtro Paso Alto (HPF) a 100–130 Hz (80 Hz en Barítono)",
+        "Eliminar retumbes y liberar margen de ganancia"
+      ],
+      [
+        "250 – 450 Hz (Medios-graves)",
+        "Resonancia de caja «encajonada» o feedback de sala",
+        "Recorte suave de -2 a -4 dB (Q medio)",
+        "Claridad y control de acoples en escenario"
+      ],
+      [
+        "800 Hz – 1,5 kHz (Medios)",
+        "Cuerpo vocal y presencia en mezcla con banda",
+        "Dejar plano o +1 dB muy sutil",
+        "Que el ukelele corte sin sonar nasal"
+      ],
+      [
+        "2 – 3,5 kHz (Medios-agudos)",
+        "Ataque seco o «quack» artificial del piezo bajo selleta",
+        "Recorte de -2 a -3 dB si suena muy plástico",
+        "Suavizar el chasquido duro de las uñas o púa"
+      ],
+      [
+        "6 – 10 kHz (Brillo / Aire)",
+        "Chispa de las cuerdas y aire acústico natural",
+        "Realce suave +1,5 a +2 dB (High Shelf)",
+        "Devolver sensación de instrumento acústico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LR Baggs Venue DI (Previo y Caja de Inyección Acústica)",
+      "badge": "Control total contra acoples en directo",
+      "bestFor": "Músicos que tocan en escenarios reales y quieren eliminar el quack del piezo, ajustar medios paramétricos y salir directo a mesa por XLR",
+      "sizeSpec": "Pedal compacto de aluminio con afinador integrado",
+      "woodSpec": "Compatible con cualquier pastilla piezo pasiva o activa",
+      "tuningSpec": "Válido para High G, Low G, Barítono y Guitalele",
+      "scaleSpec": "Ecualizador de 5 bandas + filtro Notch anti-feedback",
+      "priceRange": "280 – 330 € / $299 – $329",
+      "keySpecs": [
+        "Filtro Notch (Garret Null) específico para cazar la frecuencia exacta del acople",
+        "Inversor de fase (Phase) para cortar feedback de baja frecuencia al instante",
+        "Ecualizador con medios bajos y medios altos semiparamétricos",
+        "Salida XLR balanceada directa a la mesa de mezclas + afinador silencioso"
+      ],
+      "pros": [
+        "Convierte una pastilla piezo básica en un sonido acústico muy natural",
+        "Permite corregir acoples en dos segundos sin depender del técnico de sala"
+      ],
+      "cons": [
+        "Precio elevado si solo tocas en locales pequeños de forma ocasional",
+        "Requiere pila de 9V, fuente de alimentación o Phantom 48V"
+      ],
+      "analysis": "Muchas pastillas económicas integradas en ukeleles tienen solo un control de tono y volumen, insuficiente cuando la sala empieza a acoplar a medio concierto. Un previo externo con caja de inyección como el LR Baggs Venue DI (o alternativas más económicas como el Fishman Platinum Stage) te da filtro de fase, ecualización paramétrica en medios y salida balanceada XLR. Con él puedes limpiar la resonancia de 350 Hz y suavizar los 2,5 kHz del piezo antes de que la señal llegue a los altavoces.",
+      "queryES": "LR Baggs Venue DI",
+      "queryUS": "LR Baggs Venue DI acoustic preamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suena-plastico-y-acopla-un-ukelele-enchufado",
+      "heading": "Por qué un ukelele piezoeléctrico acopla y suena «a plástico» sin EQ",
+      "paragraphs": [
+        "Casi todos los ukeleles electroacústicos montan una pastilla piezoeléctrica en tira bajo la selleta del puente. Este sensor no capta el aire moviéndose dentro de la caja, sino la presión mecánica directa de las cuerdas sobre el hueso o plástico. Por eso enfatiza los ataques agudos alrededor de 2–3 kHz (el famoso «quack» piezoeléctrico) y transmite cualquier roce de la mano sobre el puente.",
+        "Al mismo tiempo, la pequeña caja de madera actúa como un resonador de Helmholtz con un pico natural muy marcado entre 220 Hz y 450 Hz según el tamaño (más agudo en soprano, más grave en tenor o barítono). Cuando los monitores de suelo devuelven ese volumen hacia la tapa, esa frecuencia entra en bucle y estalla el temido acople o pitido grave."
+      ],
+      "callout": {
+        "label": "Primer paso en cualquier mesa",
+        "text": "Antes de tocar graves, medios o agudos, activa el botón HPF (High-Pass Filter / Low Cut) del canal en la mesa de mezclas. Un ukelele en G-C-E-A no emite ninguna nota fundamental por debajo de 196 Hz (Low G) o 261 Hz (High G)."
+      }
+    },
+    {
+      "id": "paso-a-paso-ajustes-para-high-g-low-g-y-baritono",
+      "heading": "Ajustes exactos según tu afinación: High G, Low G o Barítono",
+      "paragraphs": [
+        "Si tocas en afinación estándar High G (G4-C4-E4-A4), la nota más grave del instrumento es el Do central (261,6 Hz). Puedes subir el filtro paso alto hasta 130–150 Hz sin miedo a perder absolutamente nada de tono musical; al contrario, ganarás limpieza frente al bajo y la batería.",
+        "En un tenor con Low G (196 Hz) conviene bajar el corte a 100 Hz, mientras que en un ukelele barítono afinado D-G-B-E (donde la 4ª cuerda baja hasta Re3 a 146,8 Hz) sitúa el paso alto entre 80 y 90 Hz para conservar el peso cálido de los bordones."
+      ]
+    },
+    {
+      "id": "como-eliminar-el-quack-y-recuperar-calidez-acustica",
+      "heading": "Cómo quitar el sonido nasal del piezo y devolver aire natural",
+      "paragraphs": [
+        "El secreto para que el público escuche «madera» en lugar de «cable» está en un recorte sutil de dos zonas. Primero, busca la zona entre 300 y 450 Hz y recorta unos -3 dB hasta que desaparezca ese sonido acartonado como de caja de zapatos. Segundo, atenúa entre -2 y -3 dB alrededor de 2,5 kHz si notas que al rasguear con fuerza las cuerdas suenan chirriantes.",
+        "Una vez limpiados esos dos picos artificiales, añade un toque ligero (+1,5 dB en filtro shelving por encima de 7 u 8 kHz) y un punto mínimo de reverb tipo 'Room' o 'Plate' corta en la mesa. Esa combinación devuelve la sensación espacial de estar escuchando un instrumento acústico en la sala."
+      ]
+    },
+    {
+      "id": "control-fisico-de-feedback-fase-y-tapon-de-boca",
+      "heading": "Trucos físicos en el escenario: fase, posición y tapón de boca",
+      "paragraphs": [
+        "La ecualización no hace milagros si estás apuntando la boca del ukelele directamente frente al monitor de suelo. Colócate ligeramente en ángulo respecto al altavoz y evita ponerte justo delante de los subwoofers del escenario.",
+        "Si tu previo o caja de inyección tiene interruptor de inversión de fase (Phase / Ø), púlsalo durante la prueba de sonido: muchas veces invirtiendo la polaridad de la señal desaparece al instante el zumbido grave del monitor. Y si tocas en bandas con batería acústica a mucho volumen, coloca un tapón de goma flexible (feedback buster) adaptado al diámetro de la boca de tu ukelele."
+      ],
+      "bullets": [
+        "Usa siempre una caja de inyección (DI) activa si el cable de tu ukelele es pasivo (sin pila) y va a recorrer más de 5 metros hasta la mesa.",
+        "Ajusta el volumen del previo del ukelele al 70-80% durante la prueba de sonido para tener margen de subida en un solo.",
+        "Pide al técnico que no envíe tu ukelele cargado de graves por tu propio monitor de suelo."
+      ]
+    },
+    {
+      "id": "errores-tipicos-al-ecualizar-un-ukelele",
+      "heading": "Tres errores comunes que arruinan el sonido en directo",
+      "paragraphs": [
+        "El error número uno es subir los graves (80-100 Hz) en el previo del ukelele intentando que suene «más grande». Un soprano o concierto no tiene fundamental en 80 Hz: lo único que amplificas son golpes del cuerpo, vibraciones del pie contra el suelo y acoples inmediatos.",
+        "El segundo fallo es usar un amplificador de guitarra eléctrica con distorsión o con altavoces diseñados para cortar agudos por encima de 5 kHz: el ukelele sonará opaco. Conéctate siempre a línea directa (PA), a un amplificador específico de guitarra acústica o a un monitor FRFR plano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un amplificador especial o puedo enchufarlo a uno de guitarra eléctrica?",
+      "answer": "Funcionar funciona, pero los amplificadores de guitarra eléctrica colorean mucho los medios y recortan el brillo acústico. Es mucho mejor usar un amplificador de acústica (con tweeter) o ir directo a la mesa de mezclas mediante una caja DI."
+    },
+    {
+      "question": "¿Para qué sirve el botón 'Phase' que traen muchos previos de ukelele?",
+      "answer": "Invierte 180 grados la fase de la señal eléctrica respecto a la vibración acústica de la tapa en la sala. Si notas un acople grave constante al subir el volumen, activarlo suele cortar el feedback al instante."
+    },
+    {
+      "question": "¿Dónde encuentro tapones anti-feedback para ukelele?",
+      "answer": "Mide el diámetro exacto de la boca de tu ukelele en milímetros (suelen rondar entre 50 y 65 mm según el tamaño). Existen tapones de silicona específicos para ukelele soprano, concierto y tenor de marcas como Luvay o D'Addario."
+    },
+    {
+      "question": "¿Es mejor pastilla pasiva o activa con pila para tocar en directo?",
+      "answer": "La activa (con pila de botón o 9V y previo en el aro) ofrece señal más fuerte, menor ruido en cables largos y ecualizador a mano, aunque añade algo de peso. La pasiva respeta más la caja intacta, pero requiere un previo externo o caja DI activa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

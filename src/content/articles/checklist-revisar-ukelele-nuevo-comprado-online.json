@@ -1,0 +1,175 @@
+{
+  "id": 144,
+  "slug": "checklist-revisar-ukelele-nuevo-comprado-online",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-soprano",
+  "title": "Qué revisar al recibir un ukelele nuevo comprado por internet",
+  "metaDescription": "Checklist de inspección en 10 puntos: rectitud del mástil, bordes de trastes, altura en traste 12, puente pegado y clavijeros.",
+  "primaryKeyword": "que revisar al comprar un ukelele nuevo",
+  "secondaryKeywords": [
+    "que revisar al comprar un ukelele nuevo paso a paso",
+    "que revisar al comprar un ukelele nuevo principiantes",
+    "guia que revisar al comprar un ukelele nuevo"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"que revisar al comprar un ukelele nuevo\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Kala KA-15S",
+    "Snark ST-8 / Regla de acción"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños (Soprano a Barítono)",
+    "wood": "Control de calidad al desembalar",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Guía esencial antes de tirar la caja"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al recibir un ukelele comprado por internet, no tires el embalaje antes de completar una inspección de cinco minutos. Comprueba la rectitud del mástil mirando desde la pala hacia el puente, pasa la mano por los bordes de los trastes para detectar filos, mide que la altura de las cuerdas en el traste 12 ronde los 2,5 a 3 mm, verifica que el puente esté pegado sin huecos y prueba cada cuerda en todos los trastes buscando cerdeos.",
+  "comparisonTable": {
+    "caption": "Checklist de inspección rápida al desembalar tu ukelele nuevo",
+    "headers": [
+      "Punto a revisar",
+      "Qué es normal / aceptable",
+      "Señal de defecto (devolver)",
+      "Herramienta necesaria"
+    ],
+    "rows": [
+      [
+        "Altura en traste 12 (acción)",
+        "2,2 mm a 3,2 mm (sobre el metal)",
+        "Más de 3,8 mm (duro) o menos de 1,8 mm (trastea)",
+        "Regla en milímetros o tarjeta"
+      ],
+      [
+        "Puente sobre la tapa",
+        "Pegado al ras en todo su perímetro",
+        "Rendija donde entra un folio de papel",
+        "Hoja de papel normal"
+      ],
+      [
+        "Bordes de los trastes",
+        "Suaves o con ligero bisel liso",
+        "Pinchan o raspan la piel al deslizar",
+        "Yema de los dedos"
+      ],
+      [
+        "Rectitud del mástil",
+        "Recto o relieve mínimo de 0,2 mm",
+        "Mástil torcido en hélice o muy combado",
+        "Ojo (mirando desde la pala)"
+      ],
+      [
+        "Entonación en traste 12",
+        "Desviación menor de ±10 cents",
+        "Desafinación mayor de ±15-20 cents",
+        "Afinador de pinza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15S (o herramienta medidora de acción String Action Gauge)",
+      "badge": "Control de calidad fiable",
+      "bestFor": "Comprar un primer ukelele con bajo índice de defectos de fábrica",
+      "sizeSpec": "Soprano 21\" con cejuela GraphTech NuBone",
+      "woodSpec": "Caoba laminada satinada con inspección de fábrica consistente",
+      "tuningSpec": "G-C-E-A con cuerdas Aquila instaladas",
+      "scaleSpec": "Escala 346 mm; acción calibrada de serie",
+      "priceRange": "60 € - 75 €",
+      "keySpecs": [
+        "Uno de los modelos con menor tasa de defectos de mástil en gama entrada",
+        "Puente sólidamente fijado y trastes bien asentados",
+        "Fácilmente verificable con cualquier afinador de pinza"
+      ],
+      "pros": [
+        "Llega bien ajustado en la inmensa mayoría de pedidos",
+        "Entonación muy estable hasta el traste 12",
+        "Excelente punto de partida sin sorpresas"
+      ],
+      "cons": [
+        "No incluye regla medidora ni afinador en la versión individual",
+        "Requiere funda aparte para transporte"
+      ],
+      "analysis": "Aunque esta guía aplica a cualquier marca que compres online, elegir modelos con controles de calidad consistentes reduce mucho el riesgo de devoluciones. El Kala KA-15S es un ejemplo clásico: sale de fábrica con cejuela NuBone bien ranurada, trastes nivelados y un puente firmemente adherido. Aun así, debido a cambios de temperatura en almacenes y furgonetas de reparto, ningún instrumento está exento de sufrir un golpe o sequedad durante el envío, por lo que aplicar estos 10 puntos nada más abrir la caja te ahorra disgustos.",
+      "queryES": "Kala KA-15S ukelele soprano",
+      "queryUS": "Kala KA-15S Soprano Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "inspeccion-estructural-caja-y-puente",
+      "heading": "1. Tapa, aros, unión del mástil y prueba del papel en el puente",
+      "paragraphs": [
+        "Lo primero al sacar el ukelele de su caja es revisarlo bajo buena luz buscando grietas en la madera, especialmente alrededor del puente, la unión del mástil con el cuerpo (el tacón) y el borde inferior. En modelos de madera maciza, una línea fina que sigue la veta suele ser una grieta por sequedad y es motivo inmediato de cambio.",
+        "A continuación, coge una esquina de un folio de papel normal e intenta deslizarla por todo el borde donde el puente se junta con la tapa armónica. No debe entrar ni medio milímetro. Si el papel se cuela debajo del puente, el pegado es defectuoso y acabará levantándose con la tensión de las cuerdas."
+      ]
+    },
+    {
+      "id": "mastil-trastes-y-altura-cuerdas",
+      "heading": "2. Rectitud del mástil, trastes afilados y altura de cuerdas",
+      "paragraphs": [
+        "Sujeta el ukelele como si miraras por un catalejo desde el extremo de la pala hacia el puente, siguiendo la línea de los bordes del diapasón. El mástil debe verse recto. Si está girado hacia un lado (en hélice), devuélvelo porque un ukelele casi nunca lleva alma metálica ajustable para corregirlo.",
+        "Desliza el dedo índice y el pulgar por ambos lados del mástil para comprobar que las puntas metálicas de los trastes no raspan ni cortan. Después, mide con una regla milimetrada la distancia entre la parte superior de la varilla del traste 12 y la parte inferior de la 1ª y 4ª cuerda: entre 2,2 mm y 3,0 mm es ideal. Por encima de 3,5 mm notarás el instrumento duro al pulsar."
+      ],
+      "callout": {
+        "label": "Prueba rápida de acción en el traste 1",
+        "text": "Pulsa cada cuerda en el traste 3 y observa cuánto espacio queda sobre el traste 1: debe haber apenas el grosor de una hoja de papel. Si queda muy alto, la cejuela está mal ranurada y desafinará tus primeros acordes."
+      }
+    },
+    {
+      "id": "clavijeros-sonido-y-cerdeos",
+      "heading": "3. Clavijeros, electrónica (si la tiene) y prueba traste a traste",
+      "paragraphs": [
+        "Afina el ukelele y gira cada clavija arriba y abajo un par de vueltas: el movimiento debe ser suave, sin saltos secos ni tornillos sueltos. Si es un modelo electroacústico, enchúfalo a un amplificador o interfaz para comprobar que el jack no hace ruido al mover el cable, que las cuatro cuerdas suenan con volumen parejo y que el afinador integrado funciona."
+      ],
+      "bullets": [
+        "Pulsa cada una de las 4 cuerdas desde el traste 1 hasta el traste 12 buscando cualquier zumbido metálico (trasteo) o nota muerta que suene igual que el traste siguiente.",
+        "Comprueba la entonación comparando la cuerda al aire con la misma cuerda pulsada en el traste 12 usando un afinador digital: si se desvía más de 15 cents, la selleta o el puente están mal ubicados.",
+        "Escucha si algo vibra suelto dentro de la caja (una barra armónica despegada o un cable de pastilla golpeando la madera) al dar unos golpecitos suaves con los nudillos en el aro."
+      ]
+    },
+    {
+      "id": "que-es-normal-y-no-es-defecto",
+      "heading": "4. Qué cosas SÍ son normales en un ukelele nuevo",
+      "paragraphs": [
+        "Muchos compradores devuelven instrumentos perfectos por desconocimiento de dos fenómenos normales. El primero es que las cuerdas nuevas se desafinan cada diez minutos durante la primera semana: no es culpa de los clavijeros, sino del estiramiento natural del nylon o Nylgut.",
+        "El segundo es la veta natural de la madera: pequeñas variaciones de color, rayas oscuras o pequeños nudos en el diapasón de palosanto o laurel forman parte del material natural y no afectan en absoluto a la resistencia ni al sonido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo esperar antes de decidir si lo devuelvo por desafinación?",
+      "answer": "Dale al menos 4 o 5 días afinándolo varias veces al día y estirando suavemente las cuerdas con la mano. Si tras una semana sigue bajando de tono al instante o ves que la clavija gira hacia atrás sola, entonces sí hay un problema en el engranaje."
+    },
+    {
+      "question": "¿Un ligero trasteo en un solo traste significa que el ukelele está roto?",
+      "answer": "A veces basta con un pequeño ajuste o cambiar una cuerda defectuosa, pero en una compra online nueva dentro de plazo de devolución no deberías asumir costes de lutier: solicita el cambio por otra unidad."
+    },
+    {
+      "question": "¿Qué hago si el ukelele llega con trastes un poco afilados en invierno?",
+      "answer": "Si te gusta mucho el ejemplar y el único fallo es un ligero roce en los trastes, suele deberse a sequedad en el almacén y se corrige hidratándolo en su funda una semana. No obstante, si raspa fuerte, estás en tu derecho de cambiarlo."
+    },
+    {
+      "question": "¿Debo conservar la caja de cartón original unos días?",
+      "answer": "Sí, guárdala al menos durante los primeros 15 días. Si detectas algún defecto oculto o decides cambiar de tamaño (por ejemplo, pasar de soprano a concierto), devolverlo en su embalaje original agiliza muchísimo el trámite."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-soprano-calidad-precio",
+    "mejores-ukeleles-para-principiantes-kits",
+    "kala-ka-15s-ukelele-soprano-analisis-opiniones",
+    "makala-mk-s-ukelele-soprano-analisis",
+    "mejores-ukeleles-concierto-calidad-precio"
+  ]
+}

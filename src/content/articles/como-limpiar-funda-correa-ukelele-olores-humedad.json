@@ -1,0 +1,172 @@
+{
+  "id": 172,
+  "slug": "como-limpiar-funda-correa-ukelele-olores-humedad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-soportes-correas",
+  "title": "Cómo limpiar y ventilar una funda o estuche de ukelele para evitar moho",
+  "metaDescription": "Cuidados del forro interior de felpa, eliminación de humedad tras lluvia y limpieza de cremalleras atascadas.",
+  "primaryKeyword": "limpiar funda ukelele",
+  "secondaryKeywords": [
+    "limpiar funda ukelele paso a paso",
+    "limpiar funda ukelele principiantes",
+    "guia limpiar funda ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"limpiar funda ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Boveda 49% RH / Sobres Gel de Sílice",
+    "Gator Transit Ukulele Bag"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Fundas blandas, semirrígidas y estuches",
+    "wood": "Felpa, poliéster, lona y polipiel",
+    "tuning": "Prevención de moho y olores",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca metas una funda acolchada de ukelele en la lavadora, ya que la espuma interior de polietileno se deforma y los cartones estructurales se deshacen. Para limpiar el forro de felpa y quitar olores de humedad, aspira el polvo, espolvorea bicarbonato de sodio durante 12 horas, vuelve a aspirar y ventila abierta al sol indirecto; para la lona exterior usa un paño húmedo con jabón neutro.",
+  "comparisonTable": {
+    "caption": "Guía de limpieza segura según el material de tu funda o correa",
+    "headers": [
+      "Parte o material",
+      "Producto recomendado",
+      "Método seguro",
+      "Lo que NUNCA debes hacer"
+    ],
+    "rows": [
+      [
+        "Forro interior de felpa / terciopelo",
+        "Bicarbonato sódico + aspirador",
+        "Espolvorear en seco, dejar 12 h y aspirar",
+        "Empapar con agua o usar lejía (genera moho)"
+      ],
+      [
+        "Exterior de poliéster / nailon / lona",
+        "Agua tibia + jabón neutro suave",
+        "Cepillo suave o microfibra escurrida",
+        "Meter en lavadora o secadora con calor"
+      ],
+      [
+        "Cremalleras atascadas o oxidadas",
+        "Grafito de lápiz o cera de vela",
+        "Frotar dientes limpios y abrir suave",
+        "Usar aceite líquido (mancha la tela y la madera)"
+      ],
+      [
+        "Correa de algodón / nailon",
+        "Jabón neutro en agua fría",
+        "Lavar a mano quitando partes de cuero",
+        "Lavar cuero natural bajo el grifo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gator Cases Transit Series (GT-UKE) + Sobres Boveda 49% RH",
+      "badge": "Funda resistente a la humedad y control interno",
+      "bestFor": "Renovar una funda vieja con moho irreversible o proteger el ukelele en climas muy húmedos",
+      "sizeSpec": "Disponible en Soprano, Concierto y Tenor (acolchado 20 mm)",
+      "woodSpec": "Exterior tejido repelente al agua con base de goma gruesa",
+      "tuningSpec": "Interior de microvellón transpirable y almohadilla cervical",
+      "scaleSpec": "Cremalleras selladas de alta resistencia y bolsillo frontal",
+      "priceRange": "55 – 75 € / $59 – $79 (Funda) | 18 € (Pack Boveda)",
+      "keySpecs": [
+        "Base de goma impermeable que permite apoyar la funda en suelo húmedo",
+        "Tejido exterior resistente a la lluvia ligera y manchas",
+        "Acolchado rígido de espuma densa que no se colapsa",
+        "Combinable con sobres Boveda 49% para estabilizar la humedad del estuche"
+      ],
+      "pros": [
+        "Evita que la humedad del suelo entre al forro interior en conciertos al aire libre",
+        "Fácil de limpiar por fuera con un simple paño húmedo",
+        "Protección cercana a un estuche rígido con peso de funda blanda"
+      ],
+      "cons": [
+        "Más cara que una funda básica de 15 euros",
+        "Algo más voluminosa para guardar en armarios pequeños"
+      ],
+      "analysis": "Si tu funda actual ya huele fuertemente a sótano y tiene manchas negras de moho incrustadas en la espuma interior, intentar salvarla puede acabar transfiriendo esporas a la madera sin barnizar del interior de tu ukelele. En ese escenario, pasar a una funda con tejido exterior repelente al agua y base de goma como la Gator Transit —acompañada de un sobre regulador Boveda al 49% dentro del bolsillo cervical— corta el problema de raíz y protege la tapa armónica durante años.",
+      "queryES": "Gator Transit funda ukelele",
+      "queryUS": "Gator Transit ukulele gig bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hacer-si-se-moja-bajo-la-lluvia",
+      "heading": "Protocolo de emergencia tras llegar a casa bajo la lluvia",
+      "paragraphs": [
+        "Si te sorprende un chaparrón caminando con el ukelele a la espalda, los primeros diez minutos al llegar a casa son decisivos. Saca inmediatamente el ukelele de la funda y sécalo por fuera con un paño suave de algodón o microfibra; nunca lo dejes encerrado dentro de una funda húmeda pensando que 'así no le da el aire'.",
+        "Abre las cremalleras de la funda por completo, vacía todos los bolsillos (afinador, papeles, partituras húmedas) y déjala abierta en una habitación ventilada o cerca de una ventana sin sol directo. Si el agua llegó al forro interior de felpa, coloca papel absorbente de cocina presionando contra la felpa para extraer la humedad residual de la espuma antes de airearla durante 24 horas."
+      ],
+      "callout": {
+        "label": "Alerta de olor a humedad",
+        "text": "El olor a cerrado en un estuche rígido nuevo suele deberse al pegamento de la felpa, pero en una funda usada indica actividad de hongos o bacterias en la espuma. Nunca guardes un ukelele de madera maciza en un estuche con olor a moho: la madera porosa de la caja lo absorberá."
+      }
+    },
+    {
+      "id": "como-limpiar-forro-interior-felpa",
+      "heading": "Limpieza en seco del forro interior de felpa y eliminación de olores",
+      "paragraphs": [
+        "El interior de la mayoría de fundas y estuches rígidos combina felpa sintética pegada sobre espuma de poliuretano o poliestireno (EPS). Si empapas esa capa con agua y detergente, la humedad queda atrapada dentro de la espuma durante días y el remedio será peor que la enfermedad.",
+        "La técnica más efectiva es la limpieza en seco:"
+      ],
+      "bullets": [
+        "1. Aspira minuciosamente todas las esquinas con la boquilla estrecha del aspirador para quitar polvo, restos de uñas y pelusas.",
+        "2. Espolvorea bicarbonato de sodio de forma uniforme sobre todo el forro interior y cierra la funda durante 12 a 24 horas para que neutralice los ácidos causantes del mal olor.",
+        "3. Vuelve a aspirar todo el bicarbonato con cuidado y pasa un cepillo de cerdas suaves.",
+        "4. Si persiste olor fuerte, pulveriza ligeramente alcohol isopropílico al 70% (evapora en segundos sin dejar agua) sobre la felpa y deja la funda abierta 2 horas."
+      ]
+    },
+    {
+      "id": "desatascar-cremalleras-y-limpiar-exterior",
+      "heading": "Cremalleras atascadas y limpieza de la lona exterior",
+      "paragraphs": [
+        "Las cremalleras de las fundas suelen atascarse por acumulación de polvo o por ligera oxidación del carro metálico tras días de humedad en la costa. Nunca tires con fuerza ni apliques aceite multiusos tipo WD-40, ya que manchará la tela y podría contaminar el mástil del ukelele.",
+        "En su lugar, limpia los dientes con un cepillo de dientes viejo y seco, y frota la punta de un lápiz de grafito (o una vela de cera blanca sin perfume) a lo largo de los dientes de la cremallera; luego desliza el carro arriba y abajo suavemente hasta que corra fluido. Para limpiar el exterior de poliéster o lona, utiliza una bayeta apenas humedecida en agua tibia con una gota de jabón neutro y seca inmediatamente con una toalla."
+      ]
+    },
+    {
+      "id": "cuidado-de-correas-algodon-y-cuero",
+      "heading": "Cómo limpiar la correa del ukelele sin estropear las puntas de cuero",
+      "paragraphs": [
+        "Las correas acumulan sudor en la zona del cuello y el hombro, lo que acaba generando manchas blancas de sal y olor desagradable. Si tu correa es 100% sintética (nailon o poliéster) con extremos plásticos, puedes lavarla a mano en agua fría con jabón suave y dejarla secar a la sombra.",
+        "Si tu correa es de algodón o jacquard con extremos de cuero genuino, nunca sumerjas el cuero en agua porque se endurecerá y agrietará al secarse. Lava únicamente la cinta central de tela sujetando los extremos de cuero fuera del agua, aclara con un paño húmedo y aplica una gota de crema hidratante neutra o bálsamo para cuero en las puntas una vez seco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter una funda blanda fina (sin acolchado) en la lavadora?",
+      "answer": "Solo si se trata de una bolsa de tela simple sin ningún tipo de espuma ni refuerzo de cartón, y aun así en programa frío sin centrifugado. Cualquier funda acolchada (5 mm a 20 mm) debe limpiarse siempre a mano para no destruir la espuma."
+    },
+    {
+      "question": "¿Sirven las bolsitas de gel de sílice (Silica Gel) dentro del estuche?",
+      "answer": "Sirven exclusivamente como medida puntual si vives en un clima tropical extremadamente húmedo (>70% HR) y quieres evitar condensación o moho. En climas secos o con calefacción en invierno, no metas gel de sílice en el estuche porque resecará la madera del ukelele por debajo del 40% y podría agrietar la tapa."
+    },
+    {
+      "question": "¿Cómo quito el olor a pegamento de un estuche rígido recién comprado?",
+      "answer": "Deja el estuche completamente abierto en una habitación bien ventilada durante 3 a 5 días antes de guardar el ukelele dentro de forma permanente. Puedes acelerar el proceso metiendo un pequeño cuenco abierto con bicarbonato de sodio o carbón activo dentro durante 48 horas."
+    },
+    {
+      "question": "¿Es malo dejar el ukelele en la funda dentro del maletero del coche?",
+      "answer": "Sí, es muy peligroso. En verano un maletero supera fácilmente los 55 °C, ablandando los pegamentos del puente y las costuras de la funda, y en invierno sufre condensación extrema al enfriarse por la noche."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-acolchadas-estuches-rigidos-ukelele",
+    "mejores-soportes-pared-suelo-ukelele",
+    "mejores-correas-para-ukelele",
+    "gator-cases-transit-y-journeyman-funda-ukelele",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

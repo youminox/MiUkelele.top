@@ -1,0 +1,169 @@
+{
+  "id": 288,
+  "slug": "orden-y-grosor-4-cuerdas-ukelele-gcea",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Orden exacto de las 4 cuerdas del ukelele (G-C-E-A) para no montarlas al revés",
+  "metaDescription": "Guía visual sencilla para distinguir de un vistazo la cuerda más gruesa (Do 3ª) frente a la 4ª Sol aguda al encordar.",
+  "primaryKeyword": "orden cuerdas ukelele gcea",
+  "secondaryKeywords": [
+    "orden cuerdas ukelele gcea paso a paso",
+    "orden cuerdas ukelele gcea principiantes",
+    "guia orden cuerdas ukelele gcea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"orden cuerdas ukelele gcea\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cuerdas de Nylgut / Fluorocarbono / Nailon",
+    "tuning": "G4 - C4 - E4 - A4 (Afinación reentrante)",
+    "level": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un ukelele con afinación estándar reentrante (High-G), las cuerdas NO van ordenadas de más gruesa a más fina como en una guitarra: la cuerda más gruesa es la 3ª (Do / C, ~0,86 mm), mientras que la 4ª cuerda superior (Sol / G, ~0,61 mm) es casi igual de fina que la 1ª (La / A). Mirando el ukelele de frente en posición de tocar, de arriba hacia abajo el orden es: 4ª Sol (fina-media), 3ª Do (la más gruesa), 2ª Mi (media) y 1ª La (la más fina).",
+  "comparisonTable": {
+    "caption": "Orden exacto, nota, frecuencia y calibre típico de las 4 cuerdas en G-C-E-A (High-G)",
+    "headers": [
+      "Posición (tocando)",
+      "Nota (Americano / Latino)",
+      "Frecuencia (Hz)",
+      "Grosor típico (mm / pulgadas)",
+      "Pista visual al tacto"
+    ],
+    "rows": [
+      [
+        "4ª cuerda (arriba, hacia tu barbilla)",
+        "G4 (Sol 4 aguda)",
+        "392,00 Hz",
+        "~0,61 – 0,66 mm (.024\"–.026\")",
+        "Casi tan fina como la 1ª (¡NO es la más gruesa!)"
+      ],
+      [
+        "3ª cuerda (centro superior)",
+        "C4 (Do 4 central)",
+        "261,63 Hz",
+        "~0,84 – 0,94 mm (.033\"–.037\")",
+        "LA MÁS GRUESA de todo el paquete"
+      ],
+      [
+        "2ª cuerda (centro inferior)",
+        "E4 (Mi 4)",
+        "329,63 Hz",
+        "~0,71 – 0,79 mm (.028\"–.031\")",
+        "Grosor intermedio entre la 3ª y la 1ª"
+      ],
+      [
+        "1ª cuerda (abajo, hacia el suelo)",
+        "A4 (La 4)",
+        "440,00 Hz",
+        "~0,56 – 0,64 mm (.022\"–.025\")",
+        "LA MÁS FINA y aguda del ukelele"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquila New Nylgut (1U Soprano / 7U Concierto / 10U Tenor)",
+      "badge": "Bolsitas numeradas",
+      "bestFor": "Cambiar las cuerdas sin equivocarse gracias a sus sobres individuales etiquetados",
+      "sizeSpec": "1U (Soprano), 7U (Concierto), 10U (Tenor)",
+      "woodSpec": "Polímero compuesto New Nylgut blanco marfil",
+      "tuningSpec": "G-C-E-A (High-G reentrante)",
+      "scaleSpec": "Sobres individuales identificados con nota y posición",
+      "priceRange": "7 – 11 €",
+      "keySpecs": [
+        "Cada cuerda viene en su propio sobre o con código de color en la punta",
+        "Sonido cálido y equilibrado muy cercano a la tripa tradicional",
+        "Estabilidad superior frente al nailon económico transparente",
+        "Disponibles en versiones específicas para cada escala"
+      ],
+      "pros": [
+        "Imposible confundir la 4ª Sol con la 1ª La gracias al etiquetado claro",
+        "Calibre cómodo para principiantes que no corta los dedos",
+        "El estándar de referencia que montan Kala, Makala y Córdoba"
+      ],
+      "cons": [
+        "Necesitan 3 a 5 días de afinado frecuente hasta que dejan de ceder",
+        "Color blanco opaco que puede no gustar si prefieres cuerdas transparentes"
+      ],
+      "analysis": "El miedo número uno al hacer tu primer cambio de cuerdas es sacar las cuatro del paquete, mezclarlas sobre la mesa y no saber cuál es la cuarta Sol (G) y cuál la primera La (A), ya que sus grosores se diferencian apenas unas centésimas de milímetro. Los juegos Aquila New Nylgut (como el 1U para Soprano o el 7U para Concierto) evitan ese susto etiquetando cada cuerda por separado o marcando las puntas con código de color. Además, al ser el mismo juego que equipan de fábrica la mayoría de ukeleles de gama entrada e intermedia, conservas exactamente el tacto y la tensión originales de tu instrumento.",
+      "queryES": "Aquila New Nylgut cuerdas ukelele",
+      "queryUS": "Aquila New Nylgut ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-montan-al-reves",
+      "heading": "Por qué tanta gente monta las cuerdas al revés (el truco de la afinación reentrante)",
+      "paragraphs": [
+        "Si alguna vez has visto una guitarra española o acústica, tu cerebro da por sentado una regla lógica: las cuerdas van ordenadas estrictamente de la más gruesa arriba a la más fina abajo. Cuando alguien abre un paquete de cuerdas de ukelele y busca la cuerda más gorda para ponerla arriba del todo (4ª posición), acaba de cometer el error más clásico al encordar.",
+        "El ukelele estándar utiliza afinación reentrante (G4 - C4 - E4 - A4). Eso significa que la 4ª cuerda (Sol) suena en la misma octava aguda que las demás —una cuarta por debajo del La más agudo— en lugar de ser un bajo grave. Al ser una nota aguda de 392 Hz, necesita una cuerda fina, mientras que la nota más grave de todo el ukelele es en realidad la 3ª cuerda (Do central a 261,6 Hz), que es la más gruesa de las cuatro."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de atar",
+        "text": "La cuerda más gruesa de un ukelele High-G SIEMPRE va en el segundo lugar desde arriba (3ª cuerda: Do / C), jamás arriba del todo."
+      }
+    },
+    {
+      "id": "como-distinguirlas-sin-etiqueta",
+      "heading": "Cómo distinguir la 4ª (Sol) y la 1ª (La) si se te han mezclado sobre la mesa",
+      "paragraphs": [
+        "Si ya has sacado todas las cuerdas de sus bolsitas y no sabes cuál es cuál, coloca las cuatro juntas sobre un folio blanco bajo buena luz y ordénalas de mayor a menor grosor visual. La más gruesa con diferencia es la 3ª (Do / C), y la segunda más gruesa es claramente la 2ª (Mi / E).",
+        "La duda suele estar entre las dos más finas: la 4ª (Sol) y la 1ª (La). Tómate diez segundos para compararlas entre los dedos pulgar e índice: la 1ª (La / A) es ligeramente más delgada que la 4ª (Sol / G). Si son casi idénticas a simple vista (en algunos juegos de fluorocarbono varían solo 0,04 mm), mide si una tiene una marca de pintura en la punta o comprueba las ranuras de la cejuela."
+      ],
+      "bullets": [
+        "1º paso: separa la más gruesa de todas -> es la 3ª cuerda (Do / C).",
+        "2º paso: separa la siguiente más gruesa -> es la 2ª cuerda (Mi / E).",
+        "3º paso: de las dos finas restantes, la ligeramente más gruesa es la 4ª (Sol / G) y la más fina de todas es la 1ª (La / A)."
+      ]
+    },
+    {
+      "id": "excepcion-low-g-y-baritono",
+      "heading": "La excepción que confirma la regla: ukeleles Low-G y Barítono",
+      "paragraphs": [
+        "Todo lo anterior aplica al 90 % de los ukeleles (Soprano, Concierto y Tenor con afinación estándar High-G). Sin embargo, existen dos casos donde la 4ª cuerda SÍ es la más gruesa y va arriba del todo.",
+        "El primer caso es si compras un juego específico 'Low-G' (Sol grave, una octava más baja a 196 Hz): esa 4ª cuerda suele venir entorchada en metal o ser un monofilamento muy grueso, más gordo que el Do. El segundo caso es el ukelele Barítono (D-G-B-E), que sigue una afinación lineal exactamente igual que las cuatro primeras cuerdas de la guitarra."
+      ]
+    },
+    {
+      "id": "metodo-seguro-una-a-una",
+      "heading": "El método infalible: cambia las cuerdas de una en una",
+      "paragraphs": [
+        "Para eliminar cualquier posibilidad de error y proteger además la tensión del mástil, no quites las cuatro cuerdas viejas a la vez (salvo que necesites limpiar e hidratar el diapasón a fondo).",
+        "Afloja y retira únicamente la 4ª cuerda vieja, busca el sobre etiquetado como '4th / G' en tu paquete nuevo, átala en el puente y en la clavija superior izquierda, y ténsala suavemente hasta que suene cerca de Sol. Repite el proceso uno por uno con la 3ª (Do), la 2ª (Mi) y la 1ª (La). Así siempre tendrás una referencia física y visual de qué hueco toca rellenar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si puse sin querer la cuerda de Do (3ª) en el sitio de la 4ª (Sol)?",
+      "answer": "La cuerda de Do es demasiado gruesa para la ranura de la cejuela del Sol y, si intentas tensarla hasta Sol4 (392 Hz), quedará durísima o podría romperse. Si las montaste mal, aflójalas con cuidado, desata los nudos y colócalas en su posición correcta."
+    },
+    {
+      "question": "¿Cómo se cuentan las cuerdas del ukelele: de arriba a abajo o de abajo a arriba?",
+      "answer": "En música siempre se cuentan de abajo hacia arriba (de la más cercana al suelo a la más cercana a tu cara en posición de tocar): la de abajo es la 1ª (La), luego 2ª (Mi), 3ª (Do) y la superior es la 4ª (Sol)."
+    },
+    {
+      "question": "¿Puedo poner una cuerda Low-G en un ukelele con ranura normal de cejuela?",
+      "answer": "A veces una cuerda Low-G entorchada fina entra sin problemas, pero si es muy gruesa puede quedar atascada en la cejuela y hacer que la cuerda quede alta o desafine. Si roza, conviene repasar suavemente la ranura con una lima fina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

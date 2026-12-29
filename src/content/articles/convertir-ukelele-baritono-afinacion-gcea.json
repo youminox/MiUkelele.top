@@ -1,0 +1,173 @@
+{
+  "id": 146,
+  "slug": "convertir-ukelele-baritono-afinacion-gcea",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Cómo convertir un ukelele barítono de D-G-B-E a afinación G-C-E-A",
+  "metaDescription": "Qué juegos específicos de cuerdas necesitas para no sobrepasar la tensión del puente y conservar el timbre grave de la caja de 30 pulgadas.",
+  "primaryKeyword": "baritono afinado en gcea",
+  "secondaryKeywords": [
+    "baritono afinado en gcea paso a paso",
+    "baritono afinado en gcea principiantes",
+    "guia baritono afinado en gcea"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"baritono afinado en gcea\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Aquila 23U Baritone GCEA",
+    "Living Water Baritone High-G / Low-G"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Barítono (30\" / escala 480-510 mm)",
+    "wood": "Cuerdas calibradas para escala larga",
+    "tuning": "Conversión de D-G-B-E a G-C-E-A",
+    "level": "Intermedio y guitarristas/ukelelistas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para afinar un ukelele barítono de 30 pulgadas en G-C-E-A (Sol-Do-Mi-La) nunca debes tensar las cuerdas estándar D-G-B-E cinco semitonos hacia arriba ni montar un juego normal de tenor sin revisar calibres. Necesitas un juego específico de conversión para barítono en G-C-E-A (como las Aquila 23U o juegos de fluorocarbono Living Water), fabricado con diámetros más finos para respetar la tensión segura del puente en su escala de 485-510 mm.",
+  "comparisonTable": {
+    "caption": "Juegos específicos para afinar un ukelele barítono en G-C-E-A sin dañar el puente",
+    "headers": [
+      "Juego de cuerdas",
+      "Tipo de afinación G-C-E-A",
+      "Material",
+      "Construcción 4ª y 3ª",
+      "Carácter sonoro"
+    ],
+    "rows": [
+      [
+        "Aquila 23U (New Nylgut Baritone GCEA)",
+        "High G (Sol agudo reentrante)",
+        "New Nylgut",
+        "Todas lisas (sin entorchar)",
+        "Brillante, tradicional, gran volumen"
+      ],
+      [
+        "Aquila 24U / Red Series Baritone GCEA",
+        "Low G (Sol grave lineal)",
+        "Nylgut + polvo metálico / entorchado",
+        "4ª cuerda Low G densa",
+        "Cálido, con base grave de barítono"
+      ],
+      [
+        "Living Water Baritone GCEA",
+        "Disponible en High G y Low G",
+        "Fluorocarbono",
+        "Monofilamento liso calibrado",
+        "Definido, dulce y muy estable"
+      ],
+      [
+        "Pepe Romero / La Bella Baritone GCEA",
+        "Low G o High G",
+        "Fluorocarbono / Nylon",
+        "Calibres finos para 20\" de escala",
+        "Equilibrio profesional de concierto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquila 23U New Nylgut Baritone GCEA Tuning",
+      "badge": "Estándar más accesible para G-C-E-A",
+      "bestFor": "Tocar con las digitaciones de siempre en la caja grande y cómoda de un barítono",
+      "sizeSpec": "Longitud para escala barítono (~19 a 20 pulgadas / 485-510 mm)",
+      "woodSpec": "Polímero New Nylgut de densidad calibrada",
+      "tuningSpec": "G4-C4-E4-A4 (High G estándar de ukelele)",
+      "scaleSpec": "Calibres reducidos respecto al juego D-G-B-E para mantener tensión segura",
+      "priceRange": "11 € - 16 €",
+      "keySpecs": [
+        "Permite usar exactamente los mismos acordes que en soprano, concierto y tenor",
+        "Evita sobrecargar la tapa y el puente del barítono",
+        "Incluye instrucciones claras de orden de cuerdas en el sobre"
+      ],
+      "pros": [
+        "Fáciles de encontrar en Amazon ES y US",
+        "Tensión equilibrada muy cómoda para la mano izquierda",
+        "Sonido hawaiano clásico pero con mayor cuerpo gracias a la caja de 30\""
+      ],
+      "cons": [
+        "La 4ª cuerda High G en una caja tan grande puede sonar menos grave de lo esperado en un barítono",
+        "Requieren 4-5 días de estiramiento inicial como todo Nylgut"
+      ],
+      "analysis": "Muchos músicos compran un barítono por la comodidad de su mástil largo y su sonido profundo, pero no quieren reaprender todas las posiciones de acordes en D-G-B-E ni transportar mentalmente cada canción. El juego Aquila 23U está formulado expresamente para resolver ese problema: reduce el diámetro de cada cuerda para que, al afinarlas en G4-C4-E4-A4 sobre una escala de 500 mm, la tensión total siga dentro de los 16-19 kg seguros para el puente. Si prefieres mantener un tono más grave en la 4ª cuerda, busca la variante Low G (G3-C4-E4-A4) específica para barítono.",
+      "queryES": "Aquila 23U cuerdas baritono GCEA",
+      "queryUS": "Aquila 23U Baritone GCEA ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-subir-cuerdas-dgbe",
+      "heading": "El peligro real de afinar cuerdas D-G-B-E normales en G-C-E-A",
+      "paragraphs": [
+        "El ukelele barítono sale de fábrica afinado una cuarta más grave que el resto de la familia: D3-G3-B3-E4 (igual que las cuatro primeras cuerdas de una guitarra). Si intentas subir esas mismas cuerdas cinco semitonos hasta G-C-E-A, la tensión física se dispara exponencialmente.",
+        "En pocos días —o incluso mientras afinas la primera cuerda de Mi hasta La— puedes partir la cuerda, deformar el mástil hacia delante o, en el peor de los casos, arrancar el puente de la tapa armónica. La única forma segura de cambiar de afinación es reducir el grosor (masa) de las cuerdas usando un juego calculado para escala de 19-20 pulgadas en G-C-E-A."
+      ],
+      "callout": {
+        "label": "Regla física de la escala",
+        "text": "Cuanto más larga es la escala (un barítono mide ~500 mm frente a ~430 mm de un tenor), más fina debe ser la cuerda para alcanzar la misma nota (La4 a 440 Hz) sin exceder la tensión."
+      }
+    },
+    {
+      "id": "high-g-vs-low-g-en-baritono",
+      "heading": "¿Elegir High G o Low G al pasar tu barítono a G-C-E-A?",
+      "paragraphs": [
+        "Al hacer la conversión tienes dos caminos sonoros muy distintos. Con un juego High G (como el Aquila 23U), la 4ª cuerda vuelve a ser un Sol agudo (392 Hz), recuperando el brillo reentrante típico del ukelele tradicional pero con una resonancia más cálida y ancha gracias a la caja de 30 pulgadas.",
+        "Con un juego Low G para barítono en G-C-E-A (G3-C4-E4-A4), la 4ª cuerda suena una octava más grave (196 Hz). Esta opción aprovecha mucho mejor los graves naturales de la caja grande del barítono, sonando casi como una guitarra clásica pequeña con cuatro cuerdas y siendo ideal para fingerstyle y acompañamiento vocal."
+      ]
+    },
+    {
+      "id": "pasos-para-el-cambio-y-revision-cejuela",
+      "heading": "Cómo hacer el cambio paso a paso y qué revisar en la cejuela",
+      "paragraphs": [
+        "Cambiar de D-G-B-E a G-C-E-A es un proceso limpio y 100 % reversible siempre que vigiles dos detalles mecánicos en el puente y la cejuela:"
+      ],
+      "bullets": [
+        "Retira el juego D-G-B-E antiguo y limpia el diapasón antes de montar las cuerdas nuevas.",
+        "Ten en cuenta que la 4ª y 3ª cuerda de un juego D-G-B-E suelen ser bordones entorchados gruesos (0,90 - 1,05 mm). Al pasar a un juego G-C-E-A High G, las cuerdas nuevas serán más finas: comprueba que no zumban ligeramente dentro de las ranuras anchas de la cejuela.",
+        "Si montas un juego High G y notas un leve siseo al pulsar al aire la 4ª cuerda, no es un fallo grave; suele deberse a la holgura en la ranura de cejuela pensada para un bordón grueso. Un pequeño trozo de papel doblado o polvo de grafito/bicarbonato con lutier lo corrige si es definitivo."
+      ]
+    },
+    {
+      "id": "alternativa-sin-cambiar-cuerdas-cejilla",
+      "heading": "La alternativa rápida: usar una cejilla en el traste 5",
+      "paragraphs": [
+        "Si solo quieres tocar puntualmente en G-C-E-A sin cambiar las cuerdas de tu barítono, coloca una cejilla (como la Shubb L9 o L1) en el traste 5. De ese modo, las notas al aire pasan exactamente a ser G-C-E-A en afinación lineal Low G, manteniendo la tensión original intacta y perdiendo únicamente cinco trastes de longitud útil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner cuerdas normales de ukelele tenor en un barítono para afinar en G-C-E-A?",
+      "answer": "En la mayoría de casos no es buena idea: muchas cuerdas de tenor son demasiado cortas para dar suficientes vueltas en las clavijas del barítono y, al tener calibres pensados para 430 mm de escala, quedarán algo tensas en un barítono de 500 mm. Usa siempre juegos etiquetados como 'Baritone GCEA'."
+    },
+    {
+      "question": "¿Cambian los acordes si afino el barítono en G-C-E-A?",
+      "answer": "Sí, ¡para bien si ya tocas ukelele! Al afinarlo en G-C-E-A, todas las posiciones de acordes y tablaturas de soprano, concierto y tenor (C, G, Am, F) funcionan exactamente igual en tu barítono."
+    },
+    {
+      "question": "¿Afecta a la garantía o estructura del barítono hacer esta conversión?",
+      "answer": "No, siempre que utilices juegos específicos de conversión G-C-E-A para barítono, ya que mantienen la tensión dentro del rango estándar de diseño del instrumento."
+    },
+    {
+      "question": "¿Por qué no suena igual de grave que en D-G-B-E?",
+      "answer": "Porque G-C-E-A está una cuarta justa más arriba (más aguda) que D-G-B-E. Si quieres conservar la sensación grave de barítono usando acordes de ukelele estándar, elige la versión Low G de conversión G-C-E-A en lugar de High G."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": 143,
+  "slug": "ranch-uk-23-ukelele-concierto-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ukeleles-concierto",
+  "title": "Ranch UK-23 Concierto: análisis, acabados y pack de iniciación",
+  "metaDescription": "Evaluamos el Ranch UK-23 de 23 pulgadas con 18 trastes plateados, cuerdas Aquila instaladas y funda acolchada frente a Donner y Lohanu.",
+  "primaryKeyword": "ranch uk-23 ukelele",
+  "secondaryKeywords": [
+    "ranch uk-23 ukelele amazon",
+    "ranch uk-23 ukelele opiniones",
+    "ranch uk-23 precio",
+    "comprar ranch uk-23 ukelele"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"ranch uk-23 ukelele\" comparando Ranch UK-23, Donner DUC-1, Lohanu LU-C en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Ranch UK-23",
+    "Donner DUC-1",
+    "Lohanu LU-C"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Concierto (23\" / escala 380 mm)",
+    "wood": "Sapele / Okoume laminado satinado",
+    "tuning": "G-C-E-A con cuerdas Aquila de serie",
+    "level": "Principiantes con kit completo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Ranch UK-23 es uno de los packs de ukelele concierto más equilibrados de Amazon para empezar sin gastar de más. Incluye de serie cuerdas Aquila italianas (un punto clave frente a kits con cuerdas de plástico genérico), 18 trastes de níquel-plata bien rematados, funda acolchada de 10 mm, afinador digital y correa. Frente al Donner DUC-1 ofrece un tacto ligeramente más fino en el acabado satinado, aunque ambos comparten una sonoridad laminada muy similar.",
+  "comparisonTable": {
+    "caption": "Comparativa del Ranch UK-23 Concierto frente a Donner DUC-1 y Lohanu LU-C",
+    "headers": [
+      "Modelo",
+      "Madera de cuerpo",
+      "Cuerdas de serie",
+      "Trastes",
+      "Botones de correa",
+      "Rango de precio (kit)"
+    ],
+    "rows": [
+      [
+        "Ranch UK-23 Concierto",
+        "Sapele / Okoume laminado",
+        "Aquila Super Nylgut",
+        "18 trastes níquel-plata",
+        "1 instalado (o según lote)",
+        "58 € - 75 €"
+      ],
+      [
+        "Donner DUC-1 Concierto",
+        "Caoba africana laminada",
+        "Aquila Nylgut",
+        "18 trastes de latón",
+        "No de serie (correa gancho)",
+        "55 € - 72 €"
+      ],
+      [
+        "Lohanu LU-C Concierto",
+        "Sapele laminado (fondo arqueado)",
+        "Aquila Super Nylgut",
+        "18 trastes níquel-plata",
+        "2 botones instalados",
+        "75 € - 95 €"
+      ],
+      [
+        "Cordoba 15CM (sin kit)",
+        "Caoba laminada + ribete",
+        "Aquila New Nylgut",
+        "18 trastes",
+        "No instalados",
+        "85 € - 105 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ranch UK-23 Concert Ukulele Kit (23\")",
+      "badge": "Mejor pack de entrada con Aquila",
+      "bestFor": "Regalos y principiantes que quieren todo en una sola caja sin comprar nada aparte",
+      "sizeSpec": "Concierto 23 pulgadas (longitud ~61 cm; escala ~380 mm)",
+      "woodSpec": "Tapa, aros y fondo de sapele/okoume laminado con poro abierto",
+      "tuningSpec": "G-C-E-A con clavijero sellado cromado 15:1",
+      "scaleSpec": "18 trastes con marcadores en 5, 7, 10, 12 y 15",
+      "priceRange": "58 € - 75 €",
+      "keySpecs": [
+        "Cuerdas Aquila montadas de fábrica (mejor tono y afinación desde el día 1)",
+        "Funda acolchada de 10 mm con bolsillo frontal",
+        "Incluye afinador de pinza, juego de repuesto, correa y paño",
+        "Mástil de okoume con acabado satinado suave"
+      ],
+      "pros": [
+        "Pack completísimo listo para empezar a tocar al abrir la caja",
+        "Cuerdas Aquila genuinas que evitan el sonido apagado de kits baratos",
+        "Trastes de níquel-plata suaves sin bordes cortantes en la mayoría de lotes"
+      ],
+      "cons": [
+        "El afinador incluido cumple pero es más básico que un Snark o D'Addario",
+        "Al ser caja laminada económica, el volumen en registros graves es moderado"
+      ],
+      "analysis": "Dentro de la avalancha de kits de ukelele de marcas nativas de Amazon, el Ranch UK-23 destaca por no recortar en los dos elementos que más afectan a un principiante: las cuerdas y los trastes. Al montar cuerdas Aquila de serie en lugar de hilos de nylon genéricos, el instrumento suena nítido, con buen brillo y alcanza una afinación estable tras los primeros días de estiramiento. El cuerpo de 23 pulgadas (concierto) ofrece un espacio entre trastes mucho más agradecido para manos adultas que un soprano de 21 pulgadas, y la funda acolchada de 10 mm protege decentemente el instrumento en desplazamientos diarios.",
+      "queryES": "Ranch UK-23 ukelele concierto",
+      "queryUS": "Ranch UK-23 Concert Ukulele"
+    },
+    {
+      "name": "Donner DUC-1 Concert Ukulele Bundle",
+      "badge": "Alternativa más popular",
+      "bestFor": "Quienes buscan el kit más probado por miles de estudiantes",
+      "sizeSpec": "Concierto 23\"; ancho de cejuela 35 mm",
+      "woodSpec": "Caoba laminada satinada con diapasón de palosanto/laurel",
+      "tuningSpec": "Clavijero metálico cerrado; cuerdas Aquila",
+      "scaleSpec": "18 trastes de latón con marcas de posición",
+      "priceRange": "55 € - 72 €",
+      "keySpecs": [
+        "Funda acolchada, afinador Donner DT-2, correa y cuerdas extra",
+        "Fondo ligeramente arqueado para proyectar mejor el sonido",
+        "Acabado mate cálido muy resistente a huellas"
+      ],
+      "pros": [
+        "Muy fácil de encontrar con envío rápido y buen soporte",
+        "Sonido cálido y equilibrado para rasgueos",
+        "Fondo arqueado que aporta un punto extra de proyección"
+      ],
+      "cons": [
+        "La funda es algo más fina (unos 5-8 mm) que la del Ranch en algunos lotes",
+        "La correa es de gancho a la boca (sin botones en el cuerpo)"
+      ],
+      "analysis": "El Donner DUC-1 es el rival directo por excelencia del Ranch UK-23. Ambos se mueven en la misma franja de precio, comparten el tamaño concierto de 23 pulgadas y montan cuerdas Aquila. En la mano, el Donner suele ofrecer un timbre ligeramente más oscuro y cálido gracias a su laminado de caoba y fondo curvo, mientras que el Ranch UK-23 entrega un pelín más de brillo y una funda algo más mullida. Cualquiera de los dos es una puerta de entrada muy superior a los ukeleles de colores de juguete.",
+      "queryES": "Donner DUC-1 ukelele concierto",
+      "queryUS": "Donner DUC-1 Concert Ukulele"
+    },
+    {
+      "name": "Lohanu LU-C Concert Ukulele Bundle",
+      "badge": "Mejor ergonomía con correa",
+      "bestFor": "Estudiantes que quieren dos botones de correa instalados de fábrica",
+      "sizeSpec": "Concierto 23\"; caja con fondo arqueado",
+      "woodSpec": "Sapele laminado con ribete ABS protector",
+      "tuningSpec": "G-C-E-A con cuerdas Aquila Super Nylgut",
+      "scaleSpec": "18 trastes con cejuela y selleta de hueso sintético",
+      "priceRange": "75 € - 95 €",
+      "keySpecs": [
+        "Dos botones metálicos de correa preinstalados (base y tacón)",
+        "Incluye funda acolchada, afinador, púas, correa y cuerdas extra",
+        "Garantía de por vida del fabricante (según condiciones de la marca)"
+      ],
+      "pros": [
+        "Comodidad total para tocar de pie sin que la correa tire de la boca",
+        "Ribete protector alrededor del cuerpo frente a golpes",
+        "Buen control de calidad y ajuste de acción en fábrica"
+      ],
+      "cons": [
+        "Cuesta entre 15 y 20 euros más que el Ranch UK-23",
+        "Menor disponibilidad puntual en Amazon España que en Amazon US"
+      ],
+      "analysis": "Si estás dispuesto a estirar el presupuesto unos 20 euros por encima del Ranch UK-23, el Lohanu LU-C añade dos mejoras prácticas que agradecerás a medio plazo: botones de correa metálicos ya atornillados en el cuerpo (para no depender de ganchos en la boca que desequilibran el ukelele) y ribete protector en los cantos de la tapa. Su fondo arqueado también ayuda a proyectar mejor hacia el público.",
+      "queryES": "Lohanu LU-C ukelele concierto",
+      "queryUS": "Lohanu LU-C Concert Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-materiales-ranch",
+      "heading": "Construcción, maderas y acabado del Ranch UK-23",
+      "paragraphs": [
+        "El Ranch UK-23 apuesta por una caja de sapele/okoume laminado con acabado satinado a poro abierto. En esta gama de precio (por debajo de 75 euros con kit completo), el laminado es la elección correcta: resiste mucho mejor los cambios de humedad y pequeños golpes diarios que una tapa maciza económica mal secada.",
+        "El mástil de okoume tiene un tacto mate muy suave que no se vuelve pegajoso cuando sudan las manos, y los 18 trastes de níquel-plata permiten tocar melodías agudas más allá del traste 12 sin quedarse sin notas."
+      ]
+    },
+    {
+      "id": "que-incluye-el-kit-y-que-sirve",
+      "heading": "Análisis real del pack: qué accesorios valen la pena",
+      "paragraphs": [
+        "Cuando compras un pack de iniciación, conviene separar los extras útiles del relleno comercial. En el caso del Ranch UK-23, la funda acolchada de 10 mm con asa lateral y correas tipo mochila es sorprendentemente digna para proteger el instrumento dentro de casa o en el maletero del coche.",
+        "El juego de cuerdas extra incluido te saca de un apuro si rompes una cuerda al afinar por primera vez. En cambio, la correa de gancho a la boca cumple pero resulta menos cómoda que usar dos botones metálicos, y las púas de fieltro incluidas apenas las usarás si aprendes a rasguear con el dedo índice y el pulgar."
+      ],
+      "callout": {
+        "label": "Nota sobre la afinación los primeros días",
+        "text": "Aunque el Ranch UK-23 viene con cuerdas Aquila instaladas, las cuerdas de nylon/Nylgut nuevas se estiran durante los primeros 5 a 7 días. Es completamente normal que baje medio tono cada par de horas al principio; afínalo antes de cada sesión y estira suavemente cada cuerda hacia arriba sobre la boca."
+      }
+    },
+    {
+      "id": "accion-y-entonacion-concierto",
+      "heading": "Comodidad de mástil y entonación en los 18 trastes",
+      "paragraphs": [
+        "La escala concierto de 23 pulgadas (aproximadamente 380 mm entre cejuela y selleta) es el punto dulce para la mayoría de adultos que empiezan. Frente a un soprano de 21 pulgadas, los primeros cinco trastes ofrecen un par de milímetros extra de anchura que evitan que los dedos se amontonen en acordes como D (Re) o E7 (Mi7).",
+        "En nuestras revisiones habituales de modelos de esta serie, la altura de cuerdas en el traste 12 suele rondar los 2,6 - 2,8 mm, una acción cómoda para principiantes sin provocar cerdeos al rasguear fuerte."
+      ]
+    },
+    {
+      "id": "diferencias-con-ukeleles-de-gama-media",
+      "heading": "Cuándo elegir el Ranch UK-23 y cuándo saltar a un tapa maciza",
+      "paragraphs": [
+        "El Ranch UK-23 cumple con nota su papel como primer instrumento o regalo completo: suena afinado, se deja tocar sin dolor en las yemas y trae todo lo necesario. Sin embargo, si ya sabes que vas a tocar todos los días durante años y puedes invertir entre 120 y 150 euros, un ukelele con tapa maciza de caoba o cedro (como un Cordoba 20CM o Kala KA-SC) te dará un salto notable en armónicos, volumen y sustain."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar el Ranch UK-23 en Amazon",
+    "paragraphs": [
+      "Comprueba que seleccionas la talla correcta en la ficha del producto: Ranch vende el mismo diseño en versión soprano (21\"), concierto (UK-23, 23\") y tenor (UK-26, 26\"). Para manos adultas estándar o si es tu único ukelele, el modelo de 23 pulgadas (UK-23) es la elección más equilibrada en comodidad y portabilidad.",
+      "Al recibirlo en casa, dedica cinco minutos a revisar que los trastes no raspen en el borde del mástil, que el puente está pegado de forma uniforme sin rendijas y que los cuatro clavijeros giran con suavidad. Si algo no encaja por un golpe de transporte, aprovecha el periodo de devolución inmediata antes de tirar la caja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Ranch UK-23 viene ya afinado de fábrica?",
+      "answer": "No. Por seguridad en el transporte aéreo y marítimo, los ukeleles llegan con las cuerdas algo flojas o desafinadas. Además, las cuerdas Aquila nuevas tardan unos días en asentarse y mantener la afinación estable."
+    },
+    {
+      "question": "¿Es mejor el Ranch UK-23 o el Donner DUC-1?",
+      "answer": "Son muy parejos en calidad de construcción y sonido. El Donner DUC-1 tiene un tono algo más cálido por su fondo arqueado, mientras que el Ranch UK-23 suele incluir una funda ligeramente más acolchada. Elige el que esté a mejor precio o con envío más rápido."
+    },
+    {
+      "question": "¿Se le pueden poner cuerdas Low G al Ranch UK-23?",
+      "answer": "Sí, al ser de tamaño concierto (23\") admite cuerdas Low G perfectamente. Si montas una 4ª cuerda Low G entorchada de calibre fino (0,74-0,78 mm), normalmente entra en la ranura de cejuela sin necesidad de limar."
+    },
+    {
+      "question": "¿Es adecuado para un niño de 8 años o es demasiado grande?",
+      "answer": "Para un niño de 8 a 11 años suele ser más cómodo un soprano de 21 pulgadas, aunque un niño de 10-12 años ya puede manejar el concierto de 23 pulgadas sin problema. Para adultos y adolescentes, el 23 pulgadas es ideal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

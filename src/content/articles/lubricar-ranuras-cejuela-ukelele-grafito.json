@@ -1,0 +1,172 @@
+{
+  "id": 186,
+  "slug": "lubricar-ranuras-cejuela-ukelele-grafito",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cómo lubricar las ranuras de la cejuela del ukelele con grafito de lápiz",
+  "metaDescription": "Aprende a lubricar las ranuras de la cejuela de tu ukelele con grafito de lápiz en 3 minutos para eliminar chasquidos y mejorar la estabilidad de afinación.",
+  "primaryKeyword": "lubricar cejuela ukelele grafito",
+  "secondaryKeywords": [
+    "lubricar cejuela ukelele grafito paso a paso",
+    "lubricar cejuela ukelele grafito principiantes",
+    "guia lubricar cejuela ukelele grafito"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"lubricar cejuela ukelele grafito\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños (Soprano a Barítono)",
+    "wood": "Cejuelas de plástico, NuBone o hueso",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Todos los niveles (Mantenimiento)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Lubricar las ranuras de la cejuela con grafito de lápiz blando (2B a 6B) reduce la fricción entre la cuerda y la cejuela, eliminando los chasquidos ('pings') al afinar y evitando que la cuerda quede retenida y se desafine al tocar. Solo debes aflojar cada cuerda lo suficiente para sacarla de su ranura, pintar el fondo del surco con la punta del lápiz y volver a colocarla.",
+  "comparisonTable": {
+    "caption": "Comparativa de lubricantes seguros para la cejuela del ukelele",
+    "headers": [
+      "Lubricante",
+      "Facilidad / Coste",
+      "Duración aproximada",
+      "Mancha o residuo",
+      "Cuándo usarlo"
+    ],
+    "rows": [
+      [
+        "Grafito de lápiz (2B, 4B o 6B)",
+        "Gratis / En cualquier casa",
+        "1 cambio de cuerdas (3-6 meses)",
+        "Leve polvo gris en cejuela blanca",
+        "Mantenimiento habitual en cualquier ukelele"
+      ],
+      [
+        "MusicNomad Tune-It",
+        "~10-12 € / Aplicador jeringa",
+        "6 a 12 meses",
+        "Cero manchas (gel transparente)",
+        "Cejuelas blancas donde no quieres marcas grises"
+      ],
+      [
+        "Big Bends Nut Sauce",
+        "~15-20 € / Jeringa precisión",
+        "6 a 12 meses",
+        "Cero manchas",
+        "Uso intensivo en estudio o directo"
+      ],
+      [
+        "Aceite doméstico / WD-40",
+        "PROHIBIDO",
+        "N/A",
+        "Daña madera, barniz y atrae polvo",
+        "Nunca usar en instrumentos de madera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MusicNomad Tune-It Lubricante de Cejuela",
+      "badge": "Alternativa limpia al grafito",
+      "bestFor": "Quienes prefieren un lubricante sintético transparente que no manche cejuelas blancas",
+      "sizeSpec": "Jeringa aplicadora de precisión (10 ml)",
+      "woodSpec": "Seguro para hueso, NuBone, plástico y madera",
+      "tuningSpec": "Válido para todo tipo de cuerdas (nailon, fluorocarbono, acero)",
+      "scaleSpec": "Más de 100 aplicaciones por tubo",
+      "priceRange": "10 – 14 € / $10 – $14",
+      "keySpecs": [
+        "Fórmula sin silicona ni derivados del petróleo que dañen el barniz",
+        "Totalmente transparente e inodoro: no deja rastro gris en cejuelas claras",
+        "Punta fina aplicadora para depositar una microgota exacta en cada ranura",
+        "También aplicable en los puntos de apoyo de la selleta del puente"
+      ],
+      "pros": [
+        "Dura más tiempo en la ranura que el polvo de grafito suelto",
+        "No ensucia las manos ni oscurece la cejuela blanca de hueso o NuBone",
+        "Un solo tubo dura años"
+      ],
+      "cons": [
+        "Requiere comprarlo aparte frente a un simple lápiz de grafito que ya tienes en casa"
+      ],
+      "analysis": "Aunque el truco del lápiz de grafito funciona de maravilla y es gratuito, en cejuelas blancas de hueso o NuBone deja inevitablemente una sombra grisácea alrededor de las ranuras. Si eres exigente con la estética limpia de tu ukelele o quieres una lubricación más duradera en los puntos de apoyo tanto de la cejuela como de la selleta del puente, el MusicNomad Tune-It es la solución profesional más práctica. Su gel no se escurre hacia la madera ni atrae pelusas, permitiendo que las cuerdas deslicen suavemente al girar las clavijas.",
+      "queryES": "MusicNomad Tune-It lubricante cejuela",
+      "queryUS": "MusicNomad Tune-It Nut Lubricant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-atascan-cuerdas",
+      "heading": "Por qué se atasca una cuerda en la cejuela y desafina tu ukelele",
+      "paragraphs": [
+        "La cejuela (esa pequeña pieza ranurada entre el diapasón y la pala) soporta un cambio de ángulo pronunciado: la cuerda viene recta sobre el diapasón y baja hacia el clavijero. Si las ranuras tienen rugosidades microscópicas o quedan ligeramente estrechas para el calibre de la cuerda, se genera fricción.",
+        "Cuando giras la clavija para afinar, la cuerda no desliza de golpe: primero acumula tensión entre la clavija y la cejuela, y de repente salta produciendo un pequeño chasquido ('ping'). Peor aún: mientras tocas y pulsas con fuerza, esa tensión atrapada se libera y la cuerda queda desafinada al instante."
+      ]
+    },
+    {
+      "id": "que-lapiz-usar-grafito",
+      "heading": "Qué tipo de lápiz usar (y cuál evitar)",
+      "paragraphs": [
+        "No todos los lápices tienen la misma proporción de grafito y arcilla. Los lápices escolares duros (H, 2H o incluso algunos HB muy secos) contienen más arcilla aglutinante y rayan el plástico o el hueso sin depositar apenas lubricante seco.",
+        "Busca un lápiz de dibujo blando, idealmente 2B, 4B o 6B (un lápiz HB estándar también sirve en caso de apuro si tiene punta afilada). El grafito puro tiene una estructura laminar microscópica que actúa como un lubricante seco excelente, permitiendo que el nailon o fluorocarbono resbalen sin resistencia."
+      ],
+      "bullets": [
+        "Lápiz 2B a 6B: máxima concentración de grafito y lubricación inmediata.",
+        "Portaminas 0,5 mm o 0,7 mm (mina B o 2B): ideal si la ranura de la 1ª cuerda (La) es muy estrecha.",
+        "Evita lápices de colores o ceras: contienen ceras y pigmentos pegajosos que empeoran la fricción."
+      ]
+    },
+    {
+      "id": "paso-a-paso-lubricar-cejuela",
+      "heading": "Paso a paso: cómo lubricar la cejuela en menos de 3 minutos",
+      "paragraphs": [
+        "La mejor oportunidad para hacer este mantenimiento es durante un cambio de cuerdas, pero también puedes hacerlo con las cuerdas puestas sin quitarlas del todo. Afloja la primera cuerda (La / A) girando su clavija hasta que quede completamente flojas y puedas sacarla lateralmente de su ranura en la cejuela.",
+        "Con la punta afilada del lápiz, frota suavemente dentro del fondo y las paredes de la ranura cinco o seis veces para depositar una capa fina de polvo de grafito. Sopla el exceso de polvo para que no caiga al diapasón, vuelve a colocar la cuerda en su sitio y afínala. Repite el proceso cuerda por cuerda hasta completar las cuatro."
+      ],
+      "callout": {
+        "label": "No olvides la selleta del puente",
+        "text": "Aunque el 90 % de los atascos ocurre en la cejuela, las cuerdas también rozan sobre la selleta blanca del puente. Aprovecha un cambio de cuerdas para dar una ligera pasada de grafito sobre las cuatro muescas de apoyo de la selleta."
+      }
+    },
+    {
+      "id": "cuando-el-grafito-no-basta",
+      "heading": "Cuándo el grafito no es suficiente: ranuras demasiado estrechas",
+      "paragraphs": [
+        "Si tras lubricar con grafito sigues escuchando chasquidos secos al afinar —algo muy habitual cuando pasas de una cuarta cuerda High G fina (0,60 mm) a una Low G entorchada gruesa (0,95 mm)—, el problema ya no es de fricción superficial sino de anchura física de la ranura.",
+        "En ese caso, la cuerda queda pellizcada en las paredes laterales. La solución segura en casa es doblar un trocito de lija al agua muy fina (grano 600 u 800) y dar dos o tres pasadas suaves por las paredes de esa ranura, probando continuamente hasta que la cuerda asiente en el fondo sin atascarse, y rematar con grafito al terminar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El grafito de lápiz puede dañar la madera del diapasón o las cuerdas?",
+      "answer": "No. El grafito es carbono puro inerte; no reacciona químicamente con la madera, el hueso, el plástico NuBone ni con cuerdas de nailon o fluorocarbono."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene volver a lubricar la cejuela?",
+      "answer": "Lo más práctico es hacerlo cada vez que cambias el juego de cuerdas (cada 3 a 6 meses), cuando ya tienes las ranuras completamente despejadas."
+    },
+    {
+      "question": "¿Cómo limpio la mancha gris si me pasé poniendo grafito en una cejuela blanca?",
+      "answer": "Con un bastoncillo de algodón ligeramente humedecido o un trozo de goma de borrar blanca limpia podrás retirar el exceso alrededor de la ranura sin sacar el grafito del interior del surco."
+    },
+    {
+      "question": "¿Puedo usar vaselina o bálsamo labial en lugar de grafito?",
+      "answer": "No es recomendable. Las grasas y ceras atrapan polvo, sudor y piel muerta formando una pasta pegajosa que con el tiempo frena la cuerda y puede oscurecer la madera del diapasón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

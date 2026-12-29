@@ -1,0 +1,175 @@
+{
+  "id": 118,
+  "slug": "tecnica-chucking-chunking-rasgueo-percusivo-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Técnica de Chucking / Chunking en ukelele: crea groove percusivo",
+  "metaDescription": "Cómo silenciar las cuerdas con la base de la palma al mismo tiempo que rasgueas para imitar el golpe de caja de una batería.",
+  "primaryKeyword": "chucking rasgueo percusivo ukelele",
+  "secondaryKeywords": [
+    "chucking rasgueo percusivo ukelele paso a paso",
+    "chucking rasgueo percusivo ukelele principiantes",
+    "guia chucking rasgueo percusivo ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"chucking rasgueo percusivo ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier madera o carbono",
+    "tuning": "G-C-E-A (High G o Low G)",
+    "level": "Principiante avanzado / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El chucking (o chunking) es un rasgueo percusivo hacia abajo en el que las uñas de la mano derecha golpean las cuerdas justo una fracción de segundo después (o al mismo tiempo) de que la base de la palma o el lateral del pulgar las silencie por completo. El resultado es un «chack» seco y rítmico que imita el golpe de caja de una batería en los tiempos 2 y 4 del compás.",
+  "comparisonTable": {
+    "caption": "Patrones rítmicos esenciales con chucking (X = golpe percusivo / D = abajo / U = arriba)",
+    "headers": [
+      "Estilo musical",
+      "Patrón rítmico (4/4)",
+      "Dónde cae el chuck (X)",
+      "Sensación rítmica"
+    ],
+    "rows": [
+      [
+        "Pop / Folk básico",
+        "D - X - U - U - X - U",
+        "Tiempos 2 y 4 (backbeat)",
+        "Acompañamiento sólido tipo batería pop"
+      ],
+      [
+        "Reggae / Ska suave",
+        "(silencio) - X - U - X - U",
+        "En los tiempos fuertes o contratiempos",
+        "Groove cortado con rebote muy marcado"
+      ],
+      [
+        "Island Strum con Chuck",
+        "D - X - U - (aire) - U - X - U",
+        "Sustituye los dos golpes fuertes hacia abajo",
+        "Versión moderna y percusiva del ritmo hawaiano"
+      ],
+      [
+        "Blues / Shuffle",
+        "D - (U) - X - (U) - D - (U) - X",
+        "Tiempos 2 y 4 con swing ternario",
+        "Balanceo rítmico con acento en caja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15C Ukelele Concierto Caoba",
+      "badge": "Caja equilibrada para rasgueo percusivo",
+      "bestFor": "Practicar chucking y ritmos percusivos con buen equilibrio entre ataque seco y resonancia de acordes",
+      "sizeSpec": "Concierto 23\" (escala 376 mm)",
+      "woodSpec": "Caoba laminada satinada resistente a golpes rítmicos",
+      "tuningSpec": "G-C-E-A (Aquila Super Nylgut)",
+      "scaleSpec": "18 trastes y zona cómoda entre mástil y boca",
+      "priceRange": "85 – 105 € / $79 – $99",
+      "keySpecs": [
+        "Acabado satinado resistente al roce continuo del antebrazo y la palma",
+        "Tapa de caoba laminada que entrega un ataque seco y definido en el chuck",
+        "Distancia cómoda sobre el traste 14-15 para apoyar la mano derecha",
+        "Cejuela y selleta NuBone con buena respuesta dinámica"
+      ],
+      "pros": [
+        "No sufre marcas de sudor ni rayones finos tan rápido como los barnices brillantes",
+        "Sonido percusivo limpio sin retumbes excesivos"
+      ],
+      "cons": [
+        "No incluye funda en la edición básica",
+        "Sin botón de correa instalado de fábrica (conviene sujetar bien el cuerpo al chuckear)"
+      ],
+      "analysis": "Al practicar chucking durante varias semanas, la mano derecha roza constantemente la zona entre el final del diapasón y la boca del ukelele. Un acabado satinado como el del Kala KA-15C soporta ese contacto mucho mejor que un barniz high gloss delicado, y su tamaño concierto ofrece la superficie justa para apoyar el lateral de la palma sin chocar con el puente.",
+      "queryES": "Kala KA-15C concierto",
+      "queryUS": "Kala KA-15C mahogany concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-exacta-de-la-mano-derecha-en-el-chuck",
+      "heading": "La mecánica exacta del chuck: cómo silenciar antes de que suene",
+      "paragraphs": [
+        "El secreto del chucking no está en golpear las cuerdas más fuerte, sino en coordinar un único movimiento fluido de rotación de muñeca. Imagina que vas a hacer un rasgueo normal hacia abajo con las uñas de los dedos índice, medio y anular (o solo con el índice).",
+        "Justo cuando los dedos empiezan a bajar por las cuatro cuerdas, la parte carnosa lateral de tu palma (el borde exterior bajo el dedo meñique, o la base del pulgar según el ángulo) cae suavemente sobre las cuatro cuerdas a la altura del último traste o el borde de la boca. Como las uñas pasan una milésima de segundo después sobre cuerdas ya frenadas, el acorde no suena: solo escuchas un chasquido percusivo limpio."
+      ],
+      "callout": {
+        "label": "Zona de impacto",
+        "text": "Haz el chuck justo donde termina el diapasón (sobre el traste 14-15) o al borde de la boca, nunca pegado al puente. Cerca del puente las cuerdas están demasiado tensas y el muteo suena metálico."
+      }
+    },
+    {
+      "id": "dos-formas-de-hacer-chucking-palma-vs-pulgar",
+      "heading": "Método de palma abierta vs método de pulgar lateral",
+      "paragraphs": [
+        "Existen dos escuelas válidas para lograr el mismo sonido. El método clásico de palma (ideal para el rasgueo con índice o varios dedos) consiste en girar el antebrazo hacia dentro para que la zona hipotenar de la mano (el canto de la palma) tape todas las cuerdas mientras los dedos barren hacia abajo en abanico.",
+        "El segundo método es el de pulgar lateral, muy usado por quienes rasguean con el pulgar o combinan púa de fieltro. En este caso, el lateral del pulgar derecho apoya sobre la 4ª y 3ª cuerda mientras el canto de la mano cubre la 2ª y la 1ª. Ambos suenan igual de bien; elige el que te permita subir inmediatamente después (rasgueo hacia arriba con el índice) sin perder el ritmo."
+      ]
+    },
+    {
+      "id": "por-que-suenan-notas-sueltas-o-un-golpe-sordo",
+      "heading": "Los 3 fallos típicos al empezar (y cómo corregirlos)",
+      "paragraphs": [
+        "Si al intentar el chuck sigues escuchando el sonido agudo de la primera cuerda (La), significa que estás girando la muñeca demasiado pronto o que la palma se detiene en la 2ª cuerda sin cubrir la 1ª. Exagera el apoyo del canto de la mano hasta que tape físicamente las cuatro cuerdas antes de mover los dedos.",
+        "El segundo fallo es golpear la tapa de madera con los nudillos buscando más volumen, lo que produce un «toc» grave de madera en lugar de un «chack» brillante de cuerdas. El sonido del chucking debe venir exclusivamente del roce seco de las uñas contra las cuerdas muteadas, sin golpear la tapa armónica."
+      ],
+      "bullets": [
+        "No aprietes la mano izquierda: mantenla formando un acorde real (por ejemplo C: 0-0-0-3), pero el silenciamiento debe hacerlo la mano derecha, no levantando los dedos izquierdos.",
+        "Practica primero el movimiento aislado sin ritmo: cuatro chucks lentos seguidos asegurándote de que no se escape ninguna nota.",
+        "Una vez limpio el chuck, alterna: Abajo (suena el acorde) – Chuck (silencio percusivo) – Arriba (suena el acorde)."
+      ]
+    },
+    {
+      "id": "como-integrar-el-chuck-en-el-island-strum",
+      "heading": "Cómo convertir el Island Strum normal en ritmo con groove",
+      "paragraphs": [
+        "El patrón más famoso del ukelele es el Island Strum: Abajo – Abajo – Arriba – Arriba – Abajo – Arriba (D – D – U – U – D – U). Suena alegre y fluido, pero si tocas canciones pop o funk puede resultar demasiado plano si no tiene acentos dinámicos.",
+        "Para darle pegada inmediata, sustituye el segundo «Abajo» (tiempo 2) y el quinto «Abajo» (tiempo 4) por un Chuck (X). El patrón queda así: D – X – U – (aire) – U – X – U. Ese simple cambio imita el bombo en los tiempos 1 y 3 y la caja en los tiempos 2 y 4, transformando cualquier progresión sencilla de C – G – Am – F."
+      ]
+    },
+    {
+      "id": "diferencia-entre-chucking-y-muteo-con-mano-izquierda",
+      "heading": "Chucking de mano derecha vs muteo de mano izquierda",
+      "paragraphs": [
+        "A veces se confunde el chucking con el «left-hand mute» (levantar ligeramente la presión de los dedos izquierdos para rasguear notas muertas). Aunque ambos crean efectos percusivos útiles, su timbre y función son distintos.",
+        "El muteo con la mano izquierda produce un «chaka-chaka» muy útil en pasajes funk rápidos de semicorcheas, pero te obliga a interrumpir el sustain de los acordes abiertos con cuerdas al aire. El chucking con la mano derecha, en cambio, funciona incluso sobre acordes con todas las cuerdas al aire (como Am7: 0-0-0-0) y añade el golpe seco característico de la palma."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer chucking si toco con púa de fieltro o púa normal?",
+      "answer": "Sí, aunque es un poco más delicado. Con púa tienes que apoyar la base de la palma sobre las cuerdas justo delante del puente o sobre la boca mientras la púa barre hacia abajo. Con dedos desnudos resulta mucho más natural y fluido."
+    },
+    {
+      "question": "¿Es normal que me duela la muñeca derecha al practicar chucking?",
+      "answer": "No debería doler. Si sientes tensión es porque estás golpeando las cuerdas con demasiada fuerza o doblando la muñeca en ángulo extremo. El movimiento es una rotación relajada del antebrazo, como cuando te sacudes agua de la mano."
+    },
+    {
+      "question": "¿Funciona igual el chucking con afinación Low G?",
+      "answer": "Sí, funciona exactamente igual. De hecho, en Low G el contraste entre el Sol grave sonando en el tiempo 1 y el chuck seco en el tiempo 2 da todavía más sensación de batería y bajo."
+    },
+    {
+      "question": "¿Necesito uñas largas para que suene bien el chuck?",
+      "answer": "No hace falta tener uñas largas de guitarra clásica; con tener 1 o 2 milímetros de uña (o incluso atacando con el borde firme de la yema) es suficiente para lograr un chasquido nítido sobre cuerdas de Nylgut o fluorocarbono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

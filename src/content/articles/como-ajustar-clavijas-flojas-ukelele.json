@@ -1,0 +1,177 @@
+{
+  "id": 170,
+  "slug": "como-ajustar-clavijas-flojas-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cómo ajustar clavijas de fricción y clavijeros de engranaje flojos en ukelele",
+  "metaDescription": "Qué tornillo exacto apretar un cuarto de vuelta para recuperar agarre firme sin forzar el mecanismo ni pasar la rosca.",
+  "primaryKeyword": "clavijas flojas ukelele ajustar",
+  "secondaryKeywords": [
+    "clavijas flojas ukelele ajustar paso a paso",
+    "clavijas flojas ukelele ajustar principiantes",
+    "guia clavijas flojas ukelele ajustar"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"clavijas flojas ukelele ajustar\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "MusicNomad Guitar & Ukulele Tool",
+    "Grover Sta-Tite Ukulele Tuners"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Clavijas de fricción y de engranaje",
+    "tuning": "Mantenimiento de afinación",
+    "level": "Principiante / Mantenimiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar una clavija floja que no mantiene la afinación en tu ukelele, localiza el pequeño tornillo de estrella (Phillips) situado en la punta exterior del botón que giras con los dedos y apriétalo solo un cuarto de vuelta en sentido horario. Esto comprime la arandela de fricción interna y devuelve la firmeza al giro sin dañar la rosca ni endurecer demasiado el mecanismo.",
+  "comparisonTable": {
+    "caption": "Diagnóstico y solución según el tipo de clavijero de tu ukelele",
+    "headers": [
+      "Tipo de clavijero",
+      "Síntoma habitual",
+      "Tornillo / Tuerca a ajustar",
+      "Giro recomendado",
+      "Precaución clave"
+    ],
+    "rows": [
+      [
+        "Clavijas de fricción (directas atrás)",
+        "La cuerda se destensa sola al soltar el botón",
+        "Tornillo central en la cabeza del botón",
+        "1/4 de vuelta horario",
+        "No apretar en exceso o partirás el botón plástico"
+      ],
+      [
+        "Engranaje abierto (Open-gear)",
+        "Botón baila o tiene holgura al girar",
+        "Tornillo del botón + tornillos placa trasera",
+        "1/4 de vuelta botón / firme en placa",
+        "Lubricar con una pizca de grasa silicona si raspa"
+      ],
+      [
+        "Engranaje sellado (Die-cast)",
+        "Casquillo frontal suelto o vibración metálica",
+        "Tuerca hexagonal frontal (10 mm) + botón",
+        "Apriete suave sin forzar madera",
+        "Usar llave de tubo o alicates con paño para no rayar"
+      ],
+      [
+        "Clavijas planetarias (Gotoh UPT)",
+        "Deslizamiento interno tras años de uso",
+        "Tornillo del botón (tensión de embrague)",
+        "1/8 a 1/4 de vuelta",
+        "No desmontar el mecanismo planetario sellado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Juego de clavijeros Grover 4B / 9NB (Engranaje) o Kit herramientas MusicNomad",
+      "badge": "Repuesto definitivo y herramienta segura",
+      "bestFor": "Sustituir clavijas de fricción baratas que ya han cedido o apretar casquillos sin rayar la pala",
+      "sizeSpec": "Ratio 14:1 (Grover) / Llaves de 8 mm a 12 mm (MusicNomad)",
+      "woodSpec": "Engranaje metálico sellado o abierto con arandelas de nailon",
+      "tuningSpec": "Estabilidad total de afinación en G-C-E-A",
+      "scaleSpec": "Compatible con taladros estándar de 8 a 10 mm en pala",
+      "priceRange": "22 – 32 € / $20 – $30",
+      "keySpecs": [
+        "Los clavijeros de engranaje Grover 14:1 eliminan el retroceso de las clavijas de fricción",
+        "Llave de tubo o multiherramienta de polímero que protege el barniz de la pala",
+        "Incluye tornillos de montaje y casquillos frontales",
+        "Instalación sencilla con destornillador Phillips #1"
+      ],
+      "pros": [
+        "Si tus clavijas de fricción baratas ya tienen la rosca pasada, cambiar a engranaje resuelve el problema para siempre",
+        "El ajuste fino 14:1 permite clavar la afinación al primer intento",
+        "Las herramientas recubiertas evitan los típicos arañazos de alicates en la pala"
+      ],
+      "cons": [
+        "Cambiar de fricción a engranaje suele añadir unos 40 gramos extra a la pala",
+        "En algunos modelos puede requerir agrandar ligeramente el agujero de la pala con escariador"
+      ],
+      "analysis": "A veces apretar el tornillo solo soluciona el problema temporalmente porque la clavija de fricción de un ukelele de iniciación tiene la arandela desgastada o la rosca dañada. En esos casos, actualizar el clavijero a un juego de engranaje fiable como los Grover Sta-Tite (9NB) o usar una herramienta adecuada para apretar con precisión las tuercas hexagonales frontales sin arañar la pala marca la diferencia entre luchar cada día con la afinación o disfrutar tocando.",
+      "queryES": "clavijero ukelele Grover",
+      "queryUS": "Grover ukulele tuners"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identificar-tu-tipo-de-clavija",
+      "heading": "Primero: ¿tienes clavijas de fricción o de engranaje?",
+      "paragraphs": [
+        "Antes de coger el destornillador, mira la parte trasera de la pala de tu ukelele. Si las cuatro clavijas salen rectas hacia atrás (perpendiculares a la madera) y cada botón gira exactamente a la misma velocidad que el poste donde se enrolla la cuerda (relación 1:1), tienes clavijas de fricción tradicionales.",
+        "Si por el contrario los botones salen hacia los lados (paralelos a la madera) y ves una pequeña rueda dentada abierta o una cápsula metálica cerrada, tienes clavijeros de engranaje (ratio 14:1 o 18:1). Aunque los dos tipos se ajustan de forma parecida, el comportamiento de sus tornillos es distinto."
+      ]
+    },
+    {
+      "id": "ajustar-clavijas-de-friccion",
+      "heading": "Cómo ajustar clavijas de fricción paso a paso",
+      "paragraphs": [
+        "Las clavijas de fricción dependen enteramente del rozamiento entre dos arandelas internas (normalmente de nailon o fibra) para evitar que la tensión de la cuerda gire el poste hacia atrás. Con los cambios de temperatura o el uso, ese conjunto se afloja y la cuerda cae medio tono en segundos.",
+        "Sigue este procedimiento seguro con un destornillador de estrella pequeño (Phillips PH0 o PH1):"
+      ],
+      "bullets": [
+        "1. Sujeta el botón de la clavija firmemente con los dedos de una mano para que no gire al hacer fuerza.",
+        "2. Introduce el destornillador en el tornillo situado justo en la punta exterior del botón.",
+        "3. Gira el tornillo en el sentido de las agujas del reloj solo un cuarto de vuelta (90 grados).",
+        "4. Prueba a afinar la cuerda: debe girar suave pero con resistencia firme. Si sigue resbalando, aprieta otro octavo de vuelta."
+      ],
+      "callout": {
+        "label": "Cuidado con el plástico",
+        "text": "En muchos ukeleles económicos el botón es de plástico hueco. Si aprietas el tornillo a tope con demasiada fuerza, rajarás el botón o aplastarás la arandela de nailon haciendo que la clavija vaya a trompicones."
+      }
+    },
+    {
+      "id": "ajustar-clavijeros-de-engranaje",
+      "heading": "Clavijeros de engranaje: botón, placa trasera y tuerca frontal",
+      "paragraphs": [
+        "En un clavijero de engranaje (geared), la propia mecánica del tornillo sin fin impide que la cuerda destense la clavija hacia atrás, por lo que si notas holgura o un 'clic' vacío antes de que la nota suba, el problema suele estar en otro sitio.",
+        "Revisa tres puntos en orden: primero, el tornillo de la punta del botón (un cuarto de vuelta quita el juego axial del botón). Segundo, los dos diminutos tornillos que sujetan la base metálica a la parte trasera de la pala; si uno está flojo, toda la carcasa baila al afinar. Tercero, en clavijeros sellados modernos, da la vuelta a la pala y revisa la tuerca hexagonal de 10 mm que rodea el poste donde se enrolla la cuerda. Si está suelta, vibrará molestamente al tocar ciertas frecuencias."
+      ]
+    },
+    {
+      "id": "trucos-si-la-rosca-esta-pasada",
+      "heading": "Qué hacer si el tornillo gira loco o el agujero de la madera cedió",
+      "paragraphs": [
+        "Si al apretar un tornillo pequeño que sujeta la placa trasera a la madera de la pala notas que gira sin hacer tope, la rosca en la madera se ha pasado. No uses pegamento instantáneo (cianocrilato) directamente sobre el tornillo porque nunca más podrás sacarlo.",
+        "El truco clásico de lutier tarda dos minutos: quita el tornillo, introduce un palillo de dientes de madera untado en una gota de cola blanca de carpintero dentro del agujero, rómpelo al ras de la pala, deja secar 30 minutos y vuelve a atornillar. El tornillo morderá madera nueva con total firmeza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que las cuerdas nuevas se desafinen aunque las clavijas estén bien apretadas?",
+      "answer": "Sí, completamente normal. Si acabas de cambiar las cuerdas (especialmente nailon o Nylgut), la cuerda se está estirando durante los primeros 2 a 4 días. Antes de tocar los tornillos de las clavijas, comprueba si el botón realmente gira hacia atrás por sí solo; si el botón no se mueve y la nota baja, es la cuerda cediendo."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que engrasar los clavijeros abiertos?",
+      "answer": "Una vez cada uno o dos años es más que suficiente. Aplica una cantidad mínima (del tamaño de la cabeza de un alfiler) de grasa blanca de litio o lubricante de silicona sobre los dientes del engranaje abierto. Nunca uses aceite líquido tipo 3-en-Uno porque chorreará hacia la madera de la pala."
+    },
+    {
+      "question": "¿Por qué una de mis clavijas va durísima y hace un ruido seco al girar?",
+      "answer": "Si es de fricción, el tornillo del botón está demasiado apretado y la arandela está reseca. Afloja el tornillo media vuelta y limpia el polvo acumulado. Si el ruido persiste en un clavijero de engranaje, puede que el eje metálico esté ligeramente doblado por un golpe."
+    },
+    {
+      "question": "¿Merece la pena cambiar clavijas de fricción por unas de engranaje?",
+      "answer": "Si tu ukelele es un soprano clásico ligero y las clavijas de fricción actuales mantienen bien la afinación tras ajustar el tornillo, no hace falta cambiarlas. Pero si te resultan imprecisas o se aflojan cada semana, pasar a un juego de engranaje 14:1 transforma por completo la comodidad de uso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

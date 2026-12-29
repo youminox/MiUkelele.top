@@ -1,0 +1,169 @@
+{
+  "id": 196,
+  "slug": "triadas-inversiones-acordes-ukelele-duos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Tríadas e inversiones en el registro agudo del ukelele para tocar en dúo",
+  "metaDescription": "Cómo evitar chocar con otro ukelele o guitarra tocando las mismas notas en los trastes 5 al 12 con voces complementarias.",
+  "primaryKeyword": "inversiones de acordes ukelele",
+  "secondaryKeywords": [
+    "inversiones de acordes ukelele paso a paso",
+    "inversiones de acordes ukelele principiantes",
+    "guia inversiones de acordes ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"inversiones de acordes ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Concierto (23\") y Tenor (26\" con 18–19 trastes)",
+    "wood": "Ideal con buena entonación en trastes 5–12",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Intermedio / Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las inversiones de acordes en ukelele consisten en tocar las mismas tres notas de una tríada (tónica, tercera y quinta) en zonas más altas del diapasón —entre los trastes 3 y 12— usando formas móviles como la de Fa (F), La (A) o Do (C) con cejilla. En un dúo con otro ukelele o una guitarra, mientras un músico toca acordes abiertos en los trastes 0–3, el segundo usa inversiones agudas para crear amplitud estéreo y evitar que ambas frecuencias se pisen.",
+  "comparisonTable": {
+    "caption": "Mapa de inversiones móviles en el mástil del ukelele (tríadas de Do mayor, Fa mayor y Sol mayor)",
+    "headers": [
+      "Acorde",
+      "Posición 1 (abierta)",
+      "Posición 2 (zona media, trastes 3–5)",
+      "Posición 3 (zona aguda, trastes 7–10)",
+      "Nota más aguda (1ª cuerda A)"
+    ],
+    "rows": [
+      [
+        "Do mayor (C: C-E-G)",
+        "0 - 0 - 0 - 3",
+        "5 - 4 - 3 - 3 (forma A)",
+        "9 - 7 - 8 - 7 (forma F)  /  12-12-12-15",
+        "Do (3), Sol (3/7/10), Mi (7)"
+      ],
+      [
+        "Fa mayor (F: F-A-C)",
+        "2 - 0 - 1 - 0",
+        "5 - 5 - 5 - 8 (forma C)",
+        "10 - 9 - 8 - 8 (forma A)",
+        "La (0), Fa (8), Do (8)"
+      ],
+      [
+        "Sol mayor (G: G-B-D)",
+        "0 - 2 - 3 - 2",
+        "4 - 2 - 3 - 2 (cerrado)",
+        "7 - 7 - 7 - 10 (forma C)  /  12-11-10-10",
+        "Si (2), Sol (10), Re (10)"
+      ],
+      [
+        "La menor (Am: A-C-E)",
+        "2 - 0 - 0 - 0",
+        "5 - 4 - 5 - 3 (forma Gm)",
+        "9 - 9 - 8 - 7 (forma Em)",
+        "La (0), Do (3), Mi (7)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Córdoba 20TM Ukelele Tenor Tapa Maciza",
+      "badge": "Entonación Precisa en Trastes Altos",
+      "bestFor": "Intérpretes de dúo que tocan inversiones entre los trastes 5 y 12 y necesitan claridad y buena octavación",
+      "sizeSpec": "Tenor 26 pulgadas (escala 432 mm, 18 trastes)",
+      "woodSpec": "Tapa maciza de caoba, aros y fondo de caoba laminada",
+      "tuningSpec": "Clavijero cromado cerrado con botones perlados (G-C-E-A)",
+      "scaleSpec": "Diapasón de pau ferro/nogal, cejuela de 35 mm, roseta en espiga",
+      "priceRange": "159 – 195 € / $169 – $199",
+      "keySpecs": [
+        "Tapa sólida de caoba que mantiene cuerpo y dulzura en notas agudas por encima del traste 7",
+        "Escala tenor de 432 mm con espacio cómodo para digitaciones cerradas en trastes 7 al 12",
+        "18 trastes bien nivelados para evitar trasteos en inversiones agudas",
+        "Cuerdas Aquila Nylgut de fábrica"
+      ],
+      "pros": [
+        "Excelente afinación al pisar acordes en los trastes 7, 8, 9 y 10",
+        "Timbre cálido que no suena metálico ni chillón en el registro alto",
+        "Sustain prolongado ideal para arpegios y contrapuntos en dúo"
+      ],
+      "cons": [
+        "Sin cutaway (el acceso a partir del traste 13 exige rodear el talón)",
+        "No incluye funda acolchada de serie"
+      ],
+      "analysis": "Cuando empiezas a tocar inversiones en los trastes 7 al 12, cualquier defecto de entonación o pobreza armónica de un ukelele barato queda al descubierto: las notas agudas suenan finas, apagadas o ligeramente caladas. El Córdoba 20TM destaca en este terreno gracias a su tapa maciza de caoba y a la escala tenor de 432 mm, que conserva la separación suficiente entre trastes altos para que tus dedos quepan sin esfuerzo en formas como 9-7-8-7 (Do mayor en forma de Fa). Su timbre amaderado evita que los acordes agudos suenen estridentes cuando acompañas a una guitarra acústica o a un segundo ukelele.",
+      "queryES": "Cordoba 20TM ukelele tenor",
+      "queryUS": "Cordoba 20TM tenor ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-chocan-dos-ukeleles",
+      "heading": "Por qué dos instrumentos tocando el mismo acorde abierto suenan embarrados",
+      "paragraphs": [
+        "Si alguna vez has tocado en dúo con otro ukelelista o un guitarrista y los dos rasgueáis exactamente Do mayor (0-0-0-3), Fa mayor (2-0-1-0) y Sol mayor (0-2-3-2) en primera posición, habrás notado que el conjunto no suena el doble de grande, sino más bien confuso y con cancelaciones de fase. Eso ocurre porque ambos ocupáis exactamente la misma franja de frecuencias (aproximadamente de 260 Hz a 880 Hz).",
+        "En arreglos profesionales de estudio y directo, los músicos aplican el principio de separación de registros: un instrumento mantiene el colchón grave o medio-abierto en los trastes 0 al 3, mientras el segundo sube por el mástil tocando inversiones más agudas de los mismos acordes. El resultado es un sonido ancho, brillante y cristalino donde cada instrumento se escucha con nitidez."
+      ]
+    },
+    {
+      "id": "sistema-formas-moviles-ukelele",
+      "heading": "Las tres formas móviles esenciales para tocar cualquier acorde arriba del mástil",
+      "paragraphs": [
+        "No necesitas memorizar cientos de posiciones nuevas. Al igual que el sistema CAGED en la guitarra, en el ukelele puedes trasladar tres formas básicas por todo el diapasón usando el dedo índice como cejilla: la forma de La mayor (2-1-0-0), la forma de Fa mayor (2-0-1-0) y la forma de Do mayor (0-0-0-3).",
+        "Por ejemplo, si tomas la forma de La mayor (A = 2-1-0-0) y la subes un traste poniendo cejilla con el índice en el traste 1, obtienes Sib mayor (Bb = 3-2-1-1). Si la subes al traste 3 tienes Do mayor (C = 5-4-3-3). Si haces lo mismo con la forma de Fa mayor (F = 2-0-1-0) y la subes siete trastes (usando el índice en el traste 7 sobre las cuerdas 3 y 1, formando 9-7-8-7), vuelves a tener Do mayor, pero ahora con la nota Mi brillando en la primera cuerda."
+      ],
+      "callout": {
+        "label": "Regla de conducción de voces (voice leading)",
+        "text": "En lugar de saltar del traste 2 al traste 10 sin criterio, intenta mantener tus inversiones agrupadas en una misma zona (por ejemplo, trastes 5 al 9). Así, para tocar C - F - G puedes usar C (5-4-3-3), F (5-5-5-8) y G (7-7-7-10) moviendo la mano apenas dos trastes."
+      }
+    },
+    {
+      "id": "inversiones-para-acompanar-guitarra",
+      "heading": "Cómo combinar inversiones agudas con una guitarra acústica",
+      "paragraphs": [
+        "Cuando acompañas a una guitarra acústica, la guitarra ya cubre perfectamente los graves entre 82 Hz y 330 Hz con su sexta, quinta y cuarta cuerda. Si el ukelele se queda en las posiciones abiertas estándar, compite con las cuerdas centrales de la guitarra.",
+        "La solución más musical es subir el ukelele a los trastes 5 al 10 y tocar tríadas cortas en corcheas o arpegios suaves, o incluso silenciar la cuarta cuerda (o tocar solo las tres primeras cuerdas: C-E-A). Por ejemplo, sobre un acorde de Sol mayor en guitarra, el ukelele puede tocar x-7-7-10 o 4-2-3-2, añadiendo un brillo similar al de una mandolina sin ensuciar el bajo."
+      ],
+      "bullets": [
+        "Zona trastes 3–5: ideal para dar cuerpo medio sin perder calidez.",
+        "Zona trastes 7–10: perfecta para destacar por encima de una guitarra acústica o un piano.",
+        "Zona trastes 10–12: recomendada para ukeleles concierto o tenor bien octavados en intros o estribillos finales."
+      ]
+    },
+    {
+      "id": "afinacion-octavacion-trastes-altos",
+      "heading": "El requisito oculto: octavación y presión suave en trastes altos",
+      "paragraphs": [
+        "Al tocar inversiones por encima del traste 7, la longitud de cuerda vibrante se acorta a la mitad y cualquier exceso de fuerza al pisar estira la cuerda contra el diapasón, subiendo la nota un cuarto de tono. Pisa con la presión justa detrás de la varilla del traste, nunca apretando con el pulgar.",
+        "Asimismo, si notas que tu acorde de Do en el traste 7 (9-7-8-7) suena ligeramente desafinado frente a la guitarra aunque el instrumento esté afinado al aire, comprueba la entonación del traste 12 o considera cambiar a cuerdas de fluorocarbono, cuyo calibre más fino y densidad uniforme mejoran la precisión en el registro agudo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre una tríada y una inversión?",
+      "answer": "Una tríada es cualquier acorde de tres notas (tónica, tercera y quinta). Hablamos de inversión cuando la nota más grave que suena en el acorde no es la tónica, sino la tercera (primera inversión) o la quinta (segunda inversión). En ukelele High G, las formas móviles cambian qué nota queda en el bajo y en la voz aguda."
+    },
+    {
+      "question": "¿Puedo tocar inversiones en el traste 7–10 con un ukelele soprano?",
+      "answer": "Se puede, pero en un soprano estándar de 12 trastes el espacio entre trastes a partir del traste 7 es muy estrecho y el talón del mástil estorba al llegar al 10–12. Un tamaño concierto o tenor (18–19 trastes) es mucho más cómodo para estas voces."
+    },
+    {
+      "question": "¿Hace falta usar cejilla completa en todas las inversiones?",
+      "answer": "No siempre. A menudo basta con tocar solo las tres cuerdas agudas (C-E-A) o mutear ligeramente la cuarta cuerda con el pulgar o el dedo libre, lo que hace que las formas agudas sean mucho más rápidas y descansadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

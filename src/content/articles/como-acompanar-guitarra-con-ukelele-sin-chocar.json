@@ -1,0 +1,175 @@
+{
+  "id": 178,
+  "slug": "como-acompanar-guitarra-con-ukelele-sin-chocar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Cómo acompañar a una guitarra acústica con un ukelele sin pisarse frecuencias",
+  "metaDescription": "Aprende a tocar ukelele junto a una guitarra acústica sin crear barro sonoro: uso de cejilla, inversiones en trastes medios, patrones rítmicos y registro agudo.",
+  "primaryKeyword": "tocar ukelele con guitarra",
+  "secondaryKeywords": [
+    "tocar ukelele con guitarra paso a paso",
+    "tocar ukelele con guitarra principiantes",
+    "guia tocar ukelele con guitarra"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"tocar ukelele con guitarra\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano / Concierto (High G ideal)",
+    "wood": "Cualquier acústico o electroacústico",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acompañar a una guitarra acústica con un ukelele sin pisarse frecuencias ni crear ruido confuso, evita tocar los mismos rasgueos en los tres primeros trastes. Usa preferiblemente un ukelele en afinación High G (más agudo y percusivo), toca inversiones de acordes entre los trastes 5 y 10 o emplea una cejilla (capo), y alterna con arpegios ligeros o contratiempos mientras la guitarra sostiene la base rítmica grave.",
+  "comparisonTable": {
+    "caption": "Estrategia de reparto sonoro entre guitarra acústica y ukelele en dúo",
+    "headers": [
+      "Rol de la guitarra",
+      "Qué debe hacer el ukelele",
+      "Zona del mástil",
+      "Resultado en la mezcla"
+    ],
+    "rows": [
+      [
+        "Rasgueo abierto en trastes 1-3",
+        "Arpegios o punteo melódico agudo",
+        "Trastes 5 al 10",
+        "Claridad total y brillo melódico"
+      ],
+      [
+        "Arpegio suave o fingerpicking",
+        "Rasgueo percusivo a contratiempo (reggae/ska suave)",
+        "Trastes 3 al 7 (acordes cerrados)",
+        "Groove rítmico sin saturar medios"
+      ],
+      [
+        "Acordes con cejilla en traste 5+",
+        "Acordes abiertos estándar en primera posición",
+        "Trastes 1 al 3",
+        "Contraste natural de registros"
+      ],
+      [
+        "Base grave con púa fuerte",
+        "Uso de cejilla en traste 2 o 5 transponiendo",
+        "Registro agudo superior",
+        "Efecto de guitarra de 12 cuerdas o mandolina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario NS Ukulele Capo Pro",
+      "badge": "Herramienta clave en dúo",
+      "bestFor": "Subir el registro del ukelele por encima de la guitarra con tensión regulable",
+      "sizeSpec": "Universal (Soprano, Concierto, Tenor y Barítono)",
+      "woodSpec": "Aluminio aeronáutico ligero",
+      "tuningSpec": "Compatible con cualquier afinación",
+      "scaleSpec": "Ajuste micrométrico sin desafinar",
+      "priceRange": "18 – 24 € / $18 – $24",
+      "keySpecs": [
+        "Tornillo micrométrico para aplicar solo la presión justa",
+        "Peso pluma que no cabecea el mástil",
+        "Almohadilla de goma que protege el barniz del mástil",
+        "Perfil ultracompacto que no estorba a la mano izquierda"
+      ],
+      "pros": [
+        "Permite tocar formas fáciles de acordes mientras suenas en un registro agudo que destaca sobre la guitarra",
+        "No estira demasiado las cuerdas ni sube la afinación por exceso de fuerza",
+        "Cabe en cualquier bolsillo de funda"
+      ],
+      "cons": [
+        "Requiere un par de segundos más para colocarla que una cejilla de pinza rápida"
+      ],
+      "analysis": "Cuando tocas a dúo con un guitarrista, la herramienta más rentable para evitar colisiones de frecuencias no es un nuevo ukelele, sino una buena cejilla micrométrica como la D'Addario NS Capo Pro. Si la guitarra está tocando acordes abiertos en Do mayor (C - G - Am - F), puedes colocar la cejilla en el quinto traste del ukelele y tocar formas en Sol mayor (G - D - Em - C). Al subir cinco semitonos, el ukelele abandona la zona media donde resuena la caja de la guitarra y pasa a brillar en el espectro agudo como una mandolina dulce, logrando que ambos instrumentos se escuchen con nitidez incluso sin micrófonos ni amplificación.",
+      "queryES": "D'Addario NS Ukulele Capo Pro cejilla",
+      "queryUS": "D'Addario NS Ukulele Capo Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-problema-de-los-medios",
+      "heading": "El problema acústico: por qué chocan la guitarra y el ukelele",
+      "paragraphs": [
+        "Una guitarra acústica abarca desde los 82 Hz (sexta cuerda al aire) hasta bien entrados los armónicos agudos, concentrando una enorme energía entre los 250 Hz y los 1.000 Hz. Precisamente en esa banda media-alta vive el ukelele estándar (C4 a 261 Hz, E4 a 329 Hz, G4 a 392 Hz y A4 a 440 Hz).",
+        "Si ambos músicos rasguean los mismos acordes abiertos al mismo tiempo y con el mismo patrón rítmico, las ondas se superponen en la misma zona de frecuencias. El resultado suele ser una masa sonora difusa donde el ukelele desaparece bajo el volumen de la caja de la guitarra o genera batimentos molestos si uno de los dos está ligeramente desafinado."
+      ]
+    },
+    {
+      "id": "high-g-vs-low-g-en-duo",
+      "heading": "Afinación High G vs Low G o barítono al tocar con guitarra",
+      "paragraphs": [
+        "Aunque el ukelele barítono o la afinación Low G son fantásticos para tocar en solitario, al acompañar a una guitarra acústica la afinación tradicional reentrante High G (Sol agudo a 392 Hz) es tu mejor aliada. La ausencia de notas graves en el ukelele es, en este contexto, una virtud: deja todo el espacio por debajo de 260 Hz libre para la guitarra.",
+        "De este modo, la guitarra actúa como el motor armónico y rítmico de graves y medios-bajos, mientras el ukelele añade brillo, aire y textura campanilleante por encima, de forma muy parecida a como funciona un hi-hat o una pandereta respecto al bombo en una batería."
+      ]
+    },
+    {
+      "id": "tecnica-inversiones-trastes-altos",
+      "heading": "Técnica 1: usa inversiones de acordes por encima del traste 5",
+      "paragraphs": [
+        "No necesitas tocar siempre los acordes básicos pegados a la cejuela. Un mismo acorde de Do mayor (C) puede tocarse en primera posición (0-0-0-3) o en una inversión más aguda en el traste 3-4-5 (5-4-3-3) o en el traste 7 (9-7-8-7). Al desplazarte hacia el cuerpo del ukelele, las notas suenan más agudas y cortantes.",
+        "Prueba esta regla sencilla: cuando el guitarrista toque acordes abiertos cerca del clavijero, busca tus formas móviles entre los trastes 5 y 10. Automáticamente escucharás cómo los dos instrumentos se separan en planos distintos sin tener que pelear por el volumen."
+      ],
+      "bullets": [
+        "Forma de Fa (F) movible: úsala en el traste 5 para obtener un La mayor (A) o en el traste 7 para un Si mayor (B).",
+        "Forma de Do (C) con cejilla: úsala en el traste 2 para Re mayor (D) o en el traste 5 para Fa mayor (F).",
+        "Si tocas notas sueltas de adorno, concéntrate en las cuerdas 1 (La) y 2 (Mi) por encima del traste 7."
+      ]
+    },
+    {
+      "id": "tecnica-division-ritmica",
+      "heading": "Técnica 2: reparte el espacio rítmico (contratiempos y arpegios)",
+      "paragraphs": [
+        "Incluso tocando en registros distintos, dos rasgueos idénticos saturan el oído. Si la guitarra lleva un patrón continuo como el Island Strum o un rasgueo folky constante, simplifica tu mano derecha en el ukelele. Una técnica infalible es marcar únicamente los tiempos 2 y 4 con un rasgueo corto y apagado ('chop' rítmico).",
+        "Otra opción muy musical es alternar texturas por secciones de la canción: durante las estrofas, la guitarra hace arpegios suaves y el ukelele calla o da una sola nota larga por compás; al llegar al estribillo, la guitarra rasguea abierto y el ukelele entra con un arpegio rápido y agudo o un patrón a contratiempo."
+      ],
+      "callout": {
+        "label": "Truco de afinación conjunta",
+        "text": "Antes de empezar a tocar juntos, afinad ambos instrumentos con el mismo afinador de pinza o con la misma referencia de 440 Hz. Una diferencia de solo 5 o 10 cents entre la guitarra y el ukelele se nota muchísimo cuando tocan al unísono."
+      }
+    },
+    {
+      "id": "uso-cejilla-y-amplificacion",
+      "heading": "Técnica 3: la cejilla (capo) y el paneo si grabáis juntos",
+      "paragraphs": [
+        "El uso de la cejilla es el atajo más rápido para principiantes. Si ambos conocéis una canción en Sol mayor (G - D - Em - C), coloca la cejilla en el traste 5 de tu ukelele y toca las formas de Re mayor (D - A - Bm - G) o en el traste 7 tocando formas de Do (C - G - Am - F). Sonará exactamente el mismo acorde real, pero con una sonoridad cristalina que no compite con la guitarra.",
+        "Si además vais a grabar una maqueta casera con dos micrófonos o por línea con un ukelele electroacústico, aplica un filtro paso alto (high-pass) al ukelele alrededor de los 200 Hz y abre ligeramente el panorama estéreo: guitarra un 25 % a la izquierda y ukelele un 25 % a la derecha. La mezcla respirará al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede tocar un ukelele soprano sin amplificar junto a una guitarra acústica?",
+      "answer": "Sí, siempre que el guitarrista toque con dinámica controlada (sin aporrear las cuerdas con púa dura) y el ukelele aproveche el registro agudo o los contratiempos para colarse en los huecos rítmicos de la guitarra."
+    },
+    {
+      "question": "¿Qué tamaño de ukelele destaca mejor sobre una guitarra?",
+      "answer": "Un soprano o un concierto en afinación High G cortan mejor en la mezcla acústica gracias a su ataque rápido y menor presencia de graves, aunque un tenor con cuerdas de fluorocarbono brillantes también funciona muy bien."
+    },
+    {
+      "question": "¿Puedo usar un ukelele barítono para acompañar a una guitarra?",
+      "answer": "Puedes hacerlo, pero al afinarse en D-G-B-E comparte exactamente el mismo registro que las cuatro cuerdas agudas de la guitarra. Tendréis que coordinar aún más los ritmos y usar inversiones diferentes para no sonar repetitivos."
+    },
+    {
+      "question": "¿Cómo se leen los acordes si pongo la cejilla en el ukelele?",
+      "answer": "Cada traste que subes con la cejilla suma un semitono al acorde que dibujas. Por ejemplo, si pones la cejilla en el traste 2 y haces la forma de Do (C), el acorde real que suena es Re mayor (D)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

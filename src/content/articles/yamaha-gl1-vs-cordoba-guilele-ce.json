@@ -1,0 +1,225 @@
+{
+  "id": 300,
+  "slug": "yamaha-gl1-vs-cordoba-guilele-ce",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Yamaha GL1 vs Cordoba Guilele CE: duelo de guitaleles de viaje",
+  "metaDescription": "Enfrentamos el superventas Yamaha GL1 contra el Cordoba Guilele CE con tapa maciza y previo: volumen, comodidad y precio.",
+  "primaryKeyword": "yamaha gl1 vs cordoba guilele",
+  "secondaryKeywords": [
+    "yamaha gl1 vs cordoba guilele amazon",
+    "yamaha gl1 vs cordoba guilele opiniones",
+    "yamaha gl1 precio",
+    "comprar yamaha gl1 vs cordoba guilele"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"yamaha gl1 vs cordoba guilele\" comparando Yamaha GL1, Cordoba Guilele CE en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Yamaha GL1",
+    "Cordoba Guilele CE"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Guitalele 6 cuerdas (escala 433 mm)",
+    "wood": "Pícea laminada vs Pícea maciza",
+    "tuning": "A-D-G-C-E-A (como guitarra con cejilla en traste 5)",
+    "level": "Guitarristas y viajeros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-28",
+  "publishedAt": "2027-04-28",
+  "updatedAt": "2027-04-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1400,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yamaha GL1 es el guitalele más vendido del mundo por su precio imbatible (alrededor de 80–95 euros), su construcción indestructible en pícea y meranti laminados y su funda de serie, siendo ideal como compañero de viaje sin preocupaciones. El Cordoba Guilele CE juega en una liga superior: cuesta casi el triple, pero ofrece tapa maciza de pícea, cutaway, previo activo Cordoba con afinador para enchufarse en directo y una proyección acústica mucho más rica y guitarrera.",
+  "comparisonTable": {
+    "caption": "Duelo de guitaleles de 6 cuerdas: Yamaha GL1 vs Cordoba Guilele CE",
+    "headers": [
+      "Especificación",
+      "Yamaha GL1",
+      "Cordoba Guilele CE"
+    ],
+    "rows": [
+      [
+        "Tapa armónica",
+        "Pícea (Spruce) laminada",
+        "Pícea maciza (Solid Spruce)"
+      ],
+      [
+        "Aros y fondo",
+        "Meranti laminado",
+        "Caoba laminada"
+      ],
+      [
+        "Longitud de escala",
+        "433 mm (17\")",
+        "435 mm (17,1\")"
+      ],
+      [
+        "Anchura de cejuela",
+        "48 mm (1,89\")",
+        "46 mm (1,81\")"
+      ],
+      [
+        "Cutaway y electrónica",
+        "No (acústico puro)",
+        "Sí (Cutaway + Previo activo Cordoba 2 bandas con afinador)"
+      ],
+      [
+        "Afinación de fábrica",
+        "A-D-G-C-E-A",
+        "A-D-G-C-E-A"
+      ],
+      [
+        "Funda incluida",
+        "Funda blanda Yamaha incluida",
+        "Funda acolchada Cordoba (o varía según distribuidor)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha GL1 Guitalele 6 Cuerdas",
+      "badge": "Superventas indestructible de viaje",
+      "bestFor": "Guitarristas viajeros que quieren un instrumento barato, ligero y fiable",
+      "sizeSpec": "Guitalele 6 cuerdas (69,8 cm de largo total)",
+      "woodSpec": "Tapa de pícea laminada; aros y fondo de meranti",
+      "tuningSpec": "A-D-G-C-E-A (La-Re-Sol-Do-Mi-La)",
+      "scaleSpec": "433 mm (17\") con 18 trastes y cejuela de 48 mm",
+      "priceRange": "79€ – 99€",
+      "keySpecs": [
+        "Construcción laminada muy resistente a humedad, calor y traslados",
+        "Cejuela ancha de 48 mm similar a una guitarra clásica para dedos cómodos",
+        "Incluye funda de transporte original Yamaha",
+        "Disponible en acabados Natural, Tobacco Brown Sunburst, Persimmon Brown y Negro"
+      ],
+      "pros": [
+        "Precio muy económico con la fiabilidad constructiva de Yamaha",
+        "Mástil ancho de 48 mm que da espacio entre las 6 cuerdas",
+        "Prácticamente inmune a cambios climáticos en viajes"
+      ],
+      "cons": [
+        "Sin electrónica integrada ni cutaway",
+        "Sonido algo contenido y seco en graves si lo comparas con una tapa maciza"
+      ],
+      "analysis": "El Yamaha GL1 inventó prácticamente la categoría moderna del guitalele de masas y sigue siendo difícil de superar por debajo de los 100 euros. Su planteamiento es sencillo pero brillantemente ejecutado: toma las dimensiones de un ukelele tenor (433 mm de escala) y añade un mástil de 48 mm en la cejuela para alojar seis cuerdas de nailon afinadas en A-D-G-C-E-A (como una guitarra con cejilla en el quinto traste). Al estar hecho en pícea y meranti laminados, aguanta mochilas, maleteros y playas sin rechistar. Su sonido es dulce, compacto y equilibrado para practicar escalas o acompañar canciones en el sofá, aunque lógicamente no tiene la profundidad ni la salida de escenario del Cordoba.",
+      "queryES": "Yamaha GL1 guitalele",
+      "queryUS": "Yamaha GL1 guitalele"
+    },
+    {
+      "name": "Cordoba Guilele CE Electroacústico",
+      "badge": "Gama alta con tapa maciza y previo",
+      "bestFor": "Músicos que graban, tocan en directo o buscan máximo volumen y tacto de guitarra",
+      "sizeSpec": "Guitalele 6 cuerdas con Cutaway",
+      "woodSpec": "Tapa maciza de pícea; aros y fondo de caoba laminada",
+      "tuningSpec": "A-D-G-C-E-A (compatible con cuerdas Aquila Guilele o tensión alta)",
+      "scaleSpec": "435 mm (17,1\") con 19 trastes y cejuela de 46 mm",
+      "priceRange": "210€ – 255€",
+      "keySpecs": [
+        "Tapa de pícea maciza (solid spruce) que aporta gran proyección y armónicos",
+        "Previo activo Cordoba de 2 bandas con afinador digital integrado",
+        "Cutaway suave para acceder cómodamente hasta el traste 15",
+        "Cuerdas Aquila Guilele instaladas de serie y mástil con alma ajustable (truss rod)"
+      ],
+      "pros": [
+        "Volumen acústico, brillo y sustain muy superiores gracias a la tapa maciza",
+        "Incluye alma ajustable (truss rod) en el mástil y previo listo para escenario",
+        "Cutaway funcional y estética de guitarra española elegante"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Yamaha GL1",
+        "Cejuela de 46 mm ligeramente más estrecha que los 48 mm del Yamaha"
+      ],
+      "analysis": "El Cordoba Guilele CE lleva el concepto de guitarra en tamaño ukelele a un nivel profesional. Desde el primer acorde se nota el peso de su tapa maciza de pícea combinada con aros de caoba: el instrumento proyecta con un brillo cristalino y unos graves sorprendentemente firmes para una caja de 17 pulgadas. Además, incorpora dos detalles técnicos clave que no están en el Yamaha GL1: un alma metálica ajustable (truss rod) dentro del mástil para corregir la curvatura si cambias de tensión de cuerdas, y el sistema electroacústico Cordoba con afinador integrado y cutaway para subir al escenario sin complicaciones.",
+      "queryES": "Cordoba Guilele CE",
+      "queryUS": "Cordoba Guilele CE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tapa-laminada-vs-maciza",
+      "heading": "Pícea laminada (Yamaha) vs pícea maciza (Cordoba): el salto acústico",
+      "paragraphs": [
+        "En un instrumento de caja pequeña como el guitalele (escala de 433–435 mm), la vibración libre de la tapa armónica es vital para que las tres cuerdas graves entorchadas no suenen ahogadas. El Yamaha GL1, con su tapa laminada de pícea y fondo de meranti, ofrece un sonido correcto, cálido y focalizado, ideal para estudiar sin molestar a los vecinos.",
+        "El Cordoba Guilele CE, al montar tapa maciza de pícea y aros de caoba, abre el rango dinámico por completo: tiene más volumen real, mayor separación entre las seis cuerdas y un ataque vivo que responde tanto a la púa suave como al fingerpicking clásico."
+      ],
+      "callout": {
+        "label": "Tip sobre afinación estándar",
+        "text": "Algunos guitarristas intentan afinar un guitalele en E-A-D-G-B-E (como guitarra normal). No uses cuerdas de fábrica para eso porque quedan muy flojas; para E estándar necesitas juegos especiales de alta tensión como Aquila 96C o La Bella."
+      }
+    },
+    {
+      "id": "anchura-cejuela-48mm-vs-46mm",
+      "heading": "Cejuela de 48 mm vs 46 mm: comodidad de la mano izquierda",
+      "paragraphs": [
+        "Al meter seis cuerdas en un mástil de escala corta (433 mm), el espacio lateral entre cuerdas se vuelve crítico. Paradójicamente, el económico Yamaha GL1 tiene una cejuela más ancha (48 mm, casi como una guitarra clásica de 50–52 mm), mientras que el Cordoba Guilele CE apuesta por 46 mm (más cercano a una guitarra acústica de acero o crossover).",
+        "Si tienes dedos anchos y tocas acordes clásicos abiertos, los 48 mm del Yamaha se sienten muy desahogados. Si vienes de guitarra eléctrica o acústica con mástil estrecho y te gusta rodear el mástil con el pulgar, los 46 mm del Cordoba te resultarán más rápidos."
+      ]
+    },
+    {
+      "id": "directo-electronica-y-alma-ajustable",
+      "heading": "Electrónica integrada, cutaway y alma (truss rod)",
+      "paragraphs": [
+        "El Cordoba Guilele CE está pensado también para el escenario y el estudio casero: su previo Cordoba integrado ofrece ecualización de graves y agudos junto a un afinador muy visible en el aro superior. El cutaway permite llegar a los trastes 12 al 15 sin chocar con el cuerpo.",
+        "Igual de importante es el alma ajustable (truss rod) que incorpora el Cordoba en su mástil, ausente en el Yamaha GL1. Esto permite ajustar el relieve del mástil con una llave Allen si alguna vez cambias a cuerdas de mayor tensión o sufres cambios de humedad."
+      ],
+      "bullets": [
+        "Yamaha GL1: sin electrónica, sin cutaway, sin alma ajustable (todo sencillez).",
+        "Cordoba Guilele CE: previo activo, afinador integrado, cutaway y truss rod.",
+        "Ambos traen 6 cuerdas de nailon/entorchadas afinadas en A-D-G-C-E-A de fábrica."
+      ]
+    },
+    {
+      "id": "portabilidad-y-resistencia",
+      "heading": "Viajes y resistencia diaria: ¿cuál aguanta mejor la carretera?",
+      "paragraphs": [
+        "Si buscas un guitalele para meter en la maleta de cabina, llevar de acampada o dejar apoyado junto al escritorio sin sufrir por golpes o cambios de humedad, el Yamaha GL1 es el ganador práctico. Su precio por debajo de 95 euros y su cuerpo laminado te quitan cualquier miedo a los traslados.",
+        "El Cordoba Guilele CE, por su tapa maciza y su coste superior, pide ser tratado con el mismo cuidado que una guitarra acústica de calidad: funda acolchada cerrada cuando no se toca y control básico de humedad en invierno."
+      ]
+    },
+    {
+      "id": "veredicto-guitaleles",
+      "heading": "Conclusión de compra: ¿Yamaha GL1 o Cordoba Guilele CE?",
+      "paragraphs": [
+        "No son competidores directos en precio, sino dos escalones bien definidos. Compra el Yamaha GL1 si quieres descubrir el mundo del guitalele, necesitas un instrumento todoterreno de viaje por menos de 100 euros o prefieres una cejuela ancha de 48 mm.",
+        "Da el salto al Cordoba Guilele CE si ya sabes que vas a usar el guitalele en serio, quieres enchufarte a un amplificador o interfaz de audio, y valoras el sonido superior de una tapa maciza de pícea."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Antes de elegir entre Yamaha GL1 y Cordoba Guilele CE",
+    "paragraphs": [
+      "Recuerda que un guitalele se toca exactamente con las mismas formas de acordes que una guitarra, pero suena una cuarta justa más agudo (como si pusieras una cejilla en el traste 5). Si tocas con otros guitarristas, tendrás que transportar tus acordes o que ellos usen cejilla en el 5.",
+      "Si eliges el Yamaha GL1, considera cambiar sus cuerdas de serie tras unos meses por unas Aquila 96C o D'Addario Pro-Arte de tensión alta para exprimir un poco más de volumen. Si eliges el Cordoba Guilele CE, asegúrate de llevar siempre una pila de repuesto para su previo activo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El guitalele es un ukelele o una guitarra pequeña?",
+      "answer": "Es un híbrido: tiene el tamaño aproximado de un ukelele tenor (escala de ~433 mm) pero cuenta con 6 cuerdas de nailon afinadas como una guitarra con cejilla en el traste 5 (A-D-G-C-E-A)."
+    },
+    {
+      "question": "¿Qué cuerdas usa el Yamaha GL1 cuando toca cambiarlas?",
+      "answer": "Puedes usar juegos específicos de guitalele (como Aquila Guilele 96C o 153C) o juegos de guitarra clásica de tensión alta/extra alta recortando el sobrante. La tensión alta compensa la escala corta de 433 mm."
+    },
+    {
+      "question": "¿El Cordoba Guilele CE sirve para tocar en directo sin acoples?",
+      "answer": "Sí, su previo activo Cordoba ofrece una señal limpia para conectar a amplificador acústico o mesa de mezclas. Como en cualquier caja acústica pequeña, solo conviene controlar el volumen si tocas muy cerca de monitores de suelo."
+    },
+    {
+      "question": "¿Cuál es más fácil para manos muy grandes?",
+      "answer": "Aunque el Cordoba tiene cutaway para trastes altos, el Yamaha GL1 ofrece una cejuela de 48 mm (2 mm más ancha que los 46 mm del Cordoba), lo que da un respiro extra a dedos anchos en los primeros tres trastes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

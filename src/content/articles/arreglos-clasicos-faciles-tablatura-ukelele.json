@@ -1,0 +1,177 @@
+{
+  "id": 212,
+  "slug": "arreglos-clasicos-faciles-tablatura-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Arreglos clásicos fáciles en tablatura para ukelele (Oda a la Alegría y Greensleeves)",
+  "metaDescription": "Partituras en TAB de obras clásicas de dominio público adaptadas a nivel inicial-intermedio con digitación de mano izquierda.",
+  "primaryKeyword": "piezas clasicas faciles tablatura ukelele",
+  "secondaryKeywords": [
+    "piezas clasicas faciles tablatura ukelele paso a paso",
+    "piezas clasicas faciles tablatura ukelele principiantes",
+    "guia piezas clasicas faciles tablatura ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"piezas clasicas faciles tablatura ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor (G-C-E-A)",
+    "wood": "Repertorio clásico en tablatura paso a paso",
+    "tuning": "High-G o Low-G (arreglos universales)",
+    "level": "Inicial a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores piezas clásicas para empezar a leer tablatura (TAB) y tocar melodía con acompañamiento en ukelele son 'Oda a la Alegría' de Beethoven (en Do mayor, sin cejillas) y la balada renacentista 'Greensleeves' (en La menor). Ambos arreglos se tocan íntegramente entre los trastes 0 y 5, funcionan tanto en afinación High-G como Low-G y desarrollan la independencia del pulgar y los dedos índice/medio.",
+  "comparisonTable": {
+    "caption": "Guía de estudio de piezas clásicas fáciles en tablatura para ukelele (G-C-E-A)",
+    "headers": [
+      "Obra clásica",
+      "Tonalidad / Compás",
+      "Rango de trastes",
+      "Técnica principal",
+      "Nivel recomendado"
+    ],
+    "rows": [
+      [
+        "Oda a la Alegría (Beethoven)",
+        "Do mayor (C) / 4/4",
+        "Trastes 0 al 3",
+        "Melodía en 1ª/2ª cuerda + bajo en 3ª/4ª",
+        "Principiante (semana 2+)"
+      ],
+      [
+        "Greensleeves (Anónimo s. XVI)",
+        "La menor (Am) / 3/4 (ó 6/8)",
+        "Trastes 0 al 5",
+        "Arpegio de tres dedos + notas ligadas",
+        "Inicial – Intermedio"
+      ],
+      [
+        "Minueto en Sol (Bach / Petzold)",
+        "Sol mayor (G) / 3/4",
+        "Trastes 0 al 5",
+        "Alternancia índice-medio (i-m) fluida",
+        "Intermedio"
+      ],
+      [
+        "Estudio en Do (Ferdinando Carulli)",
+        "Do mayor (C) / 3/4",
+        "Trastes 0 al 3",
+        "Arpegio clásico p-i-m-a constante",
+        "Inicial – Intermedio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15T Ukelele Tenor (o Cordoba 20TM)",
+      "badge": "Ideal para Fingerpicking Clásico",
+      "bestFor": "Estudiar piezas clásicas en tablatura con mayor sustain, separación de trastes y claridad melódica",
+      "sizeSpec": "Tenor 26\" (escala 432 mm, 18 trastes)",
+      "woodSpec": "Caoba laminada satinada (KA-15T) o tapa de caoba maciza (Cordoba 20TM)",
+      "tuningSpec": "G-C-E-A compatible con High-G y Low-G",
+      "scaleSpec": "Cejuela de 35–36 mm y diapasón amplio para arpegios limpios",
+      "priceRange": "95 – 140 € / $99 – $139",
+      "keySpecs": [
+        "Escala tenor que aporta mayor sustain para que las notas de la melodía no se apaguen pronto",
+        "Separación de trastes cómoda para combinar notas simultáneas de bajo y melodía",
+        "Timbre cálido de caoba que suaviza los agudos en arreglos clásicos",
+        "Fácil de adaptar a cuerda Low-G si avanzas hacia repertorio de guitarra clásica"
+      ],
+      "pros": [
+        "Muy cómodo para trabajar digitación clásica (dedo 1 por traste)",
+        "Buena proyección en notas sueltas sin necesidad de rasguear fuerte",
+        "Estabilidad de afinación excelente en sesiones largas de práctica"
+      ],
+      "cons": [
+        "La versión básica del KA-15T no incluye funda ni libro de partituras",
+        "Algo más grande que un soprano para llevar en mochilas pequeñas"
+      ],
+      "analysis": "Aunque cualquier arreglo clásico en tablatura puede tocarse en un soprano, el formato Tenor (como el popular Kala KA-15T) marca una diferencia inmediata cuando empiezas a combinar melodía y acompañamiento a la vez. Al contar con una escala más larga (432 mm frente a 345 mm del soprano), las cuerdas mantienen una vibración más prolongada (sustain), evitando que la nota del acorde se apague antes de que completes la frase melódica. Además, los primeros cinco trastes —donde transcurren casi todos los arreglos clásicos iniciales— ofrecen un margen cómodo para colocar los dedos de la mano izquierda de forma arqueada y sin rozar las cuerdas vecinas al aire.",
+      "queryES": "Kala KA-15T ukelele tenor",
+      "queryUS": "Kala KA-15T Tenor Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-tablatura-ukelele-30-segundos",
+      "heading": "Cómo leer una tablatura (TAB) de ukelele en treinta segundos",
+      "paragraphs": [
+        "Una tablatura representa las cuatro cuerdas del ukelele mediante cuatro líneas horizontales vistas desde tu perspectiva al mirar hacia abajo: la línea superior es la 1ª cuerda (A / La, la más aguda, abajo del todo en el instrumento) y la línea inferior es la 4ª cuerda (G / Sol, la más cercana a tu cara).",
+        "Los números escritos sobre cada línea indican el traste que debes pisar con la mano izquierda: un '0' significa tocar la cuerda al aire, un '2' pisar el segundo traste, y así sucesivamente. Cuando dos números aparecen alineados exactamente uno encima de otro en vertical, debes pulsarlos al mismo tiempo (con el pulgar en la cuerda grave y el dedo índice o medio en la aguda)."
+      ]
+    },
+    {
+      "id": "arreglo-1-oda-a-la-alegria",
+      "heading": "Arreglo 1: 'Oda a la Alegría' (Beethoven) en Do mayor",
+      "paragraphs": [
+        "Este arreglo simplificado en 4/4 utiliza la técnica básica de melodía + bajo simultáneo en los primeros compases. Usa el dedo 1 (índice) de la mano izquierda para el traste 1, el dedo 2 (medio) para el traste 2 y el dedo 3 (anular) para el traste 3. En la mano derecha, pulsa la 3ª o 4ª cuerda con el pulgar (p) y las cuerdas 1ª y 2ª alternando índice (i) y medio (m).",
+        "Frase A (compases 1–4): [1ª:0 + 3ª:0] – 1ª:0 – 1ª:1 – 1ª:3 | [1ª:3 + 4ª:0] – 1ª:1 – 1ª:0 – 2ª:3 | [2ª:1 + 3ª:0] – 2ª:1 – 2ª:3 – 1ª:0 | [1ª:0 + 4ª:0] – 2ª:3 – 2ª:3 (blanca). Frase B (resolución): [1ª:0 + 3ª:0] – 1ª:0 – 1ª:1 – 1ª:3 | [1ª:3 + 4ª:0] – 1ª:1 – 1ª:0 – 2ª:3 | [2ª:1 + 3ª:0] – 2ª:1 – 2ª:3 – 1ª:0 | [2ª:3 + 4ª:0] – 2ª:1 – 2ª:1 (cierra sobre Do mayor 0003)."
+      ],
+      "bullets": [
+        "Compás 1: toca al mismo tiempo 1ª al aire (Mi/E) y 3ª al aire (Do/C) para dar base armónica.",
+        "Compás 2: combina 1ª traste 3 (Do) con 4ª al aire (Sol/G) para marcar el cambio a Sol.",
+        "Mantén un pulso lento (60–70 bpm) dejando sonar la nota grave mientras cantan las agudas."
+      ]
+    },
+    {
+      "id": "arreglo-2-greensleeves",
+      "heading": "Arreglo 2: 'Greensleeves' (Renacimiento inglés) en La menor",
+      "paragraphs": [
+        "Greensleeves es perfecta para dar el siguiente paso porque introduce un compás ternario (3/4) con aire de vals pausado y sube brevemente hasta el traste 5 de la primera cuerda. La digitación clave consiste en desplazar la mano izquierda un traste hacia arriba cuando llegues a las notas agudas (usando el meñique o dedo 4 en el traste 5 y el anular o dedo 3 en el traste 3).",
+        "Inicio en La menor (Am): 2ª:0 (anacrusa) | [2ª:1 + 4ª:2] (negra) – 2ª:3 (corchea) | [1ª:0 + 3ª:0] (negra) – 1ª:2 – 1ª:0 | [2ª:3 + 4ª:0] – 2ª:0 – 3ª:2 – 2ª:0 | [2ª:1 + 4ª:2] – 2ª:1 – 2ª:0 – [2ª:1 + 3ª:0] – 2ª:3 – 2ª:1 – 2ª:0 (sobre acorde de Mi7). Segunda vuelta alta (estribillo): [1ª:5 + 4ª:2] – 1ª:5 – 1ª:3 | [1ª:2 + 3ª:0] – 1ª:0 – 2ª:3 | [2ª:0 + 4ª:0] – 3ª:2 – 2ª:0 – 2ª:1."
+      ],
+      "callout": {
+        "label": "Truco de digitación izquierda",
+        "text": "En Greensleeves, cuando toques [2ª:1 + 4ª:2], estás formando literalmente el acorde de Am (2000) añadiendo solo el índice en el traste 1 de la 2ª cuerda. Deja el dedo medio fijo en la 4ª cuerda traste 2 para que el bajo siga sonando durante todo el compás."
+      }
+    },
+    {
+      "id": "reglas-mano-derecha-clasica",
+      "heading": "Reglas de oro de la mano derecha para que suene limpio y expresivo",
+      "paragraphs": [
+        "El error más común al empezar con tablaturas clásicas es tocar todas las notas únicamente con el pulgar hacia abajo. Aunque al principio resulta cómodo, te limita mucho en velocidad y te impide destacar la melodía por encima del acompañamiento.",
+        "Acostúmbrate desde el primer día a asignar el pulgar (p) exclusivamente para las cuerdas 4ª y 3ª, el dedo índice (i) para la 2ª cuerda y el dedo medio (m) para la 1ª cuerda. Si necesitas tocar dos notas seguidas en la 1ª cuerda (como al inicio de Oda a la Alegría), altérnalas con índice y medio (i–m–i–m) en lugar de repetir el mismo dedo."
+      ]
+    },
+    {
+      "id": "high-g-vs-low-g-repertorio-clasico",
+      "heading": "¿Necesito cuerda Low-G para tocar música clásica en ukelele?",
+      "paragraphs": [
+        "Para piezas iniciales como Oda a la Alegría o Greensleeves, la afinación estándar reentrante (High-G) funciona perfectamente porque la melodía principal discurre por las cuerdas 1ª y 2ª, mientras que la 3ª (Do) y la 4ª aportan el colchón armónico.",
+        "Solo cuando avances hacia transcripciones fieles de guitarra clásica de Bach, Fernando Sor o Francisco Tárrega —donde la línea del bajo debe descender ordenadamente sin saltos de octava— notarás que instalar una cuerda Low-G te abre un repertorio mucho más amplio y natural."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor tocar estos arreglos con uñas o con la yema de los dedos?",
+      "answer": "Ambas técnicas son válidas en el ukelele clásico. Con la yema consigues un sonido más cálido, aterciopelado y dulce; con un milímetro de uña bien limada ganas volumen, definición y brillo en la melodía."
+    },
+    {
+      "question": "¿Puedo tocar estas tablaturas en un ukelele soprano de 12 trastes?",
+      "answer": "Sí, sin ningún problema. Tanto Oda a la Alegría (trastes 0–3) como Greensleeves (trastes 0–5) se tocan íntegramente en la primera mitad del mástil."
+    },
+    {
+      "question": "¿Por qué no suena igual si toco el acorde entero en lugar de las dos notas de la tablatura?",
+      "answer": "Si rasgueas las cuatro cuerdas a la vez, la nota más aguda del acorde puede tapar la nota real de la melodía. En el estilo clásico (fingerpicking) pulsamos solo las cuerdas indicadas para que la melodía destaque con claridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": 45,
+  "slug": "fingerpicking-ukelele-principiantes-tecnica-dedos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Fingerpicking en ukelele desde cero: técnica P-I-M-A vs 3 dedos",
+  "metaDescription": "Cómo asignar cada dedo de la mano derecha a las 4 cuerdas, ángulo correcto de ataque y ejercicios progresivos para tocar sin mirar.",
+  "primaryKeyword": "fingerpicking ukelele principiantes",
+  "secondaryKeywords": [
+    "fingerpicking ukelele principiantes paso a paso",
+    "fingerpicking ukelele principiantes principiantes",
+    "guia fingerpicking ukelele principiantes"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"fingerpicking ukelele principiantes\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Concierto y Tenor (recomendados)",
+    "wood": "Tapa de cedro, abeto o caoba",
+    "tuning": "G-C-E-A (High-G o Low-G)",
+    "level": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el método estándar de fingerpicking P-I-M-A para ukelele (1 dedo por cuerda), el pulgar (P) pulsa hacia abajo la 4ª cuerda (G), el índice (I) hacia arriba la 3ª (C), el medio (M) la 2ª (E) y el anular (A) la 1ª cuerda (A). Si prefieres la técnica de 3 dedos (P-I-M), el pulgar alterna entre la 4ª y la 3ª cuerda, mientras índice y medio se reparten las dos cuerdas agudas.",
+  "comparisonTable": {
+    "caption": "Comparativa entre la técnica de 4 dedos (P-I-M-A) y la técnica de 3 dedos (P-I-M)",
+    "headers": [
+      "Sistema",
+      "Asignación de cuerdas (4ª-3ª-2ª-1ª)",
+      "Ventaja principal",
+      "Limitación",
+      "Estilo ideal"
+    ],
+    "rows": [
+      [
+        "4 dedos (P-I-M-A)",
+        "P(4ª) - I(3ª) - M(2ª) - A(1ª)",
+        "Máxima velocidad y arpegios simétricos",
+        "El dedo anular (A) requiere más entrenamiento",
+        "Clásico, fingerstyle melódico, arpegios rápidos"
+      ],
+      [
+        "3 dedos (P-I-M)",
+        "P(4ª y 3ª) - I(2ª) - M(1ª)",
+        "Muy natural desde el día 1; dedos más fuertes",
+        "Menor independencia en patrones de 4 notas seguidas",
+        "Folk, Travis picking, baladas pop"
+      ],
+      [
+        "Pulgar solo (Thumb style)",
+        "P pulsa todas en cascada",
+        "Sonido cálido, redondo y muy relajado",
+        "Velocidad limitada en semicorcheas",
+        "Jazz suave, estilo hawaiano vintage"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-T Tenor",
+      "badge": "Espacio para Dedos",
+      "bestFor": "Iniciar en el fingerpicking gracias a su separación de cuerdas en puente y diapasón",
+      "category": "Ukelele Tenor",
+      "sizeSpec": "Tenor (26 pulgadas / 66 cm)",
+      "woodSpec": "Caoba laminada satinada con ribetes crema",
+      "tuningSpec": "G-C-E-A (compatible con High-G y Low-G)",
+      "scaleSpec": "Escala de 432 mm con cejuela de 35 mm y puente ancho",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Mayor separación entre cuerdas junto a la boca para colocar P-I-M-A cómodamente",
+        "Escala tenor de 432 mm con sustain prolongado en notas individuales",
+        "Cejuela y selleta GraphTech NuBone para una articulación limpia",
+        "Acabado satinado que transmite buena respuesta táctil"
+      ],
+      "pros": [
+        "Muy cómodo para evitar que los dedos choquen entre sí al arpegiar",
+        "Admite montaje de cuerda Low-G entorchada para ampliar el registro grave",
+        "Afinación estable en trastes medios y altos"
+      ],
+      "cons": [
+        "Algo grande si buscas un instrumento diminuto para mochila",
+        "Funda no incluida en la versión básica"
+      ],
+      "analysis": "Practicar fingerpicking en un ukelele soprano diminuto puede resultar claustrofóbico para la mano derecha, ya que la distancia entre cuerdas junto al puente apenas supera los 9 milímetros. El Kala KA-T en tamaño tenor amplía esa zona de ataque y suma una escala de 432 mm que regala mayor sustain a cada nota pulsada por separado. Cuando tocas un arpegio lento de cuatro tiempos, la nota de la primera cuerda sigue vibrando mientras completas el patrón con el pulgar. Además, su cejuela NuBone y su respuesta equilibrada en medios hacen que el ataque con yema suene dulce y definido sin necesidad de uñas largas.",
+      "queryES": "Kala KA-T ukelele tenor",
+      "queryUS": "Kala KA-T tenor ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "posicion-correcta-mano-derecha",
+      "heading": "Posición de la mano derecha: el arco y el ángulo de ataque",
+      "paragraphs": [
+        "Antes de mover un solo dedo, coloca tu mano derecha sobre la zona donde el mástil se une al cuerpo (entre el traste 12 y el borde superior de la boca). Deja caer la muñeca de forma relajada, sin doblarla en ángulo recto hacia arriba ni pegarla a la tapa armónica.",
+        "El truco postural clave es formar un pequeño puente o arco con la palma: los dedos I, M y A deben quedar inclinados a unos 45 grados respecto a las cuerdas, nunca perpendiculares. Al pulsar, el movimiento nace de los nudillos principales hacia el interior de la palma, evitando tirar de las cuerdas hacia fuera como si fueran un arco de flechas."
+      ],
+      "callout": {
+        "label": "Regla de la muñeca relajada",
+        "text": "Si notas tensión en el antebrazo o apoyas el meñique clavado sobre la tapa como ancla rígida, detente: libera el meñique para que flote suavemente acompañando el movimiento del anular."
+      }
+    },
+    {
+      "id": "pima-vs-tres-dedos-cual-elegir",
+      "heading": "P-I-M-A frente a 3 dedos (P-I-M): cuál aprender primero",
+      "paragraphs": [
+        "En la nomenclatura clásica española (Pulgar, Índice, Medio, Anular), el sistema P-I-M-A asigna un dedo exclusivo a cada una de las cuatro cuerdas. Su gran ventaja es la memoria muscular: una vez automatizado, no tienes que pensar qué dedo toca qué cuerda, y puedes alcanzar velocidades muy altas en arpegios tipo «p-i-m-a-m-i».",
+        "La alternativa de 3 dedos (P-I-M) imita el Travis picking de guitarra: el pulgar se encarga de las cuerdas 4ª y 3ª alternando el pulso, mientras el índice ataca la 2ª y el medio la 1ª. Si vienes de la guitarra o sientes que tu dedo anular es muy torpe al principio, empezar con P-I-M te dará resultados musicales más rápidos, aunque a medio plazo conviene entrenar también el anular."
+      ]
+    },
+    {
+      "id": "cinco-patrones-esenciales-para-practicar",
+      "heading": "5 patrones progresivos sobre los acordes C, Am, F y G",
+      "paragraphs": [
+        "Para entrenar la independencia sin aburrirte, aplica estos cinco patrones sobre la rueda C (0-0-0-3), Am (2-0-0-0), F (2-0-1-0) y G (0-2-3-2) a 60 BPM. Empieza siempre con el pulgar marcando el tiempo 1 con firmeza.",
+        "Mantén los dedos de la mano derecha suspendidos a menos de 5 milímetros de sus respectivas cuerdas antes de pulsar; cuanto menos recorrido aéreo hagas, más limpio y uniforme sonará el volumen entre cuerdas."
+      ],
+      "bullets": [
+        "Patrón 1 (Cascada simple): P – I – M – A (4ª – 3ª – 2ª – 1ª) en corcheas regulares.",
+        "Patrón 2 (Ida y vuelta): P – I – M – A – M – I (ideal para compases de 3/4 o 6/8 tipo vals o balada).",
+        "Patrón 3 (Pinza simultánea): P+A a la vez – I – M – P – I – M (resalta la melodía en la 1ª cuerda).",
+        "Patrón 4 (Arpegio cruzado): P – M – I – A – M – I (rompe la linealidad ascendente y suena muy moderno).",
+        "Patrón 5 (Tres dedos alterno): P(4ª) – I(2ª) – P(3ª) – M(1ª) para estilo folk dinámico."
+      ]
+    },
+    {
+      "id": "yemas-vs-unas-y-high-g-vs-low-g",
+      "heading": "¿Tocar con yemas o con uñas? Y el papel de la cuerda Low-G",
+      "paragraphs": [
+        "No necesitas uñas largas de guitarrista clásico para hacer fingerpicking en ukelele. Tocar con la yema carnosa produce un sonido cálido, redondo y muy dulce que encaja de maravilla con la caoba y el cedro. Si decides dejarte apenas 1 milímetro de uña bien limada (sin aristas), ganarás ataque, brillo y volumen, pero cuida que el borde esté pulido con lija fina de grano 1200 para que no enganche el nailon.",
+        "Respecto a la afinación, en High-G (4ª cuerda aguda) los arpegios P-I-M-A suenan como un arpa envolvente y reentrante. Si instalas una 4ª cuerda Low-G (afinada una octava más grave), el pulgar gana verdadera función de bajo independiente, acercando el instrumento al sonido de una guitarra de cámara."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-empezar-a-arpegiar",
+      "heading": "Errores habituales que frenan tu fluidez (y cómo corregirlos)",
+      "paragraphs": [
+        "El fallo más común es mirar constantemente la mano derecha para comprobar dónde está cada cuerda. Oblígate a practicar los patrones con los ojos cerrados o mirando solo la mano izquierda: en cinco días tus yemas desarrollarán referencia espacial propia sobre la separación de las cuerdas.",
+        "Otro error frecuente es pulsar con demasiada fuerza tirando hacia el techo, lo que provoca que la cuerda golpee los trastes con un chasquido metálico. Recuerda que en el ukelele la proyección viene de empujar suavemente la cuerda hacia la tapa armónica antes de soltarla, no de pellizcarla hacia fuera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué tamaño de ukelele es mejor para fingerpicking?",
+      "answer": "Los tamaños concierto y tenor son los más cómodos porque ofrecen mayor separación entre cuerdas y un sustain más largo que el soprano, permitiendo que las notas del arpegio sigan sonando juntas."
+    },
+    {
+      "question": "¿Es obligatorio usar los cuatro dedos (P-I-M-A) para tocar fingerstyle?",
+      "answer": "No es obligatorio. Muchos ukelelistas avanzados tocan exclusivamente con P-I-M (3 dedos) o incluso solo con pulgar e índice en ciertos pasajes. Sin embargo, entrenar P-I-M-A te da más recursos técnicos a largo plazo."
+    },
+    {
+      "question": "¿Cómo consigo que el dedo anular (A) tenga la misma fuerza que el índice?",
+      "answer": "El anular comparte tendones con el medio y es naturalmente más débil. Practica ejercicios lentos acentuando a propósito solo la nota del anular durante 2 minutos al día hasta igualar su volumen."
+    },
+    {
+      "question": "¿Qué cuerdas responden mejor al fingerpicking?",
+      "answer": "Las cuerdas de fluorocarbono (como Worth Clear o D'Addario Titanium/Pro-Arté) ofrecen un tacto más fino, liso y rápido que el Nylgut tradicional, además de una separación de notas muy nítida en arpegios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

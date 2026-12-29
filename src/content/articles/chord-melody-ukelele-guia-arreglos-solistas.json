@@ -1,0 +1,171 @@
+{
+  "id": 100,
+  "slug": "chord-melody-ukelele-guia-arreglos-solistas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Chord Melody en ukelele: cómo tocar melodía y acordes a la vez",
+  "metaDescription": "Pasos prácticos para elegir la nota más aguda en la cuerda La, armonizar debajo con inversiones y crear arreglos instrumentales.",
+  "primaryKeyword": "chord melody ukelele como tocar",
+  "secondaryKeywords": [
+    "chord melody ukelele como tocar paso a paso",
+    "chord melody ukelele como tocar principiantes",
+    "guia chord melody ukelele como tocar"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"chord melody ukelele como tocar\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Enya EUT-MAD Tenor",
+    "Worth Brown Low G"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Tenor (26\") o Concierto (23\")",
+    "wood": "Recomendado tapa maciza",
+    "tuning": "G-C-E-A (High G o Low G)",
+    "level": "Intermedio / Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El chord melody en ukelele consiste en tocar simultáneamente la melodía principal de una canción y el acompañamiento armónico sin necesidad de cantar. La regla práctica fundamental es situar la nota de la melodía como la nota más aguda del acorde (casi siempre en la 1ª cuerda La o la 2ª Mi) y construir debajo la inversión del acorde que corresponda, usando rasgueos de pulgar descendentes que se detengan exactamente en la cuerda que canta.",
+  "comparisonTable": {
+    "caption": "Inversiones esenciales de Do mayor (C) para llevar la melodía en la 1ª cuerda (La)",
+    "headers": [
+      "Nota de melodía en 1ª cuerda",
+      "Traste en 1ª cuerda (A)",
+      "Posición del acorde C (G-C-E-A)",
+      "Uso habitual en Chord Melody"
+    ],
+    "rows": [
+      [
+        "Do (C5)",
+        "Traste 3",
+        "0 - 0 - 0 - 3",
+        "Reposo estándar en primera posición"
+      ],
+      [
+        "Mi (E5)",
+        "Traste 7",
+        "5 - 4 - 3 - 7 (o 0 - 4 - 3 - 7)",
+        "Subida melódica brillante en zona media"
+      ],
+      [
+        "Sol (G5)",
+        "Traste 10",
+        "9 - 7 - 8 - 10 (o 0 - 0 - 8 - 10)",
+        "Clímax agudo de estribillo"
+      ],
+      [
+        "La (A4 - tensión C6)",
+        "Traste 0 (al aire)",
+        "0 - 0 - 0 - 0",
+        "Nota de paso rápida o acorde de color C6"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Enya EUT-MAD Tenor 100% Caoba Maciza",
+      "badge": "Instrumento ideal para Chord Melody",
+      "bestFor": "Intérpretes solistas que necesitan acceso cómodo hasta el traste 12-15 y gran sustain para que las notas de melodía canten sobre el acorde",
+      "sizeSpec": "Tenor 26\" (escala 432 mm)",
+      "woodSpec": "100 % caoba maciza",
+      "tuningSpec": "G-C-E-A (admite Low G con gran solvencia)",
+      "scaleSpec": "Escala de 432 mm, 18 trastes",
+      "priceRange": "185 – 230 € / $189 – $239",
+      "keySpecs": [
+        "Caja íntegramente maciza que prolonga la vibración de cada nota sostenida",
+        "Diapasón ancho y cómodo con trastes bien pulidos en zona aguda",
+        "Cejuela y selleta de hueso real para mayor definición entre voces",
+        "Incluye funda acolchada gruesa"
+      ],
+      "pros": [
+        "Sustain sobresaliente para arreglos lentos sin voz",
+        "Espacio entre trastes generoso en las posiciones altas (trastes 7 a 12)",
+        "Excelente equilibrio tonal si decides pasar a Low G"
+      ],
+      "cons": [
+        "Requiere control básico de humedad al ser madera maciza",
+        "El tamaño tenor es menos portátil que un soprano"
+      ],
+      "analysis": "Para tocar chord melody con fluidez, un soprano suele quedarse corto a partir del traste 7 porque los trastes se estrechan demasiado y el sonido decae rápido. Un tenor de madera maciza como el Enya EUT-MAD resuelve ambas limitaciones: ofrece espacio cómodo para inversiones complejas en los trastes 5 al 12 y mantiene el acorde sonando debajo mientras tu pulgar destaca la melodía.",
+      "queryES": "Enya EUT-MAD ukelele tenor",
+      "queryUS": "Enya EUT-MAD tenor ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-nota-mas-aguda",
+      "heading": "El principio básico: la nota más aguda manda en el oído",
+      "paragraphs": [
+        "Nuestro oído humano percibe de forma automática la frecuencia más alta de un bloque armónico como la melodía principal. Por eso, si rasgueas un acorde de Do mayor (0-0-0-3) y luego necesitas que la melodía suba a un Mi (E5), no puedes dejar el dedo en el traste 3 de la cuerda La; tienes que mover el acorde hacia arriba del mástil para que el Mi del traste 7 sea la voz superior.",
+        "Al principio no necesitas armonizar cada corchea de la canción con un acorde distinto. Basta con hacer coincidir un acorde completo en los tiempos fuertes del compás (normalmente el tiempo 1 y el 3) y tocar las notas intermedias de la melodía como notas sueltas mientras dejas resonar las cuerdas graves que ya habías pulsado."
+      ]
+    },
+    {
+      "id": "metodo-cuatro-pasos",
+      "heading": "Método en 4 pasos para arreglar cualquier canción en Chord Melody",
+      "paragraphs": [
+        "Aprender arreglos ajenos en tablatura está bien para empezar, pero entender cómo construir los tuyos propios te da libertad total sobre el diapasón. Coge una canción sencilla que ya conozcas (como 'Happy Birthday', 'Can't Help Falling in Love' o un estándar de jazz lento) y aplica este proceso ordenado:",
+        "Primero, saca la melodía pura en una sola cuerda (preferiblemente la 1ª cuerda La, y bajando a la 2ª Mi solo cuando la melodía baje por debajo de A4). Segundo, anota encima qué acorde de acompañamiento suena en cada compás (por ejemplo C, G, Am, F). Tercero, busca la digitación del acorde cuya nota más aguda coincida exactamente con la nota de la melodía en ese instante. Cuarto, rellena los huecos rítmicos con un arpegio suave en las cuerdas interiores."
+      ],
+      "bullets": [
+        "Si la melodía cae en la 2ª cuerda (E), detén el rasgueo del pulgar justo sobre la 2ª cuerda sin tocar la 1ª (A) al aire, o silénciala suavemente.",
+        "Utiliza las formas móviles básicas (tipo C, tipo F y tipo A con cejilla) para transportar acordes arriba del mástil sin memorizar cientos de posiciones.",
+        "No tengas miedo de omitir la 4ª cuerda si te estorba en una digitación difícil; con tres notas bien elegidas el acorde ya suena completo."
+      ]
+    },
+    {
+      "id": "tecnica-pulgar-y-dinamica",
+      "heading": "Técnica de mano derecha: cómo destacar la melodía sobre el acorde",
+      "paragraphs": [
+        "El error más frecuente al iniciarse en chord melody es tocar todas las cuerdas con el mismo volumen. Cuando ocurre eso, la melodía queda enterrada entre el acompañamiento y el oyente solo oye una sucesión confusa de acordes raros.",
+        "Para lograr separación de planos sonoros, practica el 'barrido de pulgar con acento': desliza la yema del pulgar derecho desde la 4ª cuerda hacia la 1ª con suavidad y acelera ligeramente justo al llegar a la cuerda que lleva la melodía, apoyando o dejando descansar el pulgar con intención. También puedes usar la técnica pianística de pellizco (pinch): el pulgar toca la base del acorde mientras el dedo anular o medio tira ligeramente más fuerte de la 1ª cuerda."
+      ],
+      "callout": {
+        "label": "High G vs Low G en Chord Melody",
+        "text": "Con High G obtienes ese timbre hawaiano tradicional y campanilleante; con Low G ganas 5 notas graves extra (desde G3) ideales para hacer líneas de bajo caminantes bajo la melodía."
+      }
+    },
+    {
+      "id": "inversiones-practicas-trastes-altos",
+      "heading": "Truco práctico: las 3 formas móviles que resuelven el 80 % de los arreglos",
+      "paragraphs": [
+        "No necesitas dominar teoría avanzada de jazz para moverte por el mástil. Basta con trasladar tres formas que ya conoces de la primera posición: la forma de A mayor (2-1-0-0 movida con cejilla), la forma de F mayor (2-0-1-0 movida con cejilla) y la forma de C mayor (0-0-0-3 movida con cejilla, conocida como forma Bb en el traste 1).",
+        "Por ejemplo, si estás en Do mayor y la melodía sube al Sol del traste 10, solo tienes que deslizar la forma de F mayor hasta el traste 7-8 (9-7-8-7) y alargar el meñique al traste 10. En apenas unos días de práctica empezarás a ver el mástil del ukelele como un mapa lógico de bloques móviles en lugar de trastes aislados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio usar afinación Low G para tocar Chord Melody?",
+      "answer": "No es obligatorio. Grandes maestros como Jake Shimabukuro o Taimane tocan arreglos solistas espectaculares en High G. Sin embargo, el Low G facilita mucho los arreglos modernos porque evita que la 4ª cuerda suene más aguda que una melodía grave en la cuerda Do."
+    },
+    {
+      "question": "¿Qué tamaño de ukelele es mejor para Chord Melody?",
+      "answer": "El Tenor (26\") es el favorito para este estilo porque ofrece mayor separación entre trastes por encima del traste 7 y más sustain. Un Concierto (23\") también funciona muy bien si tienes manos pequeñas."
+    },
+    {
+      "question": "¿Con qué canciones conviene empezar a practicar Chord Melody?",
+      "answer": "Empieza con melodías lentas, muy reconocibles y de pocos acordes, como 'Happy Birthday', 'Amazing Grace', 'Over the Rainbow' o 'La Vie en Rose'. Evita temas rápidos hasta que tu mano izquierda domine al menos tres inversiones por acorde."
+    },
+    {
+      "question": "¿Se toca con púa o con los dedos?",
+      "answer": "Casi siempre con los dedos (pulgar para barridos y acordes, o combinación pulgar + índice/medio/anular para pellizcos simultáneos). La púa dificulta controlar qué cuerda suena más fuerte dentro de un mismo acorde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

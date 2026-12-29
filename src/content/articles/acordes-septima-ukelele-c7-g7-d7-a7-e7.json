@@ -1,0 +1,186 @@
+{
+  "id": 126,
+  "slug": "acordes-septima-ukelele-c7-g7-d7-a7-e7",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Acordes de séptima (7) en ukelele para blues, pop y estilo hawaiano",
+  "metaDescription": "Cómo usar C7, G7, D7, A7 y E7 para crear tensión armónica, resolver progresiones y tocar vamps hawaianos tradicionales.",
+  "primaryKeyword": "acordes de septima ukelele",
+  "secondaryKeywords": [
+    "acordes de septima ukelele paso a paso",
+    "acordes de septima ukelele principiantes",
+    "guia acordes de septima ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"acordes de septima ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier ukelele afinado en G-C-E-A",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los acordes de séptima dominante (C7, G7, D7, A7 y E7) añaden una cuarta nota (la séptima menor) a la tríada mayor para generar tensión armónica que pide resolver en el acorde siguiente. En el ukelele afinado en G-C-E-A se tocan con digitaciones muy sencillas —como 0-0-0-1 para C7 o 0-1-0-0 para A7— y son la base del blues de 12 compases, el pop retro y el vamp hawaiano.",
+  "comparisonTable": {
+    "caption": "Digitación de los 5 acordes de séptima (7) esenciales en afinación G-C-E-A (cuerdas 4-3-2-1)",
+    "headers": [
+      "Acorde (Americano / Latino)",
+      "Digitación (G-C-E-A)",
+      "Dedos recomendados",
+      "Notas del acorde",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "C7 (Do7)",
+        "0 - 0 - 0 - 1",
+        "Índice en traste 1 de la 1ª cuerda",
+        "Do - Mi - Sol - Sib",
+        "Puente hacia F (Fa) y blues en C"
+      ],
+      [
+        "G7 (Sol7)",
+        "0 - 2 - 1 - 2",
+        "Índice (2ª), Medio (3ª), Anular (1ª)",
+        "Sol - Si - Re - Fa",
+        "Resuelve directamente en C (Do)"
+      ],
+      [
+        "D7 (Re7)",
+        "2 - 2 - 2 - 3 (o 2 - 0 - 2 - 0)",
+        "Cejilla traste 2 + Medio (1ª traste 3)",
+        "Re - Fa# - La - Do",
+        "Vamp hawaiano y puente hacia G"
+      ],
+      [
+        "A7 (La7)",
+        "0 - 1 - 0 - 0",
+        "Índice en traste 1 de la 3ª cuerda",
+        "La - Do# - Mi - Sol",
+        "Resuelve en D o Dm; blues en A"
+      ],
+      [
+        "E7 (Mi7)",
+        "1 - 2 - 0 - 2",
+        "Índice (4ª), Medio (3ª), Anular (1ª)",
+        "Mi - Sol# - Si - Re",
+        "Mucho más fácil que E mayor; resuelve en A"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cordoba 15CM Ukelele Concierto",
+      "badge": "Concierto ideal para trabajar acordes con cejilla",
+      "bestFor": "Estudiantes que pasan de acordes abiertos a séptimas con cejilla como D7 o B7",
+      "sizeSpec": "Concierto 23\" (escala 375 mm)",
+      "woodSpec": "Caoba laminada satinada con roseta de abulón",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "18 trastes; cejuela de 35 mm con mayor separación entre trastes que un soprano",
+      "priceRange": "85 – 105 € / $79 – $99",
+      "keySpecs": [
+        "Escala concierto de 375 mm que da más espacio a los dedos en acordes agrupados como G7 o E7",
+        "Binding crema en el diapasón para deslizar cejillas sin molestia en los trastes",
+        "Cuerdas Aquila New Nylgut de fábrica"
+      ],
+      "pros": [
+        "Comodidad superior para digitar G7 (0-2-1-2) y E7 (1-2-0-2) sin apagar cuerdas vecinas",
+        "Mayor volumen y cuerpo armónico en progresiones de blues",
+        "Estética clásica muy cuidada"
+      ],
+      "cons": [
+        "Se vende sin funda ni afinador en la caja básica"
+      ],
+      "analysis": "Cuando empiezas a combinar acordes de séptima en el ukelele —especialmente formas cerradas como E7 (1-2-0-2) o D7 completo con cejilla en el segundo traste (2-2-2-3)—, el espacio entre trastes de un ukelele concierto marca una diferencia notable frente a un soprano diminuto. El Cordoba 15CM ofrece esa escala intermedia de 375 mm con una acción suave de fábrica y un diapasón fileteado que facilita los cambios rápidos en vamps hawaianos y ruedas de blues.",
+      "queryES": "Cordoba 15CM ukelele concierto",
+      "queryUS": "Cordoba 15CM Concert Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-acorde-de-septima-en-ukelele",
+      "heading": "Qué hace especial a un acorde de séptima dominante (7)",
+      "paragraphs": [
+        "Un acorde mayor normal está formado por tres notas: la tónica, la tercera mayor y la quinta justa. Suena estable, completo y en reposo. Cuando añadimos una cuarta nota situada un tono por debajo de la octava —llamada séptima menor—, introducimos un intervalo tenso llamado tritono entre la tercera y esa séptima.",
+        "Al oído humano esa tensión le pide movimiento: el acorde de séptima suena ligeramente inestable y empujando hacia adelante hasta descansar en el acorde siguiente. Por eso en cifrado americano y latino se escribe simplemente con el número 7 detrás de la letra (C7 / Do7, G7 / Sol7), diferenciándose del acorde Maj7 (séptima mayor), que suena soñador y jazzero."
+      ],
+      "callout": {
+        "label": "Regla de oro armónica",
+        "text": "Un acorde X7 casi siempre quiere resolver una cuarta hacia arriba (o quinta hacia abajo). Por ejemplo: G7 resuelve en C, C7 resuelve en F, D7 resuelve en G, y A7 resuelve en D o Dm."
+      }
+    },
+    {
+      "id": "como-tocar-c7-g7-a7-d7-e7-sin-tension",
+      "heading": "Trucos de digitación limpia para C7, G7, D7, A7 y E7",
+      "paragraphs": [
+        "La buena noticia en el ukelele es que varios acordes de séptima son incluso más fáciles que sus equivalentes mayores. C7 (0-0-0-1) y A7 (0-1-0-0) requieren un único dedo. E7 (1-2-0-2) es el salvavidas universal para principiantes porque sustituye al temido acorde de Mi mayor (E / 4-4-4-2 o 1-4-0-2) en muchísimas canciones de pop y rock clásico.",
+        "Donde suele aparecer el primer atasco es en G7 (0-2-1-2) y D7 (2-2-2-3). Para que G7 suene cristalino sin apagar la 4ª cuerda al aire, arquea bien los nudillos y pisa con la punta vertical de las yemas. En D7 tienes dos opciones válidas: la versión tradicional con cejilla parcial del dedo índice en el traste 2 (tapando cuerdas 4, 3 y 2) más el dedo medio en el traste 3 de la primera cuerda, o la versión 'hawaiana abierta' (2-0-2-0) colocando índice en la 4ª cuerda y medio en la 2ª, que suena muy ligera y permite cambios rapidísimos."
+      ]
+    },
+    {
+      "id": "el-vamp-hawaiano-d7-g7-c",
+      "heading": "El vamp hawaiano: la progresión mágica D7 – G7 – C",
+      "paragraphs": [
+        "Si alguna vez has escuchado una canción tradicional de Hawái, habrás notado ese giro alegre de dos compases al principio y al final de cada estrofa llamado 'vamp' o 'turnaround'. Su fórmula más famosa en tonalidad de Do mayor es simplemente: D7 -> G7 -> C.",
+        "Observa cómo funciona la cadena de tensiones: D7 empuja hacia G7, y G7 empuja hacia el reposo final en C. Practica tocar un compás de D7 (cuatro pulsos), un compás de G7 y dos compases de C con un rasgueo sincopado (Abajo - Abajo - Arriba - Arriba - Abajo - Arriba). En cinco minutos sonarás auténticamente isleño."
+      ],
+      "bullets": [
+        "Vamp en Do (C): D7 -> G7 -> C.",
+        "Vamp en Fa (F): G7 -> C7 -> F.",
+        "Vamp en Sol (G): A7 -> D7 -> G."
+      ]
+    },
+    {
+      "id": "rueda-de-blues-12-compases-en-do-y-la",
+      "heading": "Cómo tocar blues de 12 compases usando solo tres acordes de séptima",
+      "paragraphs": [
+        "El blues tradicional rompe la regla clásica porque convierte los tres acordes principales de la escala (grados I, IV y V) en acordes de séptima dominante. En tonalidad de Do mayor (C), la rueda completa de 12 compases utiliza únicamente C7, F7 (2-3-1-0 o 2-3-1-3) y G7.",
+        "Si quieres empezar con digitaciones aún más cómodas en el ukelele, prueba el blues en La (A) o en Sol (G): en Sol mayor usarás G7, C7 y D7, tres acordes que ya dominas de la tabla superior. Aplica un ritmo shuffle (corcheas atresilladas acentuando el 2 y el 4) y alterna los bajos con el pulgar en cuerdas 4 y 3 para darle carácter acústico."
+      ]
+    },
+    {
+      "id": "cuando-sustituir-un-acorde-mayor-por-septima",
+      "heading": "Cuándo sustituir un acorde mayor normal por su versión 7 en pop",
+      "paragraphs": [
+        "Incluso en canciones pop modernas de cuatro acordes (como C - G - Am - F), puedes añadir un toque profesional cambiando el quinto grado (G) por G7 justo antes de volver a C. Ese pequeño detalle refuerza la sensación de cierre al final del estribillo.",
+        "Otro truco habitual consiste en transformar el acorde de Do mayor (C) en C7 durante los últimos dos tiempos antes de pasar a Fa mayor (F). Ese paso cromático descendente (de Do a Sib en la primera cuerda, traste 3 -> traste 1 -> traste 0 en F) crea una melodía interna preciosa sin cambiar apenas la posición de la mano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre C7 y Cmaj7 en el ukelele?",
+      "answer": "C7 (0-0-0-1) es un acorde de séptima dominante con sabor a blues y tensión hacia Fa. Cmaj7 (0-0-0-2) es séptima mayor, suena suave, melancólico y relajado, muy usado en baladas y bossa nova."
+    },
+    {
+      "question": "¿Puedo usar E7 en lugar de E mayor si me cuesta mucho el acorde de Mi?",
+      "answer": "En el 80 % de canciones de rock, folk y blues funciona genial y suena natural. Solo en baladas pop muy limpias donde la melodía exige específicamente el Mi agudo sin tensión conviene practicar el E mayor clásico."
+    },
+    {
+      "question": "¿Por qué D7 se puede tocar 2-0-2-0 y también 2-2-2-3?",
+      "answer": "La forma abierta 2-0-2-0 omite la quinta (La) o duplica notas al aire (Sol-Do-Mi-La -> La-Do-Fa#-La), funcionando como un D7 ligero sin quinta (o D7/A). La forma 2-2-2-3 incluye todas las notas completas con la séptima (Do) en la primera cuerda."
+    },
+    {
+      "question": "¿Sirven estas mismas posiciones para ukelele barítono?",
+      "answer": "No con el mismo nombre, porque el barítono se afina en D-G-B-E. Las formas físicas siguen funcionando, pero los nombres de los acordes cambian (la forma de C7 en barítono suena como G7)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

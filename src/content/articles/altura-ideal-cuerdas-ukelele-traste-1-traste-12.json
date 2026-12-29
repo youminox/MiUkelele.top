@@ -1,0 +1,176 @@
+{
+  "id": 90,
+  "slug": "altura-ideal-cuerdas-ukelele-traste-1-traste-12",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cuál es la altura ideal de las cuerdas del ukelele en traste 1 y traste 12",
+  "metaDescription": "Valores de referencia en milímetros (0,5 mm en traste 1 y 2,2–2,8 mm en traste 12) según tamaño soprano, concierto, tenor y barítono.",
+  "primaryKeyword": "altura ideal cuerdas ukelele mm",
+  "secondaryKeywords": [
+    "altura ideal cuerdas ukelele mm paso a paso",
+    "altura ideal cuerdas ukelele mm principiantes",
+    "guia altura ideal cuerdas ukelele mm"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"altura ideal cuerdas ukelele mm\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Regla de acción luthier (String Action Gauge)",
+    "Selleta de hueso para ukelele"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Medición en cejuela (traste 1) y selleta (traste 12)",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Ajuste básico / Luthier casero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La altura ideal de las cuerdas (acción) en un ukelele bien ajustado se sitúa entre 0,4 y 0,6 mm sobre la corona del traste 1 (controlada por la cejuela) y entre 2,2 y 2,8 mm sobre la corona del traste 12 (controlada por la selleta del puente). Un soprano o concierto cómodo suele rendir mejor alrededor de 2,2–2,5 mm en el traste 12, mientras que un tenor o barítono admite 2,5–2,8 mm para evitar trasteos al rasguear fuerte.",
+  "comparisonTable": {
+    "caption": "Valores de referencia de altura de cuerdas en milímetros según tamaño de ukelele",
+    "headers": [
+      "Tamaño de ukelele",
+      "Traste 1 (desde corona del traste)",
+      "Traste 12 — Acción baja (fingerstyle)",
+      "Traste 12 — Acción media (rasgueo)",
+      "Límite alto (incómodo)"
+    ],
+    "rows": [
+      [
+        "Soprano (21\")",
+        "0,40 - 0,55 mm",
+        "2,0 - 2,3 mm",
+        "2,4 - 2,6 mm",
+        "> 3,0 mm"
+      ],
+      [
+        "Concierto (23\")",
+        "0,45 - 0,60 mm",
+        "2,1 - 2,4 mm",
+        "2,5 - 2,7 mm",
+        "> 3,1 mm"
+      ],
+      [
+        "Tenor (26\")",
+        "0,50 - 0,65 mm",
+        "2,2 - 2,5 mm",
+        "2,6 - 2,9 mm",
+        "> 3,2 mm"
+      ],
+      [
+        "Barítono (30\")",
+        "0,55 - 0,75 mm",
+        "2,4 - 2,7 mm",
+        "2,8 - 3,1 mm",
+        "> 3,5 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Regla medidora de acción (String Action Gauge)",
+      "badge": "Herramienta imprescindible",
+      "bestFor": "Medir con exactitud de 0,25 mm la altura en el traste 1 y traste 12 antes de tocar la selleta",
+      "sizeSpec": "Tarjeta metálica de 89 × 51 mm",
+      "woodSpec": "Acero inoxidable grabado a láser",
+      "tuningSpec": "Válida para ukelele, guitarra acústica, eléctrica y bajo",
+      "scaleSpec": "Escala en milímetros y pulgadas (0,25 mm en adelante)",
+      "priceRange": "7 € - 12 € / 7 $ - 12 $",
+      "keySpecs": [
+        "Marcas grabadas de alta precisión en mm y fracciones de pulgada",
+        "Permite medir directamente desde la corona metálica del traste hasta la base de la cuerda",
+        "Incluye guía de profundidades para ranuras de cejuela y pastillas",
+        "Acero inoxidable que no se dobla ni borra con el uso"
+      ],
+      "pros": [
+        "Elimina las conjeturas a ojo al diagnosticar por qué un ukelele está duro",
+        "Cuesta menos que un juego de cuerdas y dura toda la vida",
+        "Cabe en cualquier bolsillo de la funda"
+      ],
+      "cons": [
+        "Requiere buena luz para leer las líneas finas de 0,5 mm",
+        "No incluye limas (solo mide)"
+      ],
+      "analysis": "Medir la acción de un ukelele con una regla escolar de plástico es casi imposible porque el primer milímetro queda tapado por el margen del plástico. Una regla metálica de luthier (String Action Gauge) apoya directamente el cero sobre la corona metálica del traste y te dice en cinco segundos si tu traste 12 está en 2,5 mm o en 3,6 mm. Con ese dato exacto sabes exactamente cuántos milímetros debes rebajar la selleta —recordando la regla de oro del doble: bajar 1 mm en la selleta baja 0,5 mm en el traste 12—.",
+      "queryES": "regla medidora accion cuerdas luthier",
+      "queryUS": "string action gauge ruler guitar ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-correctamente",
+      "heading": "Cómo medir la altura de las cuerdas sin cometer el error clásico",
+      "paragraphs": [
+        "Para medir la acción correctamente, el ukelele debe estar afinado en su tono estándar (G-C-E-A o D-G-B-E) y apoyado en posición horizontal o vertical normal, nunca con la tensión suelta. La medición se toma siempre desde la parte superior de la barra metálica del traste (la corona) hasta la parte inferior de la cuerda, no desde la madera del diapasón.",
+        "En el traste 1, un truco casero muy fiable si no tienes galgas de espesores es pulsar la cuerda en el traste 3 y observar el espacio mínimo que queda sobre el traste 1: debería caber apenas una hoja de papel grueso (~0,15-0,20 mm), o con la cuerda al aire, un máximo de 0,5 mm (aproximadamente el grosor de una tarjeta de visita)."
+      ],
+      "callout": {
+        "label": "Regla matemática del luthier",
+        "text": "El traste 12 está justo en la mitad de la cuerda vibrante. Por geometría pura, si quieres bajar la acción 0,5 mm en el traste 12, debes lijar exactamente 1,0 mm en la base de la selleta del puente."
+      }
+    },
+    {
+      "id": "sintomas-accion-alta-vs-baja",
+      "heading": "Cómo saber si tu ukelele tiene la acción demasiado alta o demasiado baja",
+      "paragraphs": [
+        "Cuando la acción en el traste 1 supera los 0,8 mm, los acordes más básicos de iniciación —como Fa mayor (F), Sol mayor (G) o cualquier cejilla en el traste 1 o 2— se vuelven duros y dolorosos, y además la nota pisada suena ligeramente aguda (desafinada hacia arriba) porque estás estirando demasiado la cuerda hasta tocar la madera.",
+        "Por el contrario, cuando la acción en el traste 12 baja de 1,8 mm o la cejuela está demasiado excavada, aparece el trasteo (fret buzz): un zumbido metálico molesto cuando rasgueas con un poco de alegría o cuando tocas notas graves en un tenor o barítono. El equilibrio ideal está justo en el punto donde puedes hacer cejillas cómodas sin zumbidos al rasguear."
+      ],
+      "bullets": [
+        "Trastea solo al aire (sin pisar ningún traste): la ranura de la cejuela está demasiado baja o el primer traste está levantado.",
+        "Trastea solo del traste 7 al 12: la selleta está demasiado baja o la tapa se ha hundido por falta de humedad.",
+        "Duro en el traste 1 y blando en el 12: cejuela alta; duro en toda la escala: selleta demasiado alta."
+      ]
+    },
+    {
+      "id": "como-bajar-accion-selleta",
+      "heading": "Cómo bajar la acción en casa de forma segura (lijando la selleta)",
+      "paragraphs": [
+        "La gran mayoría de ukeleles nuevos de gama económica y media llegan de fábrica con la selleta ligeramente alta (alrededor de 3,0 a 3,4 mm en el traste 12) como margen de seguridad para evitar devoluciones por trasteos. Rebajarla es una operación sencilla que puedes hacer en 15 minutos durante un cambio de cuerdas.",
+        "Afloja las cuerdas, saca la selleta del puente y mide cuánto quieres bajar en el traste 12. Marca con un lápiz fino el doble de esa medida en la base inferior plana de la selleta (nunca lijes la parte superior curvada ni compenses). Coloca una hoja de lija de grano 240 o 320 sobre una superficie perfectamente plana (como un cristal o mármol) y desliza la base de la selleta en línea recta manteniendo los 90 grados. Vuelve a montar, afina y mide antes de quitar más material."
+      ]
+    },
+    {
+      "id": "humedad-cambia-la-altura",
+      "heading": "Por qué la altura de tus cuerdas cambia entre invierno y verano",
+      "paragraphs": [
+        "Si tu ukelele tiene tapa maciza de madera y notas que en enero de repente trastea en los trastes medios cuando en agosto sonaba perfecto, no es magia: es física de la madera. En invierno, con la calefacción baja la humedad relativa, la tapa armónica se contrae ligeramente, el puente desciende unas décimas de milímetro y la acción baja sola.",
+        "En verano o en climas costeros muy húmedos ocurre exactamente lo contrario: la madera absorbe humedad, la tapa se abomba ligeramente hacia arriba y las cuerdas suben entre 0,3 y 0,5 mm. Por eso nunca conviene dejar la acción al límite extremo en pleno invierno sin antes hidratar el instrumento a 45-55% de humedad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura estándar recomendada en el traste 12 para un concierto o tenor?",
+      "answer": "Entre 2,3 mm y 2,7 mm medidos desde la corona del traste 12 hasta la parte inferior de la cuerda. Para punteo suave va genial en 2,2-2,4 mm; para rasgueo enérgico mejor 2,5-2,7 mm."
+    },
+    {
+      "question": "¿Qué hago si me he pasado lijando la selleta y ahora trastea?",
+      "answer": "No hace falta tirar el ukelele: puedes colocar debajo de la selleta una tira fina de chapa de madera, plástico duro (como una tarjeta recortada de 0,5 mm) o comprar una selleta nueva de hueso por unos pocos euros."
+    },
+    {
+      "question": "¿Se puede ajustar la altura girando un tornillo como en la guitarra eléctrica?",
+      "answer": "En el 99% de los ukeleles no hay alma regulable (truss rod) ni selletas con tornillos. El ajuste se realiza exclusivamente modificando la profundidad de la cejuela y la altura de la selleta del puente."
+    },
+    {
+      "question": "¿La 4ª cuerda Low-G necesita más altura que la High-G?",
+      "answer": "Sí, al ser más gruesa y vibrar con mayor amplitud de onda, una 4ª cuerda Low-G suele agradecer unos 0,2 o 0,3 mm adicionales respecto a la 1ª cuerda (La) para no trastear."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

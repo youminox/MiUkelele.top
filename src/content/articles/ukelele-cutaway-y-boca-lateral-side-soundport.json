@@ -1,0 +1,192 @@
+{
+  "id": 66,
+  "slug": "ukelele-cutaway-y-boca-lateral-side-soundport",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Ukelele con cutaway y boca lateral (side soundport): ¿pierde volumen?",
+  "metaDescription": "Explicación acústica real de cómo el monitor lateral mejora tu propia escucha sin restar proyección frontal al público.",
+  "primaryKeyword": "ukelele cutaway y boca lateral",
+  "secondaryKeywords": [
+    "ukelele cutaway y boca lateral paso a paso",
+    "ukelele cutaway y boca lateral principiantes",
+    "guia ukelele cutaway y boca lateral"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"ukelele cutaway y boca lateral\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Flight Elise Ecklund Signature / Enya Nova U",
+    "Kala KA-CE / Ortega RURW"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Concierto / Tenor / Barítono",
+    "wood": "Abeto, Caoba o Fibra",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Intermedio a Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ukelele con boca lateral (side soundport) no pierde proyección frontal significativa frente al público, sino que redirige parte de la presión acústica interna hacia el oído del músico a modo de monitor personal. En cambio, un cutaway profundo sí reduce ligeramente el volumen de aire de la caja (entre un 4 % y un 8 %), atenuando apenas los graves a cambio de un acceso cómodo más allá del traste 14.",
+  "comparisonTable": {
+    "caption": "Impacto acústico y ergonómico de cutaway y boca lateral frente a caja tradicional",
+    "headers": [
+      "Configuración de caja",
+      "Volumen frontal (público)",
+      "Escucha personal (músico)",
+      "Acceso a trastes altos",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Caja tradicional sin cutaway",
+        "100 % (máxima proyección frontal)",
+        "Estándar (rebote ambiental)",
+        "Cómodo hasta traste 12–14",
+        "Rasgueo rítmico y acompañamiento"
+      ],
+      [
+        "Cutaway veneciano (curvo)",
+        "93 % – 96 % (leve pérdida en graves)",
+        "Estándar",
+        "Fácil hasta traste 17–19",
+        "Solos, chord melody y punteo agudo"
+      ],
+      [
+        "Cutaway florentino (puntiagudo)",
+        "92 % – 95 % (menor cámara superior)",
+        "Estándar",
+        "Máximo hasta traste 19",
+        "Estética moderna y solos rápidos"
+      ],
+      [
+        "Boca lateral (side soundport)",
+        "97 % – 99 % (casi idéntica al frente)",
+        "+25 % a +35 % de claridad directa",
+        "Depende de si lleva cutaway",
+        "Fingerstyle, estudio en casa y dúos"
+      ],
+      [
+        "Cutaway + boca lateral combinados",
+        "92 % – 95 % equilibrado",
+        "Monitorización envolvente 3D",
+        "Acceso total al diapasón",
+        "Músicos solistas y electroacústicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Enya Nova U Concierto (con boca lateral)",
+      "badge": "Monitor lateral de serie",
+      "bestFor": "Experimentar el efecto monitor de la boca lateral sin preocuparse por cambios de humedad",
+      "sizeSpec": "Concierto (23\" / 58 cm)",
+      "woodSpec": "Policarbonato reforzado con fibra de carbono",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "380 mm (15\") / 18 trastes",
+      "priceRange": "75 – 95 € / $79 – $99",
+      "keySpecs": [
+        "Doble salida acústica: roseta frontal ovalada y boca lateral superior",
+        "Cutaway ergonómico con perfil redondeado en el tacón",
+        "Cuerpo de una pieza resistente al agua y a golpes",
+        "Incluye funda semirrígida, correa, cejilla y juego de cuerdas"
+      ],
+      "pros": [
+        "El soundport lateral proyecta armónicos agudos directamente al oído",
+        "Acceso limpio hasta el traste 18 sin rozar la palma",
+        "Cero mantenimiento frente a sequedad o humedad extrema"
+      ],
+      "cons": [
+        "Timbre más brillante y menos cálido que la caoba maciza",
+        "Cuerdas de fábrica algo tensas para principiantes"
+      ],
+      "analysis": "El Enya Nova U es uno de los ejemplos más accesibles para comprobar en primera persona qué aporta una boca lateral real. Al apoyar el aro superior bajo el pecho, la abertura lateral actúa como un altavoz cercano que te permite percibir matices de ataque con los dedos (fingerstyle) que en una caja cerrada solo escucha quien está sentado delante de ti. Su cutaway suave despeja por completo la zona del traste 14 al 18, ideal si estás empezando a tocar melodías en posiciones altas.",
+      "queryES": "Enya Nova U ukelele concierto",
+      "queryUS": "Enya Nova U concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-boca-lateral",
+      "heading": "Cómo funciona físicamente una boca lateral (side soundport)",
+      "paragraphs": [
+        "En un ukelele convencional, la tapa armónica actúa como un pistón que bombea aire a través de la roseta central hacia delante. Quien está sentado frente a ti recibe el espectro completo de frecuencias, pero tú —que estás detrás del plano de la tapa— escuchas principalmente las vibraciones que rebotan en las paredes de la habitación.",
+        "Al abrir un segundo orificio en el aro superior (entre 25 mm y 45 mm de diámetro, generalmente reforzado por dentro con una chapa de abeto o caoba para no debilitar la estructura), parte de las ondas estacionarias del interior salen hacia arriba directamente en dirección a tu oído izquierdo o derecho, según seas diestro o zurdo.",
+        "Contrario al mito extendido en foros, este puerto secundario no vacía el volumen frontal: en términos de física de resonadores de Helmholtz, la pequeña abertura lateral suele elevar ligeramente la frecuencia de resonancia fundamental de la caja (alrededor de 5 a 12 Hz) y aporta una sensación inmediata de aire, definición y respuesta rápida en medios-agudos."
+      ],
+      "callout": {
+        "label": "Prueba rápida de luthier",
+        "text": "Si tienes un ukelele con boca lateral, rasguea un acorde de Do mayor (C) y pide a alguien que tape suavemente el orificio lateral con la palma: notarás cómo desaparece al instante el brillo cercano para ti, mientras que la persona situada a dos metros delante apenas percibirá cambio alguno."
+      }
+    },
+    {
+      "id": "impacto-del-cutaway-en-volumen",
+      "heading": "¿Cuánto volumen quita realmente un cutaway?",
+      "paragraphs": [
+        "El cutaway (o escotadura) recorta el lóbulo superior derecho del cuerpo para liberar la mano izquierda al subir por encima del traste 12 o 14. Al reducir el área vibrante de la tapa en la zona superior y disminuir el volumen interno de aire en aproximadamente un 5 % a 7 %, la respuesta en frecuencias graves (alrededor de 190 a 240 Hz en un tenor o 145 Hz en un barítono) se vuelve ligeramente más contenida.",
+        "Sin embargo, esa diferencia es prácticamente imperceptible en un ukelele soprano o concierto con afinación estándar reentrante (G-C-E-A), donde el instrumento vive en el registro medio-agudo. Solo en ukeleles barítonos (D-G-B-E) o tenores con cuerda Low G afinados para tocar en solitario sin amplificación puede notarse un cuerpo algo más seco frente a una caja simétrica de doble lóbulo completo."
+      ],
+      "bullets": [
+        "Cutaway veneciano: curva suave y redondeada; conserva mejor la rigidez del aro y la estética clásica.",
+        "Cutaway florentino: punta afilada; despeja unos milímetros extra en el traste 15–17, útil en mástiles anchos.",
+        "Tacón rebajado (beveled heel): algunos fabricantes combinan el cutaway con un biselado en la unión del mástil para mayor ergonomía."
+      ]
+    },
+    {
+      "id": "mitos-sobre-perdida-de-proyeccion",
+      "heading": "Mitos frecuentes sobre la pérdida de proyección",
+      "paragraphs": [
+        "Uno de los temores más repetidos es que la boca lateral convierta el ukelele en un instrumento «sordo» hacia el público o que provoque acoples inmediatos al enchufarlo. En la práctica, si el ukelele lleva un previo piezoeléctrico bajo la selleta (undersaddle piezo), el sensor capta la vibración mecánica directa del puente y no el aire de la caja, por lo que la boca lateral no genera realimentación extra en directo.",
+        "Otro detalle importante es la posición del brazo y del pecho: en ukeleles pequeños como el soprano, si apoyas el instrumento muy pegado al torso puedes tapar parcialmente un soundport mal ubicado. Los lutieres modernos colocan el puerto bien adelantado, cerca del bloque del mástil, para que quede libre en cualquier postura de toque."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-diseno",
+      "heading": "Cuándo conviene elegir cutaway, boca lateral o ambos",
+      "paragraphs": [
+        "Si tocas principalmente acordes abiertos entre los trastes 1 y 7 para acompañar tu voz (canciones pop, folk o rasgueo rítmico), una caja tradicional simétrica sin cutaway te dará el máximo rendimiento acústico y la mayor robustez estructural por tu dinero.",
+        "En cambio, si practicas arreglos chord melody, punteos de jazz o versiones instrumentales donde pisas con frecuencia los trastes 10 al 17, un cutaway veneciano en tamaño concierto o tenor marca una diferencia enorme en comodidad de muñeca. Si además sueles tocar en habitaciones con poca reverberación o te gusta escuchar cada matiz de tus uñas al arpegiar, sumar una boca lateral te dará esa sensación de monitorización íntima sin sacrificar proyección."
+      ]
+    },
+    {
+      "id": "cuidados-estructurales-y-microfonia",
+      "heading": "Cuidados estructurales y grabación con micrófono externo",
+      "paragraphs": [
+        "Al grabar con micrófono de condensador en estudio casero, la boca lateral ofrece una ventaja creativa poco conocida: puedes colocar un micrófono de diafragma pequeño apuntando al traste 12 (para claridad y ataque) y un segundo micrófono o cápsula dinámica orientada ligeramente hacia el puerto lateral para capturar cuerpo sin el efecto de «boomy» excesivo que produce apuntar directo a la roseta central.",
+        "En cuanto a mantenimiento, asegúrate de que el refuerzo interior del soundport (el aro laminado interno que rodea el corte) esté bien encolado y libre de astillas. Si utilizas un humidificador de boca central tipo esponja o gel, no cambia nada: el humidificador sigue yendo en la roseta principal, aunque en climas muy secos conviene guardar el ukelele dentro de su funda cerrada para que la humedad no escape tan rápido por el segundo orificio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La boca lateral debilita la madera del ukelele?",
+      "answer": "No si está bien construida. Los fabricantes y lutieres refuerzan el perímetro interior del orificio lateral con una lámina fina de madera cruzada o fibra, compensando la tensión del aro sin afectar a la estabilidad del mástil ni de la tapa."
+    },
+    {
+      "question": "¿Sirve un ukelele con cutaway para principiantes?",
+      "answer": "Sí, perfectamente. Aunque al principio pasarás el 90 % del tiempo en los primeros cinco trastes, el cutaway no estorba para aprender y te resultará muy práctico cuando empieces a explorar escalas o punteos agudos."
+    },
+    {
+      "question": "¿Se puede abrir una boca lateral en un ukelele que ya tengo?",
+      "answer": "Es posible, pero debe hacerlo un luthier con experiencia. Hay que fresar el aro con cuidado, añadir un refuerzo interno adaptado a la curvatura del cuerpo y rematar el borde para evitar que la madera laminada o maciza se raje con los cambios de humedad."
+    },
+    {
+      "question": "¿Afecta el cutaway a la afinación o a la entonación?",
+      "answer": "No. La afinación y el quintaje dependen de la longitud de escala (distancia entre cejuela y selleta), la colocación exacta de los trastes y la altura de las cuerdas, no de la silueta del lóbulo superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

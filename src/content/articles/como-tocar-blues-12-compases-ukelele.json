@@ -1,0 +1,194 @@
+{
+  "id": 246,
+  "slug": "como-tocar-blues-12-compases-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Cómo tocar blues de 12 compases (shuffle) en ukelele en Do y en La",
+  "metaDescription": "Estructura I7-IV7-V7, ritmo atresillado (swing), turnaround final y notas blue para tus primeras improvisaciones.",
+  "primaryKeyword": "blues 12 compases ukelele",
+  "secondaryKeywords": [
+    "blues 12 compases ukelele paso a paso",
+    "blues 12 compases ukelele principiantes",
+    "guia blues 12 compases ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"blues 12 compases ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto o Tenor",
+    "wood": "Cualquier madera",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El blues de 12 compases en ukelele se basa en tres acordes dominantes (I7 - IV7 - V7) tocados con ritmo shuffle atresillado (corcheas largas-cortas como un latido). En Do mayor usas C7 (0-0-0-1), F7 (2-3-1-0) y G7 (0-2-1-2); en La mayor usas A7 (0-1-0-0), D7 (2-0-2-0) y E7 (1-2-0-2). La clave para sonar auténtico está en acentuar los tiempos 2 y 4 y cerrar el compás 12 con un turnaround en V7.",
+  "comparisonTable": {
+    "caption": "Estructura completa de 12 compases de blues (I7 - IV7 - V7) adaptada a Do y La en ukelele",
+    "headers": [
+      "Compases",
+      "Grado armónico",
+      "Blues en Do (C)",
+      "Blues en La (A)",
+      "Función musical"
+    ],
+    "rows": [
+      [
+        "1 – 4",
+        "I7 (4 compases)",
+        "C7 - C7 - C7 - C7",
+        "A7 - A7 - A7 - A7",
+        "Establece la tónica y el groove"
+      ],
+      [
+        "5 – 6",
+        "IV7 (2 compases)",
+        "F7 - F7",
+        "D7 - D7",
+        "Primer cambio de tensión (subdominante)"
+      ],
+      [
+        "7 – 8",
+        "I7 (2 compases)",
+        "C7 - C7",
+        "A7 - A7",
+        "Regreso al reposo central"
+      ],
+      [
+        "9",
+        "V7 (1 compás)",
+        "G7",
+        "E7",
+        "Clímax armónico de la rueda"
+      ],
+      [
+        "10",
+        "IV7 (1 compás)",
+        "F7",
+        "D7",
+        "Descenso hacia la resolución"
+      ],
+      [
+        "11 – 12",
+        "I7 -> V7 (Turnaround)",
+        "C7 -> G7",
+        "A7 -> E7",
+        "Prepara el regreso al compás 1"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-T Ukelele Tenor Caoba Satinada",
+      "badge": "Ideal para blues y punteos",
+      "bestFor": "Tocar blues shuffle y solos con comodidad en trastes medios y agudos",
+      "sizeSpec": "Tenor 26\"",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (compatible con Low-G)",
+      "scaleSpec": "432 mm (17\")",
+      "priceRange": "120 € – 150 €",
+      "keySpecs": [
+        "18 trastes con acceso amplio para bendings y ligados",
+        "Cuerdas Aquila Super Nylgut de serie",
+        "Binding crema y puente de nogal",
+        "Mástil satinado suave para deslizar posiciones de blues"
+      ],
+      "pros": [
+        "Escala de 432 mm perfecta para estiramientos y escala pentatónica",
+        "Tono cálido con medios marcados que recuerda a guitarras parlor vintage",
+        "Admite conversión sencilla a Low-G para líneas de bajo caminante"
+      ],
+      "cons": [
+        "No incluye funda en la versión básica",
+        "Sin cutaway para llegar al traste 15 con total soltura"
+      ],
+      "analysis": "Aunque puedes tocar blues en cualquier tamaño, el ukelele tenor como el Kala KA-T brilla especialmente en este género. Su tiro de 17 pulgadas da mayor tensión a las cuerdas, lo que permite hacer pequeños estiramientos (bendings) de medio tono en la primera y segunda cuerda sin que se apaguen contra el traste. Además, su caja más profunda aporta ese cuerpo cálido necesario para que los acordes de séptima y el chasquido percusivo del shuffle suenen con autoridad.",
+      "queryES": "Kala KA-T ukelele tenor",
+      "queryUS": "Kala KA-T mahogany tenor ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acordes-septima-do-y-la",
+      "heading": "Los seis acordes de séptima que necesitas en Do y en La",
+      "paragraphs": [
+        "A diferencia del pop habitual que usa tríadas mayores y menores, el blues clásico sustituye todos los acordes principales por acordes dominantes de séptima menor (I7, IV7, V7). Esa séptima añade una tensión terrenal e inconfundible.",
+        "En tonalidad de Do (C / Do), las digitaciones en afinación estándar G-C-E-A son: C7 (0-0-0-1), F7 (2-3-1-0, o la versión simplificada 2-3-1-3) y G7 (0-2-1-2). En tonalidad de La (A / La) resultan aún más cómodas para empezar: A7 (0-1-0-0), D7 (2-0-2-0 en versión hawaiana abierta) y E7 (1-2-0-2)."
+      ],
+      "bullets": [
+        "C7 (Do7): 0-0-0-1 (un solo dedo en el traste 1 de la 1ª cuerda)",
+        "F7 (Fa7): 2-3-1-0 (índice en 2ª cuerda traste 1, medio en 4ª traste 2, anular en 3ª traste 3)",
+        "G7 (Sol7): 0-2-1-2 (el clásico triángulo invertido)",
+        "A7 (La7): 0-1-0-0 (un solo dedo en el traste 1 de la 3ª cuerda)",
+        "D7 (Re7): 2-0-2-0 (medio en 4ª traste 2, anular en 2ª traste 2)",
+        "E7 (Mi7): 1-2-0-2 (índice en 4ª traste 1, medio en 3ª traste 2, anular en 2ª traste 2)"
+      ]
+    },
+    {
+      "id": "ritmo-shuffle-atresillado",
+      "heading": "El ritmo shuffle (swing): cómo lograr el balanceo del blues",
+      "paragraphs": [
+        "Si tocas corcheas rectas (1 - y - 2 - y - 3 - y - 4 - y), tu progresión sonará a rock o a pop, nunca a blues. El secreto rítmico del shuffle consiste en dividir cada pulso en tres partes iguales (un tresillo: 1-2-3), pero rasguear hacia abajo en la primera parte y hacia arriba solo en la tercera.",
+        "Puedes interiorizarlo repitiendo en voz alta la frase 'un-ta, dos-ta, tres-ta, cua-ta', donde el golpe hacia abajo dura dos tercios del pulso y el golpe hacia arriba es corto y ligero justo antes del siguiente tiempo. Añade un ligero apagado con la palma (chuck) en los tiempos 2 y 4 para imitar la caja de la batería."
+      ],
+      "callout": {
+        "label": "Tip de dinámica en 90 BPM",
+        "text": "Practica primero con un metrónomo a 85-90 BPM haciendo solo golpes hacia abajo en negras, acentuando fuerte el 2 y el 4. Cuando tengas el pulso firme, introduce el rasgueo corto hacia arriba antes de cada tiempo."
+      }
+    },
+    {
+      "id": "el-riff-boogie-cuerdas-graves",
+      "heading": "El clásico riff boogie en dos cuerdas para acompañar sin rasguear",
+      "paragraphs": [
+        "Otra forma infalible de sonar a blues tradicional en el ukelele es alternar las cuerdas 3 y 2 (Do y Mi) con el pulgar derecho mientras pisas un patrón móvil. Sobre A7, por ejemplo, pulsa la 3ª cuerda al aire (Do) y la 2ª en el traste 2, alternando el dedo anular entre el traste 2 y el traste 4 de la 2ª cuerda al ritmo del shuffle.",
+        "Este patrón 'chug-a-chug' imita el bajo boogie-woogie del piano y funciona estupendamente si tocas a dúo con otro ukelele o con una armónica en Re (para blues en La)."
+      ]
+    },
+    {
+      "id": "turnaround-final-compas-12",
+      "heading": "Qué es el turnaround y cómo cerrar la rueda en el compás 12",
+      "paragraphs": [
+        "Si terminas los 12 compases quedándote en el acorde I7, la canción parece haberse parado en seco. El turnaround ocupa los compases 11 y 12 y sirve para crear impulso y devolver al oyente al primer compás.",
+        "En un blues en La, el compás 11 se queda en A7 durante dos tiempos y hace una bajada cromática en la primera cuerda (traste 3, traste 2, traste 1, al aire) mientras el compás 12 aterriza en E7. En el compás 12 puedes dar un solo rasgueo firme en E7 o cuatro golpes ascendentes en crescendo para reiniciar la rueda."
+      ]
+    },
+    {
+      "id": "escala-pentatonica-y-nota-blue",
+      "heading": "Escala pentatónica menor y nota blue para improvisar solos",
+      "paragraphs": [
+        "Para improvisar frases sencillas sobre un blues en La menor/mayor, usa la escala pentatónica menor de La en primera posición: 3ª cuerda (0 - 3), 2ª cuerda (0 - 3) y 1ª cuerda (0 - 3 - 5). Todas las notas encajan sin disonancias.",
+        "La magia llega al añadir la 'nota blue' (quinta disminuida, Mi bemol): en el ukelele está justo en el traste 2 de la 3ª cuerda o en el traste 6 de la 1ª cuerda. Písala de paso deslizando el dedo hacia el traste 3 o haciendo un pequeño estiramiento de cuerda para conseguir ese lamento vocal tan propio del Delta blues."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede tocar blues en un ukelele soprano con afinación High-G?",
+      "answer": "Sí, perfectamente. De hecho, la cuarta cuerda aguda aporta un timbre brillante y percusivo muy cercano al estilo ragtime y blues de los años 20, aunque un tenor o un ukelele con Low-G da más peso a los bajos del boogie."
+    },
+    {
+      "question": "¿Por qué se usan acordes de séptima en lugar de acordes mayores normales en el blues?",
+      "answer": "Los acordes mayores suenan demasiado estables y resueltos. El acorde dominante de séptima contiene un tritono interno que genera tensión constante y le da al blues ese carácter agridulce tan reconocible."
+    },
+    {
+      "question": "¿Qué púa o técnica de mano derecha es mejor para el shuffle?",
+      "answer": "Puedes rasguear con la uña del dedo índice relajada para los acordes, o usar el pulgar para tocar líneas boogie y frases solistas con un ataque más cálido y redondo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

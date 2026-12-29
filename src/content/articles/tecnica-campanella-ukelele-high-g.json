@@ -1,0 +1,195 @@
+{
+  "id": 84,
+  "slug": "tecnica-campanella-ukelele-high-g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Técnica Campanella en ukelele: cómo sonar como un arpa con High-G",
+  "metaDescription": "Aprovecha la afinación reentrante distribuyendo notas consecutivas en distintas cuerdas para que resuenen superpuestas.",
+  "primaryKeyword": "tecnica campanella ukelele",
+  "secondaryKeywords": [
+    "tecnica campanella ukelele paso a paso",
+    "tecnica campanella ukelele principiantes",
+    "guia tecnica campanella ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"tecnica campanella ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Worth Brown Fluorocarbono",
+    "Kala KA-15T"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto o Tenor",
+    "wood": "Cualquier madera con buen sustain",
+    "tuning": "G4-C4-E4-A4 (High-G reentrante obligatorio)",
+    "level": "Intermedio / Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica campanella (del italiano 'campanita') consiste en tocar las notas consecutivas de una melodía en cuerdas diferentes en lugar de hacerlo en la misma cuerda, aprovechando la afinación reentrante High-G (G4-C4-E4-A4). Al alternar cuerdas al aire y pisadas en trastes distintos, cada nota sigue vibrando mientras suena la siguiente, creando un efecto superpuesto similar al de un arpa o un clavecín.",
+  "comparisonTable": {
+    "caption": "Escala de Do mayor (C-D-E-F-G-A-B-C) tocada de forma lineal vs estilo Campanella en High-G",
+    "headers": [
+      "Nota",
+      "Digitación lineal tradicional",
+      "Digitación Campanella (High-G)",
+      "Efecto acústico"
+    ],
+    "rows": [
+      [
+        "Do (C4)",
+        "3ª cuerda al aire (0)",
+        "3ª cuerda al aire (0)",
+        "Base grave que queda sonando"
+      ],
+      [
+        "Re (D4)",
+        "3ª cuerda traste 2",
+        "3ª cuerda traste 2",
+        "Corta C4 al pisar la misma cuerda"
+      ],
+      [
+        "Mi (E4)",
+        "2ª cuerda al aire (0)",
+        "2ª cuerda al aire (0)",
+        "Se superpone con Re (D4)"
+      ],
+      [
+        "Fa (F4)",
+        "2ª cuerda traste 1",
+        "2ª cuerda traste 1",
+        "Transición suave hacia el Sol"
+      ],
+      [
+        "Sol (G4)",
+        "2ª cuerda traste 3",
+        "4ª cuerda al aire (0) — High-G",
+        "Sigue vibrando Fa mientras entra Sol"
+      ],
+      [
+        "La (A4)",
+        "1ª cuerda al aire (0)",
+        "1ª cuerda al aire (0)",
+        "Sustain simultáneo de Fa + Sol + La"
+      ],
+      [
+        "Si (B4)",
+        "1ª cuerda traste 2",
+        "4ª cuerda traste 4",
+        "Deja sonando La (1ª) mientras entra Si (4ª)"
+      ],
+      [
+        "Do (C5)",
+        "1ª cuerda traste 3",
+        "1ª cuerda traste 3 (o 4ª traste 5)",
+        "Efecto arpa cristalino en cascada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuerdas Worth Brown Fluorocarbono (High-G)",
+      "badge": "Ideales para Campanella",
+      "bestFor": "Ukelelistas que practican fingerstyle y técnica campanella buscando máximo sustain y claridad entre cuerdas",
+      "sizeSpec": "Soprano / Concierto / Tenor (juego largo de 63\" para cortar en dos juegos)",
+      "woodSpec": "Compatible con cualquier madera",
+      "tuningSpec": "G4-C4-E4-A4 (High-G)",
+      "scaleSpec": "Fluorocarbono de alta densidad, calibre medio (CM)",
+      "priceRange": "16 € - 21 € / 17 $ - 22 $",
+      "keySpecs": [
+        "100% fluorocarbono japonés de gran pureza",
+        "Sustain prolongado que multiplica el efecto arpa",
+        "Calibre más fino que el Nylgut para arpegios rápidos",
+        "Longitud extra que rinde para dos cambios completos en soprano o concierto"
+      ],
+      "pros": [
+        "Separación de notas excepcional cuando suenan 3 o 4 cuerdas a la vez",
+        "Tacto suave ideal para ligados y arpegios rápidos con dedos",
+        "Estabilidad de afinación rápida tras instalarlas"
+      ],
+      "cons": [
+        "Precio más alto por paquete (aunque salen dos juegos en tamaños pequeños)",
+        "En algunos ukeleles muy brillantes pueden sonar algo cristalinas de más"
+      ],
+      "analysis": "Para que la técnica campanella brille de verdad necesitas dos cosas: un ukelele afinado en High-G y unas cuerdas con buen sustain y definición para que las notas superpuestas no se emborronen. Las Worth Brown de fluorocarbono son las favoritas de concertistas de campanella como John King o Samantha Muir porque mantienen cada nota nítida mientras la cuerda vecina sigue vibrando. Al ser ligeramente más finas y densas que el nylon convencional, permiten digitar posiciones cruzadas entre los trastes 4 y 7 con menos esfuerzo y mayor limpieza.",
+      "queryES": "Worth Brown cuerdas ukelele fluorocarbono",
+      "queryUS": "Worth Brown ukulele strings fluorocarbon"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesita-high-g",
+      "heading": "Por qué la afinación High-G reentrante es el secreto de la campanella",
+      "paragraphs": [
+        "El origen de la técnica campanella viene de la guitarra barroca del siglo XVII, que también usaba órdenes reentrantes, y encontró en el ukelele High-G (G4-C4-E4-A4) su hogar moderno perfecto. En un instrumento lineal como una guitarra o un ukelele Low-G, la 4ª cuerda es siempre la más grave, lo que obliga a subir hacia las cuerdas inferiores a medida que la melodía se vuelve aguda.",
+        "Con el Sol agudo (G4, 392 Hz) situado en la parte superior del diapasón, tienes dos cuerdas agudas disponibles prácticamente a la misma altura tonal: la 4ª cuerda y la 1ª cuerda. Eso te permite repartir notas vecinas —como Sol, La, Si y Do— alternando entre la 4ª cuerda al aire, la 1ª cuerda al aire, la 4ª en el traste 4 y la 1ª en el traste 3. Ninguna nota corta a la anterior porque vibran en cuerdas físicamente separadas."
+      ]
+    },
+    {
+      "id": "regla-oro-mano-izquierda",
+      "heading": "La regla de oro en la mano izquierda: no levantes los dedos antes de tiempo",
+      "paragraphs": [
+        "El error más común al empezar con la técnica campanella es digitar igual que en una melodía convencional: pisas una nota, la tocas y levantas el dedo inmediatamente para ir a la siguiente. Si haces eso, pierdes por completo la magia de la técnica y suena igual que un punteo normal.",
+        "Para conseguir el efecto de arpa debes mantener pisados los dedos anteriores todo el tiempo posible mientras tocas las notas siguientes en otras cuerdas. Si la 2ª cuerda está pisada en el traste 1 (Fa) y la siguiente nota es la 4ª cuerda al aire (Sol), deja el índice quieto en el traste 1 hasta que necesites moverlo. Así ambas notas forman un intervalo armónico vivo en el aire."
+      ],
+      "bullets": [
+        "Usa las puntas de los dedos bien arqueadas (perpendiculares al diapasón) para no rozar ni apagar las cuerdas vecinas que quedan vibrando al aire.",
+        "Busca siempre la nota en una cuerda al aire antes que pisada en una cuerda ya ocupada.",
+        "Practica muy lento a 50-60 bpm escuchando si dos notas consecutivas llegan a sonar juntas."
+      ]
+    },
+    {
+      "id": "patron-mano-derecha-pima",
+      "heading": "Digitación de la mano derecha (p-i-m-a) para que fluya sin enganches",
+      "paragraphs": [
+        "Aunque puedes tocar pasajes sencillos de campanella solo con el pulgar, la técnica alcanza su máximo esplendor asignando un dedo de la mano derecha a cada cuerda o alternando pulgar (p), índice (i), medio (m) y anular (a) como en la guitarra clásica. Una asignación estándar muy cómoda es pulgar para la 4ª cuerda, índice para la 3ª, medio para la 2ª y anular para la 1ª.",
+        "Cuando toques escalas rápidas alternando entre la 4ª y la 1ª cuerda, el pulgar atacando hacia abajo en la 4ª mientras el medio o anular pulsa hacia arriba en la 1ª crea un movimiento natural de pinza sin cruzar dedos. Evita apoyar el dedo tras pulsar (técnica apoyando) si la cuerda superior está vibrando; usa siempre toque tirando (free stroke) para dejar todas las cuerdas libres."
+      ],
+      "callout": {
+        "label": "Ejercicio diario de 5 minutos",
+        "text": "Toca la escala de Do mayor campanella (C3-0, C3-2, C2-0, C2-1, C4-0, C1-0, C4-4, C1-3) en corcheas suaves. El objetivo no es la velocidad, sino escuchar al menos tres notas sonando a la vez al llegar al Do agudo."
+      }
+    },
+    {
+      "id": "repertorio-ideal-campanella",
+      "heading": "Qué estilos y canciones funcionan mejor con campanella",
+      "paragraphs": [
+        "La técnica campanella brilla especialmente en piezas melódicas con tempos moderados y armonías abiertas: música celta (como 'Greensleeves' o baladas irlandesas), arreglos barrocos de Bach o Gaspar Sanz, bandas sonoras suaves y valses clásicos para ukelele.",
+        "También puedes aplicarla de forma parcial dentro de canciones pop o folk: por ejemplo, añadiendo un pequeño adorno en cascada al final de un estribillo o tocando la introducción instrumental en campanella antes de pasar al rasgueo normal para cantar. Ten en cuenta que la tonalidad de Do mayor (C) y Sol mayor (G) son las más agradecidas porque aprovechan al máximo las cuatro cuerdas al aire (G-C-E-A)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer técnica campanella con afinación Low-G?",
+      "answer": "No de la misma manera. Al sustituir la 4ª cuerda aguda (G4) por una grave (G3), pierdes la nota aguda superior que permite cruzar melodías entre la 4ª y la 1ª cuerda. La campanella clásica requiere afinación reentrante High-G."
+    },
+    {
+      "question": "¿Qué tamaño de ukelele es mejor para tocar campanella?",
+      "answer": "Funciona en soprano, concierto y tenor. Muchos intérpretes prefieren concierto o tenor porque ofrecen algo más de sustain y espacio entre trastes para mantener varios dedos pisados sin rozar cuerdas vecinas."
+    },
+    {
+      "question": "¿Es muy difícil aprender campanella si vengo del rasgueo básico?",
+      "answer": "Requiere cambiar el chip mental de 'una cuerda por escala' a 'una cuerda por dedo', pero aprender una escala de Do mayor o una melodía sencilla como 'Cumpleaños Feliz' en campanella está al alcance de cualquier nivel intermedio en un par de semanas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre campanella y fingerstyle normal?",
+      "answer": "El fingerstyle engloba cualquier técnica tocada con los dedos (arpegios, chord-melody, bajos alternos). La campanella es un recurso específico dentro del fingerstyle centrado en que las notas melódicas se superpongan sonando como campanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

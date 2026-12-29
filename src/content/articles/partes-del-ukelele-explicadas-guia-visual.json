@@ -1,0 +1,191 @@
+{
+  "id": 80,
+  "slug": "partes-del-ukelele-explicadas-guia-visual",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-soprano",
+  "title": "Partes del ukelele explicadas al detalle: de la pala al puente",
+  "metaDescription": "Glosario práctico de anatomía del ukelele: pala, clavijero, cejuela, trastes, diapasón, tapa armónica, roseta, varetaje y selleta.",
+  "primaryKeyword": "partes del ukelele",
+  "secondaryKeywords": [
+    "partes del ukelele paso a paso",
+    "partes del ukelele principiantes",
+    "guia partes del ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"partes del ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Kala KA-15S",
+    "Donner DUS-1"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Anatomía común a madera y polímeros",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Principiantes y estudiantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ukelele se divide en tres grandes zonas: la cabeza o pala (que aloja el clavijero para afinar), el mástil (donde se ubican la cejuela, el diapasón y los trastes metálicos para pisar las notas) y la caja de resonancia (formada por la tapa armónica, boca con roseta, aros, fondo, varetaje interno, puente y selleta). Conocer el nombre y la función de cada pieza te permite ajustar la acción, cambiar cuerdas y detectar fallos antes de comprar.",
+  "comparisonTable": {
+    "caption": "Mapa completo de las partes del ukelele, su función acústica y qué revisar al comprarlo",
+    "headers": [
+      "Zona",
+      "Parte del ukelele",
+      "Función principal",
+      "Qué revisar en tienda o al recibirlo"
+    ],
+    "rows": [
+      [
+        "Cabeza",
+        "Pala y clavijero",
+        "Sostiene los postes y engranajes para tensar y afinar las 4 cuerdas",
+        "Que las clavijas giren suaves sin holguras ni saltos"
+      ],
+      [
+        "Transición",
+        "Cejuela (nut)",
+        "Guía las cuerdas hacia el diapasón y fija el punto cero de vibración",
+        "Ranuras limpias, altura ~0,5 mm sobre el traste 1"
+      ],
+      [
+        "Mástil",
+        "Diapasón y trastes",
+        "Superficie donde los dedos acortan la cuerda contra barras metálicas",
+        "Bordes de trastes pulidos que no raspen la mano"
+      ],
+      [
+        "Caja",
+        "Tapa armónica y boca",
+        "Amplifica la vibración de las cuerdas y proyecta el sonido",
+        "Sin grietas ni abombamientos excesivos tras el puente"
+      ],
+      [
+        "Caja",
+        "Puente y selleta (saddle)",
+        "Ancla las cuerdas y transmite su energía directamente a la tapa",
+        "Base pegada al ras sin rendijas; selleta recta y firme"
+      ],
+      [
+        "Interior",
+        "Varetaje (bracing)",
+        "Refuerza la tapa por dentro y moldea los graves y agudos",
+        "Sin piezas sueltas que vibren al tocar notas graves"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15S Soprano",
+      "badge": "Referencia anatómica clásica",
+      "bestFor": "Principiantes que quieren un ukelele con construcción tradicional bien acabada en cada pieza",
+      "sizeSpec": "Soprano (21\")",
+      "woodSpec": "Caoba laminada con diapasón de nogal",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "Escala 346 mm, 12 trastes",
+      "priceRange": "59 € - 75 € / 59 $ - 75 $",
+      "keySpecs": [
+        "Cejuela y selleta GraphTech NuBone de alta densidad",
+        "Clavijero de engranaje abierto preciso",
+        "12 trastes bien nivelados con marcadores laterales",
+        "Puente tradicional de atado directo en nogal"
+      ],
+      "pros": [
+        "Construcción muy consistente que sirve como estándar para aprender",
+        "Clavijas estables que no pierden la afinación por holgura mecánica",
+        "Cejuela y selleta superiores al plástico barato habitual"
+      ],
+      "cons": [
+        "Sin enganches para correa instalados de fábrica",
+        "No incluye funda en la versión básica"
+      ],
+      "analysis": "El Kala KA-15S es el ejemplo perfecto para identificar sobre un instrumento real todas las partes de un ukelele tradicional bien construido. Frente a juguetes de colores con clavijas de fricción que patinan, el KA-15S monta engranajes metálicos estables, una cejuela y selleta GraphTech NuBone que transmiten mejor el brillo de las cuerdas, y trastes de latón correctamente asentados sobre un diapasón de nogal. Su caja de caoba satinada permite apreciar la unión limpia entre tapa, aros y fondo sin restos de pegamento ni bordes ásperos en la boca.",
+      "queryES": "Kala KA-15S ukelele soprano",
+      "queryUS": "Kala KA-15S soprano ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cabeza-pala-clavijero",
+      "heading": "La cabeza: pala, clavijas de engranaje y postes",
+      "paragraphs": [
+        "En el extremo superior del instrumento se encuentra la pala (headstock), que puede tener forma sólida tradicional o ranurada (slotted) como en las guitarras clásicas. Su función es alojar el clavijero: cuatro mecanismos independientes compuestos por una palomilla para girar con los dedos, un tornillo sinfín o mecanismo interno y un poste metálico donde se enrolla la cuerda.",
+        "En los ukeleles modernos de calidad predominan las clavijas de engranaje (geared tuners) con una relación habitual de 14:1 o 15:1, lo que significa que debes dar unas 14 vueltas a la palomilla para que el poste gire una vez completa. Eso ofrece una precisión altísima al afinar. En modelos vintage o sopranos económicos todavía aparecen clavijas de fricción directa (1:1), mucho más sensibles y difíciles de dejar exactas en 440 Hz."
+      ]
+    },
+    {
+      "id": "cejuela-mastil-diapason-trastes",
+      "heading": "El mástil: cejuela, diapasón, trastes e incrustaciones",
+      "paragraphs": [
+        "Justo donde termina la pala y empieza la zona de pisado está la cejuela (nut), una pequeña pieza ranurada de hueso, NuBone o plástico duro. Aunque mide apenas 35 mm de ancho, es crítica para la comodidad: si las ranuras son demasiado poco profundas, pulsar el primer traste requerirá demasiada fuerza y desafinará la nota; si son demasiado profundas, las cuerdas al aire vibrarán contra el primer traste provocando un molesto zumbido metálico.",
+        "El mástil (neck) es la viga estructural que sujetas con la palma izquierda, mientras que el diapasón (fretboard) es la lámina plana pegada encima donde se incrustan los trastes metálicos. Cada traste divide la longitud vibrante de la cuerda en semitonos exactos: un ukelele soprano suele tener entre 12 y 15 trastes, un concierto entre 17 y 18, y un tenor entre 18 y 20. Los puntos blancos o nácar en los trastes 5, 7, 10 y 12 (llamados inlays o marcadores) sirven como brújula visual para orientarte rápido al cambiar de acorde."
+      ],
+      "bullets": [
+        "Traste 0 o cejuela: marca el inicio real de la longitud de escala.",
+        "Traste 12: divide la cuerda exactamente por la mitad y produce la octava justa.",
+        "Marcadores laterales: pequeños puntos en el canto superior del diapasón para ver las posiciones sin inclinar el ukelele."
+      ]
+    },
+    {
+      "id": "caja-resonancia-tapa-boca-roseta",
+      "heading": "La caja de resonancia: tapa armónica, boca, roseta, aros y fondo",
+      "paragraphs": [
+        "La caja es el pulmón acústico del ukelele. La pieza frontal se llama tapa armónica (soundboard) y es la responsable de entre el 70% y el 80% del timbre y el volumen del instrumento. En el centro lleva perforada la boca (soundhole), rodeada normalmente por un anillo decorativo llamado roseta, que puede ser una calcomanía en modelos de iniciación o una incrustación real de madera o abulón en gamas medias y altas.",
+        "Los laterales curvos reciben el nombre de aros (sides) y la pieza trasera es el fondo (back). En algunos modelos, el fondo presenta una ligera curvatura convexa (arched back) diseñada para proyectar mejor las ondas sonoras hacia la boca y compensar el pequeño volumen de aire interior de un soprano o concierto. Alrededor de las aristas suele colocarse un ribete (binding) que protege los cantos de golpes."
+      ]
+    },
+    {
+      "id": "puente-selleta-varetaje",
+      "heading": "Puente, selleta y el trabajo invisible del varetaje interior",
+      "paragraphs": [
+        "En la parte inferior de la tapa se pega el puente (bridge), que sujeta el extremo contrario de las cuerdas mediante nudos tradicionales, ranuras rápidas (tie-bar o slotted) o pequeños pines como en las guitarras acústicas. Encajada en una ranura del puente descansa la selleta (saddle), una barrita blanca que actúa como punto de apoyo final de la cuerda vibrante. La distancia exacta entre la cara interna de la cejuela y el borde de la selleta se denomina longitud de escala (scale length).",
+        "Por dentro de la tapa, oculto a la vista salvo que mires con un espejo o la cámara del móvil a través de la boca, está el varetaje (bracing): listones finos de abeto pegados en abanico o en X. Sin ellos, la tensión combinada de las cuatro cuerdas (entre 25 y 32 kg en total según el calibre) deformaría o arrancaría la tapa con el paso de los meses. Un buen varetaje equilibra rigidez estructural con ligereza para que la madera siga vibrando."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Si alguna vez escuchas un zumbido extraño al rasguear fuerte, revisa primero que los extremos sobrantes de las cuerdas en la pala o en el puente no estén tocando la tapa o el clavijero."
+      }
+    },
+    {
+      "id": "botones-correa-y-electronica",
+      "heading": "Accesorios integrados: pines de correa y previos electroacústicos",
+      "paragraphs": [
+        "Muchos ukeleles actuales incorporan de fábrica uno o dos botones metálicos llamados pines de correa (strap buttons): uno en la base inferior del aro (culata) y otro en el tacón donde el mástil se une al cuerpo. Si tu ukelele no los trae, siempre puedes usar una correa de gancho a la boca o pedir a un luthier que instale dos pines por muy poco dinero.",
+        "Por último, en los modelos electroacústicos verás una pastilla piezoeléctrica oculta bajo la selleta, un módulo previo en el aro superior con controles de volumen, graves, agudos y afinador digital, y una toma jack de 6,35 mm en la base para conectar el cable al amplificador o a una interfaz de grabación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre cejuela y selleta en el ukelele?",
+      "answer": "La cejuela está arriba, entre la pala y el primer traste, y tiene cuatro ranuras para guiar las cuerdas. La selleta está abajo, encajada en el puente sobre la tapa, y transmite la vibración de las cuerdas hacia la caja de resonancia."
+    },
+    {
+      "question": "¿Se dice traste al espacio o a la barra metálica?",
+      "answer": "Técnicamente el traste es la barra metálica transversal. Cuando en una tablatura o clase se dice 'pisa el traste 3', debes colocar la yema del dedo en el espacio de madera justo detrás de la tercera barra metálica, muy cerca de ella pero sin pisarla encima."
+    },
+    {
+      "question": "¿Qué parte del ukelele influye más en el sonido?",
+      "answer": "La tapa armónica y su madera (caoba, abeto, koa, cedro) son el factor principal del timbre y la proyección, seguidas de cerca por el material de las cuerdas y la calidad de la selleta."
+    },
+    {
+      "question": "¿Puedo cambiar la selleta de plástico por una de hueso en casa?",
+      "answer": "Sí, es una mejora muy habitual. Solo necesitas medir con precisión el largo, el grosor (normalmente 2,5 a 3 mm) y la altura de la selleta original para lijar la base de la nueva selleta de hueso hasta igualar la acción deseada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-soprano-calidad-precio",
+    "mejores-ukeleles-para-principiantes-kits",
+    "kala-ka-15s-ukelele-soprano-analisis-opiniones",
+    "makala-mk-s-ukelele-soprano-analisis",
+    "mejores-ukeleles-concierto-calidad-precio"
+  ]
+}

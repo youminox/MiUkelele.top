@@ -1,0 +1,206 @@
+{
+  "id": 247,
+  "slug": "snark-st-8-vs-daddario-micro-pw-ct-12",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "afinadores-cejillas",
+  "title": "Snark ST-8 vs D'Addario Micro PW-CT-12: pantalla grande vs discreción",
+  "metaDescription": "Comparamos los dos afinadores más comprados para ukelele en visibilidad al sol, peso en la pala y facilidad de transporte.",
+  "primaryKeyword": "snark st-8 vs daddario pw-ct-12",
+  "secondaryKeywords": [
+    "snark st-8 vs daddario pw-ct-12 amazon",
+    "snark st-8 vs daddario pw-ct-12 opiniones",
+    "snark st-8 precio",
+    "comprar snark st-8 vs daddario pw-ct-12"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"snark st-8 vs daddario pw-ct-12\" comparando Snark ST-8, D'Addario PW-CT-12 en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Snark ST-8",
+    "D'Addario PW-CT-12"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Universal (Soprano a Barítono)",
+    "wood": "Pinza acolchada segura para barnices",
+    "tuning": "Cromático (410–480 Hz)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Snark ST-8 gana en visibilidad, rapidez de lectura para principiantes y brillo bajo luz solar directa gracias a su pantalla LED grande sobre brazo articulado de 360°. El D'Addario Micro PW-CT-12 gana en ligereza (apenas 14 gramos), discreción estética —se oculta detrás de la pala— y comodidad para guardar el ukelele en la funda sin quitarlo cada vez.",
+  "comparisonTable": {
+    "caption": "Comparativa directa Snark ST-8 Super Tight vs D'Addario Micro Headstock PW-CT-12",
+    "headers": [
+      "Especificación",
+      "Snark ST-8 Super Tight",
+      "D'Addario Micro (PW-CT-12)"
+    ],
+    "rows": [
+      [
+        "Peso en la pala",
+        "~38 gramos",
+        "~14 gramos (ultraligero)"
+      ],
+      [
+        "Tamaño y visibilidad",
+        "Pantalla grande a color muy brillante",
+        "Pantalla compacta discreta tras la pala"
+      ],
+      [
+        "Rango de calibración Hz",
+        "415 – 466 Hz + Tap Tempo Metrónomo",
+        "410 – 480 Hz + Metrónomo visual"
+      ],
+      [
+        "¿Cabe en funda sin quitarlo?",
+        "No (sobresale por encima de la pala)",
+        "Sí, en la mayoría de fundas acolchadas"
+      ],
+      [
+        "Batería",
+        "1 pila botón CR2032",
+        "1 pila botón CR2032"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Snark ST-8 Super Tight Afinador Cromático de Pinza",
+      "badge": "Mejor visibilidad y lectura rápida",
+      "bestFor": "Principiantes, personas con vista cansada y ensayos en exteriores",
+      "sizeSpec": "Pinza articulada 360°",
+      "woodSpec": "Carcasa polimérica con goma protectora",
+      "tuningSpec": "Cromático (G-C-E-A, D-G-B-E, etc.)",
+      "scaleSpec": "Calibración 415–466 Hz",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Pantalla LCD a color de alto contraste legible a plena luz",
+        "Sensor piezoeléctrico de alta velocidad (sin micrófono)",
+        "Función Tap Tempo Metrónomo y transposición de semitonos",
+        "Rótula esférica con rotación completa de 360 grados"
+      ],
+      "pros": [
+        "Se lee al instante desde cualquier ángulo, incluso bajo el sol",
+        "Respuesta muy rápida al pulsar cuerdas de nailon o Nylgut",
+        "Botones grandes y fáciles de pulsar con una mano"
+      ],
+      "cons": [
+        "Debes quitarlo siempre antes de meter el ukelele en la funda",
+        "En ukeleles soprano muy ligeros añade algo de peso visible en la pala"
+      ],
+      "analysis": "El Snark ST-8 es el rey indiscutible de la visibilidad. Su pantalla vertical muestra bloques rojos cuando estás bajo, amarillos cuando te pasas y un azul nítido en el centro exacto de la nota, lo que ayuda muchísimo si estás aprendiendo a afinar tu primer ukelele. Su sensor piezoeléctrico capta la vibración directa de la madera ignorando el ruido de conversaciones alrededor, y la pinza 'Super Tight' se agarra con firmeza sin resbalar. Su único peaje es el tamaño: si lo dejas puesto y cierras una funda ajustada, puedes forzar la rótula.",
+      "queryES": "Snark ST-8 afinador ukelele",
+      "queryUS": "Snark ST-8 Super Tight clip on tuner"
+    },
+    {
+      "name": "D'Addario Micro Headstock Tuner PW-CT-12",
+      "badge": "Más discreto y ligero",
+      "bestFor": "Directos, grabaciones en vídeo y dejarlo puesto en la funda",
+      "sizeSpec": "Micro pinza de perfil bajo",
+      "woodSpec": "Plástico técnico de 14 gramos",
+      "tuningSpec": "Cromático (410–480 Hz)",
+      "scaleSpec": "Pantalla reversible 4 orientaciones",
+      "priceRange": "18 € – 25 €",
+      "keySpecs": [
+        "Se oculta detrás de la pala (invisible para el público)",
+        "Peso pluma de ~14 g que no hace cabecear ukeleles soprano",
+        "Pantalla LED multicolor reversible para diestros y zurdos",
+        "Incluye metrónomo visual silencioso"
+      ],
+      "pros": [
+        "Estéticamente limpio: no parece una antena sobre tu ukelele",
+        "Puedes guardar el instrumento en fundas acolchadas sin desmontarlo",
+        "Rango amplio de calibración hasta 410–480 Hz"
+      ],
+      "cons": [
+        "Pantalla pequeña que exige acercar un poco la vista",
+        "La pinza trasera requiere algo de superficie plana en la pala"
+      ],
+      "analysis": "El D'Addario PW-CT-12 (antes conocido como Planet Waves NS Micro) está pensado para quienes odian llevar un aparato grande asomando por encima del clavijero. Pesa menos de la mitad que el Snark y se sujeta por detrás de la pala, asomando únicamente una pequeña ventana LED que solo tú ves desde arriba. En ukeleles soprano ultraligeros (de apenas 400 gramos), esa diferencia de peso evita que el mástil cabecee hacia la izquierda. Además, su pantalla rota en cuatro direcciones con un botón, adaptándose tanto a diestros como a zurdos.",
+      "queryES": "D'Addario PW-CT-12 afinador micro",
+      "queryUS": "D'Addario PW-CT-12 micro headstock tuner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "visibilidad-y-pantalla-al-sol",
+      "heading": "Visibilidad en interiores oscuros frente a plena luz del día",
+      "paragraphs": [
+        "La diferencia más evidente al encender ambos afinadores es el tamaño de la tipografía. El Snark ST-8 ofrece dígitos grandes y brillantes que lees sin esfuerzo incluso si tienes el brazo estirado o si tocas en un parque a mediodía.",
+        "El D'Addario PW-CT-12 compensa su tamaño diminuto con LEDs muy contrastados (rojo-verde-amarillo), pero en días muy soleados obliga a orientar ligeramente la pala para evitar reflejos. En escenarios oscuros o locales con poca luz, ambos se leen de sobra, aunque el D'Addario pasa completamente desapercibido en fotos y vídeos."
+      ]
+    },
+    {
+      "id": "peso-y-equilibrio-en-sopranos",
+      "heading": "Impacto del peso en ukeleles soprano ultraligeros",
+      "paragraphs": [
+        "Un ukelele soprano de madera laminada o maciza pesa entre 400 y 520 gramos. Colocar un afinador de casi 40 gramos en el extremo más alejado del cuerpo (la pala) actúa como una palanca que desplaza el centro de gravedad hacia la mano izquierda.",
+        "Si tocas de pie sin correa, notarás cómo el D'Addario PW-CT-12 de 14 gramos resulta prácticamente imperceptible, mientras que el Snark ST-8 invita a quitarlo en cuanto terminas de afinar."
+      ]
+    },
+    {
+      "id": "precision-piezo-cuerdas-nailon",
+      "heading": "Precisión del sensor piezoeléctrico con cuerdas de nailon y Nylgut",
+      "paragraphs": [
+        "Las cuerdas de ukelele vibran con menos energía armónica que las de acero de una guitarra eléctrica. Afinadores de pinza antiguos tardaban varios segundos en detectar la tercera cuerda (Do / C4) o saltaban de octava.",
+        "Tanto el Snark ST-8 como el D'Addario PW-CT-12 montan sensores piezoeléctricos modernos muy rápidos. En nuestras pruebas de respuesta sobre G-C-E-A y afinación grave Low-G, ambos clavan la nota en menos de medio segundo y permiten calibrar el La de referencia (440 Hz estándar o 432 Hz si tocas con pistas alternativas)."
+      ],
+      "callout": {
+        "label": "Consejo para afinar en sitios ruidosos",
+        "text": "Pulsa la cuerda con la yema del pulgar cerca del traste 12 (en lugar de rasguear fuerte junto al puente) para generar una onda fundamental más limpia y que la aguja del afinador se quede inmóvil al instante."
+      }
+    },
+    {
+      "id": "proteccion-del-barniz-y-transporte",
+      "heading": "Seguridad sobre barnices delicados y transporte en funda",
+      "paragraphs": [
+        "Si tienes un ukelele de gama alta con acabado de nitrocelulosa o goma laca, evita dejar cualquier pinza de goma apretada durante semanas seguidas, ya que los plastificantes de la goma pueden reaccionar con barnices antiguos.",
+        "En ukeleles modernos con acabado poliuretano satinado o gloss, el D'Addario PW-CT-12 permite cerrar la funda acolchada sin necesidad de desmontarlo, reduciendo el riesgo de perder el afinador entre ensayos."
+      ]
+    },
+    {
+      "id": "duracion-pila-y-ahorro",
+      "heading": "Consumo de batería CR2032 y autoapagado",
+      "paragraphs": [
+        "Ambos modelos utilizan una pila de botón CR2032 económica. El Snark ST-8 tiende a consumir un poco más rápido la batería por el tamaño de su pantalla retroiluminada, aunque incorpora autoapagado tras un par de minutos sin señal.",
+        "El D'Addario PW-CT-12 se apaga automáticamente tras 10 minutos, por lo que conviene acostumbrarse a pulsar el botón de encendido al terminar de afinar para que la pila dure más de un año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál elegir según tu ukelele",
+    "paragraphs": [
+      "Elige el Snark ST-8 si estás aprendiendo, si tocas en exteriores con mucha luz o si prefieres una pantalla grande y clara que no exija forzar la vista. También es más práctico si compartes el mismo afinador entre varios instrumentos (guitarra, ukelele, mandolina) porque la pinza se pone y quita en un segundo.",
+      "Elige el D'Addario Micro PW-CT-12 si valoras la estética minimalista, grabas vídeos, tocas un ukelele soprano ligero o quieres olvidarte de andar guardando el afinador en el bolsillo de la funda cada vez que terminas de ensayar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven ambos afinadores para ukelele barítono y Low-G?",
+      "answer": "Sí. Al ser afinadores cromáticos, detectan las doce notas de la escala en cualquier octava, por lo que afinan sin problema soprano, concierto, tenor High-G/Low-G y barítono D-G-B-E."
+    },
+    {
+      "question": "¿El Snark ST-8 o el D'Addario PW-CT-12 tienen micrófono para afinar por sonido?",
+      "answer": "No, ambos funcionan exclusivamente por vibración (sensor piezoeléctrico) al sujetarse a la pala, lo que es una ventaja enorme porque te permite afinar aunque haya gente hablando alrededor."
+    },
+    {
+      "question": "¿Se puede poner el D'Addario PW-CT-12 en una pala pequeña de ukelele soprano?",
+      "answer": "Sí, su pinza es compacta y se adapta a la mayoría de palas de soprano, aunque debes asegurarte de que no choque con las arandelas de las clavijas traseras en palas muy estrechas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

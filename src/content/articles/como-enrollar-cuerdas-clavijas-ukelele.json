@@ -1,0 +1,181 @@
+{
+  "id": 152,
+  "slug": "como-enrollar-cuerdas-clavijas-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Cómo enrollar las cuerdas en las clavijas del ukelele para afinar estable",
+  "metaDescription": "Cuántas vueltas exactas dar (2 a 3 espirales limpias hacia abajo) y en qué sentido girar cada lado de la pala.",
+  "primaryKeyword": "como enrollar cuerdas clavijas ukelele",
+  "secondaryKeywords": [
+    "como enrollar cuerdas clavijas ukelele paso a paso",
+    "como enrollar cuerdas clavijas ukelele principiantes",
+    "guia como enrollar cuerdas clavijas ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como enrollar cuerdas clavijas ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Válido para clavijas cerradas, abiertas y de fricción",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para enrollar las cuerdas en las clavijas del ukelele con afinación estable, deja una holgura de unos 4 a 5 centímetros antes de empezar a girar y da entre 2 y 3 espirales limpias hacia abajo (en dirección a la madera de la pala), sin montar una vuelta encima de otra. En palas estándar 2+2, las cuatro cuerdas deben entrar siempre por el lado interior de los postes.",
+  "comparisonTable": {
+    "caption": "Guía rápida de sentido de enrollado y vueltas recomendadas por cuerda (pala 2+2)",
+    "headers": [
+      "Cuerda (afinación estándar)",
+      "Ubicación en pala 2+2",
+      "Lado de entrada al poste",
+      "Sentido de giro para tensar",
+      "Vueltas recomendadas"
+    ],
+    "rows": [
+      [
+        "4ª cuerda G (Sol)",
+        "Superior izquierda",
+        "Por el lado derecho (interior)",
+        "Antihorario (hacia atrás/arriba)",
+        "2.5 a 3 vueltas hacia abajo"
+      ],
+      [
+        "3ª cuerda C (Do)",
+        "Inferior izquierda",
+        "Por el lado derecho (interior)",
+        "Antihorario (hacia atrás/arriba)",
+        "2 a 2.5 vueltas hacia abajo"
+      ],
+      [
+        "2ª cuerda E (Mi)",
+        "Inferior derecha",
+        "Por el lado izquierdo (interior)",
+        "Horario (hacia atrás/arriba)",
+        "2.5 a 3 vueltas hacia abajo"
+      ],
+      [
+        "1ª cuerda A (La)",
+        "Superior derecha",
+        "Por el lado izquierdo (interior)",
+        "Horario (hacia atrás/arriba)",
+        "3 vueltas hacia abajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario Pro-Winder (Manivela enrolladora y cortacuerdas)",
+      "badge": "Herramienta recomendada",
+      "bestFor": "Cambiar cuerdas en cinco minutos dejando espirales limpias y cortando el sobrante al ras",
+      "sizeSpec": "Cabezal compatible con clavijas pequeñas de ukelele y guitarra",
+      "woodSpec": "Plástico moldeado que no raya el barniz de la pala",
+      "tuningSpec": "Incluye cortador de acero templado para nailon y fluorocarbono",
+      "scaleSpec": "Válido para todo tipo de ukeleles",
+      "priceRange": "12 – 15 € / $12 – $15",
+      "keySpecs": [
+        "Manivela giratoria rápida para evitar decenas de giros a mano",
+        "Cizalla integrada para cortar el sobrante limpio junto al poste",
+        "Diseño ergonómico compacto que cabe en cualquier funda"
+      ],
+      "pros": [
+        "Reduce a la mitad el tiempo de enrollado evitando vueltas montadas",
+        "El corte limpio evita puntas largas que pinchen los dedos",
+        "Muy duradera: sustituye al alicate y al enrollador suelto"
+      ],
+      "cons": [
+        "En clavijas muy juntas de algunos sopranos antiguos roza un poco",
+        "No incluye extractor de pines (aunque el ukelele rara vez usa pines)"
+      ],
+      "analysis": "Enrollar a mano una cuerda blanda mientras mantienes la tensión con la otra mano puede ser tedioso, y muchas veces ahí es donde se cruzan las vueltas. Un enrollador con cortador integrado como el D'Addario Pro-Winder te permite sujetar firme la cuerda con la mano izquierda justo encima de la cejuela mientras giras el poste de forma continua y uniforme con la derecha, logrando espirales paralelas y un corte final impecable.",
+      "queryES": "enrollador cortacuerdas ukelele daddario pro winder",
+      "queryUS": "D'Addario Pro-Winder string winder cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-interior",
+      "heading": "La regla de oro: las cuerdas siempre entran por el interior de la pala",
+      "paragraphs": [
+        "Si miras la pala de un ukelele clásico de cuatro clavijas (dos arriba a la izquierda y dos arriba a la derecha), verás que las cuerdas salen de las ranuras de la cejuela en línea casi recta hacia el centro de la pala. Para evitar ángulos forzados que aumenten la fricción en la cejuela, todas las cuerdas deben enrollarse por el lado interior de su poste respectivo.",
+        "Esto significa que en las cuerdas 4ª (G) y 3ª (C), situadas a la izquierda, la cuerda debe quedar envuelta por el lado derecho del poste; en las cuerdas 2ª (E) y 1ª (A), situadas a la derecha, debe envolverse por el lado izquierdo. Si las enrollas por fuera, la cuerda formará una V abierta contra la ranura de la cejuela, provocando enganches, chasquidos al afinar y mayor desgaste."
+      ]
+    },
+    {
+      "id": "paso-a-paso-enrollado",
+      "heading": "Paso a paso: cuánta holgura dejar y cómo hacer el bucle de bloqueo",
+      "paragraphs": [
+        "El error más común al cambiar cuerdas por primera vez es tirar de la cuerda completamente tensa antes de girar la clavija, dejando apenas media vuelta en el poste, o todo lo contrario: dejar diez centímetros sueltos que acaban formando un ovillo de siete vueltas amontonadas. Tanto un extremo como el otro arruinan la estabilidad.",
+        "Con la cuerda ya atada en el puente, pásala por el agujero del poste y deja una holgura medida: aproximadamente el ancho de tres dedos (unos 4 a 5 cm) levantando la cuerda sobre el traste 12, o bien tira hasta que quede tensa y retrocede una distancia equivalente a la distancia entre dos postes de clavija."
+      ],
+      "bullets": [
+        "Pasa el extremo por el orificio del poste y dóblalo hacia arriba en ángulo de 90 grados.",
+        "Para un bloqueo antideslizante (muy útil en fluorocarbono), pasa la punta por debajo de la cuerda entrante antes de empezar a girar.",
+        "Con la mano libre, guía la cuerda hacia abajo mientras giras la clavija para que cada nueva vuelta quede debajo de la anterior, nunca encima.",
+        "Busca un total de 2 a 3 espirales limpias y pegadas entre sí."
+      ]
+    },
+    {
+      "id": "por-que-hacia-abajo",
+      "heading": "Por qué las vueltas deben bajar hacia la madera de la pala",
+      "paragraphs": [
+        "Enrollar hacia abajo en dirección a la base del poste cumple una función acústica concreta: aumenta el ángulo de quiebre (break angle) de la cuerda al pasar sobre la cejuela. Un ángulo firme presiona la cuerda contra la ranura de la cejuela, evitando zumbidos al tocar al aire y mejorando la transmisión de vibración hacia el mástil.",
+        "Por el contrario, si las espirales suben hacia la punta del poste, la cuerda queda casi horizontal respecto a la cejuela, perdiendo presión de apoyo y provocando ese molesto sonido metálico o apagado en las notas al aire (especialmente en la 1ª cuerda La)."
+      ],
+      "callout": {
+        "label": "Regla visual rápida",
+        "text": "Cuando termines de afinar, la cuerda que sale de la cejuela debe llegar a la parte más baja de la bobina enrollada en el poste, nunca a la vuelta superior."
+      }
+    },
+    {
+      "id": "clavijas-engranaje-vs-friccion",
+      "heading": "Diferencias entre clavijas de engranaje (14:1 / 18:1) y clavijas de fricción",
+      "paragraphs": [
+        "La mayoría de los ukeleles modernos utilizan clavijas con engranaje (abiertas o selladas, con ratio 14:1 o 18:1), donde el eje metálico atraviesa perpendicularmente la pala y las palomillas apuntan hacia los lados. En ellas, enrollar de 2 a 3 vueltas resulta cómodo y preciso.",
+        "En algunos ukeleles soprano tradicionales que montan clavijas de fricción (sin engranaje, con las palomillas apuntando hacia atrás), la relación de giro es 1:1: cada vuelta de tus dedos es una vuelta entera del poste. Con ellas conviene ser aún más estricto con las 2 o 3 espirales limpias y revisar que el tornillo trasero de la palomilla tenga la tensión justa para que la cuerda no haga retroceder el eje."
+      ]
+    },
+    {
+      "id": "corte-sobrante-estiramiento",
+      "heading": "Cuándo cortar el sobrante y cómo estirar sin romper la cuerda",
+      "paragraphs": [
+        "Muchos músicos dejan las puntas largas enrolladas en forma de círculo pensando que así podrán reutilizar la cuerda si se suelta, pero en la práctica esas espirales vibran por simpatía contra la pala generando ruidos molestos o arañando el barniz.",
+        "Espera a que la cuerda esté afinada por primera vez, estírala suavemente tirando hacia arriba unos 10 mm a la altura del traste 12, vuelve a afinar y entonces corta el sobrante dejando unos 4 o 5 milímetros de margen junto al poste (nunca al ras absoluto para que el nudo de bloqueo no pueda deslizar)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas vueltas debo dar exactamente en cada clavija del ukelele?",
+      "answer": "Entre 2 y 3 vueltas limpias hacia abajo es el punto ideal. Menos de 2 vueltas puede hacer que la cuerda resbale; más de 4 vueltas crea un colchón blando que tarda días en dejar de desafinarse."
+    },
+    {
+      "question": "¿Qué pasa si enrollo una cuerda al revés (por fuera del poste)?",
+      "answer": "La clavija girará en sentido contrario al resto y la cuerda entrará en ángulo forzado a la cejuela, lo que aumenta la fricción, puede morder la ranura y hace que la afinación dé saltos bruscos."
+    },
+    {
+      "question": "¿Debo hacer un nudo en el poste para cuerdas de fluorocarbono?",
+      "answer": "Sí, es muy recomendable hacer un bucle de bloqueo pasando la punta por debajo de la cuerda tensa antes de girar, ya que el fluorocarbono es muy liso y puede escurrirse si solo atraviesa el agujero."
+    },
+    {
+      "question": "¿Se puede usar la misma técnica en ukeleles con pala 4 en línea?",
+      "answer": "En palas tipo guitarra eléctrica (4 clavijas en un solo lado), todas las cuerdas deben entrar por el lado inferior del poste (el más cercano a la cejuela) para mantener las líneas rectas sin cruzar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

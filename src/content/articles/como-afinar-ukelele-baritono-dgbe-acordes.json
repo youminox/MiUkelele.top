@@ -1,0 +1,182 @@
+{
+  "id": 46,
+  "slug": "como-afinar-ukelele-baritono-dgbe-acordes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Cómo afinar un ukelele barítono (D-G-B-E) y aprovechar acordes de guitarra",
+  "metaDescription": "Frecuencias exactas (Re3 146,8 Hz, Sol3 196 Hz, Si3 246,9 Hz, Mi4 329,6 Hz) y tabla de equivalencias para tocar de inmediato.",
+  "primaryKeyword": "como afinar ukelele baritono dgbe",
+  "secondaryKeywords": [
+    "como afinar ukelele baritono dgbe paso a paso",
+    "como afinar ukelele baritono dgbe principiantes",
+    "guia como afinar ukelele baritono dgbe"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como afinar ukelele baritono dgbe\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Barítono (30 pulgadas / 76 cm)",
+    "wood": "Caoba, Abeto o Acacia",
+    "tuning": "D3-G3-B3-E4 (Lineal)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ukelele barítono se afina de forma lineal (de la cuerda más grave a la más aguda, sin afinación reentrante) exactamente como las cuatro primeras cuerdas de una guitarra: D3 (Re3, 146,8 Hz) en la 4ª cuerda, G3 (Sol3, 196,0 Hz) en la 3ª, B3 (Si3, 246,9 Hz) en la 2ª y E4 (Mi4, 329,6 Hz) en la 1ª cuerda.",
+  "comparisonTable": {
+    "caption": "Frecuencias exactas en Hz y equivalencia de acordes entre ukelele barítono (D-G-B-E) y estándar (G-C-E-A)",
+    "headers": [
+      "Cuerda (de arriba abajo)",
+      "Nota en Barítono (D-G-B-E)",
+      "Frecuencia (La = 440 Hz)",
+      "Tipo de cuerda habitual",
+      "Forma de acorde estándar que suena en Barítono"
+    ],
+    "rows": [
+      [
+        "4ª cuerda (superior)",
+        "D3 (Re3)",
+        "146,83 Hz",
+        "Entorchada (metal sobre nailon)",
+        "Forma de G (0-2-3-2) suena como D mayor"
+      ],
+      [
+        "3ª cuerda",
+        "G3 (Sol3)",
+        "196,00 Hz",
+        "Entorchada o nailon grueso",
+        "Forma de C (0-0-0-3) suena como G mayor"
+      ],
+      [
+        "2ª cuerda",
+        "B3 (Si3)",
+        "246,94 Hz",
+        "Nailon / Nylgut / Fluorocarbono",
+        "Forma de Am (2-0-0-0) suena como Em"
+      ],
+      [
+        "1ª cuerda (inferior)",
+        "E4 (Mi4)",
+        "329,63 Hz",
+        "Nailon / Nylgut / Fluorocarbono",
+        "Forma de F (2-0-1-0) suena como C mayor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makala MK-B Barítono",
+      "badge": "Entrada Barítono",
+      "bestFor": "Guitarristas y ukelelistas que quieren estrenarse en la afinación D-G-B-E con bajo presupuesto",
+      "category": "Ukelele Barítono",
+      "sizeSpec": "Barítono (30 pulgadas / 76 cm)",
+      "woodSpec": "Agathis/caoba laminada satinada con diapasón de nogal",
+      "tuningSpec": "D3-G3-B3-E4 (afinación lineal estándar de barítono)",
+      "scaleSpec": "Escala larga de 510 mm (20 pulgadas) con 18 trastes",
+      "priceRange": "85 – 110 € / $89 – $119",
+      "keySpecs": [
+        "Monta cuerdas Aquila Super Nylgut con 4ª y 3ª entorchadas de serie",
+        "Escala de 510 mm que ofrece tensión firme y graves con cuerpo",
+        "Clavijero de engranaje preciso para estabilizar D3 y G3",
+        "Mástil ancho y cómodo ideal para manos grandes o guitarristas"
+      ],
+      "pros": [
+        "Sonido cálido y profundo muy cercano al de una guitarra clásica pequeña",
+        "Permite aplicar al instante digitaciones de las 4 primeras cuerdas de guitarra",
+        "Excelente relación calidad-precio dentro de la gama Kala/Makala"
+      ],
+      "cons": [
+        "Las cuerdas entorchadas producen un ligero ruido de roce al deslizar dedos",
+        "No incluye funda de transporte"
+      ],
+      "analysis": "El Makala MK-B es el puente perfecto para quien siente curiosidad por el sonido grave y resonante del ukelele barítono sin realizar una gran inversión. Al contar con una escala de 510 mm y venir encordado de fábrica en D-G-B-E con las dos cuerdas superiores entorchadas, ofrece desde el primer rasgueo esa profundidad acústica que recuerda a una guitarra de cuerdas de nailon, pero con la ligereza y portabilidad de un ukelele grande. Para un guitarrista, coger este modelo y tocar sus acordes habituales eliminando las dos cuerdas graves resulta totalmente intuitivo.",
+      "queryES": "Makala MK-B ukelele baritono",
+      "queryUS": "Makala MK-B baritone ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "afinacion-lineal-dgbe-explicada",
+      "heading": "Por qué el barítono se afina en D-G-B-E y no en G-C-E-A",
+      "paragraphs": [
+        "Mientras que los tamaños soprano, concierto y tenor utilizan la afinación tradicional reentrante G4-C4-E4-A4, el ukelele barítono tiene una caja de resonancia mucho mayor (alrededor de 76 cm de largo total y escala de 480 a 515 mm). Para aprovechar ese volumen de aire y evitar que las cuerdas queden excesivamente tensas o chillonas, el barítono baja una cuarta justa hacia D3-G3-B3-E4.",
+        "Además, su afinación es lineal de arriba abajo: la 4ª cuerda (Re3 a 146,8 Hz) es la más grave de todas, seguida de Sol3 (196 Hz), Si3 (246,9 Hz) y Mi4 (329,6 Hz). Esa disposición ascendente continua elimina el característico sonido agudo superior de los ukeleles pequeños y aporta unos graves cálidos muy apreciados en blues, jazz y cantautor."
+      ],
+      "callout": {
+        "label": "Atención al afinador de pinza",
+        "text": "Si tu afinador tiene un modo específico «Uke» pensado para G-C-E-A, NO lo uses con el barítono. Cámbialo siempre a modo cromático («C» / Chromatic) para que reconozca D, G, B y E."
+      }
+    },
+    {
+      "id": "como-aprovechar-acordes-de-guitarra",
+      "heading": "Cómo aprovechar al instante tus acordes de guitarra en el barítono",
+      "paragraphs": [
+        "Si ya sabes tocar la guitarra, sabes tocar el ukelele barítono en treinta segundos. Las notas al aire D-G-B-E son exactamente idénticas en altura y octava a las cuatro cuerdas inferiores (4ª, 3ª, 2ª y 1ª) de una guitarra afinada en estándar E-A-D-G-B-E.",
+        "Esto significa que cada forma de acorde de guitarra funciona directamente en el barítono simplemente ignorando la 5ª y la 6ª cuerda. Por ejemplo, tu acorde de Re mayor (D: 0-2-3-2), Sol mayor (G: 0-0-0-3), Do mayor (C: 2-0-1-0) o Mi menor (Em: 2-0-0-0) suenan exactamente en el tono real de guitarra."
+      ],
+      "bullets": [
+        "Forma de D en guitarra (0-2-3-2): en barítono sigue siendo D mayor.",
+        "Forma de G en guitarra (0-0-0-3): en barítono sigue siendo G mayor.",
+        "Forma de C en guitarra (2-0-1-0): en barítono sigue siendo C mayor (omitiendo la 5ª cuerda).",
+        "Forma de F en guitarra (3-2-1-1): en barítono es exactamente F mayor sin cejilla completa."
+      ]
+    },
+    {
+      "id": "traducir-cancioneros-de-ukelele-estandar",
+      "heading": "Cómo leer cancioneros de ukelele estándar en un barítono",
+      "paragraphs": [
+        "¿Qué pasa si vienes del ukelele concierto o tenor y buscas un cancionero con diagramas estándar G-C-E-A? Aquí es donde muchos principiantes se confunden: puedes seguir usando exactamente las mismas formas de los dedos (0-0-0-3, 0-2-3-2, 2-0-0-0, 2-0-1-0), pero el sonido resultante habrá bajado cinco semitonos (una cuarta justa).",
+        "Si tocas solo en casa, no pasa nada: la canción sonará perfectamente coherente consigo misma, solo un poco más grave y cómoda para voces masculinas o registros medios. En cambio, si tocas acompañado de otro ukelele soprano o sobre la grabación original de Spotify, tendrás que usar las digitaciones de barítono (como las de guitarra) o colocar una cejilla en el 5º traste del barítono para igualar G-C-E-A."
+      ]
+    },
+    {
+      "id": "consejos-para-afinar-cuerdas-entorchadas",
+      "heading": "Cuidados al afinar las cuerdas 4ª y 3ª entorchadas",
+      "paragraphs": [
+        "En un juego estándar de barítono, la 4ª cuerda (D3) y la 3ª (G3) suelen ser de núcleo de nailon recubierto con un entorchado metálico plateado o de bronce. Estas cuerdas ofrecen una estabilidad excelente, pero tienen un punto delicado: si tensas demasiado rápido o superas la octava correcta buscando un D4 agudo, puedes partir el núcleo o arrancar el puente.",
+        "Asegúrate siempre de que la 4ª cuerda suena grave (146,8 Hz) antes de seguir subiendo clavija. Si montas cuerdas nuevas, estíralas suavemente hacia arriba sobre el traste 12 y afina en intervalos cortos durante los dos primeros días hasta que el entorchado asiente en las ranuras de la cejuela."
+      ]
+    },
+    {
+      "id": "se-puede-afinar-un-baritono-en-gcea",
+      "heading": "¿Se puede afinar un ukelele barítono en G-C-E-A?",
+      "paragraphs": [
+        "Sí, es posible, pero nunca debes hacerlo intentando apretar las cuerdas normales de D-G-B-E cinco semitonos hacia arriba: romperías las cuerdas y someterías el mástil a una tensión peligrosa. Para afinar un barítono en G-C-E-A necesitas comprar un juego específico diseñado para ese propósito (como las Aquila Baritone High-G o Low-G en GCEA), que ajustan los grosores para mantener la tensión segura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la regla mnemotécnica para recordar D-G-B-E?",
+      "answer": "En español puedes recordar «Re-Sol-Si-Mi» o pensar directamente en las 4 cuerdas agudas de una guitarra española/acústica, que comparten exactamente las mismas notas y octavas."
+    },
+    {
+      "question": "¿Por qué mi afinador marca la nota correcta pero el barítono suena muy flojo?",
+      "answer": "Es probable que hayas afinado una octava por debajo de lo debido (por ejemplo D2 en vez de D3). Comprueba los hercios en una app o afinador: la 4ª cuerda debe vibrar en 146,8 Hz."
+    },
+    {
+      "question": "¿Puedo usar cejilla en el traste 5 del barítono para tocar con un soprano?",
+      "answer": "Sí. Al colocar un capotasto en el 5º traste, las cuerdas al aire del barítono se convierten en G4-C4-E4-A4 (en versión Low-G), permitiéndote usar exactamente los mismos diagramas que un ukelele estándar."
+    },
+    {
+      "question": "¿Qué cuerdas de repuesto debo comprar para afinación D-G-B-E?",
+      "answer": "Busca juegos etiquetados explícitamente como «Baritone Ukulele DGBE» (por ejemplo Aquila New Nylgut Baritone o D'Addario EJ88B). Incluye siempre dos cuerdas entorchadas para Re y Sol."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": 198,
+  "slug": "como-tocar-ritmo-reggae-ska-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Cómo tocar ritmo reggae y ska en ukelele: contratiempos y muteo",
+  "metaDescription": "Domina el golpe seco en los tiempos 2 y 4 (skank) usando acordes cerrados que puedes cortar al instante levantando los dedos.",
+  "primaryKeyword": "ritmo reggae ukelele",
+  "secondaryKeywords": [
+    "ritmo reggae ukelele paso a paso",
+    "ritmo reggae ukelele principiantes",
+    "guia ritmo reggae ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"ritmo reggae ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano (21\"), Concierto (23\") y Tenor (26\")",
+    "wood": "Cualquier madera con buena respuesta percusiva",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tocar ritmo reggae y ska en ukelele debes acentuar los contratiempos (los tiempos 2 y 4 en reggae lento, o cada 'y' en ska rápido) con un golpe seco y corto llamado skank. El secreto técnico es usar acordes cerrados sin cuerdas al aire (por ejemplo C en 5-4-3-3 o G en 4-2-3-2) para poder cortar el sonido al instante levantando ligeramente la presión de los dedos de la mano izquierda sin soltar las cuerdas.",
+  "comparisonTable": {
+    "caption": "Patrones rítmicos y acordes cerrados esenciales para reggae y ska en ukelele",
+    "headers": [
+      "Subgénero",
+      "Subdivisión del compás (4/4)",
+      "Dónde suena el golpe (skank)",
+      "Tempo típico (BPM)",
+      "Sensación rítmica"
+    ],
+    "rows": [
+      [
+        "Reggae Roots (half-time)",
+        "1 - 2 - 3 - 4",
+        "Golpe seco en 2 y 4 (silencio en 1 y 3)",
+        "65 – 85 BPM",
+        "Relajada, pesada y con espacio"
+      ],
+      [
+        "Reggae Doble Golpe (bubble)",
+        "1 y 2 y 3 y 4 y",
+        "Abajo-arriba rápido en 2-y y 4-y",
+        "70 – 90 BPM",
+        "Rebote clásico estilo Bob Marley"
+      ],
+      [
+        "Ska Tradicional / 2-Tone",
+        "1 y 2 y 3 y 4 y",
+        "Golpe seco en todas las 'y' (1-Y, 2-Y, 3-Y, 4-Y)",
+        "120 – 165 BPM",
+        "Energética, bailable y muy cortada"
+      ],
+      [
+        "Reggae Pop / Sublime",
+        "1 y 2 y 3 y 4 y",
+        "Tono percusivo apagado (chunk) en 1-3 + skank en 2-4",
+        "85 – 105 BPM",
+        "Groove completo tocando solo sin banda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg TM-70 Afinador y Metrónomo Combo",
+      "badge": "Herramienta Clave para Contratiempos",
+      "bestFor": "Practicar el golpe skank en los tiempos 2 y 4 manteniendo el pulso interno sin acelerar",
+      "sizeSpec": "Compacto de bolsillo (107 x 72 x 18 mm, 79 g)",
+      "woodSpec": "Compatible con cualquier instrumento acústico",
+      "tuningSpec": "Afinador cromático amplio + metrónomo de 30 a 252 BPM",
+      "scaleSpec": "Incluye función Sound Back y múltiples patrones de subdivisión (corcheas y síncopas)",
+      "priceRange": "28 – 36 € / $29 – $38",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada para ver el pulso visualmente mientras tocas",
+        "Subdivisiones rítmicas integradas ideales para entrenar contratiempos de ska y reggae",
+        "Uso simultáneo de afinador y metrónomo sin cambiar de modo",
+        "Función de transposición integrada"
+      ],
+      "pros": [
+        "Entrenar el tiempo 2 y 4 con el clic en 1-2-3-4 corrige al instante la tendencia a acelerar",
+        "Muy resistente y compacto para llevar en cualquier funda de concierto o tenor",
+        "Permite conectar micrófono de pinza externo (Korg CM-300/400) si ensayas con ruido"
+      ],
+      "cons": [
+        "El altavoz integrado es suficiente en casa, pero algo justo si ensayas con batería",
+        "Funciona con 2 pilas AAA (no recargable por USB)"
+      ],
+      "analysis": "El mayor enemigo al aprender ritmo reggae o ska en ukelele no es la mano derecha, sino el tempo: cuando dejas silencios en los tiempos 1 y 3, casi todo el mundo tiende a precipitarse y entrar antes en el tiempo 2. Practicar con un metrónomo fiable como el Korg TM-70 te permite escuchar el pulso constante en 1, 2, 3 y 4 mientras tu mano derecha golpea exclusivamente en el 2 y el 4 (o en cada 'y' en ska). Además, su modo de subdivisión en corcheas te ayuda a clavar el doble golpe 'abajo-arriba' del reggae moderno con precisión milimétrica, y al terminar la rutina puedes afinar el instrumento con el mismo aparato.",
+      "queryES": "Korg TM-70 afinador metronomo",
+      "queryUS": "Korg TM-70 tuner metronome"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-acordes-cerrados-sin-cuerdas-al-aire",
+      "heading": "El secreto número uno: por qué debes evitar las cuerdas al aire",
+      "paragraphs": [
+        "Si intentas tocar reggae usando el acorde abierto de Do mayor (0-0-0-3) y levantas los dedos después de rasguear para cortar el sonido, las tres cuerdas superiores (G, C y E) seguirán sonando al aire como una campana. Eso arruina al instante el efecto corto y seco que define al estilo.",
+        "La solución técnica es sustituir los acordes abiertos por acordes cerrados (con todas las cuerdas pisadas, usando cejillas o cuatro dedos). Por ejemplo, en lugar de C abierto (0-0-0-3), usa C en forma de La con cejilla en el traste 3 (5-4-3-3). En lugar de Am abierto (2-0-0-0), usa Am cerrado en el traste 5 (5-4-5-3) o en forma de Gm subida (5-4-5-3 / 9-9-8-7). En cuanto relajas un milímetro la presión de la mano izquierda sin despegar las yemas de las cuerdas, el sonido muere en seco."
+      ],
+      "callout": {
+        "label": "Acordes cerrados esenciales para empezar hoy",
+        "text": "C: 5-4-3-3 | F: 5-5-5-8 (o 2-0-1-0 tapando ligeramente la 3ª y 1ª al soltar) | G: 4-2-3-2 (o 7-7-7-10) | Am: 5-4-5-3 (o 9-9-8-7) | Dm: 7-5-6-5."
+      }
+    },
+    {
+      "id": "mecanica-skank-reggae",
+      "heading": "Paso a paso para clavar el golpe skank en los tiempos 2 y 4",
+      "paragraphs": [
+        "Cuenta en voz alta a velocidad lenta (unos 70 BPM): '1 - 2 - 3 - 4'. En el tiempo 1 y en el tiempo 3 no rasguees: deja que tu mano derecha baje suave sobre las cuerdas muteadas o simplemente mantén el péndulo en el aire para no perder el ritmo. En el tiempo 2 y en el tiempo 4, presiona firme el acorde con la mano izquierda justo en el instante en que la mano derecha rasguea hacia abajo con energía.",
+        "Inmediatamente después del golpe (apenas una décima de segundo más tarde), relaja los dedos izquierdos dejando las yemas apoyadas encima de las cuerdas. Ese gesto corta la vibración al instante creando el clásico '¡chak!' percusivo. Cuando te salga limpio, prueba el doble golpe reggae (bubble): en el tiempo 2 haces un rápido abajo-arriba antes de mutear."
+      ]
+    },
+    {
+      "id": "diferencia-reggae-vs-ska",
+      "heading": "Cómo pasar del reggae pausado al ska rápido en contratiempo",
+      "paragraphs": [
+        "Aunque comparten ADN jamaicano, el reggae y el ska sienten el pulso de forma distinta. En el reggae típico el golpe cae en los tiempos 2 y 4 (backbeat), dejando mucho aire entre acordes para que respire el bajo. En el ska, el tempo sube por encima de 120 BPM y el golpe se mueve a la subdivisión intermedia ('y'): cuentas '1 y 2 y 3 y 4 y', manteniendo silencio o un rasgueo fantasma hacia abajo en los números y golpeando hacia arriba (o hacia abajo con rebote rápido) en cada 'y'.",
+        "Para tocar ska cómodo durante toda una canción sin cansar la muñeca derecha, mantén el movimiento del brazo constante como un metrónomo: abajo en los números (1, 2, 3, 4 sin tocar o rozando suavemente las cuerdas muteadas) y arriba con acento claro en cada 'y'."
+      ],
+      "bullets": [
+        "Reggae: tempo lento (65–90 BPM), golpe en 2 y 4, carácter relajado.",
+        "Ska: tempo rápido (120–165 BPM), golpe en cada 'y' (8 golpes cada 2 compases), carácter enérgico.",
+        "Para ambos: muñeca muy suelta y presión izquierda intermitente (aprieta-suelta)."
+      ]
+    },
+    {
+      "id": "como-simular-bajo-tocando-solo",
+      "heading": "El truco del golpe fantasma (chunk) cuando tocas sin banda",
+      "paragraphs": [
+        "Si tocas reggae solo con tu ukelele y tu voz, dejar los tiempos 1 y 3 en silencio absoluto puede hacer que la canción suene vacía al principio. Para rellenar el groove sin perder el estilo, añade un golpe percusivo apagado (chunk o palm mute) en los tiempos 1 y 3.",
+        "Consiste en bajar el rasgueo mientras apoyas el canto de la palma derecha cerca del puente (o manteniendo la mano izquierda completamente relajada sobre las cuerdas sin pisar ningún traste). Así obtienes un 'tuc' grave y seco en el 1 y el 3, seguido del acorde brillante y corto en el 2 y el 4: 'tuc - ¡CHAK! - tuc - ¡CHAK!'."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede tocar reggae con púa en el ukelele?",
+      "answer": "Sí, muchos ukelelistas usan púa de fieltro o de nailon fino para lograr un ataque más seco y definido en el skank, aunque rasguear con la yema o uña del índice también funciona perfectamente y facilita el golpe percusivo con la palma."
+    },
+    {
+      "question": "¿Qué tamaño de ukelele suena mejor para reggae y ska?",
+      "answer": "El soprano y el concierto tienen ese ataque agudo y percusivo ideal para cortar en el skank, mientras que el tenor (sobre todo con High G) ofrece más comodidad en los trastes 4 al 10 donde se tocan muchos acordes cerrados."
+    },
+    {
+      "question": "¿Por qué me duele la mano izquierda al hacer tantos acordes cerrados?",
+      "answer": "Porque mantienes la cejilla apretada todo el tiempo. Recuerda que la mano izquierda solo debe hacer fuerza durante la fracción de segundo en que suena el acorde (en 2 y 4); durante los tiempos 1 y 3 debes relajar por completo los dedos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

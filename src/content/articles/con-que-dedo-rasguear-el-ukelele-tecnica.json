@@ -1,0 +1,183 @@
+{
+  "id": 102,
+  "slug": "con-que-dedo-rasguear-el-ukelele-tecnica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Con qué dedo rasguear el ukelele: índice, pulgar, abanico o púa de fieltro",
+  "metaDescription": "Dónde golpear exactamente (unión de mástil y cuerpo), postura relajada de muñeca y diferencias tímbricas de cada técnica.",
+  "primaryKeyword": "con que dedo se rasguea el ukelele",
+  "secondaryKeywords": [
+    "con que dedo se rasguea el ukelele paso a paso",
+    "con que dedo se rasguea el ukelele principiantes",
+    "guia con que dedo se rasguea el ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"con que dedo se rasguea el ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Púas de fieltro para ukelele (pack mixto)",
+    "Kala Felt Ukulele Picks"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Cualquier material",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El dedo más versátil y recomendado para rasguear el ukelele es el dedo índice derecho (bajando con la uña y subiendo con la yema), golpeando justo en la zona donde el mástil se une con el cuerpo (alrededor de los trastes 12-14), no directamente encima del centro de la boca. Como alternativas complementarias, el pulgar ofrece un sonido cálido para baladas, el abanico (pulgar e índice o varios dedos) aporta ritmo percusivo y la púa de fieltro da volumen uniforme sin ruido plástico.",
+  "comparisonTable": {
+    "caption": "Comparativa de técnicas de rasgueo y timbre resultante en el ukelele",
+    "headers": [
+      "Técnica / Herramienta",
+      "Parte que contacta",
+      "Timbre resultante",
+      "Dificultad inicial",
+      "Mejor uso musical"
+    ],
+    "rows": [
+      [
+        "Dedo índice (estándar)",
+        "Uña al bajar / yema al subir",
+        "Equilibrado, brillante y definido",
+        "Baja-media",
+        "Todo terreno: pop, folk, ritmos isleños"
+      ],
+      [
+        "Dedo pulgar",
+        "Lateral blando de la yema",
+        "Cálido, dulce y suave",
+        "Muy baja",
+        "Baladas, acompañamientos íntimos y bajos"
+      ],
+      [
+        "Abanico / Rasgueado triple",
+        "Meñique, anular, medio e índice",
+        "Percusivo, enérgico y lleno",
+        "Media-alta",
+        "Flamenco-ukelele, finales y ritmos rápidos"
+      ],
+      [
+        "Púa de fieltro (3 mm)",
+        "Fieltro prensado suave",
+        "Redondo, con buen volumen y cero chasquido",
+        "Baja",
+        "Quienes vienen de guitarra o buscan volumen parejo"
+      ],
+      [
+        "Púa de plástico fino",
+        "Nylon/celuloide (< 0,60 mm)",
+        "Agudo, metálico y con clic marcado",
+        "Baja",
+        "Barítono con cuerdas entorchadas o solos rápidos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pack de Púas de Fieltro para Ukelele (3 mm)",
+      "badge": "Alternativa sin dolor en dedos",
+      "bestFor": "Guitarristas acostumbrados a sujetar púa o principiantes a quienes se les engancha la uña del índice al rasguear rápido",
+      "sizeSpec": "Estándar 30 x 25 mm, grosor 3 mm",
+      "woodSpec": "Fieltro sintético o lana prensada de alta densidad",
+      "tuningSpec": "Compatible con Soprano, Concierto, Tenor y Barítono",
+      "scaleSpec": "No raya barnices ni desgasta cuerdas de nailon",
+      "priceRange": "7 – 11 € / $8 – $12",
+      "keySpecs": [
+        "Fieltro prensado rígido que mantiene su forma al rasguear",
+        "Elimina el chasquido agudo ('clic') de las púas de plástico duro",
+        "Packs habituales de 6 a 12 unidades en varios colores",
+        "Bordes biselados que resbalan con suavidad sobre cuerdas Nylgut o fluorocarbono"
+      ],
+      "pros": [
+        "Aporta un volumen muy uniforme sin castigar las uñas ni los nudillos",
+        "No deja arañazos en tapas satinadas sin golpeador",
+        "Transición muy natural para quienes vienen de la guitarra acústica"
+      ],
+      "cons": [
+        "Con el paso de los meses las puntas se deshilachan ligeramente",
+        "No sirve para técnicas mixtas de dedos y percusión simultánea (chucking)"
+      ],
+      "analysis": "Muchos guitarristas intentan rasguear su primer ukelele con una púa de plástico estándar de 0,73 mm y se decepcionan al oír un golpeteo plástico más fuerte que la propia nota. La solución más sencilla son las púas de fieltro prensado de 3 mm: mantienen la sujeción familiar entre pulgar e índice, pero imitan la calidez de la yema humana y protegen tanto las cuerdas de nailon como el barniz de la tapa.",
+      "queryES": "puas de fieltro ukelele",
+      "queryUS": "felt ukulele picks 3mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-rasguear-sweet-spot",
+      "heading": "El punto exacto (Sweet Spot): por qué no debes rasguear sobre la boca",
+      "paragraphs": [
+        "Antes de elegir el dedo, corrige la posición de tu mano derecha. Casi todo el mundo empieza rasgueando justo encima del centro de la boca porque parece lo más lógico, pero en el ukelele esa zona suele resultar incómoda y suena ligeramente hueca o descontrolada.",
+        "El punto dulce acústico está unos centímetros más arriba, exactamente sobre la unión del mástil con el cuerpo (entre los trastes 12 y 14, justo delante del borde superior de la boca). Allí las cuerdas tienen la tensión ideal para que el dedo rebote con naturalidad, el equilibrio entre graves y agudos es perfecto y no corres el riesgo de meter la mano dentro de la caja."
+      ],
+      "callout": {
+        "label": "Postura de la muñeca",
+        "text": "Imagina que tienes una gota de agua en la punta de los dedos y quieres sacudirla suavemente: el movimiento debe nacer de una rotación relajada de la muñeca y el antebrazo, nunca de encoger y estirar el codo."
+      }
+    },
+    {
+      "id": "tecnica-dedo-indice-paso-a-paso",
+      "heading": "Cómo rasguear con el dedo índice sin engancharte",
+      "paragraphs": [
+        "La técnica más extendida entre ukelelistas modernos usa el dedo índice ligeramente curvado y relajado (sin ponerlo rígido como una vara). Al bajar (downstroke), dejas que la parte exterior de la uña roce las cuatro cuerdas de arriba abajo; al subir (upstroke), la parte carnosa de la yema barre las cuerdas de abajo arriba.",
+        "El secreto para que el índice no se enganche en la cuerda La al subir es girar levemente la muñeca y tocar solo con la puntita del dedo (apenas 2 o 3 milímetros de contacto), en lugar de meter medio dedo entre las cuerdas. Si al principio notas un sonido muy áspero, relaja la presión y deja que el dedo pase casi flotando."
+      ],
+      "bullets": [
+        "Mantén los otros dedos ligeramente recogidos sin apretar el puño.",
+        "Para el famoso ritmo 'Calypso' (Abajo - Abajo - Arriba - Arriba - Abajo - Arriba), el giro fluido de muñeca hace que el brazo siga un péndulo constante.",
+        "Si necesitas un rasgueo más suave en una estrofa, usa el lateral blando del índice en lugar de la uña."
+      ]
+    },
+    {
+      "id": "pulgar-abanico-y-chucking",
+      "heading": "Pulgar, abanico y golpe percusivo (chuck): cuándo usar cada uno",
+      "paragraphs": [
+        "El pulgar derecho es el compañero perfecto para canciones tranquilas, introducciones o baladas nocturnas. Al bajar con el lateral carnoso del pulgar, eliminas el ataque agudo de la uña y obtienes un tono aterciopelado. También puedes combinar pulgar hacia abajo e índice hacia arriba para ritmos folk rápidos con mucha claridad.",
+        "Por su parte, el abanico (fan stroke) consiste en abrir la mano en cascada rápida desde el meñique o anular hasta el índice en un solo tiempo, creando un efecto de abanico rítmico espectacular en finales de canción o música latina. Y cuando quieras añadir batería acústica, practica el 'chuck': baja el índice y apoya inmediatamente el canto de la palma derecha sobre las cuerdas para mutearlas con un golpe seco."
+      ]
+    },
+    {
+      "id": "por-que-evitar-puas-plastico",
+      "heading": "Cuándo usar púa y por qué evitar las de plástico duro en soprano",
+      "paragraphs": [
+        "En un ukelele soprano, concierto o tenor con cuerdas de nailon o fluorocarbono, una púa de guitarra eléctrica o acústica (celuloide o Delrin) genera un chasquido agudo muy molesto porque el plástico duro golpea contra una cuerda blanda, además de acelerar el desgaste de los entorchados y rayar el barniz satinado de la tapa.",
+        "Si necesitas obligatoriamente sujetar una púa por comodidad física o hábito de guitarrista, elige siempre púas de fieltro de 3 mm o púas de cuero blando. La única excepción donde una púa fina de nailon (0,46 mm) funciona razonablemente bien es en ukeleles barítonos o para ejecutar punteos rápidos nota a nota (alternate picking)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta dejarse largas las uñas para rasguear el ukelele?",
+      "answer": "No hace falta tener uñas largas de guitarrista clásico. Con apenas 1 mm de uña natural en el índice ya obtienes un brillo limpio al bajar, e incluso con la uña completamente corta puedes rasguear con la piel y sonar dulce."
+    },
+    {
+      "question": "¿Por qué me duele o se me pela el dedo índice al empezar?",
+      "answer": "Es señal de que estás apretando demasiado o golpeando las cuerdas con la piel del nudillo en lugar de la punta de la uña y la yema. Relaja la muñeca, toca más superficialmente y reduce la fuerza durante los primeros días."
+    },
+    {
+      "question": "¿Es mejor rasguear con el pulgar o con el índice para un principiante?",
+      "answer": "El pulgar resulta más fácil el primer día para hacer rasgueos simples hacia abajo, pero conviene entrenar pronto el dedo índice porque te da mucha más velocidad y control en ritmos hacia arriba y abajo."
+    },
+    {
+      "question": "¿Las púas de fieltro suenan igual de fuerte que los dedos?",
+      "answer": "Suenan con un volumen muy parecido al de la yema del dedo, algo más redondo y menos brillante que la uña del índice, pero con la ventaja de mantener una intensidad muy constante en cada golpe."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

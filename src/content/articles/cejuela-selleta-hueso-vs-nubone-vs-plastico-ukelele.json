@@ -1,0 +1,172 @@
+{
+  "id": 216,
+  "slug": "cejuela-selleta-hueso-vs-nubone-vs-plastico-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Cejuela y selleta de hueso natural vs GraphTech NuBone vs plástico ABS",
+  "metaDescription": "Cómo influye la densidad del material en la transferencia de vibración hacia la tapa armónica y en la afinación suave.",
+  "primaryKeyword": "cejuela hueso vs nubone ukelele",
+  "secondaryKeywords": [
+    "cejuela hueso vs nubone ukelele paso a paso",
+    "cejuela hueso vs nubone ukelele principiantes",
+    "guia cejuela hueso vs nubone ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"cejuela hueso vs nubone ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Hueso bovino, TUSQ/NuBone y ABS",
+    "tuning": "Impacto directo en sustain y afinación",
+    "level": "Intermedio / Mejora de luthier"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre el hueso natural, GraphTech NuBone y el plástico ABS radica en su densidad molecular y capacidad para transmitir la vibración de las cuerdas hacia la tapa armónica del ukelele. El plástico ABS es blando y absorbe frecuencias, apagando el sustain. Tanto el hueso natural como el NuBone (una resina sintética de alta densidad) ofrecen una transferencia energética muy superior, mayor claridad en los armónicos y ranuras más estables para que las cuerdas no se atasquen al afinar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de materiales para cejuela (nut) y selleta (saddle) en ukelele",
+    "headers": [
+      "Material",
+      "Densidad y dureza",
+      "Transferencia de vibración (Sustain)",
+      "Consistencia interna",
+      "Estabilidad de afinación"
+    ],
+    "rows": [
+      [
+        "Plástico ABS / PVC moldeado",
+        "Baja (material poroso o blando)",
+        "Baja: absorbe parte de los armónicos agudos",
+        "Uniforme, pero propenso a marcarse con las cuerdas",
+        "Media-baja (tiende a pellizcar la cuerda)"
+      ],
+      [
+        "GraphTech NuBone / TUSQ",
+        "Alta (polímero sintético resonante)",
+        "Muy alta y uniforme en las 4 cuerdas",
+        "100% homogénea, sin poros ni vetas blandas",
+        "Excelente (baja fricción autolubricante)"
+      ],
+      [
+        "Hueso natural de buey",
+        "Muy alta (estructura orgánica rígida)",
+        "Máxima calidez, cuerpo y proyección",
+        "Variable según la pieza (requiere selección)",
+        "Muy buena si las ranuras están bien pulidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "GraphTech NuBone / Kit de Cejuela y Selleta de Hueso para Ukelele",
+      "badge": "Mejora de Luthier",
+      "bestFor": "Sustituir las piezas de plástico de fábrica en ukeleles de iniciación o gama media",
+      "sizeSpec": "Medidas estándar (cejuela ~35 mm, selleta ~53 mm; requiere ajuste fino)",
+      "woodSpec": "Polímero GraphTech NuBone o hueso natural blanqueado",
+      "tuningSpec": "Mejora el sustain y evita chasquidos al girar las clavijas",
+      "scaleSpec": "Compatible con Soprano, Concierto y Tenor (verificar ranura)",
+      "priceRange": "10 € – 18 €",
+      "keySpecs": [
+        "Aumenta notablemente el volumen acústico y la definición de cada nota",
+        "Material de alta densidad libre de burbujas internas",
+        "Fácil de lijar por la base para ajustar la altura (acción) de las cuerdas",
+        "Mejora más rentable que cambiar de clavijero en ukeleles económicos"
+      ],
+      "pros": [
+        "Transforma un ukelele de 60–90 € dándole más brillo y cola sonora",
+        "Coste muy bajo para el salto acústico que proporciona"
+      ],
+      "cons": [
+        "Casi siempre exige lijar la base con lija fina sobre una superficie plana para ajustar la altura exacta"
+      ],
+      "analysis": "Cambiar la cejuela y la selleta de plástico de un ukelele básico por un juego de GraphTech NuBone o hueso real es la modificación con mejor relación coste-beneficio que puedes hacer en casa. Al retirar la selleta blanca de plástico blando e instalar una pieza densa, la energía de la cuerda deja de perderse en la deformación del plástico y viaja directamente al puente y a la tapa armónica. Notarás al instante notas más definidas en los trastes altos y menos rozamiento al afinar.",
+      "queryES": "cejuela selleta hueso ukelele nubone",
+      "queryUS": "graphtech nubone ukulele nut saddle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-cejuela-selleta",
+      "heading": "Los dos únicos puntos donde la cuerda toca el ukelele al aire",
+      "paragraphs": [
+        "Cuando tocas una cuerda al aire (sin pisar ningún traste), la vibración útil queda delimitada exactamente entre dos piezas blancas de apenas unos milímetros: la cejuela en la base del clavijero y la selleta encajada en el puente. Toda la energía mecánica que generas con los dedos debe cruzar la selleta para hacer vibrar la tapa de madera.",
+        "Si la selleta está fabricada en plástico ABS barato (muy común en ukeleles por debajo de los 70 euros), ese material actúa como un pequeño amortiguador de goma dura: apaga los armónicos brillantes y acorta el tiempo que la nota sigue sonando (sustain). Mejorar estas dos piezas suele notarse más en el oído que cambiar a unas cuerdas más caras."
+      ]
+    },
+    {
+      "id": "hueso-natural-pros-contras",
+      "heading": "Hueso natural: el estándar de los lutieres tradicionales",
+      "paragraphs": [
+        "El hueso bovino curado y blanqueado ha sido el material predilecto en instrumentos de cuerda durante siglos. Su rigidez natural y su contenido mineral aportan un timbre orgánico, con un equilibrio muy dulce entre graves presentes y agudos cristalinos sin estridencias.",
+        "Sin embargo, al ser un material biológico, no todas las piezas de hueso son idénticas. Una pieza barata puede tener zonas más porosas cerca de la médula, lo que provocaría que una cuerda suene ligeramente más apagada que otra. Además, trabajar el hueso con lima o lija desprende un polvo fino con un olor característico que requiere ventilación y mascarilla."
+      ],
+      "callout": {
+        "label": "Dato técnico de luthier",
+        "text": "Si notas que la cuerda hace un pequeño 'clink' al girar la clavija, es señal de que la ranura de la cejuela la está pellizcando. Pasar un hilo de lija muy fina (grano 600) o lubricar el surco con un poco de grafito de lápiz soluciona el problema al instante."
+      }
+    },
+    {
+      "id": "graphtech-nubone-tusq",
+      "heading": "GraphTech NuBone y TUSQ: ingeniería sintética de alta densidad",
+      "paragraphs": [
+        "La firma canadiense GraphTech desarrolló el TUSQ y su variante NuBone (utilizada de serie por marcas como Kala, Cordoba y Flight en muchos de sus modelos) para resolver precisamente la inconsistencia del hueso natural. Se trata de un polímero sintético moldeado a alta presión y temperatura.",
+        "Al no tener vetas ni poros internos, cada milímetro de una selleta NuBone tiene exactamente la misma densidad acústica. Su superficie presenta un coeficiente de fricción muy bajo, lo que permite que las cuerdas de fluorocarbono o nylon deslicen con suavidad por las ranuras de la cejuela sin desafinarse tras un estiramiento o un cambio de temperatura."
+      ]
+    },
+    {
+      "id": "plastico-abs-cuando-basta",
+      "heading": "Plástico ABS: cuándo es aceptable y cómo identificarlo",
+      "paragraphs": [
+        "Puedes distinguir fácilmente una selleta de plástico ABS de una de hueso o NuBone dejándola caer sobre una mesa de madera o cristal desde unos 10 centímetros. El plástico suena hueco y sordo ('ploc'), mientras que el hueso y el NuBone producen un sonido agudo, seco y casi vítreo ('clic').",
+        "En un ukelele de viaje de policarbonato o ABS completo (como un Flight Travel o un Kala Waterman), el puente suele formar parte del mismo molde para resistir agua y golpes, lo cual tiene todo el sentido práctico. Pero en un ukelele de madera, sustituir el plástico por NuBone o hueso es una mejora directa y tangible."
+      ]
+    },
+    {
+      "id": "como-cambiar-selleta-casa",
+      "heading": "Consejos prácticos antes de cambiar la selleta por tu cuenta",
+      "paragraphs": [
+        "No compres una pieza sin medir antes la tuya con un calibre o regla milimetrada. Los anchos de cejuela más habituales en ukelele oscilan entre 34 mm y 36 mm (con espesor de 3 mm a 5 mm), mientras que las selletas suelen medir entre 52 mm y 55 mm de largo por 2,5 mm o 3 mm de grosor.",
+        "Para igualar la altura de acción exacta de tu ukelele antiguo, coloca la selleta original junto a la nueva, marca con un lápiz la silueta superior y rebaja únicamente la base plana de la nueva pieza frotándola en círculos sobre una lija de grano 240 apoyada en un cristal o mesa totalmente lisa."
+      ],
+      "bullets": [
+        "Mide largo, grosor y altura total de tu selleta actual antes de pedir el repuesto.",
+        "Lija siempre la base inferior plana, nunca la parte superior curvada donde apoyan las cuerdas.",
+        "Comprueba que las ranuras de la cejuela permitan alojar cuerdas Low-G si planeas usar una cuarta cuerda entorchada más gruesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Suena mejor el hueso natural o el GraphTech NuBone?",
+      "answer": "En pruebas a ciegas sobre un mismo ukelele, la diferencia entre hueso bien seleccionado y NuBone es sutil: el hueso tiende a sonar un punto más cálido y redondo en los medios, mientras que el NuBone ofrece un brillo muy homogéneo y mejor deslizamiento en la cejuela."
+    },
+    {
+      "question": "¿El cambio de selleta mejora más el sonido que el de cejuela?",
+      "answer": "Sí. La selleta transmite todas las notas (tanto al aire como pisando trastes) directamente a la tapa armónica. La cejuela solo influye en el timbre de las cuerdas tocadas al aire y en la estabilidad de la afinación."
+    },
+    {
+      "question": "¿Puedo dañar mi ukelele al cambiar la selleta?",
+      "answer": "La selleta va encajada a presión en la ranura del puente, sin pegamento, por lo que sale fácilmente con los dedos al quitar las cuerdas. La cejuela sí suele llevar una gota mínima de cola, así que conviene despegarla con cuidado golpeando suavemente con un taco de madera."
+    },
+    {
+      "question": "¿Qué marcas de ukelele traen NuBone o hueso de fábrica?",
+      "answer": "Cordoba suele montar hueso o NuBone en gamas como el 15CM y 20CM; Kala incorpora GraphTech NuBone XB desde su serie KA-15S y KA-C; y Flight utiliza hueso en sus series Natural (NUS/NUC/NUT) y superiores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

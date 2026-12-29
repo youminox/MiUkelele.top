@@ -1,0 +1,239 @@
+{
+  "id": 26,
+  "slug": "kala-ka-t-satin-mahogany-tenor-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ukeleles-tenor",
+  "title": "Kala KA-T Satin Mahogany Tenor: análisis y diferencias con KA-15T",
+  "metaDescription": "Examinamos el clásico Kala KA-T con binding crema, clavijas cromadas y proyección superior para músicos que buscan un tenor definitivo.",
+  "primaryKeyword": "kala ka-t ukelele",
+  "secondaryKeywords": [
+    "kala ka-t ukelele amazon",
+    "kala ka-t ukelele opiniones",
+    "kala ka-t precio",
+    "comprar kala ka-t ukelele"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"kala ka-t ukelele\" comparando Kala KA-T, Kala KA-15T, Cordoba 20TM en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Kala KA-T",
+    "Kala KA-15T",
+    "Cordoba 20TM"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Tenor (26\" / 66 cm)",
+    "wood": "Caoba laminada satinada + binding crema",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Intermedio / Avanzado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Kala KA-T Satin Mahogany es el ukelele tenor clásico más equilibrado de Kala para quienes quieren más refinamiento que el básico KA-15T sin llegar al precio de la gama maciza. Añade ribeteado crema protector en tapa y fondo, clavijas cromadas selladas die-cast de mayor suavidad y una proyección cálida muy estable, aunque si buscas tapa de madera sólida por poco más dinero conviene compararlo directamente con el Cordoba 20TM.",
+  "comparisonTable": {
+    "caption": "Kala KA-T frente a Kala KA-15T y Cordoba 20TM",
+    "headers": [
+      "Especificación",
+      "Kala KA-T",
+      "Kala KA-15T",
+      "Cordoba 20TM"
+    ],
+    "rows": [
+      [
+        "Madera del cuerpo",
+        "Caoba laminada satinada",
+        "Caoba laminada satinada",
+        "Tapa caoba maciza / aros laminados"
+      ],
+      [
+        "Escala y trastes",
+        "432 mm (17\") / 18 trastes",
+        "432 mm (17\") / 18 trastes",
+        "432 mm (17\") / 18 trastes"
+      ],
+      [
+        "Binding / Ribeteado",
+        "Sí (ABS crema en tapa y fondo)",
+        "No (solo roseta láser)",
+        "Roseta de madera natural"
+      ],
+      [
+        "Clavijas",
+        "Cromadas selladas die-cast",
+        "Abiertas estándar",
+        "Plateadas botones perlados"
+      ],
+      [
+        "Cejuela y selleta",
+        "Graph Tech NuBone",
+        "Graph Tech NuBone",
+        "Hueso compuesto"
+      ],
+      [
+        "Precio aprox.",
+        "145 – 175 € / $139 – $169",
+        "110 – 135 € / $99 – $125",
+        "190 – 245 € / $199 – $249"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-T Satin Mahogany Tenor",
+      "badge": "Modelo Analizado",
+      "bestFor": "Músicos que buscan un tenor robusto, bien acabado y con clavijas precisas para años de uso",
+      "sizeSpec": "Tenor (26\" / 66.4 cm)",
+      "woodSpec": "Caoba laminada satinada con ribeteado crema",
+      "tuningSpec": "G-C-E-A (admite High G y Low G)",
+      "scaleSpec": "432 mm (17 pulgadas) / 18 trastes",
+      "priceRange": "145 – 175 € / $139 – $169",
+      "keySpecs": [
+        "Binding crema alrededor de tapa y fondo que refuerza los bordes contra golpes",
+        "Clavijas cromadas selladas die-cast de giro suave y estable",
+        "Cejuela y selleta Graph Tech NuBone + cuerdas Aquila Super Nylgut",
+        "Acabado satinado de poro abierto que favorece la vibración libre"
+      ],
+      "pros": [
+        "Clavijero notablemente más preciso y duradero que el de la serie KA-15",
+        "Estética clásica atemporal con ribeteado crema muy limpio",
+        "Resiste viajes y cambios de clima sin problemas gracias a la caoba laminada"
+      ],
+      "cons": [
+        "Cuerpo completamente laminado (no tiene tapa maciza como el Cordoba 20TM)",
+        "No incluye funda de serie"
+      ],
+      "analysis": "El Kala KA-T es el modelo con el que Kala construyó su reputación mundial en el formato tenor antes de lanzar las gamas económicas KA-15. A primera vista parece similar al KA-15T, pero al cogerlo en las manos notas la diferencia de categoría: el ribeteado crema (binding) protege las aristas de la tapa contra pequeños golpes cotidianos y le da un aspecto de instrumento serio. Además, sus clavijas selladas die-cast ofrecen una relación de giro mucho más fina y constante, facilitando afinaciones milimétricas sin saltos. Su sonido es cálido, con cuerpo y una proyección muy equilibrada tanto en rasgueo como en fingerpicking.",
+      "queryES": "kala ka-t ukelele tenor",
+      "queryUS": "kala ka-t satin mahogany tenor ukulele"
+    },
+    {
+      "name": "Kala KA-15T Satin Mahogany",
+      "badge": "Hermano Económico",
+      "bestFor": "Principiantes con presupuesto más ajustado que quieren empezar directamente en tamaño tenor",
+      "sizeSpec": "Tenor (26\" / 66.4 cm)",
+      "woodSpec": "Caoba laminada satinada sin binding",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "432 mm (17 pulgadas) / 18 trastes",
+      "priceRange": "110 – 135 € / $99 – $125",
+      "keySpecs": [
+        "Misma escala de 432 mm, 18 trastes y cejuela NuBone que el KA-T",
+        "Roseta grabada a láser sin ribeteado lateral",
+        "Clavijas de engranaje abierto estándar",
+        "Cuerdas Aquila Super Nylgut de fábrica"
+      ],
+      "pros": [
+        "Entre 30 y 40 euros más barato que el KA-T",
+        "Sonido y comodidad de mástil prácticamente idénticos",
+        "Excelente puerta de entrada al tamaño tenor"
+      ],
+      "cons": [
+        "Clavijas algo más sencillas y bordes sin protección de binding",
+        "Estética más austera"
+      ],
+      "analysis": "El Kala KA-15T comparte exactamente las mismas dimensiones, maderas laminadas, cejuela NuBone y cuerdas Aquila que el KA-T. Eso significa que, con los ojos cerrados, la diferencia acústica entre ambos es mínima. El ahorro de unos 35 euros se consigue eliminando el binding crema alrededor del cuerpo, sustituyendo la roseta tradicional por un grabado láser y montando clavijas abiertas más económicas. Si tu presupuesto es estricto y solo te interesa cómo suena y se toca, el KA-15T es una compra inteligente; si valoras la durabilidad estética del binding y unas clavijas selladas más suaves, el KA-T justifica la diferencia.",
+      "queryES": "kala ka-15t ukelele tenor",
+      "queryUS": "kala ka-15t satin mahogany tenor ukulele"
+    },
+    {
+      "name": "Cordoba 20TM Tenor",
+      "badge": "Alternativa Tapa Maciza",
+      "bestFor": "Quienes prefieren invertir un poco más para conseguir tapa armónica de madera maciza",
+      "sizeSpec": "Tenor (26\" / 66 cm)",
+      "woodSpec": "Tapa de caoba maciza + aros y fondo laminados",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "432 mm (17 pulgadas) / 18 trastes",
+      "priceRange": "190 – 245 € / $199 – $249",
+      "keySpecs": [
+        "Tapa sólida de caoba con mayor riqueza armónica y sustain",
+        "Roseta clásica de madera incrustada",
+        "Diapasón de pau ferro con 18 trastes bien nivelados",
+        "Acabado satinado natural muy cálido"
+      ],
+      "pros": [
+        "Sonido más abierto, dinámico y con más matices gracias a la tapa maciza",
+        "Construcción muy cuidada en trastes y puente",
+        "Buena transición hacia instrumentos profesionales"
+      ],
+      "cons": [
+        "Cuesta entre 45 y 70 euros más que el Kala KA-T",
+        "Requiere algo más de cuidado frente a sequedad extrema que un cuerpo 100% laminado"
+      ],
+      "analysis": "Cuando el presupuesto sube hacia los 200 euros, el Cordoba 20TM se convierte en el rival natural del Kala KA-T. Mientras que el Kala apuesta por la robustez todoterreno de la caoba laminada con acabados refinados, el Cordoba 20TM da el salto a una tapa armónica de caoba maciza. En la práctica, esa tapa sólida aporta mayor sensibilidad al pulsar suavemente con los dedos y un timbre que gana profundidad con los meses de uso. Si vas a tocar sobre todo en casa o estudio y puedes cuidar mínimamente la humedad, el 20TM ofrece un escalón sonoro superior; si necesitas un tenor resistente para llevar a todas partes, el Kala KA-T sigue siendo más práctico.",
+      "queryES": "cordoba 20tm ukelele tenor",
+      "queryUS": "cordoba 20tm tenor ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-reales-ka-t-vs-ka-15t",
+      "heading": "Kala KA-T frente a KA-15T: en qué se va exactamente la diferencia de precio",
+      "paragraphs": [
+        "Es la duda más repetida entre compradores de Kala en Amazon: ambos son tenor de 26 pulgadas, ambos tienen escala de 432 mm, 18 trastes, cuerpo de caoba laminada satinada y cejuela NuBone. Sin embargo, el KA-T cuesta alrededor de 35 euros más.",
+        "La diferencia está en la categoría de acabados y herrajes. El KA-T incorpora binding crema en tapa y fondo (una tira de ABS que no solo embellece sino que protege las esquinas del instrumento frente a golpes laterales), roseta tradicional y clavijas cromadas selladas die-cast. Las clavijas selladas mantienen mejor la grasa interna, cogen menos polvo y ofrecen un giro más fino al afinar."
+      ]
+    },
+    {
+      "id": "comportamiento-con-high-g-y-low-g",
+      "heading": "Rendimiento del Kala KA-T con afinación estándar y con Low G",
+      "paragraphs": [
+        "De fábrica, el Kala KA-T llega montado con cuerdas Aquila Super Nylgut en afinación reentrante High G (Sol4-Do4-Mi4-La4). Con esa configuración entrega un sonido brillante, alegre y con buena proyección en acordes abiertos.",
+        "Sin embargo, muchos músicos compran el KA-T específicamente para pasarlo a afinación Low G (Sol3 grave en la cuarta cuerda). La caja de tamaño tenor tiene el volumen interno suficiente para que esa cuarta cuerda grave suene llena y equilibrada sin apagar las agudas. Si montas una cuerda Low G entorchada de unos 0.036\", comprueba simplemente que desliza suave por la cejuela NuBone."
+      ],
+      "callout": {
+        "label": "Versión electroacústica KA-TE",
+        "text": "Si necesitas enchufar tu ukelele a un amplificador o mesa de mezclas, Kala ofrece el modelo KA-TE: es exactamente el mismo instrumento que el KA-T pero con previo activo UK-300TR y afinador integrado en el aro."
+      }
+    },
+    {
+      "id": "ergonomia-y-tacto-del-mastil",
+      "heading": "Ergonomía del mástil, acción y comodidad en sesiones largas",
+      "paragraphs": [
+        "El mástil de caoba del Kala KA-T tiene un perfil en C suave con acabado satinado mate que nunca se vuelve pegajoso aunque toques en verano. Sus 35.5 mm de ancho en cejuela y sus 432 mm de escala dejan espacio generoso entre trastes para colocar acordes con cejilla sin amontonar los dedos.",
+        "La altura de cuerdas (acción) viene bien calibrada de fábrica para un término medio cómodo entre rasgueo fuerte y punteos limpios, y la entonación hasta el traste 12 se mantiene muy precisa gracias a la compensación en la selleta."
+      ]
+    },
+    {
+      "id": "accesorios-recomendados-para-ka-t",
+      "heading": "Qué accesorios añadir al comprar un Kala KA-T suelto",
+      "paragraphs": [
+        "Dado que el KA-T estándar se envía en caja de cartón sin funda, conviene añadir una funda acolchada de tamaño Tenor (26\") de 15 a 20 mm como la Gator Transit o la Kala Sonoma Coast para protegerlo en traslados.",
+        "Completa el equipo con un afinador de pinza rápido (Snark ST-8 o D'Addario PW-CT-12) y, si tocas de pie, una correa con gancho a la boca o la instalación de un botón de correa en el tacón trasero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir el Kala KA-T Satin Mahogany Tenor",
+    "paragraphs": [
+      "El Kala KA-T es el ukelele tenor todoterreno perfecto si buscas un instrumento elegante, duradero y libre de complicaciones de humedad para tocar a diario durante años. Supera al KA-15T en clavijas y protección de bordes, manteniendo un precio muy razonable.",
+      "Si tu prioridad absoluta es el presupuesto más bajo posible, quédate con el Kala KA-15T. Si por el contrario quieres dar el salto a la resonancia superior de una tapa de madera maciza, estira el presupuesto hasta el Cordoba 20TM."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Kala KA-T es de madera maciza o laminada?",
+      "answer": "Es de caoba laminada satinada (tapa, aros y fondo). Eso lo hace muy estable frente a cambios de humedad y temperatura, aunque con menos complejidad armónica que modelos de tapa sólida como el Cordoba 20TM."
+    },
+    {
+      "question": "¿Qué funda necesito para el Kala KA-T?",
+      "answer": "Necesitas específicamente una funda o estuche de tamaño Tenor (26 pulgadas). Las fundas de concierto (23\") se quedan cortas y forzarían la pala."
+    },
+    {
+      "question": "¿Merece la pena pagar la diferencia respecto al Kala KA-15T?",
+      "answer": "Sí si valoras unas clavijas selladas más suaves y duraderas, así como el ribeteado crema que protege los bordes de la madera y mejora mucho la estética."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

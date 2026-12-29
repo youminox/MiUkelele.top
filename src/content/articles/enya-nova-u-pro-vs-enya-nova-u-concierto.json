@@ -1,0 +1,213 @@
+{
+  "id": 281,
+  "slug": "enya-nova-u-pro-vs-enya-nova-u-concierto",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ukeleles-tenor",
+  "title": "Enya Nova U Pro Tenor vs Enya Nova U Concierto: ¿cuál conviene?",
+  "metaDescription": "Comparamos la versión Pro de 26\" con trastes metálicos frente al Concierto 23\": diferencias de volumen, tacto y presupuesto.",
+  "primaryKeyword": "enya nova u pro vs nova u",
+  "secondaryKeywords": [
+    "enya nova u pro vs nova u amazon",
+    "enya nova u pro vs nova u opiniones",
+    "enya nova u pro precio",
+    "comprar enya nova u pro vs nova u"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"enya nova u pro vs nova u\" comparando Enya Nova U Pro, Enya Nova U 23 en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Enya Nova U Pro",
+    "Enya Nova U 23"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Tenor (26\" / 66 cm) vs Concierto (23\" / 58 cm)",
+    "wood": "Compuesto policarbonato + fibra de carbono",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante a Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Enya Nova U Pro (Tenor 26\") compensa frente al Enya Nova U Concierto (23\") si tocas a diario, tienes manos grandes, quieres instalar cuerda Low-G o necesitas trastes metálicos reales para mayor sustain y cero desgaste. El Nova U Concierto sigue siendo mejor compra si priorizas portabilidad extrema, ligereza para viajar y gastar menos de 95 euros con estuche completo.",
+  "comparisonTable": {
+    "caption": "Duelo técnico: Enya Nova U Pro (Tenor) frente a Enya Nova U 23 (Concierto)",
+    "headers": [
+      "Especificación",
+      "Enya Nova U Pro (Tenor)",
+      "Enya Nova U 23 (Concierto)"
+    ],
+    "rows": [
+      [
+        "Tamaño y longitud total",
+        "Tenor 26\" (66 cm)",
+        "Concierto 23\" (58 cm)"
+      ],
+      [
+        "Longitud de escala",
+        "432 mm (17\")",
+        "380 mm (15\")"
+      ],
+      [
+        "Material de trastes",
+        "19 trastes metálicos de níquel-plata + traste cero",
+        "18 trastes moldeados en compuesto carbono"
+      ],
+      [
+        "Ancho de cejuela",
+        "36,5 mm (espacio amplio entre cuerdas)",
+        "35 mm (estándar compacto)"
+      ],
+      [
+        "Compatibilidad Low-G",
+        "Excelente (admite entorchadas sin desgaste)",
+        "Limitada (cuerda entorchada marca los trastes)"
+      ],
+      [
+        "Cuerdas de serie",
+        "D'Addario EJ87 Titanium / Enya Fluorocarbono",
+        "Enya Fluorocarbono"
+      ],
+      [
+        "Peso aproximado",
+        "~680 g",
+        "~520 g"
+      ],
+      [
+        "Precio orientativo",
+        "125 – 155 €",
+        "75 – 95 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Enya Nova U Pro (Tenor 26\")",
+      "badge": "Ganador en tacto y sonido",
+      "bestFor": "Músicos exigentes, manos grandes, fingerstyle y afinación Low-G",
+      "sizeSpec": "Tenor 26\" (66 cm)",
+      "woodSpec": "Policarbonato con 30% fibra de carbono de alta rigidez",
+      "tuningSpec": "G-C-E-A (High-G o Low-G)",
+      "scaleSpec": "432 mm (17\") / 19 trastes metálicos",
+      "priceRange": "125 – 155 €",
+      "keySpecs": [
+        "Trastes metálicos reales con extremos redondeados y traste cero (Zero-Fret)",
+        "Cejuela y selleta desmontables para personalizar la acción",
+        "Caja más amplia con mayor proyección en graves medios",
+        "Incluye estuche rígido EVA, correa, cejilla y juego extra de cuerdas"
+      ],
+      "pros": [
+        "Sin desgaste prematuro de trastes aunque toques 2 horas diarias",
+        "Sustain y claridad superior en punteos por encima del traste 7",
+        "Espacio generoso en cejuela (36,5 mm) ideal para dedos gruesos"
+      ],
+      "cons": [
+        "Cuesta alrededor de 50 euros más que el modelo Concierto",
+        "Más voluminoso y ligeramente más pesado en mochila de mano"
+      ],
+      "analysis": "El Enya Nova U Pro nace precisamente para responder a la única queja seria de los guitarristas y ukelelistas avanzados que probaban el Nova U original: el tacto y desgaste de los trastes moldeados. Al incorporar trastes metálicos tradicionales de níquel-plata junto a un traste cero (Zero-Fret), la sensación bajo los dedos cambia por completo. Las notas ligadas (hammer-on, pull-off y vibrato) deslizan con suavidad profesional y las cuerdas al aire suenan exactamente igual de brillantes que las notas pisadas. Su escala de 432 mm entrega mayor tensión y un volumen acústico que llena una habitación sin esfuerzo, convirtiéndose en una plataforma excelente para montar una cuarta cuerda Low-G.",
+      "queryES": "Enya Nova U Pro tenor ukelele",
+      "queryUS": "Enya Nova U Pro tenor ukulele"
+    },
+    {
+      "name": "Enya Nova U 23 (Concierto)",
+      "badge": "Ganador en portabilidad y precio",
+      "bestFor": "Viajeros, principiantes y quienes buscan ligereza por debajo de 95 €",
+      "sizeSpec": "Concierto 23\" (58 cm)",
+      "woodSpec": "Policarbonato con 30% fibra de carbono",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "380 mm (15\") / 18 trastes moldeados",
+      "priceRange": "75 – 95 €",
+      "keySpecs": [
+        "Perfil ultra delgado y ligero (~520 g) fácil de transportar",
+        "Boca lateral (soundport) orientada al oído del intérprete",
+        "Resistente a lluvia ligera, humedad playera y cambios térmicos",
+        "Pack completo con estuche rígido EVA a medida, correa y cejilla"
+      ],
+      "pros": [
+        "Relación prestaciones-precio difícil de batir con todos los accesorios",
+        "Muy cómodo para abrazar durante horas gracias a sus bordes biselados",
+        "Acción baja de fábrica que facilita acordes con cejilla a principiantes"
+      ],
+      "cons": [
+        "Trastes del mismo polímero que pueden marcarse con cuerdas entorchadas",
+        "Menor proyección de graves que el formato Tenor de 26 pulgadas"
+      ],
+      "analysis": "El Enya Nova U 23 sigue siendo el rey indiscutible como ukelele todoterreno por debajo de los 100 euros. Su tamaño concierto de 23 pulgadas y su peso cercano al medio kilo permiten colgarlo de la mochila o meterlo en la maleta de cabina sin ocupar espacio. Aunque sus trastes están moldeados en el propio compuesto de carbono, para un uso recreativo o de nivel principiante-intermedio con cuerdas lisas de fluorocarbono o nailon duran años sin dar problemas. El sonido es vivo, brillante y con buena definición gracias a su fondo arqueado y la boca lateral que proyecta directamente hacia el músico.",
+      "queryES": "Enya Nova U 23 concierto ukelele",
+      "queryUS": "Enya Nova U concert 23 ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-trastes",
+      "heading": "La diferencia decisiva: trastes metálicos con Zero-Fret vs trastes moldeados",
+      "paragraphs": [
+        "Más allá del tamaño de la caja, el salto técnico más importante entre el Nova U 23 y el Nova U Pro está en el diapasón. El modelo Concierto estándar moldea los 18 trastes en una sola pieza junto con el mástil de policarbonato y fibra de carbono. Eso garantiza que jamás salten los bordes metálicos por sequedad, pero tiene dos pegas: el tacto al hacer vibrato o bends es algo más áspero y, si montas cuerdas metálicas o entorchadas (como una Low-G), acabarás haciendo surcos en los primeros trastes.",
+        "El Enya Nova U Pro soluciona ambos aspectos instalando trastes reales de alpaca (níquel-plata) y añadiendo un traste cero justo delante de la cejuela. Gracias al traste cero, la altura de las cuerdas en el primer traste es ultrabaja y uniforme, facilitando enormemente los acordes difíciles como Fa mayor (F) o Si bemol (Bb)."
+      ],
+      "callout": {
+        "label": "Nota de lutier",
+        "text": "Si planeas usar cuerdas Low-G entorchadas en bronce o plata, descarta el Concierto estándar y ve directo al Nova U Pro para evitar desgastar los trastes en pocos meses."
+      }
+    },
+    {
+      "id": "volumen-y-escala",
+      "heading": "Escala de 432 mm frente a 380 mm: cómo cambia el sonido y la ergonomía",
+      "paragraphs": [
+        "Pasar de 380 mm (Concierto) a 432 mm (Tenor) supone ganar 52 milímetros de longitud vibrante. En términos acústicos, el Nova U Pro ofrece un rango dinámico más amplio, unos medios más cálidos (300-600 Hz) y bastante más sustain cuando dejas sonar un acorde arpegiado.",
+        "En ergonomía, esos 5 cm extra también ensanchan la distancia entre los trastes 1 al 5. Si tienes dedos anchos o vienes de tocar la guitarra acústica, el diapasón de 36,5 mm en cejuela del Pro evita que apagues sin querer la cuerda vecina. Por el contrario, personas de complexión pequeña o niños a partir de 9 años suelen sentirse mucho más ágiles en el Nova U 23."
+      ]
+    },
+    {
+      "id": "cuerdas-y-afinacion",
+      "heading": "Cuerdas de fábrica y comportamiento ante cambios de temperatura",
+      "paragraphs": [
+        "Ambos modelos presumen de estabilidad climática extrema al estar fabricados con un 30 % de fibra de carbono estructural. No importa si pasas de una habitación con aire acondicionado a una terraza a 35 °C: el mástil no se arquea ni la tapa se hunde.",
+        "De fábrica, el Concierto monta cuerdas de fluorocarbono de la propia marca Enya (claras y suaves), mientras que el Pro suele equipar cuerdas D'Addario EJ87 Titanium o fluorocarbono de mayor tensión, diseñadas para exprimir el brillo y la proyección extra de su caja de 26 pulgadas."
+      ]
+    },
+    {
+      "id": "version-acousticplus",
+      "heading": "¿Y si añado AcousticPlus? Comparativa de valor",
+      "paragraphs": [
+        "Tanto el Nova U 23 como el Nova U Pro existen en variantes AcousticPlus con el sistema interno de efectos (reverb, delay y chorus) y pastilla piezoeléctrica. En el caso del Pro Tenor, la caja más grande resuena de maravilla con la reverb activada, creando un colchón armónico muy agradable para tocar solo.",
+        "Sin embargo, la versión pasiva de ambos sigue siendo la opción más sensata si ya tienes un amplificador en casa o simplemente buscas un ukelele ligero para llevar a cualquier parte sin preocuparte de cargar baterías por USB-C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido según tu perfil de uso",
+    "paragraphs": [
+      "Elige el Enya Nova U Pro Tenor si ya tienes claro que el ukelele es tu instrumento principal, tocas fingerstyle, tienes manos medianas-grandes o quieres experimentar con afinación Low-G. Pagar esos ~50 euros extra por trastes metálicos reales, mejor cejuela y mayor volumen se amortiza en comodidad desde la primera semana.",
+      "Elige el Enya Nova U 23 Concierto si buscas tu primer ukelele moderno por debajo de 100 euros, quieres un segundo instrumento indestructible para llevar de vacaciones o prefieres un tamaño más compacto y manejable para tocar en el sofá."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Enya Nova U Pro pesa mucho más que el Nova U Concierto?",
+      "answer": "Pesa unos 160 gramos más (alrededor de 680 g frente a 520 g del Concierto). Sigue siendo más ligero que muchos tenores de madera maciza con alma metálica, pero se nota más largo y sólido al sujetarlo."
+    },
+    {
+      "question": "¿Se puede usar el Nova U 23 sin funda en la playa?",
+      "answer": "Sí, el compuesto de fibra de carbono resiste humedad, salpicaduras y calor sin agrietarse. Solo procura enjuagar con un paño húmedo la arena de los clavijeros metálicos si ha estado expuesto en la playa."
+    },
+    {
+      "question": "¿Merece la pena cambiar del Nova U 23 al Nova U Pro si ya tengo el primero?",
+      "answer": "Solo si notas que los trastes moldeados se te quedan cortos para hacer ligados expresivos, si quieres pasar a tamaño Tenor con Low-G o si buscas mayor volumen acústico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

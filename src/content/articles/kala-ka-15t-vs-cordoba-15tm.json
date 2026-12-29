@@ -1,0 +1,219 @@
+{
+  "id": 269,
+  "slug": "kala-ka-15t-vs-cordoba-15tm",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ukeleles-tenor",
+  "title": "Kala KA-15T vs Cordoba 15TM: comparativa de tenores de caoba",
+  "metaDescription": "Duelo directo entre los dos tenores de entrada líderes en Amazon: tacto del mástil, graves en Low-G, estética y relación calidad-precio.",
+  "primaryKeyword": "kala ka-15t vs cordoba 15tm",
+  "secondaryKeywords": [
+    "kala ka-15t vs cordoba 15tm amazon",
+    "kala ka-15t vs cordoba 15tm opiniones",
+    "kala ka-15t precio",
+    "comprar kala ka-15t vs cordoba 15tm"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en \"kala ka-15t vs cordoba 15tm\" comparando Kala KA-15T, Cordoba 15TM en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Kala KA-15T",
+    "Cordoba 15TM"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Tenor (escala 17\" / 432 mm)",
+    "wood": "Caoba laminada satinada",
+    "tuning": "G-C-E-A (High-G de serie, apto Low-G)",
+    "level": "Principiante e intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Kala KA-15T y el Cordoba 15TM son los dos tenores de caoba laminada más fiables para empezar o tener un segundo instrumento todoterreno. El Kala KA-15T gana ligeramente en precio ajustado, brillo percusivo y disponibilidad en kits, mientras que el Cordoba 15TM destaca por su estética clásica (roseta de abulón y ribetes crema), un perfil de mástil un punto más fino y una calidez muy agradable en fingerpicking.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Kala KA-15T frente a Cordoba 15TM",
+    "headers": [
+      "Especificación",
+      "Kala KA-15T",
+      "Cordoba 15TM"
+    ],
+    "rows": [
+      [
+        "Maderas del cuerpo",
+        "Caoba laminada satinada",
+        "Caoba laminada satinada"
+      ],
+      [
+        "Escala / Trastes",
+        "17\" (432 mm) / 18 trastes",
+        "17\" (432 mm) / 18 trastes"
+      ],
+      [
+        "Ancho de cejuela",
+        "35 mm (1.375\")",
+        "35 mm (1.375\")"
+      ],
+      [
+        "Cejuela y selleta",
+        "GraphTech NuBone",
+        "Compuesto estándar"
+      ],
+      [
+        "Ornamentación",
+        "Roseta grabada láser sin binding",
+        "Roseta de abulón y ribetes crema"
+      ],
+      [
+        "Cuerdas de serie",
+        "Aquila Super Nylgut",
+        "Aquila New Nylgut"
+      ],
+      [
+        "Precio habitual",
+        "95 € - 125 €",
+        "115 € - 145 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15T",
+      "badge": "Líder en Precio y Kits",
+      "bestFor": "Quienes buscan el tenor más económico de marca reconocida sin sacrificar afinación",
+      "sizeSpec": "Tenor estándar (66 cm de largo total)",
+      "woodSpec": "Tapa, aros y fondo de caoba laminada en acabado satinado sobrio",
+      "tuningSpec": "G-C-E-A con clavijero cromado sellado de buena retención",
+      "scaleSpec": "17\" (432 mm), 18 trastes (14 al cuerpo)",
+      "priceRange": "95 € - 125 € / $99 - $129",
+      "keySpecs": [
+        "Cejuela y selleta GraphTech NuBone para transferencia limpia de vibración",
+        "Cuerdas Aquila Super Nylgut instaladas de fábrica",
+        "Roseta grabada a láser con motivos polinesios discretos",
+        "Disponible en versión suelta o pack con funda, afinador y correa"
+      ],
+      "pros": [
+        "Suele costar entre 15 € y 25 € menos que el Cordoba 15TM",
+        "Cejuela NuBone de mejor material que el plástico básico",
+        "Sonido con pegada en medios ideal para rasgueo rítmico"
+      ],
+      "cons": [
+        "Acabado visual más austero sin ribetes en los bordes",
+        "Algunos lotes requieren hidratar el diapasón al sacarlo de la caja"
+      ],
+      "analysis": "El Kala KA-15T traslada la fórmula del famosísimo KA-15S al formato tenor de 17 pulgadas. Su gran virtud es la honestidad constructiva: elimina adornos costosos como ribetes de plástico o incrustaciones de nácar para concentrar el presupuesto en un mástil recto, trastes bien asentados y componentes funcionales como la cejuela GraphTech NuBone. Al rasguear acordes abiertos, el KA-15T proyecta un tono seco, equilibrado y con un ataque definido que funciona de maravilla tanto con la 4ª cuerda High-G original como al cambiar a un juego Low-G entorchado. Además, si buscas un paquete listo para regalar o empezar sin comprar nada aparte, los packs de Kala suelen ofrecer mejor relación valor-precio.",
+      "queryES": "Kala KA-15T ukelele tenor",
+      "queryUS": "Kala KA-15T tenor ukulele"
+    },
+    {
+      "name": "Cordoba 15TM",
+      "badge": "Ganador en Estética y Tacto",
+      "bestFor": "Intérpretes que priorizan un mástil estilizado, acabado elegante y calidez de guitarra clásica",
+      "sizeSpec": "Tenor estándar (66 cm de largo total)",
+      "woodSpec": "Caoba laminada con ribetes crema en tapa/fondo y roseta de abulón",
+      "tuningSpec": "G-C-E-A con clavijero plateado de botones perlados",
+      "scaleSpec": "17\" (432 mm), 18 trastes (14 al cuerpo)",
+      "priceRange": "115 € - 145 € / $119 - $149",
+      "keySpecs": [
+        "Ribete (binding) color crema que protege los cantos del cuerpo",
+        "Roseta de abulón sintético y detalles visuales de lutería española",
+        "Mástil en perfil C delgado con acabado satinado suave",
+        "Cuerdas Aquila New Nylgut montadas de serie"
+      ],
+      "pros": [
+        "Aspecto mucho más refinado y cercano a gamas superiores",
+        "El ribete protege los bordes de pequeños golpes cotidianos",
+        "Mástil ligeramente más cómodo para cambios rápidos con cejilla"
+      ],
+      "cons": [
+        "Precio ligeramente superior al Kala KA-15T",
+        "Cejuela y selleta de material compuesto estándar"
+      ],
+      "analysis": "El Cordoba 15TM compite en la misma franja acústica que el Kala KA-15T, pero gana puntos claros nada más sacarlo de la caja gracias a su presencia visual y al tacto de su mástil. Los ribetes en color crema no solo enmarcan la caoba laminada dándole un aire de instrumento más caro, sino que también refuerzan las aristas del cuerpo frente a roces con mesas o cremalleras. En la mano izquierda, el mástil de Cordoba resulta un punto más estilizado y ágil para guitarristas o personas con manos medianas que buscan comodidad en acordes como Bb o Bm. Acústicamente entrega unos medios ligeramente más dulces y redondos, muy agradecidos al tocar arpegios con los dedos.",
+      "queryES": "Cordoba 15TM ukelele tenor",
+      "queryUS": "Cordoba 15TM tenor ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-sonido-proyeccion",
+      "heading": "Sonido cara a cara: brillo de Kala frente a calidez de Cordoba",
+      "paragraphs": [
+        "Puestos lado a lado con cuerdas similares (ambos salen de fábrica con Aquila Nylgut), el Kala KA-15T y el Cordoba 15TM suenan sorprendentemente parejos en volumen bruto, ya que comparten escala de 432 mm y caja de caoba laminada. Sin embargo, al prestar atención a los matices se aprecia la personalidad de cada marca.",
+        "El Kala KA-15T tiende a un perfil algo más seco y percusivo, con un ataque rápido que destaca al rasguear ritmos pop o reggae. El Cordoba 15TM, gracias a un varetaje ligeramente distinto heredado de su línea clásica, ofrece un timbre un poco más cálido y redondo en los medios, suavizando el chasquido inicial."
+      ],
+      "callout": {
+        "label": "Dato sobre las cejuelas",
+        "text": "El Kala KA-15T incluye de serie cejuela y selleta GraphTech NuBone, un polímero de alta densidad que transmite mejor las frecuencias agudas que el plástico ABS estándar."
+      }
+    },
+    {
+      "id": "ergonomia-mastil-y-trastes",
+      "heading": "Comodidad del mástil y acabado de trastes",
+      "paragraphs": [
+        "Ambos modelos cuentan con una anchura de cejuela de 35 mm y 18 trastes con unión al cuerpo en el traste 14. Esto significa que la separación entre cuerdas y la distancia entre trastes es prácticamente idéntica sobre el papel.",
+        "La diferencia real está en el grosor trasero del mástil (el perfil). El Cordoba 15TM presenta un perfil en 'C' ligeramente más delgado y redondeado, mientras que el Kala KA-15T se siente un milímetro más lleno en la palma de la mano. Ninguno es incómodo, pero quienes tienen manos pequeñas o vienen de guitarra eléctrica suelen sentirse en casa más rápido con el Cordoba."
+      ]
+    },
+    {
+      "id": "comportamiento-con-low-g",
+      "heading": "Cómo responden ambos modelos si cambias a afinación Low-G",
+      "paragraphs": [
+        "Muchos músicos eligen un ukelele tenor precisamente para instalar una 4ª cuerda Low-G (Sol3 grave en lugar de Sol4 agudo) y ganar media octava de registro grave para arreglos instrumentales o acompañamiento vocal.",
+        "Tanto el KA-15T como el 15TM soportan perfectamente una cuerda Low-G de fluorocarbono o entorchada ligera sin que el mástil se venza, gracias a la rigidez de su construcción laminada. Eso sí, en cualquiera de los dos te recomendamos revisar si la ranura de la 4ª cuerda en la cejuela necesita un repaso mínimo con una lija fina doblada si instalas una cuerda entorchada gruesa."
+      ]
+    },
+    {
+      "id": "control-calidad-y-durabilidad",
+      "heading": "Control de calidad en Amazon y resistencia al clima",
+      "paragraphs": [
+        "Al estar fabricados íntegramente en caoba laminada con acabado satinado de poliuretano fino, tanto el Kala KA-15T como el Cordoba 15TM son auténticos todoterrenos. Soportan viajes, cambios de habitación y climas húmedos o secos mucho mejor que un instrumento de tapa maciza.",
+        "En términos de control de calidad reciente, ambos tienen tasas de devolución muy bajas. El Cordoba 15TM suele traer los bordes de los trastes algo más suavizados de fábrica, mientras que el Kala destaca por clavijeros muy estables una vez que las cuerdas Aquila dejan de estirarse tras la primera semana."
+      ]
+    },
+    {
+      "id": "cuando-subir-a-tapa-maciza",
+      "heading": "Alternativa si puedes ampliar 50 € el presupuesto",
+      "paragraphs": [
+        "Si te gusta el formato tenor pero puedes estirar tu presupuesto desde los ~115 € hasta la franja de 170 € - 200 €, merece mucho la pena considerar el Cordoba 20TM o el Kala KA-ATP-CTG (tapa de abeto macizo). La tapa maciza añade una profundidad de graves y un sustain que los modelos laminados de entrada no pueden igualar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿Kala KA-15T o Cordoba 15TM?",
+    "paragraphs": [
+      "Elige el Kala KA-15T si buscas pagar lo mínimo posible por un tenor de marca seria con afinación fiable, si prefieres una estética sobria sin adornos o si quieres aprovechar uno de sus packs completos con funda y afinador en Amazon por poco más de 110 €.",
+      "Elige el Cordoba 15TM si valoras un acabado más vistoso con ribetes protectores y roseta de abulón, si prefieres un mástil ligeramente más fino y si buscas un timbre algo más cálido para tocar con los dedos. En cualquiera de los dos casos, añade una funda acolchada específica para tenor (66-68 cm) y un afinador de pinza si compras el instrumento suelto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál de los dos suena más fuerte acústicamente?",
+      "answer": "En volumen máximo están prácticamente empatados al tener las mismas dimensiones de caja tenor y maderas laminadas. El Kala KA-15T puede percibirse un punto más presente en rasgueos fuertes por su ataque ligeramente más brillante."
+    },
+    {
+      "question": "¿Traen funda incluida el Kala KA-15T o el Cordoba 15TM?",
+      "answer": "En sus versiones estándar individuales (solo instrumento) ninguno de los dos incluye funda. Sin embargo, Kala comercializa muy habitualmente el 'KA-15T-BNDL' o 'Starter Pack' en Amazon que sí añade funda básica, afinador y púa."
+    },
+    {
+      "question": "¿Son adecuados estos tenores para un principiante absoluto?",
+      "answer": "Sí, de hecho el tamaño tenor es el favorito de muchos adultos principiantes porque la distancia entre trastes (escala de 432 mm) evita que los dedos choquen entre sí en acordes cerrados como el D (Re mayor) o el E7."
+    },
+    {
+      "question": "¿Puedo ponerles correa sin taladrar la madera?",
+      "answer": "Sí, ninguno trae pines de correa instalados de serie, pero puedes usar una correa de gancho que se sujeta al borde inferior de la boca y pasa por detrás del cuello sin necesidad de hacer agujeros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

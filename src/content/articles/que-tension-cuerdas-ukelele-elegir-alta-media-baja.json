@@ -1,0 +1,173 @@
+{
+  "id": 184,
+  "slug": "que-tension-cuerdas-ukelele-elegir-alta-media-baja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Qué tensión de cuerdas elegir en ukelele (alta, media o baja) según tu estilo",
+  "metaDescription": "Guía técnica para elegir entre cuerdas de tensión alta, media o baja en ukelele: impacto en el volumen, comodidad en cejillas, entonación y seguridad para la tapa.",
+  "primaryKeyword": "tension de cuerdas ukelele",
+  "secondaryKeywords": [
+    "tension de cuerdas ukelele paso a paso",
+    "tension de cuerdas ukelele principiantes",
+    "guia tension de cuerdas ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"tension de cuerdas ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano / Concierto / Tenor",
+    "wood": "Adaptable a tapa maciza o laminada",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tensión media es la opción más equilibrada para el 80 % de los ukeleles y estilos. Elige tensión baja (Light) si tienes dedos sensibles, tocas un soprano vintage ligero o buscas facilidad en ligados y vibrato; opta por tensión alta (High/Hard) si rasgueas con fuerza, tocas fingerpicking rápido en escala tenor o quieres evitar zumbidos con una acción baja de fábrica.",
+  "comparisonTable": {
+    "caption": "Comparativa práctica entre tensión baja, media y alta en cuerdas de ukelele",
+    "headers": [
+      "Nivel de tensión",
+      "Tacto bajo los dedos",
+      "Volumen y proyección",
+      "Estabilidad de afinación al pulsar fuerte",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Baja (Light / Soft)",
+        "Muy blanda, fácil de pulsar y estirar",
+        "Moderado, timbre cálido y dulce",
+        "Puede desafinar ligeramente hacia arriba si aporreas",
+        "Principiantes sensibles, sopranos vintage, toque suave"
+      ],
+      [
+        "Media (Medium / Normal)",
+        "Equilibrada y cómoda",
+        "Bueno y balanceado en todo el mástil",
+        "Estable en rasgueo normal y arpegios",
+        "Uso general en soprano, concierto y tenor"
+      ],
+      [
+        "Alta (High / Hard)",
+        "Firme, mayor resistencia en cejillas",
+        "Máxima proyección y ataque rápido",
+        "Excelente, sin flaneo incluso con púa o ataque fuerte",
+        "Tenor, fingerpicking rápido, rasgueo enérgico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario EJ87C / EJ87T Titanium Ukulele Strings",
+      "badge": "Tensión equilibrada",
+      "bestFor": "Conseguir un tacto cómodo y respuesta brillante estable sin dureza excesiva",
+      "sizeSpec": "Disponible para Soprano, Concierto (EJ87C) y Tenor (EJ87T)",
+      "woodSpec": "Monofilamento de nailon denso tipo Titanio",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "Tensión media calibrada con precisión láser",
+      "priceRange": "9 – 13 € / $9 – $13",
+      "keySpecs": [
+        "Calibración por láser que garantiza tensión homogénea entre las 4 cuerdas",
+        "Tacto liso y pulido que reduce la fatiga en las yemas",
+        "Embalaje sellado anticorrosión con código de color por cuerda",
+        "Brillo moderno con buena proyección en ukeleles laminados y macizos"
+      ],
+      "pros": [
+        "Excelente punto medio de tensión para transición de principiante a intermedio",
+        "Se estiran y estabilizan más rápido que el nailon tradicional",
+        "Muy duraderas frente a la humedad"
+      ],
+      "cons": [
+        "Algo más brillantes que unas Aquila Nylgut clásicas si buscas sonido vintage"
+      ],
+      "analysis": "Cuando dudas sobre qué tensión montar en tu ukelele, las D'Addario Titanium (series EJ87S, EJ87C y EJ87T) ofrecen uno de los balances más consistentes del mercado. Su tensión media está calibrada para entregar buen volumen sin exigir una fuerza excesiva en la mano izquierda al colocar acordes con cejilla como Si bemol (Bb) o Fa menor (Fm). Frente a cuerdas de tensión dura, resultan mucho más amables para sesiones largas de estudio, y frente a juegos muy blandos mantienen una entonación firme cuando aceleras el rasgueo.",
+      "queryES": "D'Addario EJ87C EJ87T Titanium cuerdas ukelele",
+      "queryUS": "D'Addario EJ87T Titanium Ukulele Strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-determina-la-tension",
+      "heading": "Qué determina realmente la tensión de una cuerda de ukelele",
+      "paragraphs": [
+        "En física de cuerdas vibrantes, la tensión necesaria para que una cuerda suene a una frecuencia concreta (como 440 Hz en la primera cuerda La) depende de tres factores: la longitud de escala del instrumento, la densidad del material y el diámetro (calibre) de la cuerda.",
+        "Por eso un juego de fluorocarbono fino puede tener exactamente la misma tensión en kilogramos que un juego de nailon mucho más grueso: el fluorocarbono compensa su menor diámetro con una mayor densidad del polímero. La tensión total combinada de las cuatro cuerdas en un ukelele suele oscilar entre 12 y 18 kg."
+      ]
+    },
+    {
+      "id": "ventajas-y-limites-tension-baja",
+      "heading": "Cuándo elegir cuerdas de tensión baja (Light)",
+      "paragraphs": [
+        "Las cuerdas de tensión baja (como Worth Light, La Bella Soft o juegos finos de nailon negro) requieren menos presión vertical para llegar hasta el diapasón. Esto es una bendición si estás empezando y aún te duelen las yemas, si tienes artritis o poca fuerza en la mano izquierda, o si tocas un ukelele soprano antiguo de los años 50-70 con puente pegado sin refuerzos modernos.",
+        "Su contrapartida aparece al tocar con energía: si rasgueas con fuerza o usas púa de fieltro gruesa, una cuerda muy blanda describe una elipse de vibración amplia, pudiendo trastear contra las varillas metálicas o sonar ligeramente subida de tono en el instante del ataque."
+      ],
+      "bullets": [
+        "Facilitan estiramientos (bends) y vibrato expresivo en solos melódicos.",
+        "Entregan un timbre más dulce, redondo y con menor ataque percusivo.",
+        "Ideales para estilos suaves, nanas, jazz íntimo o toque con yemas."
+      ]
+    },
+    {
+      "id": "cuando-apostar-por-tension-alta",
+      "heading": "Cuándo conviene subir a tensión alta (High / Hard)",
+      "paragraphs": [
+        "Las cuerdas de tensión alta (como Aquila Red Series, Fremont Soloist o juegos específicos de tenor en fluorocarbono grueso) ofrecen una resistencia firme bajo el pulgar y los dedos derechos. Cuando las pulsas con velocidad en pasajes de fingerpicking o rasgueos rápidos, la cuerda vuelve a su posición de reposo al instante, logrando una articulación nítida.",
+        "También ayudan a 'mover' tapas de madera maciza gruesas o ukeleles laminados algo sordos, extrayendo más volumen y proyección hacia el frente. Además, si tu ukelele tiene una acción muy baja (menos de 2,2 mm en el traste 12) y cerdea ligeramente, subir a tensión media-alta suele eliminar el trasteo sin tener que cambiar la selleta."
+      ],
+      "callout": {
+        "label": "Precaución en ukeleles vintage o baratos",
+        "text": "Evita instalar cuerdas de tensión extra alta en ukeleles soprano de juguete o modelos antiguos de puente frágil: la tracción adicional puede despegar el puente o abombar excesivamente la tapa detrás del puente."
+      }
+    },
+    {
+      "id": "relacion-tamano-escala-tension",
+      "heading": "Cómo afecta el tamaño del ukelele (Soprano, Concierto, Tenor) a la sensación",
+      "paragraphs": [
+        "No puedes juzgar la tensión de un juego de cuerdas sin mirar la escala de tu ukelele. Cuanto más larga es la escala —de 345 mm en soprano a 380 mm en concierto y 432 mm en tenor—, mayor tensión se necesita para afinar a la misma altura tonal.",
+        "Por esta razón, muchos músicos que usan tensión media en su concierto prefieren tensión ligeramente más blanda en su tenor para no cansar la mano en cejillas, o viceversa: usan tensión alta en un soprano corto para evitar que las cuerdas se sientan demasiado flojas y gomosas."
+      ]
+    },
+    {
+      "id": "guia-rapida-por-estilo",
+      "heading": "Resumen rápido: elige tu tensión según tu forma de tocar",
+      "paragraphs": [
+        "Si tocas principalmente acordes abiertos acompañando la voz con rasgueo moderado, quédate en tensión media (como D'Addario Titanium, Aquila New Nylgut o Worth BM/CM). Es el punto dulce donde el instrumento afina bien, proyecta con claridad y no castiga tus dedos.",
+        "Si haces fingerpicking técnico en tenor con uñas largas o púa de pulgar, prueba tensión alta para ganar definición y pegada. Y si buscas suavidad extrema, comodidad en cejillas complejas o tienes un ukelele ligero de viaje, baja un peldaño hacia tensión Light."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner cuerdas de tensión alta en un ukelele de 60 euros?",
+      "answer": "En la mayoría de ukeleles modernos laminados (como Kala KA-15S o Makala) el cuerpo aguanta sin problema tensión media o media-alta, aunque la acción podría sentirse más dura si la cejuela viene alta de fábrica."
+    },
+    {
+      "question": "¿Las cuerdas de fluorocarbono tienen más tensión que las de nailon?",
+      "answer": "No necesariamente en kilogramos totales, pero al ser más finas y menos elásticas longitudinalmente, se sienten algo más firmes al presionar contra el diapasón y responden más rápido al ataque."
+    },
+    {
+      "question": "¿Por qué la tercera cuerda (Do / C) suele sentirse más blanda que las demás?",
+      "answer": "En muchos juegos económicos la tercera cuerda tiene un calibre ligeramente insuficiente para la baja frecuencia de Do4 (261,6 Hz). Marcas como Worth o D'Addario calibran mejor la densidad para igualar la sensación entre las cuatro cuerdas."
+    },
+    {
+      "question": "¿Si bajo a tensión baja tendré que ajustar el mástil?",
+      "answer": "Los ukeleles no llevan alma metálica ajustable en el mástil como las guitarras. Un cambio de tensión media a baja apenas altera la curvatura del mástil, aunque si la selleta está al límite de baja podría aparecer un leve trasteo al pulsar fuerte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

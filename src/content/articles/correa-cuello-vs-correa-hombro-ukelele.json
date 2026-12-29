@@ -1,0 +1,159 @@
+{
+  "id": 236,
+  "slug": "correa-cuello-vs-correa-hombro-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-soportes-correas",
+  "title": "Correa de cuello (gancho) vs correa de hombro (doble enganche) en ukelele",
+  "metaDescription": "Comparamos tensión cervical en ensayos largos, estabilidad al soltar el mástil y compatibilidad con sopranos, tenores y barítonos.",
+  "primaryKeyword": "correa cuello vs hombro ukelele",
+  "secondaryKeywords": [
+    "correa cuello vs hombro ukelele paso a paso",
+    "correa cuello vs hombro ukelele principiantes",
+    "guia correa cuello vs hombro ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"correa cuello vs hombro ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Con o sin botones de enganche",
+    "tuning": "Ergonomía de pie y sentado",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La correa de hombro con doble enganche (sujeta al culote y al tacón o pala) es muy superior para tocar de pie en sesiones largas porque reparte el peso sobre la espalda sin cargar las cervicales y permite soltar el mástil sin que el ukelele caiga. La correa de cuello con gancho en la boca resulta útil si no quieres perforar la madera para instalar botones, pero obliga a sujetar siempre el instrumento con al menos una mano.",
+  "comparisonTable": {
+    "caption": "Correa de cuello (gancho en boca) vs Correa de hombro (doble punto)",
+    "headers": [
+      "Criterio ergonómico",
+      "Correa de cuello (Gancho)",
+      "Correa de hombro (Doble enganche)"
+    ],
+    "rows": [
+      [
+        "Instalación",
+        "Cero perforaciones (se engancha en la boca)",
+        "Requiere 1 o 2 botones (o lazo en la pala)"
+      ],
+      [
+        "¿Puedes soltar ambas manos?",
+        "No (el ukelele vuelca hacia delante)",
+        "Sí (queda estable pegado al torso)"
+      ],
+      [
+        "Carga sobre el cuello",
+        "Alta en ensayos de más de 20 min",
+        "Mínima (peso repartido en hombro y espalda)"
+      ],
+      [
+        "Compatibilidad con Barítono / Tenor",
+        "Incómoda por el mayor peso",
+        "Excelente y muy recomendada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ernie Ball Ukulele Strap (Doble enganche / compatible sin taladro)",
+      "badge": "Cómoda y versátil",
+      "bestFor": "Tocar de pie ukeleles concierto, tenor y barítono con cero fatiga cervical",
+      "sizeSpec": "Anchura de 38 mm (1,5\") ajustable de 80 a 140 cm",
+      "woodSpec": "Polipropileno suave con extremos de cuero sintético/piel",
+      "tuningSpec": "Compatible con 2 botones o 1 botón + cordón en la pala",
+      "scaleSpec": "Universal (Soprano a Barítono)",
+      "priceRange": "12 – 17 € / $15",
+      "keySpecs": [
+        "Anchura específica de 3,8 cm que no se clava en el hombro ni estorba",
+        "Incluye cordón de sujeción bajo las cuerdas de la pala si solo tienes botón trasero",
+        "Hebilla deslizante rápida que no raya el barniz",
+        "Disponible en diseños clásicos negros o tejidos jacquard"
+      ],
+      "pros": [
+        "Reparte el peso por el hombro izquierdo evitando dolores de cuello",
+        "Funciona incluso si tu ukelele solo trae un botón en la base",
+        "Mantiene el mástil en ángulo de 45° ideal para cambiar acordes difíciles"
+      ],
+      "cons": [
+        "Si tu ukelele no tiene ningún botón en la base, necesitarás instalar al menos uno",
+        "El cordón en la pala puede resultar algo molesto si usas afinador de pinza grande"
+      ],
+      "analysis": "La correa Ernie Ball específica para ukelele acierta en el detalle que las correas de guitarra suelen ignorar: la anchura. Una correa de guitarra de 5 o 6 cm resulta aparatosa en un ukelele concierto, mientras que sus 38 mm ofrecen el soporte perfecto sin abultar. Al cruzarla por encima del hombro izquierdo hasta el botón trasero y atar el extremo delantero al tacón del mástil o bajo las cuerdas de la cejuela, el instrumento queda anclado a tu cuerpo. Así tu mano izquierda queda completamente libre para deslizarse por el diapasón haciendo cejillas o punteos rápidos sin tener que sostener el peso del mástil.",
+      "queryES": "correa ukelele doble enganche",
+      "queryUS": "Ernie Ball ukulele strap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-correa-gancho-boca",
+      "heading": "Cómo funciona la correa de cuello con gancho en la boca",
+      "paragraphs": [
+        "La correa de cuello tradicional (tipo J-hook) es una cinta estrecha que rodea tu nuca, baja por debajo del cuerpo del ukelele y termina en un gancho recubierto de goma que se engancha en el borde inferior de la boca armónica.",
+        "Su gran atractivo es evidente: no requiere instalar ningún botón metálico en la madera del ukelele. Sin embargo, tiene dos inconvenientes biomecánicos claros. Primero, todo el peso recae directamente sobre las vértebras cervicales; segundo, como solo sujeta el borde inferior de la boca, si sueltas el mástil el ukelele gira hacia delante y se cae."
+      ],
+      "callout": {
+        "label": "Precaución con el gancho plástico",
+        "text": "Revisa que el gancho de tu correa de cuello esté recubierto de goma o silicona blanda. Los ganchos de plástico duro acaban astillando el borde sin barnizar de la boca del ukelele con el roce constante."
+      }
+    },
+    {
+      "id": "ventajas-reales-correa-hombro-doble-punto",
+      "heading": "Por qué la correa de hombro mejora tu técnica de mano izquierda",
+      "paragraphs": [
+        "Muchos principiantes piensan que la correa solo sirve para tocar de pie en un concierto. En realidad, una correa de hombro bien ajustada incluso sentado marca un antes y un después al aprender acordes con cejilla (como Bb, Bm o E) o cambios rápidos hacia el quinto traste.",
+        "Cuando no llevas correa, tu mano izquierda realiza dos trabajos a la vez: pisar las cuerdas y sujetar el mástil para que no caiga. Al delegar el soporte del mástil a una correa de doble punto, tu mano izquierda se relaja al instante, el pulgar deja de apretar por detrás y los dedos ganan velocidad."
+      ],
+      "bullets": [
+        "Soprano ligero (400 g): la correa de cuello es tolerable en ratos cortos.",
+        "Concierto y Tenor (550-750 g): la correa de hombro resulta mucho más cómoda.",
+        "Barítono o Electroacústico con previo (850 g+): la correa de hombro es casi obligatoria."
+      ]
+    },
+    {
+      "id": "como-usar-correa-hombro-sin-taladrar",
+      "heading": "Cómo usar correa de hombro si tu ukelele solo tiene un botón (o ninguno)",
+      "paragraphs": [
+        "La mayoría de ukeleles actuales de gama media ya vienen de fábrica con un botón metálico en la base inferior del cuerpo. En ese caso, no necesitas taladrar el tacón del mástil: basta con usar el cordón incluido en la correa para atarlo justo encima de la cejuela, pasando por debajo de las cuatro cuerdas en la pala.",
+        "Si tu ukelele no tiene ningún botón en la base, tienes dos opciones: pedir en una tienda de música que te instalen un botón trasero en cinco minutos (cuesta muy poco y es totalmente seguro sobre el taco interno de madera), o usar un sistema adhesivo temporal para ukeleles ligeros."
+      ]
+    },
+    {
+      "id": "materiales-correas-y-cuidado-barniz",
+      "heading": "Materiales de correa recomendados: nailon, algodón o cuero",
+      "paragraphs": [
+        "El material de la cinta influye más de lo que parece en la comodidad. Las correas de nailon o polipropileno liso deslizan fácilmente sobre camisetas y jerséis, lo cual es genial si buscas movilidad, aunque en ukeleles con clavijero pesado pueden dejar que el mástil baje ligeramente si no lo sujetas.",
+        "Las cintas de algodón tejido o jacquard aportan mayor fricción natural contra la ropa y mantienen el mástil en su sitio sin necesidad de apretar. Por último, si tu ukelele tiene acabado de laca nitrocelulosa, evita las correas de vinilo barato y opta por extremos de cuero auténtico o algodón sin tintes agresivos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La correa de gancho en la boca apaga el sonido del ukelele?",
+      "answer": "La pérdida de volumen es mínima e imperceptible en casa, aunque al apoyar la cinta contra la tapa armónica puede amortiguar ligeramente la vibración si aprietas demasiado el gancho."
+    },
+    {
+      "question": "¿Puedo usar una correa de guitarra eléctrica en mi ukelele?",
+      "answer": "Puedes usarla si los ojales de cuero encajan en los botones, pero al ser mucho más anchas (5-7 cm) y rígidas suelen resultar incómodas y desproporcionadas para un instrumento tan compacto."
+    },
+    {
+      "question": "¿A qué altura debo ajustar la correa de hombro?",
+      "answer": "Ajústala de manera que, al ponerte de pie, el ukelele quede a la misma altura exacta a la que descansa sobre tu regazo cuando estás sentado, con el mástil apuntando ligeramente hacia arriba (unos 30-45 grados)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-acolchadas-estuches-rigidos-ukelele",
+    "mejores-soportes-pared-suelo-ukelele",
+    "mejores-correas-para-ukelele",
+    "gator-cases-transit-y-journeyman-funda-ukelele",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

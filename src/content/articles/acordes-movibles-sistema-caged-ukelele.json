@@ -1,0 +1,188 @@
+{
+  "id": 180,
+  "slug": "acordes-movibles-sistema-caged-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Acordes movibles (sistema CAGED adaptado al ukelele) por todo el mástil",
+  "metaDescription": "Domina los acordes movibles en el ukelele con el sistema CAGED adaptado: 5 formas maestras (C, A, G, E, D) para tocar cualquier acorde mayor o menor en todo el mástil.",
+  "primaryKeyword": "acordes movibles ukelele mastil",
+  "secondaryKeywords": [
+    "acordes movibles ukelele mastil paso a paso",
+    "acordes movibles ukelele mastil principiantes",
+    "guia acordes movibles ukelele mastil"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"acordes movibles ukelele mastil\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Concierto / Tenor (ideal 15+ trastes)",
+    "wood": "Cualquier ukelele G-C-E-A",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sistema CAGED adaptado al ukelele te permite tocar cualquier acorde mayor o menor en cualquier zona del mástil memorizando solo cinco formas básicas (Do/C, La/A, Sol/G, Mi/E y Re/D) convertidas en figuras con cejilla o sin cuerdas al aire. Desplazando una misma postura hacia arriba, cada traste suma un semitono: por ejemplo, la forma de La (2-1-0-0) subida dos trastes con cejilla (4-3-2-2) se convierte en Si mayor (B).",
+  "comparisonTable": {
+    "caption": "Mapa de las 5 formas movibles del sistema CAGED en ukelele (afinación G-C-E-A)",
+    "headers": [
+      "Forma base",
+      "Digitación abierta (traste 0)",
+      "Digitación movible (+X trastes)",
+      "Cuerda de la tónica",
+      "Ejemplo práctico en traste 2"
+    ],
+    "rows": [
+      [
+        "Forma C (Do)",
+        "0-0-0-3",
+        "X - X - X - (X+3) con cejilla en X",
+        "Cuerda 1 (La) y Cuerda 3 (Do)",
+        "Re mayor (D): 2-2-2-5"
+      ],
+      [
+        "Forma A (La)",
+        "2-1-0-0",
+        "(X+2)-(X+1)-X-X",
+        "Cuerda 4 (Sol) y Cuerda 1 (La)",
+        "Si mayor (B): 4-3-2-2"
+      ],
+      [
+        "Forma G (Sol)",
+        "0-2-3-2",
+        "X-(X+2)-(X+3)-(X+2) o sin 4ª cuerda",
+        "Cuerda 2 (Mi) y Cuerda 3 (Do)",
+        "La mayor (A): 2-4-5-4"
+      ],
+      [
+        "Forma F / E (Fa)",
+        "2-0-1-0 (Fa)",
+        "(X+2)-X-(X+1)-X",
+        "Cuerda 4 (Sol) y Cuerda 2 (Mi)",
+        "Sol mayor (G): 4-2-3-2"
+      ],
+      [
+        "Forma D (Re)",
+        "2-2-2-0",
+        "(X+2)-(X+2)-(X+2)-X (o 3 cuerdas)",
+        "Cuerda 3 (Do)",
+        "Mi mayor (E): 4-4-4-2"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15T Satin Mahogany Tenor",
+      "badge": "Espacio ideal en mástil",
+      "bestFor": "Practicar acordes movibles y cejillas por encima del traste 5 con comodidad",
+      "sizeSpec": "Tenor (26\" / 660 mm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "432 mm (17\") · 18 trastes",
+      "priceRange": "115 – 145 € / $119 – $149",
+      "keySpecs": [
+        "18 trastes bien nivelados con marcadores en 5, 7, 10 y 12",
+        "Cejuela y selleta GraphTech NuBone para entonación precisa en trastes altos",
+        "Cuerdas Aquila Super Nylgut de serie",
+        "Escala de 432 mm que evita que los dedos choquen en trastes 7 al 12"
+      ],
+      "pros": [
+        "Mantiene la afinación exacta al pisar acordes movibles en los trastes 5 al 10",
+        "Espacio generoso entre varillas para cejillas limpias",
+        "Excelente relación calidad-precio para dar el salto a nivel intermedio"
+      ],
+      "cons": [
+        "Sin cutaway, aunque el acceso hasta el traste 12 es muy cómodo",
+        "No incluye funda de serie"
+      ],
+      "analysis": "Cuando empiezas a explorar el sistema CAGED en el ukelele, descubres rápido una limitación física de los sopranos muy económicos: a partir del traste 7 los trastes son tan estrechos que resulta difícil colocar una forma de Sol (G) movible, y la entonación suele desviarse hacia arriba. Un ukelele tenor con buena construcción como el Kala KA-15T resuelve ambos problemas de raíz. Su escala de 432 mm mantiene una separación cómoda incluso en el traste 10, mientras la cejuela y selleta NuBone garantizan que un acorde de Do mayor tocado en la posición 5-4-3-3 o 9-7-8-7 suene perfectamente afinado respecto a las cuerdas al aire.",
+      "queryES": "Kala KA-15T ukelele tenor",
+      "queryUS": "Kala KA-15T Tenor Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-sistema-caged-ukelele",
+      "heading": "Qué es el sistema CAGED y por qué funciona igual en el ukelele",
+      "paragraphs": [
+        "El método CAGED nació en la guitarra para conectar todo el diapasón mediante cinco formas de acordes abiertos (C, A, G, E y D). Como el ukelele afinado en G-C-E-A comparte exactamente los mismos intervalos que las cuatro primeras cuerdas de la guitarra transportadas una cuarta arriba, la geometría del mástil sigue exactamente la misma lógica visual.",
+        "En lugar de memorizar decenas de diagramas aislados para acordes complicados como Si bemol (Bb), Mi mayor (E) o Fa sostenido (F#), aprendes cinco moldes físicos. Cada vez que mueves un molde un traste hacia el cuerpo del ukelele, el acorde sube medio tono."
+      ]
+    },
+    {
+      "id": "las-cinco-formas-en-accion",
+      "heading": "Las 5 formas paso a paso (usando Do mayor como ejemplo)",
+      "paragraphs": [
+        "Para comprobar la magia del sistema, vamos a tocar el mismo acorde —Do mayor (C / notas Do-Mi-Sol)— en cinco lugares distintos del mástil siguiendo el orden C-A-G-E-D. Empieza en el traste 0 con la forma C estándar: 0-0-0-3. Aquí las cuerdas al aire hacen el trabajo de la cejilla.",
+        "Si subes al traste 3, puedes usar la forma A desplazada: pon una cejilla con el dedo índice en el traste 3 y coloca los dedos 2 y 3 para dibujar 5-4-3-3. Subiendo al traste 5 encontramos la forma G desplazada (5-7-8-7, aunque en ukelele suele tocarse 0-7-8-7 o 5-4-3-3 como puente). En el traste 7 aparece la forma F/E (9-7-8-7, equivalente a la forma de Fa subida 7 trastes) y finalmente en el traste 10 la forma D (12-12-12-10, o simplificada 9-12-12-10)."
+      ],
+      "bullets": [
+        "Forma A (2-1-0-0 en traste 0 = La): movida 3 trastes = Do mayor (5-4-3-3).",
+        "Forma F (2-0-1-0 en traste 0 = Fa): movida 2 trastes = Sol mayor (4-2-3-2); movida 7 trastes = Do mayor (9-7-8-7).",
+        "Forma C (0-0-0-3 en traste 0 = Do): movida 2 trastes = Re mayor (2-2-2-5)."
+      ]
+    },
+    {
+      "id": "truco-sin-cejilla-completa",
+      "heading": "Cómo simplificar los acordes movibles sin sufrir con la cejilla",
+      "paragraphs": [
+        "Uno de los grandes mitos del sistema CAGED es creer que necesitas hacer una cejilla rígida con el dedo índice en todas las formas. En el ukelele, donde las cuatro cuerdas están muy juntas, muchas posiciones resultan mucho más cómodas usando sustituciones de cuatro dedos o digitaciones de tres cuerdas.",
+        "Por ejemplo, en la forma de Sol movible (como La mayor en 2-4-5-4), no necesitas hacer cejilla completa: pulsa el traste 2 en la cuerda 4 con el índice, el 4 en la cuerda 3 con el corazón, el 5 en la cuerda 2 con el meñique y el 4 en la cuerda 1 con el anular. Suena limpio, permite hacer vibrato y cansa muchísimo menos la mano izquierda."
+      ],
+      "callout": {
+        "label": "Ejercicio de 3 minutos diarios",
+        "text": "Elige una canción sencilla de tres acordes como C - F - G (Do - Fa - Sol). Toca la primera vuelta en primera posición (trastes 0-3), la segunda vuelta usando formas movibles en la zona media (C: 5-4-3-3, F: 5-5-5-8, G: 4-2-3-2) y alterna sin perder el ritmo."
+      }
+    },
+    {
+      "id": "adaptacion-a-acordes-menores",
+      "heading": "Cómo convertir las formas mayores en acordes menores",
+      "paragraphs": [
+        "La regla armónica es universal: para transformar cualquier acorde mayor en menor, solo debes bajar un semitono (un traste) su tercera mayor. En la práctica, memorizar tres moldes menores movibles cubre el 95 % de la música popular.",
+        "El más útil es la forma de La menor (Am: 2-0-0-0) convertida en cejilla: súbela dos trastes (4-2-2-2) y tendrás Si menor (Bm); súbela tres trastes (5-3-3-3) para Do menor (Cm). El segundo molde clave deriva de Sol menor (0-2-3-1): súbelo dos trastes (2-4-5-3) para La menor agudo o cinco trastes (5-7-8-6) para Do menor agudo."
+      ]
+    },
+    {
+      "id": "por-que-mejora-tu-musicalidad",
+      "heading": "Ventajas musicales reales: voice leading y acompañamiento en dúo",
+      "paragraphs": [
+        "Dominar el sistema CAGED te libera de los saltos bruscos por el mástil y mejora tu conducción de voces (voice leading). Cuando pasas de un Fa mayor (2-0-1-0) a un Sol mayor, en lugar de quedarte abajo puedes subir a la forma de Fa en el traste 2 (4-2-3-2) y resolver en Do mayor con la forma de La en el traste 3 (5-4-3-3), creando una línea melódica ascendente muy elegante en la cuerda aguda.",
+        "Además, si tocas junto a otro ukelelista o un guitarrista, poder tocar los mismos acordes en el traste 5 o 7 evita que ambos instrumentos choquen en el mismo registro y da a tus grabaciones o directos un sonido profesional de estudio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en ukelele se habla de forma F en lugar de forma E?",
+      "answer": "Porque en el ukelele la figura abierta 2-0-1-0 produce el acorde de Fa mayor (F), aunque su dibujo digital equivale al acorde de Mi mayor (E) de la guitarra transportado. Ambas denominaciones describen exactamente el mismo molde movible."
+    },
+    {
+      "question": "¿Es posible aplicar el sistema CAGED en un ukelele soprano?",
+      "answer": "Sí, aunque a partir del traste 7 los trastes de un soprano (12 trastes en total) quedan muy juntos y requieren mayor precisión con las yemas. En tamaños concierto y tenor (15 a 18 trastes) resulta mucho más cómodo."
+    },
+    {
+      "question": "¿Qué hago si la cejilla me suena apagada en los acordes movibles?",
+      "answer": "Gira ligeramente el dedo índice hacia su costado lateral (donde el hueso es más firme que la yema blanda) y colócalo lo más cerca posible de la varilla metálica del traste sin pisarla encima."
+    },
+    {
+      "question": "¿Funciona este sistema si uso afinación Low G?",
+      "answer": "Totalmente. Las notas y formas de los acordes son idénticas en High G y Low G; de hecho, en Low G los acordes movibles en trastes medios ganan aún más cuerpo y claridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

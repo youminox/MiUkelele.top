@@ -1,0 +1,187 @@
+{
+  "id": 274,
+  "slug": "patrones-arpegios-universales-ukelele-baladas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "5 patrones de arpegios universales en ukelele para baladas y canciones lentas",
+  "metaDescription": "Secuencias en compás 4/4 y 6/8 listas para aplicar sobre cualquier progresión de acordes sin necesidad de partituras.",
+  "primaryKeyword": "arpegios faciles ukelele",
+  "secondaryKeywords": [
+    "arpegios faciles ukelele paso a paso",
+    "arpegios faciles ukelele principiantes",
+    "guia arpegios faciles ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"arpegios faciles ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Kala KA-15T Tenor",
+    "D'Addario EJ99T"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Técnica de mano derecha (Fingerpicking)",
+    "tuning": "G-C-E-A (High-G y Low-G)",
+    "level": "Principiante e intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tocar casi cualquier balada o canción lenta en ukelele sin leer partituras, basta con dominar 5 patrones de arpegio asignando un dedo fijo a cada cuerda (pulgar en la 4ª, índice en la 3ª, medio en la 2ª y anular en la 1ª). En compás de 4/4 destacan el arpegio ascendente-descendente (4-3-2-1-2-3-2-1), el patrón con pellizco simultáneo y el Travis picking adaptado; en compás de 6/8, el clásico vals lento (4-3-2-1-2-3).",
+  "comparisonTable": {
+    "caption": "Los 5 patrones universales de arpegio (números = cuerda de 4ª G a 1ª A)",
+    "headers": [
+      "Nombre del patrón",
+      "Compás",
+      "Secuencia de cuerdas",
+      "Dedos mano derecha",
+      "Canciones / Estilo ideal"
+    ],
+    "rows": [
+      [
+        "1. Ola clásica (Ida y vuelta)",
+        "4/4 (corcheas)",
+        "4 - 3 - 2 - 1 - 2 - 3 - 2 - 3",
+        "P - I - M - A - M - I - M - I",
+        "Baladas pop, Hallelujah, folk"
+      ],
+      [
+        "2. Vals / 6/8 universal",
+        "6/8 (o 3/4)",
+        "4 - 3 - 2 - 1 - 2 - 3",
+        "P - I - M - A - M - I",
+        "Boleros, Can't Help Falling in Love"
+      ],
+      [
+        "3. Pellizco + Respuesta",
+        "4/4",
+        "(4+1) - 3 - 2 - 3 - (4+1) - 3 - 2 - 3",
+        "(P+A) - I - M - I",
+        "Cantautor íntimo, indie acústico"
+      ],
+      [
+        "4. Arpegio roto cálido",
+        "4/4",
+        "3 - 2 - 4 - 1 - 3 - 2 - 4 - 1",
+        "I - M - P - A - I - M - P - A",
+        "Ideal para High-G (melodía flotante)"
+      ],
+      [
+        "5. Travis Picking básico",
+        "4/4",
+        "4 - 2 - 3 - 1 - 4 - 2 - 3 - 1",
+        "P - M - P - A - P - M - P - A",
+        "Country, folk rítmico, Low-G"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15T Ukelele Tenor de Caoba",
+      "badge": "Favorito para Fingerpicking",
+      "bestFor": "Practicar arpegios con mayor separación entre cuerdas y sustain prolongado",
+      "sizeSpec": "Tenor (escala 17\" / 432 mm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (High-G de serie, compatible con Low-G)",
+      "scaleSpec": "18 trastes, espacio cómodo para mano derecha",
+      "priceRange": "95 € - 125 € / $99 - $129",
+      "keySpecs": [
+        "Caja amplia que proyecta mejor las notas pulsadas suavemente con yemas",
+        "Cejuela GraphTech NuBone con buen espaciado entre cuerdas",
+        "Acepta juegos de fluorocarbono o Low-G para baladas más profundas"
+      ],
+      "pros": [
+        "Más espacio sobre la tapa para apoyar la mano derecha",
+        "Mayor sustain que un soprano en canciones lentas"
+      ],
+      "cons": [
+        "Algo más grande para transportar que un soprano"
+      ],
+      "analysis": "Aunque cualquier ukelele sirve para arpegiar, el tamaño tenor (como el Kala KA-15T) ofrece una ventaja física evidente al tocar con los dedos: la tensión extra de su escala de 432 mm hace que las cuerdas reboten con más agilidad bajo la yema y el espacio sobre la caja resulta muy cómodo para colocar los cuatro dedos de la mano derecha sin chocarse. Además, si algún día te apetece probar el patrón Travis Picking con una 4ª cuerda Low-G, el tenor saca unos graves espectaculares.",
+      "queryES": "Kala KA-15T ukelele tenor",
+      "queryUS": "Kala KA-15T tenor ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-los-cuatro-dedos",
+      "heading": "La posición base: un dedo fijo para cada cuerda",
+      "paragraphs": [
+        "El mayor error de quien empieza a arpegiar es intentar pulsar todas las cuerdas solo con el pulgar o improvisar qué dedo usa en cada compás. Para ganar fluidez automática, adopta la regla clásica P-I-M-A: el Pulgar (P) se encarga exclusivamente de la 4ª cuerda (G), el Índice (I) de la 3ª (C), el Medio (M) de la 2ª (E) y el Anular (A) de la 1ª (A).",
+        "Coloca la mano derecha relajada sobre la zona donde el mástil se une al cuerpo (justo encima del borde superior de la boca), con la muñeca ligeramente arqueada hacia afuera como si sostuvieras una pelota de tenis. Tira de las cuerdas hacia la palma con suavidad, no hacia arriba separándolas de la tapa."
+      ],
+      "callout": {
+        "label": "Postura sin tensión",
+        "text": "Evita apoyar la palma plana sobre la madera de la tapa, ya que apaga la vibración del ukelele. Si necesitas un punto de referencia, deja flotar la mano o apoya muy suavemente el antebrazo en el aro superior."
+      }
+    },
+    {
+      "id": "patron-1-y-2-los-imprescindibles",
+      "heading": "Patrones 1 y 2: la Ola 4/4 y el Vals 6/8",
+      "paragraphs": [
+        "El patrón 1 (4-3-2-1-2-3-2-3) es el comodín absoluto para cualquier balada en compás de 4/4. Cuenta mentalmente '1 y 2 y 3 y 4 y' dando una nota por cada sílaba. Funciona de maravilla sobre progresiones lentas como C - G - Am - F porque rellena todo el compás con un flujo continuo.",
+        "El patrón 2 (4-3-2-1-2-3) es la esencia del vals y de las baladas en 6/8 como 'Can't Help Falling in Love'. Cuenta '1 - 2 - 3 - 4 - 5 - 6' acentuando ligeramente la primera nota (cuerda 4) y la cuarta nota (cuerda 1). En cinco minutos de práctica suena musical al instante."
+      ]
+    },
+    {
+      "id": "patron-3-pellizco-simultaneo",
+      "heading": "Patrón 3: el pellizco simultáneo para dar profundidad",
+      "paragraphs": [
+        "Cuando quieres marcar el inicio de cada acorde con más presencia sin perder la delicadeza del arpegio, el patrón 3 sustituye la primera nota suelta por un pellizco simultáneo entre el pulgar (4ª cuerda) y el anular (1ª cuerda) o el medio (2ª cuerda).",
+        "Ese ataque doble crea un pequeño acorde instantáneo que sostiene el ritmo de la voz mientras los dedos índice y medio rellenan los huecos intermedios. Es ideal para estribillos de baladas donde necesitas subir un escalón la intensidad sin pasar todavía al rasgueo."
+      ]
+    },
+    {
+      "id": "patrones-4-y-5-high-g-vs-low-g",
+      "heading": "Patrones 4 y 5: aprovechando la afinación reentrante y el Travis Picking",
+      "paragraphs": [
+        "El patrón 4 (3-2-4-1) está pensado específicamente para ukeleles con afinación estándar High-G. Al pulsar primero la 3ª cuerda (la más grave del ukelele reentrante) y saltar después a la 4ª cuerda aguda, se genera ese efecto cascada brillante tan característico del instrumento.",
+        "El patrón 5 adapta el famoso Travis Picking del folk americano usando solo dos dedos principales (pulgar alternando entre 4ª y 3ª cuerda mientras medio y anular responden en la 2ª y 1ª). Aunque funciona en High-G, suena especialmente profundo si instalas una cuerda Low-G en un ukelele tenor."
+      ]
+    },
+    {
+      "id": "como-practicar-cambios-sin-cortar",
+      "heading": "Cómo enlazar cambios de acorde sin detener el arpegio",
+      "paragraphs": [
+        "Al principio es normal dudar medio segundo al cambiar de C a Am o F. El secreto para que la balada no se rompa es anticipar la mano izquierda: mientras tu mano derecha toca la última nota del compás (que suele ser una cuerda al aire o una nota de paso), tus dedos izquierdos ya empiezan a desplazarse hacia el siguiente acorde."
+      ],
+      "bullets": [
+        "Practica primero los 5 patrones con las cuerdas totalmente al aire (acorde Am7) hasta que tu mano derecha vaya en piloto automático.",
+        "Usa un metrónomo lento a 65-75 BPM antes de acelerar.",
+        "Combina estrofa con arpegio y estribillo con rasgueo suave para dar dinámica a tus canciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito tener uñas largas en la mano derecha para tocar arpegios?",
+      "answer": "No es obligatorio. Tocar solo con las yemas de los dedos produce un sonido más cálido, dulce y aterciopelado, perfecto para baladas íntimas. Si dejas un milímetro o dos de uña bien limada, ganarás algo más de volumen y brillo."
+    },
+    {
+      "question": "¿Sirven estos patrones si tengo un ukelele soprano?",
+      "answer": "Sí, exactamente igual. La secuencia de cuerdas (4-3-2-1) es idéntica en soprano, concierto y tenor. Solo notarás que en el soprano las cuerdas están un poco más juntas."
+    },
+    {
+      "question": "¿Qué hago si un acorde dura solo medio compás?",
+      "answer": "Simplemente toca la primera mitad del patrón en el primer acorde (por ejemplo 4-3-2-1) y la segunda mitad o un reinicio rápido en el segundo acorde (4-3-2-1). Con la práctica te saldrá de forma intuitiva."
+    },
+    {
+      "question": "¿Es mejor usar cuerdas de Nylgut o de fluorocarbono para arpegios?",
+      "answer": "Ambas funcionan bien, pero el fluorocarbono (como D'Addario EJ99 o Worth) suele destacar más en arpegios porque ofrece mayor separación entre notas individuales y un sustain algo más largo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

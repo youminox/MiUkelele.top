@@ -1,0 +1,188 @@
+{
+  "id": 292,
+  "slug": "dinamica-acentos-palm-muting-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Dinámica, acentos y Palm Muting en ukelele para dejar de sonar plano",
+  "metaDescription": "Cómo controlar el volumen entre estrofa y estribillo apoyando ligeramente el borde de la palma sobre el puente.",
+  "primaryKeyword": "palm muting dinamica ukelele",
+  "secondaryKeywords": [
+    "palm muting dinamica ukelele paso a paso",
+    "palm muting dinamica ukelele principiantes",
+    "guia palm muting dinamica ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"palm muting dinamica ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños (Soprano, Concierto, Tenor, Barítono)",
+    "wood": "Acústico o electroacústico",
+    "tuning": "G-C-E-A o D-G-B-E",
+    "level": "Principiante avanzado e Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dejar de sonar plano en ukelele no depende de saber más acordes, sino de controlar la dinámica entre estrofas y estribillos mediante acentos rítmicos y Palm Muting. Apoyando suavemente el borde carnoso de la palma derecha justo donde las cuerdas salen del puente (la selleta), apagas los armónicos largos para crear un pulso seco y percusivo en la estrofa y liberar todo el volumen al llegar al estribillo.",
+  "comparisonTable": {
+    "caption": "Mapa de técnicas de dinámica para estructurar una canción en ukelele",
+    "headers": [
+      "Sección de la canción",
+      "Técnica recomendada",
+      "Posición de la mano derecha",
+      "Nivel de volumen (1–10)",
+      "Efecto musical"
+    ],
+    "rows": [
+      [
+        "Intro / Puente suave",
+        "Arpegio o pulgar limpio",
+        "Sobre los trastes 12–14 (sonido dulce)",
+        "3 / 10",
+        "Intimidad y espacio para la voz"
+      ],
+      [
+        "Estrofa (Verse)",
+        "Palm Muting ligero en negras o corcheas",
+        "Borde de la palma sobre la selleta del puente",
+        "4 – 5 / 10",
+        "Pulso rítmico seco y controlado"
+      ],
+      [
+        "Pre-estribillo",
+        "Crescendo levantando la palma",
+        "De puente hacia la boca progresivamente",
+        "5 → 7 / 10",
+        "Genera tensión y expectativa"
+      ],
+      [
+        "Estribillo (Chorus)",
+        "Rasgueo abierto con acentos en 2 y 4",
+        "Libre sobre el borde de la boca",
+        "8 – 9 / 10",
+        "Explosión armónica y energía"
+      ],
+      [
+        "Break rítmico",
+        "Chuck (apagado percusivo) + acento",
+        "Golpe seco con palma y uña a la vez",
+        "7 / 10",
+        "Sensación de caja de batería acústica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg TM-60 Afinador y Metrónomo",
+      "badge": "Compañero ideal para practicar dinámica",
+      "bestFor": "Trabajar acentos en tiempos 2 y 4 y mantener el pulso estable al alternar Palm Muting",
+      "sizeSpec": "Portátil de bolsillo (111 x 74 x 18 mm)",
+      "woodSpec": "Carcasa rígida con soporte trasero abatible",
+      "tuningSpec": "Cromático + Metrónomo de 30 a 252 BPM",
+      "scaleSpec": "Incluye 15 patrones de acento rítmico",
+      "priceRange": "25€ – 35€",
+      "keySpecs": [
+        "Pantalla retroiluminada grande que muestra afinador y metrónomo simultáneamente",
+        "Permite marcar acentos en compases de 4/4, 3/4, 6/8 y subdivisiones",
+        "Entrada de jack y micrófono integrado para ukeleles acústicos",
+        "Autonomía de hasta 130 horas con dos pilas AAA"
+      ],
+      "pros": [
+        "Te obliga a no acelerar cuando levantas la mano del Palm Muting al estribillo",
+        "Ayuda a interiorizar los acentos en el backbeat (tiempos 2 y 4)",
+        "Sirve tanto para estudiar técnica como para afinar antes de grabar"
+      ],
+      "cons": [
+        "No tiene pinza integrada (se apoya en atril o mesa, o con micro de contacto aparte)",
+        "El altavoz integrado es suficiente en casa pero corto en ensayos con mucha gente"
+      ],
+      "analysis": "Uno de los fallos más habituales al empezar a usar dinámica y Palm Muting en ukelele es acelerar el tempo en los estribillos abiertos o frenarlo cuando apoyamos la palma en el puente. El Korg TM-60 resuelve este problema de raíz porque combina un afinador cromático muy preciso con un metrónomo real con control de acentos y subdivisiones. Puedes programar un compás de 4/4 con acento marcado o practicar corcheas muteadas a 85 BPM mientras controlas visualmente la aguja del pulso. Para cualquier estudiante que quiera pasar de rasguear mecánicamente a acompañar canciones con intención profesional, tener un metrónomo dedicado encima del atril marca un antes y un después.",
+      "queryES": "Korg TM-60 afinador metronomo",
+      "queryUS": "Korg TM-60 tuner metronome"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suena-plano-ukelele",
+      "heading": "Por qué muchos ukeleles suenan planos (el síndrome del volumen único)",
+      "paragraphs": [
+        "Cuando aprendes tus primeros patrones de rasgueo, toda tu atención se concentra en no fallar el cambio de acorde y en mantener la mano derecha subiendo y bajando sin trabarse. El resultado suele ser un volumen idéntico de principio a fin: la introducción, la estrofa y el estribillo suenan exactamente al 70 % de intensidad.",
+        "En una grabación o al cantar en directo, esa uniformidad agota al oyente en treinta segundos. La música respira gracias al contraste: si todo está fuerte, nada suena realmente épico cuando llega el estribillo. Controlar la dinámica significa decidir conscientemente qué golpes son suaves (notas fantasma o de relleno) y cuáles llevan el peso del ritmo."
+      ]
+    },
+    {
+      "id": "tecnica-palm-muting-paso-a-paso",
+      "heading": "Cómo hacer Palm Muting en ukelele paso a paso sin ahogar la nota",
+      "paragraphs": [
+        "El Palm Muting consiste en apoyar el canto exterior de tu mano derecha (la zona carnosa debajo del meñique) justo encima de la selleta blanca del puente, exactamente donde las cuerdas comienzan a vibrar. No debes presionar en mitad de la boca, porque ahí apagarías por completo el sonido y solo escucharías un golpe seco sin tono.",
+        "El punto dulce mide apenas cinco milímetros: si colocas la palma demasiado hacia el mástil, la nota muere ('thud' sordo); si la colocas demasiado atrás sobre la madera del puente, las cuerdas vibran libres sin mutearse. Con la palma bien posicionada, rasguea suavemente hacia abajo solo con el pulgar o el índice: debes escuchar claramente la afinación del acorde, pero con un decaimiento rápido y un grave cálido y contenido."
+      ],
+      "callout": {
+        "label": "Posición del instrumento",
+        "text": "En un ukelele soprano pequeño, sujetar el cuerpo con el antebrazo puede dificultar apoyar la palma sobre el puente. Si te cuesta, utiliza una correa o apoya ligeramente la base del cuerpo sobre tu muslo derecho."
+      }
+    },
+    {
+      "id": "acentos-tiempos-2-y-4",
+      "heading": "La regla de los acentos: el secreto del groove en 4/4",
+      "paragraphs": [
+        "Incluso sin usar Palm Muting, puedes transformar un rasgueo básico de corcheas (Abajo-Arriba-Abajo-Arriba) cambiando la fuerza de cada golpe. En la música pop, rock, folk y reggae, el acento natural cae en los tiempos 2 y 4 del compás (donde normalmente golpea la caja de la batería).",
+        "Para lograrlo, toca los tiempos 1 y 3 rozando únicamente las dos o tres primeras cuerdas con suavidad, y en los tiempos 2 y 4 libera un poco más de giro de muñeca para barrer las cuatro cuerdas con decisión. Ese simple contraste crea sensación de movimiento y hace que la canción 'camine' por sí sola."
+      ],
+      "bullets": [
+        "Acento suave (tiempos 1 y 3): movimiento corto de 2 centímetros solo con los dedos.",
+        "Acento fuerte (tiempos 2 y 4): giro completo de antebrazo y muñeca cruzando las 4 cuerdas.",
+        "Si añades Palm Muting en los tiempos suaves y levantas medio milímetro en el acento, el efecto percusivo se multiplica."
+      ]
+    },
+    {
+      "id": "zona-ataque-dulce-vs-brillante",
+      "heading": "Cambiar el timbre moviendo la mano: puente frente a mástil",
+      "paragraphs": [
+        "Otro recurso dinámico infravalorado es desplazar la zona donde rasgueas. La física de la cuerda vibrante dicta que cerca del puente (a 2 o 3 cm de la selleta) abundan los armónicos agudos y el ataque suena metálico, punzante y cortante.",
+        "Por el contrario, si mueves la mano derecha hacia el borde del diapasón (alrededor del traste 12 o 14), el sonido se vuelve redondo, cálido y flautado. Combinar estrofas suaves tocadas cerca del traste 12 con estribillos abiertos sobre la boca del ukelele añade una capa de color profesional sin cambiar ni un solo acorde."
+      ]
+    },
+    {
+      "id": "ejercicio-practico-estrofa-estribillo",
+      "heading": "Ejercicio práctico: transición estrofa-estribillo con 4 acordes",
+      "paragraphs": [
+        "Toma una progresión clásica como C - G - Am - F (Do - Sol - Lam - Fa) a 90 BPM. Toca la primera vuelta de cuatro compases haciendo negras o corcheas hacia abajo con el pulgar en Palm Muting ligero, manteniendo el volumen al 40 %.",
+        "En el último tiempo del cuarto compás (el acorde de Fa), levanta la palma del puente de golpe y entra en la segunda vuelta con un rasgueo isleño abierto (D - D - U - U - D - U) al 85 % de volumen. Grábate con el teléfono móvil: notarás al instante cómo tu interpretación suena estructurada, musical y con pegada real."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer Palm Muting igual en cuerdas de nailon/Nylgut que en guitarra eléctrica?",
+      "answer": "La física es exactamente la misma, pero las cuerdas de nailon o fluorocarbono tienen menos sustain natural que el acero, por lo que el margen de apoyo sobre la selleta es más sutil. Requiere apoyar con mucha menos presión para no apagar la nota por completo."
+    },
+    {
+      "question": "¿Es mejor usar el pulgar o el dedo índice para el Palm Muting en ukelele?",
+      "answer": "Para empezar, usar la yema del pulgar hacia abajo mientras apoyas el canto de la palma es lo más cómodo y ergonómico. Cuando domines la posición, puedes usar también la uña del índice para rasgueos de corcheas más brillantes."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Palm Muting y Chuck (apagado percusivo)?",
+      "answer": "El Palm Muting deja sonar la nota afinada del acorde pero corta y opaca, ideal para acompañamientos continuos. El Chuck es un golpe seco instantáneo (como un chasquido de caja) que silencia todas las cuerdas de golpe en un tiempo concreto del compás."
+    },
+    {
+      "question": "¿Funciona el Palm Muting en un ukelele soprano pequeño?",
+      "answer": "Sí, aunque el cuerpo más estrecho ofrece menos superficie de apoyo para la mano derecha que un concierto o un tenor. Si notas que el ukelele se mueve al apoyar la palma, usa una correa para estabilizarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

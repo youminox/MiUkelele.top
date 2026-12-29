@@ -1,0 +1,171 @@
+{
+  "id": 72,
+  "slug": "afinacion-high-g-vs-low-g-ukelele-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Afinación High G (reentrante) vs Low G (lineal) en ukelele: pros y contras",
+  "metaDescription": "Cómo cambia la sonoridad, el rasgueo hawaiano y el rango melódico al sustituir la 4ª cuerda aguda por un Sol grave.",
+  "primaryKeyword": "high g vs low g ukelele",
+  "secondaryKeywords": [
+    "high g vs low g ukelele paso a paso",
+    "high g vs low g ukelele principiantes",
+    "guia high g vs low g ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"high g vs low g ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Aquila Red Series Low G / Worth Brown Low G",
+    "D'Addario EJ88T"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Recomendado en Concierto/Tenor",
+    "tuning": "G4-C4-E4-A4 vs G3-C4-E4-A4",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La afinación High G (reentrante: G4-C4-E4-A4) sitúa la 4ª cuerda una octava más aguda que la 3ª, creando el timbre chispeante y campanilleante típico del ukelele hawaiano. La afinación Low G (lineal: G3-C4-E4-A4) sustituye esa 4ª cuerda por un Sol una octava más grave, ampliando el rango melódico en 5 semitonos hacia abajo y acercando el sonido al de una guitarra clásica pequeña.",
+  "comparisonTable": {
+    "caption": "Diferencias acústicas, técnicas y de repertorio entre High G y Low G",
+    "headers": [
+      "Aspecto",
+      "High G (Reentrante estándar)",
+      "Low G (Lineal grave)"
+    ],
+    "rows": [
+      [
+        "Frecuencia de la 4ª cuerda (Sol)",
+        "G4 (392 Hz) — más aguda que el Do (C4)",
+        "G3 (196 Hz) — la nota más grave del instrumento"
+      ],
+      [
+        "Carácter en rasgueo",
+        "Brillante, ligero, percusivo y alegre",
+        "Cálido, lleno, con peso en los bajos"
+      ],
+      [
+        "Rango melódico total",
+        "Desde C4 (261,6 Hz) hacia arriba",
+        "Desde G3 (196 Hz): gana 5 notas graves extra"
+      ],
+      [
+        "Tamaños recomendados",
+        "Soprano, Concierto y Tenor",
+        "Concierto y especialmente Tenor (mejor caja)"
+      ],
+      [
+        "Cambio en la cejuela",
+        "Ranura estándar de fábrica",
+        "A veces requiere ensanchar levemente la ranura 4ª"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquila Red Series Tenor Low G (87U)",
+      "badge": "Prueba Low G sin entorchado metálico",
+      "bestFor": "Dar el salto a Low G en ukelele tenor manteniendo un tacto liso sin ruido de arrastre",
+      "sizeSpec": "Tenor (disponible también Concierto 86U)",
+      "woodSpec": "Ideal para maderas macizas o laminadas",
+      "tuningSpec": "G3-C4-E4-A4 (Low G)",
+      "scaleSpec": "432 mm (17\")",
+      "priceRange": "11 – 15 € / $12 – $16",
+      "keySpecs": [
+        "4ª cuerda Low G fabricada con Nylgut cargado con polvo de cobre (sin entorchado externo)",
+        "Elimina el chirrido metálico típico de las cuerdas graves entorchadas",
+        "Calibres equilibrados para mantener volumen uniforme entre graves y agudos",
+        "Compatible con la mayoría de ranuras de cejuela sin necesidad de limar"
+      ],
+      "pros": [
+        "Sonido cálido y potente en el Sol grave sin sonar metálico",
+        "Mismo tacto suave que las tres cuerdas agudas",
+        "Instalación rápida en puente tradicional o de bola"
+      ],
+      "cons": [
+        "Algo más frágiles si se tensan en exceso o se doblan bruscamente al montar",
+        "El color rojo oscuro no combina estéticamente con todos los gustos"
+      ],
+      "analysis": "Uno de los mayores frenos al probar Low G es encontrarse con una 4ª cuerda entorchada en metal que suena mucho más fuerte y brillante que las otras tres de nylon. La serie Aquila Red Series resuelve ese desequilibrio mezclando polvo de cobre dentro del compuesto sintético para aumentar la densidad sin aumentar demasiado el grosor. El resultado en un ukelele tenor es un grave redondo y perfectamente integrado en el volumen del resto de cuerdas.",
+      "queryES": "Aquila Red Series Low G tenor",
+      "queryUS": "Aquila Red Series Low G tenor ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-ukelele-lleva-afinacion-reentrante",
+      "heading": "Por qué el ukelele tradicional usa afinación reentrante (High G)",
+      "paragraphs": [
+        "A diferencia de la guitarra o el violín, donde las cuerdas van ordenadas estrictamente de más grave a más aguda, el ukelele heredó de su antepasado portugués (el machete o cavaquinho de Madeira) la afinación reentrante. En ella, la 3ª cuerda (Do / C4, 261,6 Hz) es en realidad la nota más grave del instrumento, mientras que la 4ª cuerda (Sol / G4, 392 Hz) salta una octava hacia arriba.",
+        "Esta peculiaridad física es la responsable de ese efecto «campanilleo» que hace que un acorde sencillo suene tan abierto y cercano: al rasguear hacia abajo con el pulgar, el oído percibe notas agrupadas en un registro muy compacto (reentrante), creando armonías cerradas imposibles de imitar en una guitarra convencional."
+      ],
+      "callout": {
+        "label": "Campanella style",
+        "text": "En arreglos de fingerstyle tradicional, la afinación High G permite tocar escalas repartiendo notas consecutivas entre cuerdas distintas para que sigan sonando a la vez como campanas, un recurso imposible en Low G."
+      }
+    },
+    {
+      "id": "que-ganas-y-que-pierdes-con-low-g",
+      "heading": "Qué ganas (y qué pierdes) al instalar una cuerda Low G",
+      "paragraphs": [
+        "Al cambiar la 4ª cuerda por un Sol grave (G3, 196 Hz), el ukelele se convierte en un instrumento lineal de grave a agudo. La ganancia más evidente es la extensión del rango: añades cinco notas graves extra (Sol, Sol#, La, La#, Si) por debajo del Do central, lo que permite tocar líneas de bajo caminante (walking bass), arreglos de jazz, música clásica pensada para guitarra y melodías vocales que antes quedaban cortadas.",
+        "¿Qué pierdes? Principalmente la ligereza aérea del rasgueo hawaiano tradicional. Con Low G, cada golpe hacia abajo arranca con una nota grave profunda que llena mucho más la habitación; esto es fantástico si cantas solo con tu ukelele, pero puede perder ese toque juguetón y percusivo en canciones pop o folk muy rápidas."
+      ]
+    },
+    {
+      "id": "como-afecta-el-tamano-de-caja",
+      "heading": "En qué tamaño de ukelele funciona mejor cada afinación",
+      "paragraphs": [
+        "No todas las cajas armónicas responden igual a una frecuencia de 196 Hz. En un ukelele soprano (escala de ~345 mm y caja pequeña), la cuerda Low G suele quedar con poca tensión y la caja apenas tiene volumen de aire para proyectar el grave, sonando algo fofa o apagada. Por eso el soprano brilla casi siempre en High G.",
+        "A partir del tamaño concierto (380 mm) y, sobre todo, en el ukelele tenor (432 mm), la longitud de escala permite tensar la 4ª cuerda grave con firmeza y la caja mayor reproduce esos graves con cuerpo, sustain y claridad."
+      ],
+      "bullets": [
+        "Soprano: mantén High G (95 % de los casos) para conservar su chispa clásica.",
+        "Concierto: versátil; funciona bien con Low G si usas cuerdas de fluorocarbono o Red Series.",
+        "Tenor: el terreno ideal para Low G en fingerstyle, jazz y chord melody."
+      ]
+    },
+    {
+      "id": "cuidados-al-instalar-cuerda-low-g",
+      "heading": "Precauciones físicas al pasar de High G a Low G",
+      "paragraphs": [
+        "Antes de montar una cuerda Low G en tu ukelele, fija la atención en dos puntos de contacto: la ranura de la cejuela (nut) y el orificio del puente. Una cuerda Low G tiene un diámetro notablemente mayor (entre 0,85 mm y 1,05 mm) que una High G estándar (unos 0,55–0,65 mm).",
+        "Si al colocar la cuerda ves que no asienta hasta el fondo de la ranura en la cejuela y queda «montada» arriba, no la fuerces apretando la clavija: podrías partir una esquina de la cejuela de hueso o plástico. Basta con pasar suavemente una lija fina doblada (grano 400 o 600) un par de veces por la ranura hasta que la cuerda deslice sin rozar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que cambiar la forma de poner los acordes si uso Low G?",
+      "answer": "No. Todos los diagramas de acordes (C, G, Am, F, D7, etc.) se pisan exactamente igual en el diapasón, porque la nota de la 4ª cuerda sigue siendo Sol (G), solo que una octava más grave."
+    },
+    {
+      "question": "¿Es mejor una cuerda Low G entorchada en metal o lisa (sin entorchado)?",
+      "answer": "Las entorchadas (wound) tienen más brillo y proyección en graves, pero generan ruido al deslizar los dedos y desgastan antes los trastes. Las lisas de alta densidad (como Aquila Red o Worth Brown) son más silenciosas y tienen un timbre más uniforme con el resto de cuerdas."
+    },
+    {
+      "question": "¿Puedo volver a High G si no me gusta el Low G?",
+      "answer": "Sí, es totalmente reversible. Si no limaste en exceso la ranura de la cejuela (solo lo mínimo para que entrara la cuerda gruesa), podrás volver a montar una cuerda High G estándar sin problemas."
+    },
+    {
+      "question": "¿Por qué muchos profesionales tienen dos ukeleles, uno en High G y otro en Low G?",
+      "answer": "Porque cada afinación brilla en estilos distintos: High G es insustituible para rasgueos rítmicos y melodías tradicionales, mientras que Low G abre todo un repertorio de arreglos solistas con línea de bajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

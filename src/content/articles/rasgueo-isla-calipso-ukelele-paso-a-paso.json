@@ -1,0 +1,185 @@
+{
+  "id": 70,
+  "slug": "rasgueo-isla-calipso-ukelele-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "El rasgueo Isla o Calipso (D-DU-UDU): guía paso a paso en ukelele",
+  "metaDescription": "Domina el patrón rítmico más famoso del ukelele (Abajo-Abajo-Arriba-Arriba-Abajo-Arriba) manteniendo el movimiento de péndulo constante.",
+  "primaryKeyword": "rasgueo isla calipso ukelele",
+  "secondaryKeywords": [
+    "rasgueo isla calipso ukelele paso a paso",
+    "rasgueo isla calipso ukelele principiantes",
+    "guia rasgueo isla calipso ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"rasgueo isla calipso ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Kala KA-15C / Donner Metrónomo Digital",
+    "Snark ST-8"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier ukelele",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rasgueo Isla o Calipso sigue el patrón D-DU-UDU (Abajo, Abajo-Arriba, [pausa abajo], Arriba-Abajo-Arriba) dentro de un compás de 4/4 con subdivisión de corcheas. El secreto para que salga fluido sin atascos es mantener la mano derecha moviéndose como un péndulo constante al ritmo de «1 y 2 y 3 y 4 y», dejando pasar la mano al aire en los golpes fantasma («y» del 1 y pulso «3») sin tocar las cuerdas.",
+  "comparisonTable": {
+    "caption": "Desglose rítmico exacto del rasgueo Isla / Calipso en compás de 4/4",
+    "headers": [
+      "Subdivisión del compás",
+      "1",
+      "y",
+      "2",
+      "y",
+      "3",
+      "y",
+      "4",
+      "y"
+    ],
+    "rows": [
+      [
+        "Movimiento de muñeca",
+        "Baja",
+        "Sube",
+        "Baja",
+        "Sube",
+        "Baja",
+        "Sube",
+        "Baja",
+        "Sube"
+      ],
+      [
+        "¿Toca las cuerdas?",
+        "SÍ (D)",
+        "NO (aire)",
+        "SÍ (D)",
+        "SÍ (U)",
+        "NO (aire)",
+        "SÍ (U)",
+        "SÍ (D)",
+        "SÍ (U)"
+      ],
+      [
+        "Acento musical",
+        "Fuerte",
+        "—",
+        "Medio",
+        "Suave",
+        "—",
+        "Síncopa clave",
+        "Medio",
+        "Suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15C Concierto (Ideal para practicar rasgueos)",
+      "badge": "Equilibrio rítmico",
+      "bestFor": "Principiantes que buscan un mástil cómodo y buena respuesta percusiva para dominar el rasgueo Isla",
+      "sizeSpec": "Concierto (23\" / 58 cm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "376 mm (14,8\") / 18 trastes",
+      "priceRange": "80 – 105 € / $85 – $109",
+      "keySpecs": [
+        "Caja concierto con mayor calidez y volumen que el soprano",
+        "Cuerdas Aquila Super Nylgut suaves para rasguear con índice o pulgar",
+        "Cejuela y selleta Graph Tech NuBone para mantener afinación estable",
+        "Acabado satinado que no frena el antebrazo derecho"
+      ],
+      "pros": [
+        "El acabado satinado permite deslizar la muñeca sin sudor ni fricción",
+        "Proyección equilibrada al acentuar los tiempos 1 y 3",
+        "Muy fácil cambiar entre acordes básicos C, G, Am y F"
+      ],
+      "cons": [
+        "No incluye funda acolchada ni afinador en la caja estándar",
+        "Requiere un par de días para que las cuerdas nuevas estabilicen afinación"
+      ],
+      "analysis": "Para automatizar el movimiento de péndulo del rasgueo Isla, contar con un ukelele de tamaño concierto como el Kala KA-15C marca una diferencia real frente a modelos demasiado pequeños o barnizados en brillo pegajoso. Su caja de caoba satinada ofrece la superficie justa para apoyar el antebrazo con soltura mientras la muñeca gira libremente sobre la unión del mástil con el cuerpo.",
+      "queryES": "Kala KA-15C ukelele concierto",
+      "queryUS": "Kala KA-15C concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-secreto-del-pendulo-constante",
+      "heading": "El secreto del péndulo constante: nunca pares la mano",
+      "paragraphs": [
+        "Casi todos los principiantes intentan aprender el rasgueo Isla memorizando las letras «Abajo, Abajo, Arriba, Arriba, Abajo, Arriba» como si fueran órdenes aisladas. El problema de ese enfoque es que la mano se detiene después del primer golpe hacia abajo y luego no sabe hacia dónde ir cuando llegan los dos golpes seguidos hacia arriba (U-U).",
+        "En realidad, la mano derecha nunca hace dos movimientos seguidos hacia arriba en el vacío: entre el primer «Arriba» (en el «y» del 2) y el segundo «Arriba» (en el «y» del 3), la mano baja exactamente igual que siempre durante el tiempo «3», pero pasa a un centímetro por encima de las cuerdas sin rozarlas. Ese movimiento fantasma mantiene el reloj interno intacto y hace imposible perder el ritmo."
+      ],
+      "callout": {
+        "label": "Truco del metrónomo a 65 BPM",
+        "text": "Pon un metrónomo lento a 65 pulsaciones por minuto (BPM) y silencia las cuerdas apoyando suavemente la mano izquierda encima sin apretar. Practica solo el sonido percusivo «chas-chas-chas» hasta que tu muñeca no dude ni un milisegundo en la pausa del tiempo 3."
+      }
+    },
+    {
+      "id": "anatomia-del-patron-d-du-udu",
+      "heading": "Paso a paso: cómo practicar D-DU-UDU en 3 fases",
+      "paragraphs": [
+        "Para interiorizar el rasgueo Calipso sin frustración, divídelo en bloques pequeños antes de juntar la canción entera. En la primera fase, toca únicamente con la yema o la uña del dedo índice derecho, dejando la muñeca relajada como si sacudieras gotas de agua de la mano.",
+        "En la segunda fase, repite la primera mitad del compás (Abajo – silencio – Abajo – Arriba) en bucle durante un minuto sobre el acorde de Do mayor (C). Cuando salga automático, añade la segunda mitad (silencio abajo – Arriba – Abajo – Arriba) cantando en voz alta «BA-jo, BA-jo SU-bo, (aire) SU-bo BA-jo SU-bo»."
+      ],
+      "bullets": [
+        "Zona ideal de rasgueo: justo donde el mástil se une con la caja (alrededor del traste 14), no sobre el centro de la boca.",
+        "Ángulo del dedo: baja golpeando con el dorso de la uña del índice y sube rozando suavemente con la yema.",
+        "Cambio de acorde: cambia los dedos de la mano izquierda justo en el último «Arriba» o en el aire antes del tiempo 1 siguiente."
+      ]
+    },
+    {
+      "id": "canciones-famosas-con-rasgueo-isla",
+      "heading": "Canciones míticas que usan exactamente este rasgueo",
+      "paragraphs": [
+        "Una vez domines el patrón D-DU-UDU, desbloquearás literalmente cientos de canciones de pop, folk, reggae suave y música latina. Es la base rítmica de clásicos como «Somewhere Over the Rainbow» en la versión de Israel Kamakawiwoʻole (a un tempo relajado), «Riptide» de Vance Joy (acelerando el pulso), «I'm Yours» de Jason Mraz y «Stand By Me» de Ben E. King.",
+        "Con la progresión universal de cuatro acordes C – G – Am – F (Do – Sol – Lam – Fa), aplicando un compás completo de rasgueo Isla por cada acorde, ya puedes acompañar tu voz desde la primera semana de práctica."
+      ]
+    },
+    {
+      "id": "variaciones-avanzadas-chuck-y-acentos",
+      "heading": "Cómo darle chispa: el golpe percusivo (chuck) y los acentos",
+      "paragraphs": [
+        "Cuando el rasgueo Isla ya te salga sin pensar, el siguiente paso para sonar profesional es sustituir el segundo golpe hacia abajo (tiempo 2) y el penúltimo golpe hacia abajo (tiempo 4) por un «chuck» o chasquido percusivo.",
+        "El chuck se consigue rasgueando hacia abajo con los dedos mientras la parte carnosa de la palma (cerca del meñique) apoya al instante sobre las cuerdas para apagar la vibración, imitando el golpe seco de una caja de batería. Combinado con un ligero acento de volumen en la síncopa («y» del 3), tu ukelele sonará con un groove inconfundible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor rasguear con el pulgar, con el índice o con púa?",
+      "answer": "Para el rasgueo Isla en ukelele, el dedo índice (bajando con la uña y subiendo con la yema) ofrece el mejor equilibrio entre agilidad, brillo y control. Las púas de plástico duro suelen sonar demasiado agresivas y restan dulzura."
+    },
+    {
+      "question": "¿Por qué me atasco al hacer los dos golpes hacia arriba seguidos?",
+      "answer": "Porque estás deteniendo la muñeca en el tiempo 3. Recuerda bajar la mano al aire (sin tocar las cuerdas) entre el primer y el segundo rasgueo hacia arriba: así la muñeca siempre llega en la dirección natural."
+    },
+    {
+      "question": "¿Qué hago si la canción es muy rápida para hacer D-DU-UDU en cada acorde?",
+      "answer": "Cuando una canción cambia de acorde cada medio compás (dos pulsos por acorde), divide el patrón por la mitad o usa un rasgueo sencillo de corcheas (D-U-D-U) en esos compases rápidos antes de volver al Isla."
+    },
+    {
+      "question": "¿Sirve el rasgueo Isla para canciones en compás de 3/4 (vals)?",
+      "answer": "No directamente, porque el D-DU-UDU ocupa 4 tiempos. Para canciones en 3/4 adapta un patrón de 3 pulsos como D-DU-DU (Abajo, Abajo-Arriba, Abajo-Arriba)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

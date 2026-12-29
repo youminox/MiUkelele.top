@@ -1,0 +1,175 @@
+{
+  "id": 138,
+  "slug": "como-reparar-trastes-afilados-fret-sprout-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cómo solucionar trastes afilados que raspan los dedos (fret sprout)",
+  "metaDescription": "Por qué aparecen en invierno al contraerse el diapasón por falta de humedad, cuándo desaparecen rehidratando y cuándo limar.",
+  "primaryKeyword": "trastes afilados ukelele solucion",
+  "secondaryKeywords": [
+    "trastes afilados ukelele solucion paso a paso",
+    "trastes afilados ukelele solucion principiantes",
+    "guia trastes afilados ukelele solucion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"trastes afilados ukelele solucion\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "D'Addario Fret Polishing / Lima de trastes",
+    "Oasis OH-18 Humidificador"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños (Soprano a Barítono)",
+    "wood": "Diapasón de palosanto, nogal o laurel",
+    "tuning": "Mantenimiento preventivo (45-55 % HR)",
+    "level": "Bricolaje cuidadoso y lutería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los trastes afilados (fret sprout) ocurren cuando la madera del diapasón pierde humedad y se encoge ligeramente a lo ancho, mientras las varillas metálicas conservan su tamaño y sobresalen por los bordes. Antes de limar nada, rehidrata el ukelele dentro de su funda con un humidificador durante 7 a 10 días hasta alcanzar un 45-55 % de humedad relativa. Si tras recuperar su nivel siguen raspando, puedes biselar los extremos con una lima fina de trastes protegiendo el mástil con cinta de carrocero.",
+  "comparisonTable": {
+    "caption": "Diagnóstico y solución según la causa del fret sprout en ukelele",
+    "headers": [
+      "Síntoma observado",
+      "Causa probable",
+      "Primera acción recomendada",
+      "Tiempo estimado",
+      "¿Requiere limado?"
+    ],
+    "rows": [
+      [
+        "Apareció en invierno con calefacción",
+        "Humedad relativa por debajo del 35 %",
+        "Rehidratar en funda cerrada (45-55 % HR)",
+        "7 a 14 días",
+        "Generalmente NO"
+      ],
+      [
+        "Ukelele nuevo económico de fábrica",
+        "Secado rápido en origen sin remate fino",
+        "Comprobar humedad; si está al 45-55 %, limar bordes",
+        "30 a 45 minutos",
+        "SÍ (biselado suave)"
+      ],
+      [
+        "Diapasón reseco y aspecto grisáceo",
+        "Falta crónica de hidratación ambiental",
+        "Humidificar + gota mínima de aceite de limón",
+        "10 días",
+        "Solo si persiste tras hidratar"
+      ],
+      [
+        "Traste levantado hacia arriba (no lateral)",
+        "Pegado deficiente o madera deformada",
+        "No limar lateralmente; asentar o llevar a lutier",
+        "Revisión técnica",
+        "NO (requiere prensado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit de Lima de Trastes + Protectores de Diapasón (MusicNomad / D'Addario / Genérico luthier)",
+      "badge": "Herramienta segura sin dañar madera",
+      "bestFor": "Suavizar bordes metálicos salientes cuando la humedad ya es estable",
+      "sizeSpec": "Lima fina de diamante o corte simple con cantos lisos (safe edge)",
+      "woodSpec": "Incluye chapas metálicas protectoras y cinta de carrocero",
+      "tuningSpec": "Mantiene intacta la corona del traste y la entonación",
+      "scaleSpec": "Válido para trastes finos de ukelele (1,2 - 1,6 mm)",
+      "priceRange": "15 € - 28 €",
+      "keySpecs": [
+        "Canto liso sin dientes para no rayar el diapasón al deslizar",
+        "Grano fino para remate progresivo y pulido limpio",
+        "Compatible con trastes de níquel-plata y latón"
+      ],
+      "pros": [
+        "Evita muescas accidentales en el borde del mástil",
+        "Permite redondear la punta del traste en segundos",
+        "Sirve para todos tus instrumentos de cuerda"
+      ],
+      "cons": [
+        "Requiere paciencia y buena iluminación para no pasarse",
+        "No soluciona un problema de sequedad ambiental por sí sola"
+      ],
+      "analysis": "Si tu ukelele ya lleva dos semanas en un ambiente estable entre el 45 % y el 55 % de humedad y los extremos de los trastes siguen enganchando la piel al deslizar la mano izquierda, necesitas una lima de trastes con canto de seguridad (safe edge). A diferencia de una lima de ferretería normal, estas herramientas tienen los bordes laterales completamente lisos, lo que impide que arañes el barniz del mástil o comas madera del diapasón mientras redondeas la esquina afilada del metal.",
+      "queryES": "lima trastes guitarra ukelele lutier",
+      "queryUS": "fret end dressing file guitar ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-salen-trastes-afilados",
+      "heading": "Por qué se encoge la madera pero no el metal",
+      "paragraphs": [
+        "La madera es un material higroscópico: absorbe humedad en verano y la pierde cuando el aire se vuelve seco en invierno o al encender radiadores y aire acondicionado. Cuando la humedad relativa cae por debajo del 35 %, el diapasón de palosanto, nogal o laurel se contrae ligeramente a lo ancho (apenas décimas de milímetro).",
+        "Sin embargo, las varillas de los trastes —hechas de aleación de níquel-plata o latón— no se encogen con la sequedad. El resultado es que los extremos de cada traste quedan sobresaliendo 0,2 o 0,3 mm por los laterales del mástil, creando un filo desagradable que raspa la base del dedo índice."
+      ]
+    },
+    {
+      "id": "regla-de-oro-rehidratar-primero",
+      "heading": "Paso 1 obligatorio: rehidratar antes de tocar ninguna lima",
+      "paragraphs": [
+        "El error más frecuente es coger una lima nada más notar el raspado en pleno enero. Si limas los trastes cuando el diapasón está encogido por sequedad y en primavera la humedad vuelve a subir al 55 %, la madera se expandirá de nuevo y los extremos de los trastes quedarán hundidos hacia dentro, dejando un hueco donde puede engancharse la primera cuerda al hacer vibrato.",
+        "Guarda el ukelele dentro de su funda o estuche cerrado junto a un humidificador específico (o una esponja húmeda bien escurrida dentro de una cajita perforada que no toque la madera) y un higrómetro digital pequeño. Mantén el interior entre el 45 % y el 55 % durante 7 a 14 días. En la mayoría de los casos, la madera recupera su anchura original y el filo desaparece solo."
+      ],
+      "callout": {
+        "label": "Cuidado con el aceite de limón",
+        "text": "Aplicar aceite de limón o acondicionador al diapasón limpia e hidrata superficialmente la madera, pero NO reemplaza la humedad interna necesaria para revertir el fret sprout. Úsalo con moderación (una o dos veces al año) y solo en diapasones sin barnizar."
+      }
+    },
+    {
+      "id": "como-limar-trastes-de-forma-segura",
+      "heading": "Paso 2: cómo limar los bordes paso a paso si el problema persiste",
+      "paragraphs": [
+        "Si tras estabilizar la humedad los trastes siguen pinchando —algo habitual en ukeleles económicos de iniciación que salieron de fábrica con un remate apresurado—, puedes suavizarlos en casa siguiendo un orden estricto para no dañar el instrumento:"
+      ],
+      "bullets": [
+        "Afloja o retira las cuerdas y cubre todo el lateral del mástil y el borde del diapasón con cinta de carrocero (cinta de pintor) dejando visibles únicamente las puntas metálicas de los trastes.",
+        "Usa una lima fina de joyería o una lima específica de trastes con canto liso. Trabaja en un ángulo aproximado de 35 a 45 grados siguiendo la inclinación original del bisel, con pasadas suaves siempre de arriba hacia abajo.",
+        "Da apenas 3 o 4 pasadas ligeras por cada esquina y pasa la yema del dedo para comprobar el tacto. El metal de ukelele es blando; es muy fácil pasarse si aprietas.",
+        "Remata cada punta con una lija micro-mesh o esponja abrasiva muy fina (grano 1500 a 3000) para eliminar cualquier rebaba y devolver el brillo al metal antes de retirar la cinta."
+      ]
+    },
+    {
+      "id": "prevencion-futura-estuche",
+      "heading": "Cómo evitar que vuelva a ocurrir cada invierno",
+      "paragraphs": [
+        "La prevención es mucho más barata y segura que cualquier reparación. Un higrómetro ambiental de 10 euros colocado en la habitación donde guardas el ukelele te avisará en cuanto el aire baje del 40 %. En ese momento, pasa el instrumento a su funda con un humidificador de boca o una bolsa reguladora bidireccional.",
+        "Si tu ukelele es de madera maciza (solid top o all-solid), controlar este punto no solo evita los trastes afilados: también previene grietas estructurales en la tapa armónica y deformaciones en el puente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cortaúñas o una lima de uñas de metal normal?",
+      "answer": "No uses nunca un cortaúñas porque arrancarás o levantarás el traste de su ranura. Una lima de uñas metálica de grano muy fino podría servir en una emergencia si proteges muy bien el mástil con doble capa de cinta de carrocero, aunque una lima de precisión con canto liso reduce muchísimo el riesgo de arañar la madera."
+    },
+    {
+      "question": "¿Es peligroso tocar con fret sprout además de incómodo?",
+      "answer": "Para el instrumento en sí, los trastes salientes indican que la madera está demasiado seca, lo cual sí es un aviso importante de que podría agrietarse la tapa o hundirse el puente si sigue perdiendo humedad. Para tus dedos puede provocar pequeños cortes o irritación al deslizar acordes."
+    },
+    {
+      "question": "¿Un diapasón de material sintético (como Richlite o ABS) sufre fret sprout?",
+      "answer": "No. Los ukeleles de fibra de carbono o policarbonato (como los Enya Nova U) o diapasones compuestos no se encogen ni se expanden con los cambios de humedad, por lo que nunca desarrollan este problema."
+    },
+    {
+      "question": "¿Cuánto cuesta que un lutier lime los trastes afilados?",
+      "answer": "Es un ajuste rápido que suele costar entre 20 € y 40 € en un taller de guitarra/ukelele, muchas veces incluido dentro de una puesta a punto básica junto con la hidratación del diapasón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

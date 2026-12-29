@@ -1,0 +1,201 @@
+{
+  "id": 150,
+  "slug": "como-usar-cejilla-capo-ukelele-tabla-transposicion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Cómo usar la cejilla (capo) en el ukelele para adaptar canciones a tu voz",
+  "metaDescription": "Tabla completa de transposición por traste y dónde colocar exactamente la goma justo detrás de la varilla metálica para no desafinar.",
+  "primaryKeyword": "como usar cejilla en ukelele",
+  "secondaryKeywords": [
+    "como usar cejilla en ukelele paso a paso",
+    "como usar cejilla en ukelele principiantes",
+    "guia como usar cejilla en ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como usar cejilla en ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Válido para todo tipo de mástiles",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar la cejilla (capo) en el ukelele sin desafinar, colócala paralela al traste elegido, justo detrás de la varilla metálica (a unos 2 o 3 milímetros) sin pisarla encima. Cada traste que subes transporta los acordes un semitono hacia arriba: por ejemplo, tocar formas de C-G-Am-F (Do-Sol-Lam-Fa) con el capo en el traste 2 suena realmente en D-A-Bm-G (Re-La-Sim-Sol).",
+  "comparisonTable": {
+    "caption": "Tabla de transposición rápida con cejilla en ukelele (afinación G-C-E-A)",
+    "headers": [
+      "Posición del capo",
+      "Subida tonal",
+      "Si tocas C (Do)",
+      "Si tocas G (Sol)",
+      "Si tocas Am (Lam)",
+      "Si tocas F (Fa)"
+    ],
+    "rows": [
+      [
+        "Sin cejilla (al aire)",
+        "0 semitonos",
+        "C (Do)",
+        "G (Sol)",
+        "Am (Lam)",
+        "F (Fa)"
+      ],
+      [
+        "Traste 1",
+        "+1 semitono",
+        "C# / Db (Do#)",
+        "G# / Ab (Sol#)",
+        "A#m / Bbm (Sibm)",
+        "F# / Gb (Fa#)"
+      ],
+      [
+        "Traste 2",
+        "+2 semitonos (1 tono)",
+        "D (Re)",
+        "A (La)",
+        "Bm (Sim)",
+        "G (Sol)"
+      ],
+      [
+        "Traste 3",
+        "+3 semitonos",
+        "D# / Eb (Mib)",
+        "A# / Bb (Sib)",
+        "Cm (Dom)",
+        "G# / Ab (Sol#)"
+      ],
+      [
+        "Traste 4",
+        "+4 semitonos (2 tonos)",
+        "E (Mi)",
+        "B (Si)",
+        "C#m (Do#m)",
+        "A (La)"
+      ],
+      [
+        "Traste 5",
+        "+5 semitonos",
+        "F (Fa)",
+        "C (Do)",
+        "Dm (Rem)",
+        "A# / Bb (Sib)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kyser Quick-Change Ukulele Capo (KUKB)",
+      "badge": "Recomendación práctica",
+      "bestFor": "Cambios rápidos entre canciones en ensayos o directo sin dañar el barniz del mástil",
+      "sizeSpec": "Adaptada a diapasones de ukelele (34 – 38 mm de ancho)",
+      "woodSpec": "Goma blanda que protege acabados satinados y brillantes",
+      "tuningSpec": "Compatible con G-C-E-A y barítono D-G-B-E",
+      "scaleSpec": "Válida para soprano, concierto, tenor y barítono",
+      "priceRange": "20 – 25 € / $20 – $25",
+      "keySpecs": [
+        "Cuerpo ligero de aluminio aeronáutico diseñado a escala ukelele",
+        "Muelle calibrado para no estirar en exceso cuerdas de nailon o fluorocarbono",
+        "Se maneja con una sola mano y se aparca en la pala cuando no se usa"
+      ],
+      "pros": [
+        "Colocación instantánea entre tema y tema",
+        "No sobresale ni estorba a la mano izquierda en los trastes cercanos",
+        "Muy duradera: el muelle mantiene su tensión durante años"
+      ],
+      "cons": [
+        "No permite microajustar la presión como una cejilla de tornillo",
+        "Si el mástil es muy fino puede apretar algo más de lo necesario en trastes bajos"
+      ],
+      "analysis": "A diferencia de las cejillas de guitarra eléctrica o acústica —cuyo muelle está pensado para cuerdas de acero de alta tensión y suele desafinar las cuatro cuerdas de nailon del ukelele hacia arriba—, una cejilla específica como la Kyser KUKB aplica la presión justa sobre diapasones estrechos de 35 mm. Su tamaño compacto deja espacio libre para colocar el dedo índice en el traste inmediatamente siguiente sin chocar con la pinza.",
+      "queryES": "cejilla capo ukelele kyser",
+      "queryUS": "Kyser ukulele capo KUKB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "para-que-sirve-cejilla",
+      "heading": "Para qué sirve realmente el capotasto o cejilla en el ukelele",
+      "paragraphs": [
+        "El uso principal de la cejilla (también llamada capo o capotasto) es adaptar la tonalidad de una canción a tu rango vocal sin tener que aprender digitaciones complicadas con barra. Si una canción original está en Re mayor (D-A-Bm-G) y todavía te cuesta hacer la cejilla manual en el acorde de Bm (Si menor), colocas el capo en el traste 2 y tocas las formas abiertas de C-G-Am-F (Do-Sol-Lam-Fa). El resultado sonoro será exactamente Re mayor.",
+        "Además de facilitar acordes, el capo cambia el color del instrumento. Al acortar la longitud vibrante de las cuerdas, el ukelele suena más agudo, brillante y con un timbre cercano al de una mandolina o un charango suave, algo muy útil cuando grabas dos pistas de ukelele a la vez y quieres que no compitan en las mismas frecuencias."
+      ]
+    },
+    {
+      "id": "donde-colocar-exactamente",
+      "heading": "Dónde colocar la goma paso a paso para evitar trasteos y desafinaciones",
+      "paragraphs": [
+        "El error más habitual al empezar con el capo es ponerlo en el centro exacto del espacio entre dos trastes o inclinado. Cuando la goma presiona en mitad del espacio, las cuerdas se hunden más de la cuenta hacia la madera y la nota sube varios cents, haciendo que el acorde suene desafinado.",
+        "Coloca la barra de goma paralela al traste elegido y justo detrás de la varilla metálica (a unos 2 o 3 milímetros hacia la pala). De ese modo, la cuerda apoya limpiamente sobre el metal del traste con la mínima presión posible, igual que cuando pisas correctamente con la yema del dedo."
+      ],
+      "bullets": [
+        "Abre bien la pinza o afloja el tornillo antes de deslizarla: nunca arrastres la goma por encima de las cuerdas.",
+        "Alinea la goma recta, formando 90 grados respecto al borde del diapasón.",
+        "Comprueba cuerda por cuerda al aire (4ª, 3ª, 2ª y 1ª) antes de empezar a rasguear."
+      ],
+      "callout": {
+        "label": "Truco rápido de afinación",
+        "text": "Después de poner la cejilla en el traste 3 o superior, dale un toque suave con el afinador de pinza. Si todas las cuerdas marcan +10 cents agudos, desliza la cejilla un milímetro más cerca del traste o reduce la presión si usas un modelo de tornillo."
+      }
+    },
+    {
+      "id": "como-leer-tabla-transposicion",
+      "heading": "Cómo calcular tu tono al instante con la tabla de transposición",
+      "paragraphs": [
+        "La lógica musical del ukelele sigue la escala cromática de doce semitonos: C – C# – D – D# – E – F – F# – G – G# – A – A# – B (Do – Do# – Re – Re# – Mi – Fa – Fa# – Sol – Sol# – La – La# – Si). Cada traste que avanzas con la cejilla suma un semitono a cualquier acorde abierto que pongas delante.",
+        "Si estás leyendo una canción que pide acordes incómodos con bemoles como Eb (Mib), Bb (Sib) o Cm (Dom), busca el traste 3 en la tabla: verás que tocando las formas básicas de C, G y Am estás sonando exactamente en Eb, Bb y Cm. A la inversa, si quieres subir una canción que ya sabes en C (Do) porque te queda demasiado grave al cantar, ve probando el capo en el traste 2 (Re) o en el traste 4 (Mi) hasta sentir la voz cómoda sin forzar la garganta."
+      ]
+    },
+    {
+      "id": "error-usar-capo-guitarra",
+      "heading": "Por qué no deberías usar una cejilla de guitarra eléctrica o acústica",
+      "paragraphs": [
+        "Aunque por tamaño parezca que una cejilla de guitarra puede servir de apaño, en la práctica genera dos problemas claros. El primero es la fuerza del muelle: una guitarra acústica trabaja con más de 70 kg de tensión en acero, mientras un ukelele soprano apenas ronda los 20-25 kg en nailon o fluorocarbono. Esa presión excesiva estira las cuerdas contra el diapasón y sube la afinación de forma evidente.",
+        "El segundo problema es la ergonomía. El brazo largo de una cejilla de guitarra sobresale varios centímetros por debajo del mástil estrecho del ukelele (35 mm en la cejuela frente a 43-52 mm en guitarra), chocando con la base de tu dedo índice cuando intentas formar acordes en el traste siguiente."
+      ]
+    },
+    {
+      "id": "cuidado-mastil-clavijas",
+      "heading": "Cuidados del diapasón y cuándo quitar la cejilla",
+      "paragraphs": [
+        "Nunca dejes la cejilla puesta sobre el diapasón cuando guardes el ukelele en la funda. La presión constante durante días o semanas marca pequeñas muescas en las cuerdas de nailon justo sobre el traste, deteriorando su entonación y dejando marcas en los trastes de latón o níquel.",
+        "Tampoco la dejes apretada sobre el barniz de la pala durante meses si el instrumento tiene acabado nitrocelulósico o satinado muy fino, ya que algunas gomas económicas pueden reaccionar con el barniz. Al terminar de ensayar, retírala y guárdala en el bolsillo exterior de la funda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En qué traste pongo el capo para tocar canciones en Re (D) usando acordes de Do (C)?",
+      "answer": "Coloca la cejilla en el traste 2. Al subir dos semitonos (un tono completo), las formas abiertas de C, G, Am y F suenan exactamente como D, A, Bm y G."
+    },
+    {
+      "question": "¿Es normal tener que retocar el afinador después de poner la cejilla?",
+      "answer": "Un ligero ajuste es habitual, sobre todo en trastes del 4 al 7 o en ukeleles con acción de cuerdas alta. Colocar el capo lo más pegado posible detrás de la varilla metálica reduce esa desviación al mínimo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una cejilla de pinza y una de tornillo para ukelele?",
+      "answer": "La de pinza (como Kyser) se pone y quita en un segundo con una mano, ideal para tocar canciones seguidas. La de tornillo o leva micrométrica (como Shubb) tarda dos segundos más pero permite regular exactamente la presión para no desafinar ni un cent."
+    },
+    {
+      "question": "¿Puedo usar el capo en un ukelele barítono?",
+      "answer": "Sí, aunque recuerda que el barítono se afina en D-G-B-E (como las cuatro cuerdas agudas de la guitarra). Las reglas de colocación detrás del traste son idénticas, pero la tabla de transposición partirá de sus acordes base."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

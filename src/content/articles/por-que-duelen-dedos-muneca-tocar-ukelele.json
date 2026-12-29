@@ -1,0 +1,181 @@
+{
+  "id": 160,
+  "slug": "por-que-duelen-dedos-muneca-tocar-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-soprano",
+  "title": "Por qué duelen las yemas o la muñeca al tocar ukelele y cómo evitarlo",
+  "metaDescription": "Corrección de postura del pulgar izquierdo, presión mínima detrás del traste y cuándo el problema es una acción de cuerdas demasiado alta.",
+  "primaryKeyword": "dolor dedos muñeca ukelele",
+  "secondaryKeywords": [
+    "dolor dedos muñeca ukelele paso a paso",
+    "dolor dedos muñeca ukelele principiantes",
+    "guia dolor dedos muñeca ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"dolor dedos muñeca ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Ergonomía y ajuste de acción",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El dolor en las yemas al empezar a tocar ukelele es normal durante las dos primeras semanas mientras se endurece la piel, pero el dolor en la muñeca o en la base del pulgar indica un fallo de postura o una acción de cuerdas demasiado alta. Mantén la muñeca izquierda recta sin doblarla en 90 grados, pisa justo detrás del traste con la fuerza mínima y revisa que la altura de cuerdas en el traste 12 no supere los 2.8 mm.",
+  "comparisonTable": {
+    "caption": "Guía de síntomas: distingue la adaptación normal de un error de postura o ajuste",
+    "headers": [
+      "Zona de molestia",
+      "¿Es normal al empezar?",
+      "Causa más habitual",
+      "Corrección práctica"
+    ],
+    "rows": [
+      [
+        "Yemas de los dedos (ardor leve)",
+        "Sí (primeros 10 – 15 días)",
+        "Falta de callosidad y presión excesiva",
+        "Sesiones cortas de 15 min y pisar más suave"
+      ],
+      [
+        "Muñeca izquierda (tensión o pinchazo)",
+        "No (señal de alarma)",
+        "Muñeca muy doblada por tocar con mástil caído",
+        "Inclinar el mástil 30 grados hacia arriba"
+      ],
+      [
+        "Base del pulgar izquierdo",
+        "No (fatiga muscular)",
+        "Apretar en pinza fuerte o sostener el peso del mástil",
+        "Usar correa y apoyar el pulgar centrado detrás"
+      ],
+      [
+        "Dedos cansados en trastes 1 al 3",
+        "A veces por mal ajuste",
+        "Cejuela o selleta demasiado altas (> 3 mm)",
+        "Rebajar selleta o cambiar a cuerdas más finas"
+      ],
+      [
+        "Antebrazo derecho marcado",
+        "Molestia leve al principio",
+        "Apretarse demasiado el aro contra el brazo",
+        "Apoyar suave o usar ukelele con ribete redondeado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Martin M600 Fluorocarbono (Soprano / Concierto)",
+      "badge": "Alivio para dedos",
+      "bestFor": "Reducir el grosor y la fuerza necesaria al pisar en ukeleles que vienen con cuerdas gruesas y duras de serie",
+      "sizeSpec": "Soprano 21\" y Concierto 23\"",
+      "woodSpec": "Compatible con cualquier madera",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "Calibres finos (0.019\" en la 1ª cuerda)",
+      "priceRange": "8 – 11 € / $8 – $11",
+      "keySpecs": [
+        "Diámetro visiblemente más fino que el Nylgut estándar",
+        "Menor recorrido vertical para pulsar contra el traste",
+        "Tacto suave que reduce la fricción en los dedos"
+      ],
+      "pros": [
+        "Disminuye la fatiga en sesiones de práctica de acordes con cejilla",
+        "Mejora la entonación al no deformarse tanto bajo el dedo",
+        "Muy duraderas y rápidas de estabilizar"
+      ],
+      "cons": [
+        "Al ser tan finas, si aprietas muchísimo con yemas muy tiernas al principio pueden marcar un poco la piel",
+        "No incluyen cuerda Low G"
+      ],
+      "analysis": "Cuando un principiante siente que tiene que hacer demasiada fuerza para que suenen limpios acordes como F (Fa) o Bb (Sib), muchas veces está luchando contra cuerdas de nailon baratas demasiado gruesas o viejas. Cambiar a un juego fino de fluorocarbono como las Martin M600 permite que la cuerda baje hacia el traste con menos esfuerzo y menos resistencia lateral, aliviando la tensión de la mano izquierda.",
+      "queryES": "cuerdas martin m600 ukelele",
+      "queryUS": "Martin M600 ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "yemas-vs-articulaciones",
+      "heading": "Diferencia clave: ardor en las yemas (normal) frente a dolor en la muñeca (alerta)",
+      "paragraphs": [
+        "Las cuatro cuerdas del ukelele son de nailon o fluorocarbono y tienen mucha menos tensión que las cuerdas metálicas de una guitarra acústica, pero aun así durante las dos primeras semanas es normal notar sensibilidad o un ligero hormigueo en las yemas de la mano izquierda. Tu piel necesita unos diez a catorce días de práctica moderada para formar una capa protectora natural (sin llegar a callos duros antiestéticos).",
+        "Por el contrario, el dolor en la muñeca, en los tendones del antebrazo o en la articulación de la base del pulgar nunca es parte normal del aprendizaje. Si aparece dolor articular, para inmediatamente, descansa y revisa tu postura antes de volver a coger el instrumento."
+      ]
+    },
+    {
+      "id": "angulo-muneca-mastil",
+      "heading": "El ángulo de la muñeca izquierda: por qué subir el mástil lo cura casi todo",
+      "paragraphs": [
+        "El error postural número uno que provoca tendinitis o dolor de muñeca al tocar ukelele es apoyar la caja muy baja sobre las piernas y dejar que la pala caiga en horizontal o incluso apuntando hacia el suelo. Para llegar a los primeros trastes desde esa postura, obligas a tu muñeca a doblarse en un ángulo cerrado de casi 90 grados, comprimiendo el túnel carpiano.",
+        "Sube la caja del ukelele hacia el centro del pecho e inclina el mástil hacia arriba en un ángulo aproximado de 30 grados respecto al suelo. Verás que automáticamente tu muñeca se endereza en línea natural con el antebrazo, dando a tus dedos mucha mayor libertad para caer perpendiculares sobre el diapasón."
+      ],
+      "callout": {
+        "label": "Regla del reloj",
+        "text": "Si notas que necesitas sujetar el peso del mástil con la palma de la mano izquierda para que no se caiga hacia el suelo, tu brazo derecho no está abrazando bien la caja o necesitas usar una correa de ukelele para liberar la mano izquierda."
+      }
+    },
+    {
+      "id": "presion-minima-detras-traste",
+      "heading": "Presión mínima detrás del traste: el ejercicio de la nota muerta",
+      "paragraphs": [
+        "La mayoría de principiantes aplica entre el doble y el triple de fuerza necesaria al pisar un acorde, lo que agota la mano en diez minutos y además desafina las notas. Para calibrar tu fuerza real, haz este ejercicio de treinta segundos:",
+        "Apoya el dedo índice sobre la 1ª cuerda en el traste 2 (justo detrás de la varilla metálica) sin hacer fuerza, solo tocando la cuerda, y púlsala: sonará un clic apagado. Ve añadiendo presión miligramo a miligramo mientras pulsas repetidamente hasta el instante exacto en que la nota suene limpia y clara. Ese punto mínimo —mucho más suave de lo que imaginas— es toda la fuerza que necesitas."
+      ]
+    },
+    {
+      "id": "accion-cuerdas-demasiado-alta",
+      "heading": "Cuando la culpa no es tuya: acción de cuerdas alta de fábrica",
+      "paragraphs": [
+        "Si has corregido tu postura y sigues teniendo que hacer fuerza excesiva en los trastes 1, 2 y 3 o en las cejillas, coge una regla milimetrada y mide la distancia entre la parte superior de la varilla metálica del traste 12 y la parte inferior de la cuerda.",
+        "En un ukelele cómodo para aprender, esa distancia debe estar entre 2.2 y 2.6 milímetros. Si tu instrumento mide más de 3.2 mm en el traste 12 o tiene una cejuela altísima en el traste 1, el ukelele está mal ajustado y te está obligando a luchar contra la madera. Rebajar ligeramente la base de la selleta del puente transforma un instrumento duro en uno comodísimo en quince minutos."
+      ],
+      "bullets": [
+        "Altura ideal en traste 1 (entre cuerda y varilla): 0.3 a 0.5 mm.",
+        "Altura ideal en traste 12: 2.2 a 2.6 mm (máximo 2.8 mm).",
+        "Uñas de la mano izquierda: llévalas bien cortas para poder pisar de punta sin doblar la falange."
+      ]
+    },
+    {
+      "id": "rutina-sesiones-cortas",
+      "heading": "Duración inteligente de las sesiones y calentamiento breve",
+      "paragraphs": [
+        "Durante el primer mes, es muchísimo más efectivo y saludable tocar 15 minutos al día que darse una paliza de hora y media el domingo por la tarde. Los tendones de los dedos se adaptan de forma gradual y agradecen la constancia diaria por encima del sobreesfuerzo puntual.",
+        "Antes de empezar a practicar cejillas difíciles, dedica dos minutos a sacudir suavemente las manos, abrir y cerrar los dedos sin tensión y tocar acordes abiertos sencillos como C (Do) y Am (Lam) para entrar en calor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días tardan en dejar de doler las yemas al empezar con el ukelele?",
+      "answer": "Con práctica diaria moderada de 15 a 20 minutos, la sensibilidad inicial suele desaparecer entre los 10 y los 15 días. Si te duelen mucho antes de terminar, descansa un día y vuelve con menos presión."
+    },
+    {
+      "question": "¿El tamaño de ukelele influye en el dolor de muñeca?",
+      "answer": "Sí. Un soprano demasiado pequeño para manos muy grandes puede obligar a encoger los dedos en exceso, mientras que un tenor muy largo sin correa puede cargar el brazo si no lo abrazas bien. Para la mayoría de adultos, el tamaño concierto (23\") ofrece el mejor equilibrio ergonómico."
+    },
+    {
+      "question": "¿Sirven los dedales de silicona para tocar el ukelele?",
+      "answer": "Solo como último recurso temporal si tienes una ampolla o herida. A largo plazo quitan sensibilidad, apagan el sonido y dificultan sentir la posición exacta de la cuerda bajo el dedo."
+    },
+    {
+      "question": "¿Por qué me duele el hombro derecho al tocar?",
+      "answer": "Suele ocurrir por encoger el hombro hacia arriba mientras sujetas el ukelele sin correa o por tocar en una silla con reposabrazos que te obliga a levantar el codo. Relaja ambos hombros y deja el brazo caer natural sobre la caja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-soprano-calidad-precio",
+    "mejores-ukeleles-para-principiantes-kits",
+    "kala-ka-15s-ukelele-soprano-analisis-opiniones",
+    "makala-mk-s-ukelele-soprano-analisis",
+    "mejores-ukeleles-concierto-calidad-precio"
+  ]
+}

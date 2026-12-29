@@ -1,0 +1,181 @@
+{
+  "id": 51,
+  "slug": "por-que-ukelele-nuevo-se-desafina-estirar-cuerdas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Por qué mi ukelele se desafina constantemente y cómo estirar cuerdas nuevas",
+  "metaDescription": "Explicación física del asentamiento del nylon/Nylgut, rutina segura de estiramiento manual y comprobación de clavijas flojas.",
+  "primaryKeyword": "por que mi ukelele se desafina",
+  "secondaryKeywords": [
+    "por que mi ukelele se desafina paso a paso",
+    "por que mi ukelele se desafina principiantes",
+    "guia por que mi ukelele se desafina"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"por que mi ukelele se desafina\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Cualquier construcción",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ukelele nuevo (o recién encordado) se desafina constantemente durante los primeros 3 a 7 días porque las cuerdas de nailon, Nylgut o fluorocarbono son polímeros elásticos que se estiran gradualmente bajo tensión hasta asentarse. Si la desafinación persiste pasadas dos semanas, la causa suele estar en los tornillos de las clavijas flojos, nudos que resbalan o ranuras de la cejuela que muerden la cuerda.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: por qué se desafina tu ukelele y cómo solucionarlo",
+    "headers": [
+      "Síntoma exacto",
+      "Causa más probable",
+      "Tiempo normal / Gravedad",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Todas las cuerdas bajan de tono rápido",
+        "Cuerdas nuevas en fase de estiramiento",
+        "Normal (primeros 3–7 días)",
+        "Rutina de estiramiento manual + afinar"
+      ],
+      [
+        "Solo una cuerda baja de golpe",
+        "Nudo del puente flojo o pocas vueltas en clavija",
+        "Media (requiere ajuste)",
+        "Revisar nudo en puente y vueltas en poste"
+      ],
+      [
+        "La clavija gira sola hacia atrás",
+        "Tornillo de fricción del clavijero flojo",
+        "Leve (1 minuto de arreglo)",
+        "Apretar 1/4 de vuelta el tornillo de la palomilla"
+      ],
+      [
+        "Suena un 'clic' y salta de tono al afinar",
+        "Cuerda mordida en la cejuela",
+        "Media",
+        "Lubricar ranuras de cejuela con grafito (lápiz)"
+      ],
+      [
+        "Afina bien al aire pero miente en traste 5+",
+        "Cuerdas viejas gastadas o mala octavación",
+        "Media-Alta",
+        "Cambiar juego de cuerdas; revisar selleta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario Micro Headstock Tuner PW-CT-12",
+      "badge": "Control de Precisión",
+      "bestFor": "Monitorizar el asentamiento diario de cuerdas nuevas con máxima discreción en la pala",
+      "category": "Afinador de Pinza Micro",
+      "sizeSpec": "Ultracompacto (ocultable tras la pala)",
+      "woodSpec": "Pantalla LCD retroiluminada a color",
+      "tuningSpec": "Cromático (calibrable 410 – 480 Hz)",
+      "scaleSpec": "Transductor piezoeléctrico de respuesta rápida",
+      "priceRange": "18 – 25 € / $19 – $27",
+      "keySpecs": [
+        "Tamaño minúsculo que puede dejarse puesto sin estorbar al tocar",
+        "Pantalla reversible en 4 orientaciones para diestros y zurdos",
+        "Metrónomo visual integrado y pila CR2032 de larga duración",
+        "Pinza acolchada que no marca el barniz del clavijero"
+      ],
+      "pros": [
+        "Muy preciso en las frecuencias medias-agudas del ukelele",
+        "Discreto para comprobar la afinación entre canciones sin desmontarlo",
+        "Construcción robusta de D'Addario"
+      ],
+      "cons": [
+        "Pantalla pequeña si tocas a plena luz del sol directa",
+        "No es recargable por USB (usa pila de botón)"
+      ],
+      "analysis": "Durante la primera semana de vida de un ukelele nuevo, afinar cada cinco minutos forma parte del proceso natural de estiramiento del nailon o Nylgut. Contar con un afinador rápido y siempre a mano como el D'Addario Micro PW-CT-12 convierte esa rutina en algo instantáneo. Gracias a su diseño diminuto y su pinza de trinquete suave, puedes dejarlo sujeto detrás de la pala incluso cuando guardas el instrumento en una funda holgada, permitiéndote verificar en dos segundos si la tercera cuerda ha vuelto a ceder unos cents.",
+      "queryES": "D'Addario PW-CT-12 afinador ukelele",
+      "queryUS": "D'Addario PW-CT-12 ukulele tuner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-estiramiento-del-nailon",
+      "heading": "La física del nailon y el Nylgut: no es un defecto de tu ukelele",
+      "paragraphs": [
+        "Cuando un principiante compra su primer ukelele, es casi inevitable pensar que el instrumento ha llegado defectuoso porque lo afinas a las cinco de la tarde y a las cinco y diez vuelve a sonar desafinado. La explicación es puramente física: a diferencia del acero templado, las cuerdas sintéticas (nailon, Nylgut o fluorocarbono) poseen memoria elástica viscoplástica.",
+        "Al someter una cuerda nueva a varios kilos de tracción longitudinal, las cadenas moleculares del polímero se van alineando y alargando lentamente. Este proceso no ocurre al instante; durante los primeros tres a siete días la cuerda «crece» microscópicamente en longitud, perdiendo tensión y bajando su frecuencia en hercios."
+      ],
+      "callout": {
+        "label": "Dato importante",
+        "text": "Es normal tener que retocar la afinación 4 o 5 veces durante cada sesión de práctica en los primeros días. Cuanto más toques, antes se estabilizará."
+      }
+    },
+    {
+      "id": "rutina-segura-de-estiramiento-manual",
+      "heading": "Rutina segura de estiramiento manual para estabilizarlo en 48 horas",
+      "paragraphs": [
+        "No tienes por qué esperar pasivamente una semana entera. Puedes acelerar el asentamiento con una rutina manual segura de cinco minutos. Afina las cuatro cuerdas a su tono exacto (G-C-E-A). Luego, sitúa la mano derecha sobre el traste 12, sujeta suavemente la 4ª cuerda entre el pulgar y el índice y tira hacia arriba unos 1,5 a 2 centímetros, recorriendo la cuerda desde el puente hasta la cejuela sin dar tirones secos.",
+        "Al volver a pulsar esa cuerda con el afinador encendido, verás que ha caído medio tono o más: ese es exactamente el estiramiento que habrías sufrido tocando durante horas. Vuelve a afinarla a G4 y repite el ciclo tres veces con cada una de las cuatro cuerdas. En un par de sesiones, la caída será mínima."
+      ],
+      "bullets": [
+        "Nunca estires tirando más de 2–3 cm en un soprano o concierto: demasiada fuerza puede arrancar el nudo del puente.",
+        "Nunca afines por encima de la nota objetivo (como G# o A) esperando que «luego baje»: podrías partir la cuerda."
+      ]
+    },
+    {
+      "id": "comprobar-tornillos-de-clavijas-flojas",
+      "heading": "Cómo comprobar y apretar clavijas flojas en 1 minuto",
+      "paragraphs": [
+        "Si pasadas dos semanas una cuerda concreta sigue bajando de tono incluso cuando ya está estirada, revisa las clavijas. Muchos ukeleles económicos llevan clavijeros de fricción directa (donde la palomilla apunta hacia atrás) o de engranaje abierto con un pequeño tornillo de estrella en la punta de cada palomilla de plástico.",
+        "Con un destornillador de precisión, aprieta ese tornillo apenas un cuarto de vuelta hasta notar resistencia firme al girar la clavija. No lo aprietes a tope o bloquearás el mecanismo; busca un punto donde la clavija gire suave con los dedos pero no pueda retroceder por la tracción de la cuerda."
+      ]
+    },
+    {
+      "id": "otros-culpables-temperatura-humedad-y-cejuela",
+      "heading": "Temperatura, humedad y cejuela: otros factores invisibles",
+      "paragraphs": [
+        "El nailon y la madera reaccionan al ambiente. Si dejas el ukelele junto a un radiador o dentro del coche al sol, el calor dilata las cuerdas y la caja, bajando la afinación de golpe (además de arriesgarte a despegar el puente). Del mismo modo, pasar de una habitación fría a una sala cálida altera el tono durante los primeros diez minutos.",
+        "Por último, si escuchas un pequeño «ping» metálico al girar la clavija y la aguja del afinador pega un salto brusco, la cuerda se está atascando en la ranura de la cejuela. Pasa la punta de un lápiz de grafito por la ranura al aflojar la cuerda para lubricar el paso."
+      ]
+    },
+    {
+      "id": "cuando-es-momento-de-cambiar-cuerdas",
+      "heading": "¿Y si un ukelele viejo empieza a desafinarse de repente?",
+      "paragraphs": [
+        "Cuando unas cuerdas llevan más de seis u ocho meses puestas y empiezan a perder la afinación o suenan apagadas y falsas en el traste 5 o 7, el material ha perdido su elasticidad uniforme (se aplana en los puntos donde pisa los trastes). En ese caso, estirar ya no sirve: toca montar un juego nuevo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días tarda en dejar de desafinarse un ukelele nuevo?",
+      "answer": "Con uso diario y aplicando estiramientos manuales suaves, suele estabilizarse en 3 a 5 días. Si apenas lo tocas, las cuerdas pueden tardar hasta 10–14 días en asentarse del todo."
+    },
+    {
+      "question": "¿Es mejor dejar las cuerdas afinadas o destensarlas al guardarlo?",
+      "answer": "Déjalas siempre afinadas en su tono estándar. Los ukeleles están diseñados para soportar esa tensión continua; si las destensas cada día, reiniciarás el ciclo de estiramiento constantemente."
+    },
+    {
+      "question": "¿Por qué mi ukelele afina bien al aire pero suena desafinado cuando piso un acorde?",
+      "answer": "Eso es un problema de entonación (octavación) o de exceso de presión con los dedos. Comprueba que no aprietas demasiado fuerte hundiendo la cuerda hacia el diapasón y revisa si las cuerdas están muy viejas."
+    },
+    {
+      "question": "¿Cambiar las cuerdas de fábrica baratas mejora la estabilidad?",
+      "answer": "Muchísimo. Los ukeleles de menos de 40 € suelen traer cuerdas de nailon genérico muy irregular. Montar unas Aquila New Nylgut o D'Addario mejora tanto la estabilidad como la afinación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

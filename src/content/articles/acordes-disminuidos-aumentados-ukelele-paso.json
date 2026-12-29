@@ -1,0 +1,169 @@
+{
+  "id": 286,
+  "slug": "acordes-disminuidos-aumentados-ukelele-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Acordes disminuidos y aumentados en ukelele: magia simétrica en el mástil",
+  "metaDescription": "Por qué una sola postura disminuida se repite cada 3 trastes y cómo usarla como acorde de paso en boleros y jazz acústico.",
+  "primaryKeyword": "acordes disminuidos ukelele",
+  "secondaryKeywords": [
+    "acordes disminuidos ukelele paso a paso",
+    "acordes disminuidos ukelele principiantes",
+    "guia acordes disminuidos ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"acordes disminuidos ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Armonía aplicada al diapasón",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los acordes disminuidos séptima (dim7) y aumentados (aug o +) son simétricos en el ukelele: la postura estándar de disminuido (como Cdim7: 2-3-2-3) contiene cuatro notas separadas por 3 semitonos exactos, por lo que al desplazar esa misma forma 3 trastes arriba obtienes las mismas notas en distinta inversión. Funcionan como acordes de paso cromáticos ideales para conectar C con Dm o F con G en boleros, jazz y pop acústico.",
+  "comparisonTable": {
+    "caption": "Guía rápida de posturas disminuidas (dim7) y aumentadas (aug) en afinación G-C-E-A",
+    "headers": [
+      "Tipo de acorde",
+      "Fórmula de intervalos",
+      "Postura base (G-C-E-A)",
+      "Simetría en el mástil",
+      "Uso clásico en progresión"
+    ],
+    "rows": [
+      [
+        "Cdim7 (Do disminuido 7)",
+        "1 – b3 – b5 – bb7",
+        "2 - 3 - 2 - 3 (o 0 - 3 - 2 - 3 en C#dim7: 0-1-0-1)",
+        "Se repite idéntico cada 3 trastes",
+        "Puente cromático: C -> C#dim7 -> Dm7"
+      ],
+      [
+        "C#dim7 / Edim7 / Gdim7 / Bbdim7",
+        "3 semitonos entre notas",
+        "0 - 1 - 0 - 1 (traste 0/1) -> 3 - 4 - 3 - 4",
+        "Las 4 notas son tónica a la vez",
+        "Subida elegante: F -> F#dim7 -> G"
+      ],
+      [
+        "Caug (Do aumentado / C+)",
+        "1 – 3 – #5",
+        "1 - 0 - 0 - 3 (o 5 - 4 - 4 - 3)",
+        "Se repite idéntico cada 4 trastes",
+        "Resolución tensa: C -> Caug -> F o Am"
+      ],
+      [
+        "Gaug (Sol aumentado / G+)",
+        "1 – 3 – #5",
+        "0 - 3 - 3 - 2",
+        "Misma forma movida 4 trastes",
+        "Dominante con suspense antes de volver a C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Córdoba 15CM Ukelele Concierto de Caoba",
+      "badge": "Concierto ideal para jazz y boleros",
+      "bestFor": "Practicar acordes extendidos, disminuidos y movibles más allá del traste 5",
+      "sizeSpec": "Concierto 23\" (58 cm)",
+      "woodSpec": "Caoba en tapa, aros y fondo con ribete crema",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "375 mm / 18 trastes con marcadores en diapasón",
+      "priceRange": "95 – 120 €",
+      "keySpecs": [
+        "18 trastes accesibles para explorar inversiones simétricas por todo el mástil",
+        "Cuerdas Aquila New Nylgut con buena definición en voicings cerrados",
+        "Diapasón cómodo de 35 mm de ancho en cejuela",
+        "Roseta de abulón sintético y acabado satinado cálido"
+      ],
+      "pros": [
+        "Tono cálido de caoba que dulcifica la tensión armónica de los disminuidos",
+        "Buena entonación en trastes medios (5 al 10) donde se mueven estas posturas",
+        "Estética clásica muy cuidada por alrededor de 100 euros"
+      ],
+      "cons": [
+        "No incluye funda acolchada en la versión estándar",
+        "Sin cutaway para llegar cómodamente a los trastes 15-18"
+      ],
+      "analysis": "Explorar acordes disminuidos y aumentados exige moverse con soltura entre los trastes 1 y 10 sin que la entonación falle ni los dedos choquen en voicings cerrados como 2-3-2-3. Un ukelele concierto bien construido como el Córdoba 15CM ofrece el equilibrio perfecto: su escala de 375 mm mantiene las notas afinadas en las inversiones medias del mástil y su cuerpo de caoba entrega unos medios cálidos que suavizan la disonancia natural de los acordes de paso, haciendo que suenen a bolero clásico o bossa nova en lugar de sonar estridentes.",
+      "queryES": "Cordoba 15CM ukelele concierto",
+      "queryUS": "Cordoba 15CM concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "magia-simetria-disminuido",
+      "heading": "Por qué un acorde disminuido7 se repite cada 3 trastes (y te ahorra memorizar 12 posturas)",
+      "paragraphs": [
+        "La escala cromática occidental tiene exactamente 12 semitonos. Un acorde disminuido séptima (dim7) se construye apilando terceras menores, es decir, saltando de 3 en 3 semitonos: 0, 3, 6, 9 y vuelta al 12. Como 12 dividido entre 3 da 4 partes exactas, el acorde divide la octava en cuatro trozos simétricos.",
+        "¿Qué significa eso en tu ukelele? Que la postura de C#dim7 (0-1-0-1) contiene las notas Do#, Mi, Sol y Sib. Si subes esa misma forma exactamente 3 trastes hacia el cuerpo (3-4-3-4), obtienes exactamente las mismas cuatro notas en distinto orden. En la práctica, aprendiendo una sola figura móvil (como 2-3-2-3) ya sabes tocar los cuatro acordes disminuidos de esa familia en todo el diapasón."
+      ],
+      "callout": {
+        "label": "Atajo de oro",
+        "text": "Solo existen 3 familias de acordes dim7 en toda la música: la familia de Cdim7 (2-3-2-3), la de C#dim7 (0-1-0-1 o 3-4-3-4) y la de Ddim7 (1-2-1-2)."
+      }
+    },
+    {
+      "id": "como-usar-disminuidos-paso",
+      "heading": "Cómo usarlos como acordes de paso en canciones reales (el truco del bolero)",
+      "paragraphs": [
+        "Escuchar un acorde disminuido suelto suena tenso, casi como una escena de suspense de cine mudo. Su magia aparece cuando lo colocas durante medio compás entre dos acordes estables separados por un tono completo.",
+        "Prueba esta progresión ahora mismo en Do mayor: toca C (0-0-0-3) dos tiempos, pasa a C#dim7 (0-1-0-1) otros dos tiempos y aterriza en Dm (2-2-1-0). Ese movimiento ascendente crea una línea cromática irresistible (Do -> Do# -> Re) típica de boleros, standards de jazz y baladas pop. Lo mismo funciona entre F y G metiendo F#dim7 (2-3-2-3) justo en medio."
+      ],
+      "bullets": [
+        "Progresión ascendente 1: C -> C#dim7 (0-1-0-1) -> Dm7 -> G7 -> C.",
+        "Progresión ascendente 2: F -> F#dim7 (2-3-2-3) -> G7 -> C.",
+        "Progresión descendente: C -> Bdim7 -> Am (suena nostálgico y elegante)."
+      ]
+    },
+    {
+      "id": "acordes-aumentados-simetria",
+      "heading": "Acordes aumentados (+ / aug): la simetría cada 4 trastes",
+      "paragraphs": [
+        "Mientras el disminuido divide la octava de 3 en 3 semitonos, el acorde aumentado (aug o +) la divide en tres partes iguales de 4 semitonos (terceras mayores): 1, 3 y #5. Por eso, cualquier postura de acorde aumentado en el ukelele se repite con las mismas notas cada 4 trastes.",
+        "La forma más fácil para empezar es Caug (1-0-0-3): parte de un Do mayor normal (0-0-0-3) y añade el dedo índice en el traste 1 de la cuarta cuerda (convirtiendo el Sol en Sol#). Su sonoridad flotante y ensoñadora funciona de maravilla para anunciar un cambio hacia Fa mayor (C -> Caug -> F) o para darle un giro cinematográfico al acorde dominante antes de volver a casa (G -> Gaug -> C)."
+      ]
+    },
+    {
+      "id": "consejos-pisada-limpia",
+      "heading": "Consejos para pisar la postura 2-3-2-3 sin apagar cuerdas",
+      "paragraphs": [
+        "La forma móvil clásica del disminuido (2-3-2-3, que corresponde a D#dim7 / F#dim7 / Adim7 / Cdim7) puede intimidar al principio porque utiliza los cuatro dedos en forma de escalera cruzada.",
+        "Para pisarla limpia sin trasteos, coloca primero el índice en el traste 2 de la 4ª cuerda y el corazón en el traste 2 de la 2ª cuerda; después deja caer el anular en el traste 3 de la 3ª cuerda y el meñique en el traste 3 de la 1ª cuerda. Mantén el pulgar detrás del mástil (no asomando por arriba) para que la muñeca gire con libertad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un acorde semidisminuido (m7b5) y un disminuido séptima (dim7)?",
+      "answer": "El disminuido séptima (dim7, como 2-3-2-3) tiene la séptima doble bemol (6ª mayor) y es completamente simétrico cada 3 trastes. El semidisminuido (m7b5, muy usado en jazz menor, como Bm7b5: 2-2-1-2) tiene la séptima menor normal y NO es simétrico."
+    },
+    {
+      "question": "¿Sirven estos acordes en un ukelele soprano de 12 trastes?",
+      "answer": "Sí, perfectamente. Como la simetría se repite cada 3 o 4 trastes, todas las familias de acordes disminuidos y aumentados caben cómodamente entre los trastes 0 y 7."
+    },
+    {
+      "question": "¿Cómo sé qué acorde disminuido usar entre dos acordes cualquiera?",
+      "answer": "Si los dos acordes están separados por dos trastes (por ejemplo F y G), simplemente toma el acorde disminuido que lleva el nombre del traste intermedio (F#dim7) y úsalo como puente de un tiempo o medio compás."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

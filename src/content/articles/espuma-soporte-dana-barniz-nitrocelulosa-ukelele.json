@@ -1,0 +1,180 @@
+{
+  "id": 124,
+  "slug": "espuma-soporte-dana-barniz-nitrocelulosa-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-soportes-correas",
+  "title": "¿Los soportes de goma dañan el acabado de mi ukelele? Cómo evitar marcas",
+  "metaDescription": "Diferencias entre goma quirúrgica reactiva y espuma SFF / terciopelo seguro en acabados de poliuretano, laca y nitrocelulosa.",
+  "primaryKeyword": "soporte pared daña barniz ukelele",
+  "secondaryKeywords": [
+    "soporte pared daña barniz ukelele paso a paso",
+    "soporte pared daña barniz ukelele principiantes",
+    "guia soporte pared daña barniz ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"soporte pared daña barniz ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños (Soprano, Concierto, Tenor, Barítono)",
+    "wood": "Compatible con poliuretano, nitrocelulosa y goma laca",
+    "tuning": "No aplica (protección de acabado)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, los soportes económicos con goma quirúrgica amarilla o espuma de PVC blanda pueden ablandar y manchar permanentemente acabados de nitrocelulosa, goma laca e incluso ciertos barnices claros. Para evitar marcas químicas, utiliza soportes con espuma SFF (Specially Formulated Foam) como Hercules, polímero inerte como String Swing o recubre los brazos de apoyo con tela de algodón 100 % sin tintes.",
+  "comparisonTable": {
+    "caption": "Riesgo de reacción química según el tipo de acolchado del soporte y el barniz del ukelele",
+    "headers": [
+      "Material del soporte",
+      "Poliuretano (PU) moderno",
+      "Laca nitrocelulosa",
+      "Goma laca / Acabado al aceite",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Goma quirúrgica / PVC blando",
+        "Riesgo bajo-medio (decoloración)",
+        "Riesgo muy alto (quema el barniz)",
+        "Riesgo alto (marca permanente)",
+        "Cubrir siempre con algodón o evitar"
+      ],
+      [
+        "Espuma SFF (Hercules)",
+        "Seguro 100 %",
+        "Seguro en condiciones normales",
+        "Seguro",
+        "Opción recomendada de fábrica"
+      ],
+      [
+        "Polímero inerte (String Swing)",
+        "Seguro 100 %",
+        "Seguro 100 %",
+        "Seguro",
+        "Opción recomendada de fábrica"
+      ],
+      [
+        "Fieltro o terciopelo sintético",
+        "Seguro 100 %",
+        "Seguro (vigilar humedad atrapada)",
+        "Seguro",
+        "Excelente en soportes de suelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hercules USP10WB",
+      "badge": "Espuma SFF segura para barnices",
+      "bestFor": "Colgar ukeleles de madera maciza o barnices delicados sin miedo a manchas químicas",
+      "sizeSpec": "Soprano, concierto, tenor y barítono",
+      "woodSpec": "Base de madera natural con brazos de espuma SFF",
+      "tuningSpec": "No aplica (soporte de pared)",
+      "scaleSpec": "Sistema Auto Grab System para mástiles de 28 a 45 mm",
+      "priceRange": "24 – 30 € / $20 – $26",
+      "keySpecs": [
+        "Espuma Specially Formulated Foam (SFF) libre de plastificantes agresivos",
+        "Bloqueo frontal automático al apoyar el peso del ukelele",
+        "Base de madera sólida con dos puntos de fijación"
+      ],
+      "pros": [
+        "No reacciona químicamente con la mayoría de acabados del mercado",
+        "Previene caídas accidentales gracias a las pestañas frontales",
+        "Incluye adaptadores para mástiles estrechos de soprano"
+      ],
+      "cons": [
+        "Ligeramente más voluminoso que un colgador minimalista sin mecanismo"
+      ],
+      "analysis": "Cuando buscas eliminar el riesgo de quemaduras químicas en el mástil o la pala sin tener que envolver tu soporte con calcetines, el Hercules USP10WB es una apuesta segura. Su espuma patentada SFF está formulada específicamente para no liberar ftalatos ni disolventes volátiles sobre acabados sensibles. Además, el cierre automático Auto Grab System añade protección mecánica frente a golpes o vibraciones, convirtiéndolo en una solución completa tanto para un ukelele de iniciación como para instrumentos macizos de gama alta.",
+      "queryES": "Hercules USP10WB soporte ukelele",
+      "queryUS": "Hercules USP10WB Ukulele Wall Hanger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-goma-quema-el-barniz",
+      "heading": "La química oculta: por qué la goma barata 'quema' el acabado",
+      "paragraphs": [
+        "El fenómeno no tiene que ver con el roce físico, sino con la química de los plásticos. Para que una goma o un tubo de espuma PVC resulte blando y flexible al tacto, los fabricantes añaden aditivos llamados plastificantes (habitualmente ftalatos). Con el paso de las semanas y la temperatura ambiental, esos plastificantes migran lentamente hacia la superficie.",
+        "Cuando el mástil o el fondo del ukelele descansa directamente sobre esa goma durante días, los plastificantes actúan como un disolvente suave sobre los barnices evaporativos como la nitrocelulosa o la goma laca. El acabado se ablanda, se vuelve pegajoso, cambia de color a un tono amarillo o negruzco y, al levantar el instrumento, puede quedar marcado con la textura exacta de la espuma."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "Una mancha química causada por goma reactiva no es suciedad superficial: ha fundido la capa de barniz. Intentar limpiarla con alcohol o pulimento suele empeorar el daño."
+      }
+    },
+    {
+      "id": "como-saber-que-barniz-tiene-tu-ukelele",
+      "heading": "Cómo saber qué tipo de barniz lleva tu ukelele",
+      "paragraphs": [
+        "La inmensa mayoría de ukeleles económicos y de gama media fabricados en serie (Kala, Makala, Cordoba, Donner, Enya o Ortega) emplean acabados de poliuretano (PU) curado por ultravioleta o poliéster. Estos plásticos termoestables resisten muy bien el contacto con casi cualquier espuma sin derretirse, aunque las gomas quirúrgicas amarillas más baratas pueden llegar a teñir los acabados blancos o muy claros.",
+        "El riesgo crítico aparece en ukeleles vintage, modelos americanos de lutería artesanal, ciertos Martin o Kamaka con acabados a la laca nitrocelulósica, y en instrumentos de autor barnizados a goma laca francesa. En estos casos, unas pocas horas bajo el sol veraniego sobre un soporte inadecuado bastan para arruinar la estética de la pala."
+      ]
+    },
+    {
+      "id": "diferencia-sff-polimero-terciopelo-y-goma",
+      "heading": "Espuma SFF, polímero inerte y terciopelo frente a goma quirúrgica",
+      "paragraphs": [
+        "No todas las espumas negras son iguales. Los soportes genéricos de menos de 10 euros utilizan tubos de espuma EVA de baja densidad o manguitos de caucho sintético sin especificar su estabilidad química. En cambio, marcas especializadas como Hercules desarrollan espuma SFF (Specially Formulated Foam) y fabricantes como String Swing emplean polímeros inertes de grado industrial sin látex.",
+        "En los soportes de suelo plegables (como los populares modelos en A de metal), el riesgo afecta al fondo y a los aros del ukelele, zonas con mayor superficie de contacto. Si tu soporte de suelo tiene tubos de goma negra sin certificar, busca modelos forrados en terciopelo, fieltro o corcho natural."
+      ],
+      "bullets": [
+        "Goma amarilla translúcida (tubo quirúrgico): altísimo riesgo en nitrocelulosa y goma laca.",
+        "Espuma negra esponjosa sin marca: riesgo medio-alto si hay calor o humedad.",
+        "Espuma SFF (Hercules) y polímero String Swing: seguros para la gran mayoría de barnices.",
+        "Corcho natural y algodón 100 %: totalmente inertes y seguros en cualquier madera."
+      ]
+    },
+    {
+      "id": "soluciones-caseras-seguras-para-soportes-antiguos",
+      "heading": "Cómo proteger un soporte que ya tienes en casa en 2 minutos",
+      "paragraphs": [
+        "Si ya compraste un soporte de pared o de suelo con espuma dudosa y no quieres tirarlo, puedes aislar los puntos de contacto de forma sencilla y definitiva. La barrera más segura y económica es la tela de algodón 100 % sin tintes oscuros (como tiras cortadas de una camiseta blanca vieja o gasa de algodón) o cinta de lino.",
+        "Evita envolver el soporte con cinta aislante de PVC, esparadrapo adhesivo o telas sintéticas de poliéster con tintes fuertes, ya que el propio adhesivo o el tinte pueden transferir manchas al mástil. Si buscas un acabado más estético, puedes coser o ajustar fundas de fieltro natural alrededor de los brazos del soporte."
+      ]
+    },
+    {
+      "id": "precauciones-adicionales-correas-y-fundas",
+      "heading": "Otros puntos de contacto ocultos: correas, cejillas y afinadores",
+      "paragraphs": [
+        "El soporte de pared no es el único accesorio capaz de marcar un acabado delicado. Las almohadillas de goma de ciertos afinadores de pinza (clip-on) y las gomas de algunas cejillas (capotastos) contienen plastificantes similares. Aunque en un ukelele de poliuretano no pasa nada, en un instrumento de nitrocelulosa nunca dejes el afinador enganchado en la pala cuando termines de tocar.",
+        "Lo mismo ocurre con las correas de piel sintética o vinilo guardadas dentro del estuche presionando la tapa durante meses: guarda siempre la correa en el bolsillo exterior y nunca enrollada sobre el cuerpo del ukelele."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los ukeleles con acabado satinado mate también se manchan?",
+      "answer": "Sí, aunque el poliuretano satinado resiste bien la química de la goma, el roce continuo con espuma blanda puede 'pulir' el acabado mate en esa zona creando dos brillos distintos muy visibles a contraluz."
+    },
+    {
+      "question": "¿Cuánto tarda un soporte malo en dañar el barniz?",
+      "answer": "En nitrocelulosa con calor ambiental (más de 28 °C), las primeras marcas pueden aparecer en 24 a 72 horas. En acabados de poliuretano el deterioro visual, si ocurre, suele tardar meses."
+    },
+    {
+      "question": "¿Se puede reparar una marca de goma en el barniz?",
+      "answer": "Si la marca es muy superficial en poliuretano, a veces mejora con pulimento fino de guitarra sin siliconas. Si la goma ha fundido o quemado laca nitrocelulósica, requiere lijado fino y re-lacado por un lutier."
+    },
+    {
+      "question": "¿El terciopelo o fieltro de los estuches rígidos es seguro?",
+      "answer": "Sí, el forro de felpa o terciopelo de los estuches rígidos es totalmente seguro para cualquier acabado, incluida la nitrocelulosa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-acolchadas-estuches-rigidos-ukelele",
+    "mejores-soportes-pared-suelo-ukelele",
+    "mejores-correas-para-ukelele",
+    "gator-cases-transit-y-journeyman-funda-ukelele",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

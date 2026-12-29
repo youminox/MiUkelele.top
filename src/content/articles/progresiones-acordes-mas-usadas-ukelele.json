@@ -1,0 +1,185 @@
+{
+  "id": 174,
+  "slug": "progresiones-acordes-mas-usadas-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Progresiones de acordes más usadas en ukelele (I-V-vi-IV, ii-V-I y Andaluz)",
+  "metaDescription": "Patrones armónicos en los tonos más amigables del ukelele (Do, Sol y Fa) para improvisar, componer y reconocer canciones al instante.",
+  "primaryKeyword": "progresiones acordes ukelele",
+  "secondaryKeywords": [
+    "progresiones acordes ukelele paso a paso",
+    "progresiones acordes ukelele principiantes",
+    "guia progresiones acordes ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"progresiones acordes ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Córdoba 15CM Ukelele Concierto"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier ukelele afinado en G-C-E-A",
+    "tuning": "G-C-E-A (Do, Sol y Fa mayores)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cuatro progresiones de acordes más útiles en el ukelele son la rueda pop I-V-vi-IV (C-G-Am-F / Do-Sol-Lam-Fa), la progresión de los años 50 I-vi-IV-V (C-Am-F-G), la cadencia de jazz ii-V-I (Dm7-G7-Cmaj7) y la cadencia andaluza (Am-G-F-E7). Dominar estos cuatro patrones en las tonalidades de Do, Sol y Fa te permite tocar cientos de canciones populares sin memorizarlas una por una.",
+  "comparisonTable": {
+    "caption": "Las 5 progresiones esenciales del ukelele en cifrado americano y latino (Tonalidad de Do / C)",
+    "headers": [
+      "Progresión (Grados)",
+      "Acordes en Do (C)",
+      "Acordes en Sol (G)",
+      "Estilo musical",
+      "Sensación armónica"
+    ],
+    "rows": [
+      [
+        "I – V – vi – IV (Pop)",
+        "C – G – Am – F (Do-Sol-Lam-Fa)",
+        "G – D – Em – C (Sol-Re-Mim-Do)",
+        "Pop, rock, reggae, folk",
+        "Luminosa, épica y pegadiza"
+      ],
+      [
+        "I – vi – IV – V (Doo-wop 50s)",
+        "C – Am – F – G (Do-Lam-Fa-Sol)",
+        "G – Em – C – D (Sol-Mim-Do-Re)",
+        "Baladas 50s, soul, indie",
+        "Nostálgica y circular"
+      ],
+      [
+        "ii – V – I (Jazz / Bossa)",
+        "Dm7 – G7 – Cmaj7 (Rem7-Sol7-DoMaj7)",
+        "Am7 – D7 – Gmaj7 (Lam7-Re7-SolMaj7)",
+        "Jazz, bossa nova, swing",
+        "Sofisticada, suave y resolutiva"
+      ],
+      [
+        "vi – V – IV – III7 (Andaluza)",
+        "Am – G – F – E7 (Lam-Sol-Fa-Mi7)",
+        "Em – D – C – B7 (Mim-Re-Do-Si7)",
+        "Flamenco-pop, rumba, rock español",
+        "Dramática, intensa y exótica"
+      ],
+      [
+        "I – IV – V (Blues / Rock)",
+        "C7 – F7 – G7 (Do7-Fa7-Sol7)",
+        "G7 – C7 – D7 (Sol7-Do7-Re7)",
+        "Blues de 12 compases, rock & roll",
+        "Rítmica, cruda y bailable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Córdoba 15CM Ukelele Concierto de Caoba",
+      "badge": "Instrumento ideal para estudiar armonía y progresiones",
+      "bestFor": "Principiantes e intermedios que buscan comodidad en trastes y proyección equilibrada para practicar acordes",
+      "sizeSpec": "Concierto (escala 375 mm, 18 trastes)",
+      "woodSpec": "Tapa, aros y fondo de caoba con ribete crema",
+      "tuningSpec": "G-C-E-A con cuerdas Aquila New Nylgut",
+      "scaleSpec": "Ancho de cejuela de 35 mm y diapasón de pau ferro/nogal",
+      "priceRange": "95 – 120 € / $99 – $119",
+      "keySpecs": [
+        "Escala concierto con espacio cómodo entre trastes para acordes de jazz con 4 dedos",
+        "Acabado satinado suave que facilita los cambios rápidos de cejilla",
+        "Entonación precisa hasta el traste 12 para inversiones de acordes",
+        "Clavijas cromadas estables con botones perlados"
+      ],
+      "pros": [
+        "Tono cálido de caoba que hace sonar redondas las séptimas (Cmaj7, Dm7)",
+        "Muy cómodo para manos medianas y grandes frente a un soprano apretado",
+        "Excelente relación calidad-precio como ukelele de estudio duradero"
+      ],
+      "cons": [
+        "No incluye funda ni afinador en la versión básica (hay packs con accesorios)",
+        "La versión estándar no lleva previo para enchufar"
+      ],
+      "analysis": "Aprender progresiones avanzadas como el ii-V-I de jazz o la cadencia andaluza exige pisar acordes de cuatro dedos con séptimas y novenas sin que las yemas choquen entre sí. Un ukelele concierto bien construido como el Córdoba 15CM ofrece esos milímetros extra de espacio entre trastes respecto a un soprano y una madera de caoba que responde con calidez cuando rasgueas acordes complejos, manteniendo siempre una afinación sólida en todo el mástil.",
+      "queryES": "Cordoba 15CM ukelele concierto",
+      "queryUS": "Cordoba 15CM concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-do-sol-y-fa-en-ukelele",
+      "heading": "Por qué Do, Sol y Fa son las tonalidades reinas del ukelele",
+      "paragraphs": [
+        "Cada instrumento tiene tonalidades donde los dedos fluyen de forma natural gracias a las cuerdas al aire. Como el ukelele estándar se afina en G-C-E-A (Sol-Do-Mi-La), las tonalidades de Do mayor (C), Fa mayor (F) y Sol mayor (G) aprovechan al máximo las cuerdas sin pisar, permitiendo tocar decenas de acordes con uno o dos dedos.",
+        "Por el contrario, las tonalidades con muchos sostenidos o bemoles (como Si mayor o Mi bemol mayor) obligan a usar cejillas completas en casi todos los compases. Si una canción original está en un tono incómodo, un truco habitual es transportarla a Do o Sol (o usar una cejilla en el traste 1, 2 o 3 manteniendo las formas fáciles)."
+      ]
+    },
+    {
+      "id": "la-rueda-pop-i-v-vi-iv",
+      "heading": "1. La progresión universal del pop: I - V - vi - IV (C - G - Am - F)",
+      "paragraphs": [
+        "Si solo pudieras aprender cuatro acordes en toda tu vida, serían Do mayor (C: 0-0-0-3), Sol mayor (G: 0-2-3-2), La menor (Am: 2-0-0-0) y Fa mayor (F: 2-0-1-0). Esta secuencia —conocida como la progresión de los cuatro acordes— es la base de cientos de éxitos desde 'Let It Be' de The Beatles hasta 'I'm Yours' de Jason Mraz o 'Riptide' (en su versión transportada).",
+        "Cuando domines la versión en Do (C-G-Am-F), practícala en Sol mayor: G (0-2-3-2) - D (2-2-2-0) - Em (0-4-3-2) - C (0-0-0-3). Cambiar de tonalidad te ayudará a entrenar el oído para reconocer el movimiento armónico independientemente de las notas concretas."
+      ]
+    },
+    {
+      "id": "progresion-anos-50-i-vi-iv-v",
+      "heading": "2. El círculo clásico de los años 50: I - vi - IV - V (C - Am - F - G)",
+      "paragraphs": [
+        "Con exactamente los mismos cuatro acordes de la rueda pop pero cambiando el orden (Do - La menor - Fa - Sol / C - Am - F - G), obtienes el sonido nostálgico de las baladas de los años 50 y 60 como 'Stand By Me' o 'Earth Angel'.",
+        "En el ukelele esta progresión suena especialmente fluida porque las transiciones comparten dedos o notas comunes: de C a Am apenas mueves un dedo, de Am a F solo añades el índice en el traste 1 de la segunda cuerda, y de F a G ya tienes la base colocada para el cambio."
+      ],
+      "callout": {
+        "label": "Truco de color instantáneo",
+        "text": "Prueba a sustituir el último acorde (G) por un G7 (0-2-1-2) en la progresión de los años 50. Esa séptima dominante crea una tensión dulce que pide a gritos volver al acorde de Do mayor (C) del principio."
+      }
+    },
+    {
+      "id": "cadencia-jazz-ii-v-i",
+      "heading": "3. La cadencia de jazz y bossa nova: ii - V - I (Dm7 - G7 - Cmaj7)",
+      "paragraphs": [
+        "Para salir del sonido básico de fogata y entrar en terrenos de jazz, neo-soul o bossa nova, la progresión ii-V-I es la llave maestra. En Do mayor, consiste en Re menor séptima (Dm7: 2-2-1-3), Sol séptima (G7: 0-2-1-2) y Do mayor séptima (Cmaj7: 0-0-0-2).",
+        "Fíjate en lo fácil que resulta Cmaj7 en el ukelele: solo pisas el traste 2 de la primera cuerda. Combinado con un rasgueo sincopado con el pulgar o arpegios a cuatro dedos, esta progresión transforma cualquier tarde de práctica en una sesión de jazz hawaiano."
+      ]
+    },
+    {
+      "id": "cadencia-andaluza-flamenco-pop",
+      "heading": "4. La Cadencia Andaluza: vi - V - IV - III7 (Am - G - F - E7)",
+      "paragraphs": [
+        "Imprescindible en la música en español —desde rumbas y pop flamenco hasta clásicos del rock— la cadencia andaluza desciende paso a paso desde el acorde menor hasta la dominante con séptima: La menor (Am: 2-0-0-0), Sol mayor (G: 0-2-3-2), Fa mayor (F: 2-0-1-0) y Mi séptima (E7: 1-2-0-2).",
+        "El choque exótico entre el Fa mayor (F) y el Mi séptima (E7) genera una tensión dramática inconfundible. Si quieres darle un toque aún más flamenco en el ukelele, prueba a sustituir el F normal por un Fmaj7 (2-4-1-3 o 5-5-5-7) o rasguear con abanicos suaves de índice y pulgar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se escriben las progresiones con números romanos (I-V-vi-IV)?",
+      "answer": "Los números romanos indican el grado de la escala, no una nota fija. Las mayúsculas representan acordes mayores (I, IV, V) y las minúsculas acordes menores (ii, iii, vi). Así puedes transportar la misma canción a cualquier tonalidad sin cambiar la estructura."
+    },
+    {
+      "question": "¿Cuál es la mejor progresión para empezar a improvisar melodías en ukelele?",
+      "answer": "Empieza grabando en bucle (o tocando con un amigo) la progresión C - G - Am - F. Sobre esos cuatro acordes puedes improvisar usando únicamente las 5 notas de la escala pentatónica de Do mayor (Do, Re, Mi, Sol, La) y prácticamente ninguna nota sonará mal."
+    },
+    {
+      "question": "¿Cambian estas progresiones si toco un ukelele Barítono (D-G-B-E)?",
+      "answer": "Las progresiones armónicas (C-G-Am-F, etc.) son idénticas en teoría musical, pero las posiciones de los dedos en el mástil cambian porque el barítono se afina cuatro tonos más abajo (como las 4 cuerdas agudas de la guitarra). Por ejemplo, la forma 0-0-0-3 en barítono suena como un Sol (G), no como un Do (C)."
+    },
+    {
+      "question": "¿Cómo sé qué progresión usa una canción que quiero sacar de oído?",
+      "answer": "Escucha primero la nota más grave o el acorde de reposo final para encontrar el acorde I (o vi si es triste). Después prueba si los cambios siguientes encajan con las fórmulas I-V-vi-IV o I-vi-IV-V, que cubren más del 70% de la música pop actual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

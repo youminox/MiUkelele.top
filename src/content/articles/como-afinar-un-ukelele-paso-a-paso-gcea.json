@@ -1,0 +1,182 @@
+{
+  "id": 52,
+  "slug": "como-afinar-un-ukelele-paso-a-paso-gcea",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Cómo afinar un ukelele paso a paso (G-C-E-A / Sol-Do-Mi-La)",
+  "metaDescription": "Guía definitiva para principiantes con frecuencias exactas en Hz, regla mnemotécnica, uso de nuestro afinador online y prevención de roturas.",
+  "primaryKeyword": "como afinar un ukelele",
+  "secondaryKeywords": [
+    "como afinar un ukelele paso a paso",
+    "como afinar un ukelele principiantes",
+    "guia como afinar un ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como afinar un ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier construcción",
+    "tuning": "G4-C4-E4-A4 (Reentrante estándar)",
+    "level": "Principiante absoluto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para afinar un ukelele estándar (soprano, concierto o tenor) de arriba abajo mirando el instrumento en posición de tocar, las cuerdas deben sonar en G-C-E-A (Sol-Do-Mi-La): 4ª cuerda G4 (392,0 Hz), 3ª cuerda C4 (261,6 Hz), 2ª cuerda E4 (329,6 Hz) y 1ª cuerda A4 (440,0 Hz). Pulsa cada cuerda de forma continua mientras giras su clavija poco a poco hasta centrar la aguja en verde.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de afinación estándar del ukelele (G-C-E-A) con frecuencias exactas en Hz",
+    "headers": [
+      "Número de cuerda",
+      "Posición al tocar",
+      "Cifrado Americano",
+      "Cifrado Latino",
+      "Frecuencia exacta (La = 440 Hz)"
+    ],
+    "rows": [
+      [
+        "4ª cuerda",
+        "La más cercana a tu cara (arriba)",
+        "G4",
+        "Sol 4 (agudo en High-G)",
+        "392,00 Hz"
+      ],
+      [
+        "3ª cuerda",
+        "Segunda desde arriba (la más gruesa)",
+        "C4",
+        "Do 4 (Do central)",
+        "261,63 Hz"
+      ],
+      [
+        "2ª cuerda",
+        "Tercera desde arriba",
+        "E4",
+        "Mi 4",
+        "329,63 Hz"
+      ],
+      [
+        "1ª cuerda",
+        "La más cercana al suelo (abajo)",
+        "A4",
+        "La 4 (referencia universal)",
+        "440,00 Hz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Snark ST-8 Super Tight",
+      "badge": "Afinador Más Fiable",
+      "bestFor": "Afinar tu ukelele con precisión instantánea incluso en habitaciones con ruido ambiente",
+      "category": "Afinador de Pinza",
+      "sizeSpec": "Pinza universal rotatoria 360°",
+      "woodSpec": "Carcasa ligera con pantalla LCD a color",
+      "tuningSpec": "Cromático (415 – 466 Hz)",
+      "scaleSpec": "Sensor piezoeléctrico de vibración directa",
+      "priceRange": "15 – 22 € / $16 – $24",
+      "keySpecs": [
+        "Lee la vibración de la madera sin verse afectado por voces o ruido externo",
+        "Pantalla brillante de alto contraste fácil de leer en cualquier ángulo",
+        "Modo cromático compatible con G-C-E-A, Low-G, barítono y guitalele",
+        "Incluye función de metrónomo visual (tap tempo) y ahorro de batería"
+      ],
+      "pros": [
+        "Respuesta ultrarrápida para principiantes que giran la clavija con duda",
+        "Sirve para cualquier instrumento de cuerda que compres en el futuro",
+        "Pinza firme recubierta de goma que no daña el clavijero"
+      ],
+      "cons": [
+        "Pantalla algo más voluminosa que los modelos micro ocultos",
+        "Usa pila de botón CR2032 en lugar de batería USB"
+      ],
+      "analysis": "Aunque existen aplicaciones de móvil gratuitas y afinadores web muy útiles para empezar en casa, nada supera la comodidad y exactitud de un afinador de pinza piezoeléctrico como el Snark ST-8. Al sujetarse directamente a la pala del ukelele, ignora los ruidos de la calle, la televisión o el resto de personas hablando, captando únicamente la vibración pura de la madera. Su pantalla grande muestra con total claridad tanto la letra de la nota (G, C, E, A) como la dirección en la que debes girar la clavija, evitando que un principiante tense de más por error.",
+      "queryES": "Snark ST-8 afinador ukelele",
+      "queryUS": "Snark ST-8 ukulele tuner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orden-de-las-cuerdas-y-regla-mnemotecnica",
+      "heading": "El orden correcto: cuál es la 1ª y cuál es la 4ª cuerda",
+      "paragraphs": [
+        "Antes de tocar una sola clavija, aclaremos la numeración universal porque suele confundir al principio: las cuerdas siempre se cuentan de abajo hacia arriba cuando sujetas el ukelele en posición de tocar. La cuerda más cercana al suelo es la 1ª (La / A4), y la cuerda más cercana a tu barbilla es la 4ª (Sol / G4).",
+        "Para memorizar las notas G-C-E-A (Sol-Do-Mi-La) en segundos, usa la clásica frase en inglés «Good Cooks Eat Apples» o en español «Gatos Comen En Agosto» (empezando desde la 4ª cuerda hacia la 1ª). También notarás una curiosidad acústica del ukelele: la 3ª cuerda (Do) es la más gruesa y grave, mientras que la 4ª (Sol) es aguda; a esto se le llama afinación reentrante."
+      ],
+      "callout": {
+        "label": "Usa nuestro afinador online gratuito",
+        "text": "Si no tienes afinador de pinza a mano, puedes utilizar el afinador interactivo de MiUkelele.top directamente desde el navegador con el micrófono de tu móvil u ordenador."
+      }
+    },
+    {
+      "id": "como-leer-el-afinador-y-girar-clavijas",
+      "heading": "Cómo interpretar el afinador y girar las clavijas sin miedo",
+      "paragraphs": [
+        "Coloca el afinador de pinza en la parte superior de la pala (en modo «C» Cromático o «U» Ukelele) o acerca el micrófono de tu teléfono a unos 15 cm de la boca del instrumento. Pulsa la 4ª cuerda con el pulgar de forma constante cada segundo: no la toques una vez y esperes en silencio, porque el afinador necesita vibración continua.",
+        "Sigue la escala cromática universal: C – C# – D – D# – E – F – F# – G – G# – A – A# – B. Si estás afinando la 4ª cuerda (G) y la pantalla marca F o F#, estás por debajo (grave) y debes apretar la clavija. Si marca G# o A, estás pasado (agudo) y debes aflojar. Aprieta siempre girando poco a poco, en cuartos de vuelta, comprobando qué clavija corresponde a cada cuerda siguiendo el recorrido del hilo hasta el poste."
+      ]
+    },
+    {
+      "id": "truco-de-oro-afinar-siempre-subiendo",
+      "heading": "El truco de oro para no desafinar: afinar siempre de abajo arriba",
+      "paragraphs": [
+        "Cuando una cuerda se ha pasado ligeramente de tono (por ejemplo, la aguja está en verde pero un poco a la derecha), el instinto es aflojar justo hasta el centro y parar. Error: al aflojar, queda una pequeña holgura mecánica en los engranajes de la clavija y en la cejuela, haciendo que la cuerda vuelva a bajar a los dos minutos.",
+        "La técnica profesional es sencilla: si te pasas de tono, afloja la clavija hasta quedar claramente por debajo de la nota (a la izquierda del centro) y vuelve a subir suavemente hasta clavar el verde. De este modo, el engranaje y la cuerda quedan siempre en tensión ascendente firme."
+      ],
+      "bullets": [
+        "Comprueba la 4ª cuerda (G4): 392 Hz. Si suena muy grave (196 Hz), es que la has puesto una octava baja o llevas cuerda Low-G.",
+        "Comprueba la 3ª cuerda (C4): 261,6 Hz. Es la nota más grave en afinación estándar High-G.",
+        "Comprueba la 2ª cuerda (E4): 329,6 Hz.",
+        "Comprueba la 1ª cuerda (A4): 440 Hz (el La de referencia internacional)."
+      ]
+    },
+    {
+      "id": "prevencion-de-roturas-en-principiantes",
+      "heading": "Cómo evitar romper una cuerda nueva al afinar",
+      "paragraphs": [
+        "Casi todas las roturas de cuerdas en principiantes ocurren por el mismo motivo: seguir la cuerda equivocada con la mano (girar la clavija de la 3ª cuerda mientras pulsas la 4ª). Antes de girar nada, toca con el dedo la cuerda que quieres afinar, síguela visualmente hasta su clavija y comprueba que al moverla un milímetro el sonido cambia.",
+        "Además, si ves que una cuerda empieza a ponerse durísima al tacto y el afinador sigue sin marcar la nota esperada, detente de inmediato: es probable que ya hayas pasado la octava correcta y estés subiendo hacia la siguiente."
+      ]
+    },
+    {
+      "id": "cada-cuanto-tiempo-afinar-el-ukelele",
+      "heading": "Cada cuánto tiempo debes afinar tu ukelele",
+      "paragraphs": [
+        "La respuesta corta es: cada vez que lo saques de la funda para tocar. Aunque las cuerdas ya estén asentadas, los cambios de temperatura entre el día y la noche o la humedad de la habitación hacen variar ligeramente la tensión del nailon y la madera. Adquirir el hábito de dedicar 30 segundos a afinar antes de cada práctica educará tu oído y hará que tus acordes suenen limpios desde el primer rasgueo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la misma afinación G-C-E-A para soprano, concierto y tenor?",
+      "answer": "Sí. Los tres tamaños utilizan exactamente las mismas notas y frecuencias (G4-C4-E4-A4). Solo el ukelele barítono utiliza una afinación distinta (D-G-B-E)."
+    },
+    {
+      "question": "¿Por qué mi afinador dice 'C' o 'U' en la pantalla?",
+      "answer": "La letra 'C' significa modo Cromático (detecta las 12 notas musicales y sirve para cualquier instrumento o afinación alternativa). La letra 'U' es modo específico de Ukelele estándar (solo reconoce G, C, E y A)."
+    },
+    {
+      "question": "¿Qué significan los símbolos # y b en el afinador?",
+      "answer": "El símbolo # (sostenido) indica medio tono por encima de la nota (por ejemplo, G# es más agudo que G). El símbolo b (bemol) indica medio tono por debajo (por ejemplo, Gb es más grave que G)."
+    },
+    {
+      "question": "¿Por qué se vuelve a desafinar justo después de afinarlo?",
+      "answer": "Si el ukelele es nuevo o acabas de cambiar las cuerdas, es normal durante los primeros 3–7 días mientras el material sintético se estira. Estira suavemente cada cuerda hacia arriba sobre el traste 12 y vuelve a afinar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

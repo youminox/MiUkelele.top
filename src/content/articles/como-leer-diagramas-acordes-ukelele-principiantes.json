@@ -1,0 +1,185 @@
+{
+  "id": 192,
+  "slug": "como-leer-diagramas-acordes-ukelele-principiantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-soprano",
+  "title": "Cómo leer diagramas de acordes de ukelele correctamente desde cero",
+  "metaDescription": "Interpretación exacta de las 4 líneas verticales (G-C-E-A), trastes, números de dedos 1-2-3-4, círculos abiertos y marcas de cejilla.",
+  "primaryKeyword": "como leer diagramas acordes ukelele",
+  "secondaryKeywords": [
+    "como leer diagramas acordes ukelele paso a paso",
+    "como leer diagramas acordes ukelele principiantes",
+    "guia como leer diagramas acordes ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como leer diagramas acordes ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano (21\"), Concierto (23\") y Tenor (26\")",
+    "wood": "Lectura universal para cualquier modelo",
+    "tuning": "G-C-E-A (4ª-3ª-2ª-1ª cuerda)",
+    "level": "Principiante absoluto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un diagrama de acorde de ukelele representa el mástil visto de frente en vertical: la línea gruesa superior es la cejuela, las cuatro líneas verticales son las cuerdas de izquierda a derecha (G-C-E-A, de la cuarta a la primera) y las líneas horizontales son los trastes. Los puntos negros indican dónde pisar, los números (1 al 4) señalan qué dedo usar, el círculo abierto (O) significa tocar la cuerda al aire y una barra horizontal indica cejilla.",
+  "comparisonTable": {
+    "caption": "Diccionario visual de símbolos en diagramas de acordes de ukelele",
+    "headers": [
+      "Símbolo en el diagrama",
+      "Significado técnico",
+      "Qué hace tu mano izquierda",
+      "Ejemplo práctico"
+    ],
+    "rows": [
+      [
+        "Línea superior doble o gruesa",
+        "Cejuela (traste 0)",
+        "Indica que el acorde empieza en el traste 1",
+        "C, F, G, Am en posición abierta"
+      ],
+      [
+        "Número lateral (ej. 3fr o 5fr)",
+        "Posición desplazada en el mástil",
+        "Colocar la mano a partir de ese traste indicado",
+        "Acordes móviles o agudos en traste 5–7"
+      ],
+      [
+        "Círculo abierto (O) arriba",
+        "Cuerda al aire (open)",
+        "Dejar vibrar esa cuerda sin pisarla ni rozarla",
+        "Cuerdas 4, 3 y 2 en el acorde de Do (C)"
+      ],
+      [
+        "Equis (X) arriba",
+        "Cuerda muteada o no tocada",
+        "Rozar suavemente o evitar golpear esa cuerda",
+        "Poco frecuente; usado en inversiones concretas"
+      ],
+      [
+        "Barra curva o recta entre cuerdas",
+        "Cejilla (barre)",
+        "Tumbar el dedo 1 (índice) pisando 2, 3 o 4 cuerdas",
+        "Bb (1-1-2-3) o Bm (4-2-2-2)"
+      ],
+      [
+        "Números 1, 2, 3, 4",
+        "Digitación recomendada",
+        "1=Índice, 2=Corazón, 3=Anular, 4=Meñique",
+        "Dedo 3 en traste 3 de cuerda A para Do (C)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15S Ukelele Soprano",
+      "badge": "Referencia para Primeros Acordes",
+      "bestFor": "Principiantes que están aprendiendo a leer diagramas de acordes y buscan trastes claros y buena afinación",
+      "sizeSpec": "Soprano 21 pulgadas (escala 346 mm, 12 trastes)",
+      "woodSpec": "Tapa, aros y fondo de caoba laminada",
+      "tuningSpec": "Clavijero cromado de engranaje estable (G-C-E-A)",
+      "scaleSpec": "Cejuela GraphTech NuBone, marcadores de posición en trastes 5, 7 y 10",
+      "priceRange": "55 – 75 € / $59 – $79",
+      "keySpecs": [
+        "Marcadores blancos en el diapasón que ayudan a ubicar rápidamente los trastes 5, 7 y 10",
+        "Cuerdas Aquila Super Nylgut suaves para no lastimar las yemas al practicar cambios",
+        "Acción equilibrada de fábrica para pisar acordes abiertos sin esfuerzo",
+        "Construcción robusta de caoba laminada tolerante a golpes leves"
+      ],
+      "pros": [
+        "Afinación estable que permite comprobar de oído si pisaste bien el diagrama",
+        "Sonido dulce y equilibrado en acordes básicos como C, G, Am y F",
+        "Respaldado por casi todas las escuelas de ukelele"
+      ],
+      "cons": [
+        "No incluye funda en la edición básica",
+        "Sin puntos laterales (side dots) en algunos lotes antiguos"
+      ],
+      "analysis": "Aprender a leer diagramas de acordes resulta mucho más rápido cuando el instrumento responde con afinación limpia y una acción cómoda. El Kala KA-15S es el estándar mundial de iniciación precisamente porque sus trastes están bien nivelados y la altura sobre la cejuela GraphTech NuBone permite pisar acordes como Fa (F) o Sol (G) sin que las cuerdas vecinas trasteen o queden apagadas. Si estás empezando desde cero y quieres asegurarte de que tus fallos son de colocación de dedos y no de un instrumento mal quintado, el KA-15S te da esa tranquilidad desde el primer acorde.",
+      "queryES": "Kala KA-15S ukelele soprano",
+      "queryUS": "Kala KA-15S soprano ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orientacion-rejilla-cuerdas",
+      "heading": "Cómo orientar el diagrama frente a tu ukelele sin confundir izquierda y derecha",
+      "paragraphs": [
+        "La duda número uno de todo principiante al mirar un gráfico de acorde es: '¿cuál es la cuerda de arriba y cuál es la de abajo?'. Imagina que sostienes tu ukelele de pie frente a ti, mirando directamente el diapasón con el clavijero arriba y la caja abajo. Eso es exactamente lo que dibuja un diagrama estándar.",
+        "Por lo tanto, la línea vertical situada más a la izquierda corresponde a la cuarta cuerda (Sol / G, la que queda más cerca de tu barbilla al tocar), seguida por la tercera (Do / C), la segunda (Mi / E) y, en el extremo derecho, la primera cuerda (La / A, la que queda más cerca del suelo). Si eres diestro y miras el mástil desde arriba mientras tocas, la línea izquierda del papel es la cuerda superior y la derecha es la inferior."
+      ],
+      "callout": {
+        "label": "Truco mnemotécnico de cuerdas",
+        "text": "De izquierda a derecha en el diagrama: G - C - E - A (Sol - Do - Mi - La). Una frase clásica en inglés para recordarlas al instante es 'Good Cooks Eat Apples'."
+      }
+    },
+    {
+      "id": "numeracion-dedos-mano-izquierda",
+      "heading": "Los números 1, 2, 3 y 4: por qué importa respetar la digitación",
+      "paragraphs": [
+        "Dentro de los puntos negros del diagrama (o debajo de cada cuerda) suelen aparecer los números 1, 2, 3 y 4. No representan trastes, sino los dedos de tu mano que pisa el diapasón: 1 es el índice, 2 el corazón (medio), 3 el anular y 4 el meñique. El pulgar no tiene número porque permanece detrás del mástil haciendo pinza de apoyo.",
+        "Al principio puede parecer tentador tocar un Do mayor (C) con el dedo índice porque es más fuerte, pero el diagrama suele marcar el dedo 3 (anular) en el tercer traste de la primera cuerda (0-0-0-3). Respetar ese dedo 3 deja libres los dedos 1 y 2 para saltar de inmediato a Fa mayor (2-0-1-0) o Sol mayor (0-2-3-2) sin mover toda la mano."
+      ]
+    },
+    {
+      "id": "ejemplos-paso-a-paso-cuatro-acordes",
+      "heading": "Lectura práctica de los cuatro acordes esenciales (C, G, Am, F)",
+      "paragraphs": [
+        "También verás a menudo los acordes escritos en formato numérico de una línea, llamado cifrado tabular en línea (por ejemplo 0-0-0-3). Se lee igual que el diagrama de izquierda a derecha: el primer dígito es la cuarta cuerda (G) y el último es la primera cuerda (A). El 0 significa cuerda al aire y el número indica el traste a pisar.",
+        "Veamos la rueda más popular de la música moderna paso a paso: en Do mayor (C = 0-0-0-3) dejas tres cuerdas al aire y pisas el traste 3 de la cuerda A con el dedo 3. En La menor (Am = 2-0-0-0) pisas solo el traste 2 de la cuerda G con el dedo 2. En Fa mayor (F = 2-0-1-0) mantienes ese dedo 2 y añades el dedo 1 en el traste 1 de la cuerda E. Por último, en Sol mayor (G = 0-2-3-2) formas un triángulo con dedo 1 en cuerda C traste 2, dedo 2 en cuerda A traste 2 y dedo 3 en cuerda E traste 3."
+      ],
+      "bullets": [
+        "Do mayor (C): 0-0-0-3 — dedo 3 en la 1ª cuerda, traste 3.",
+        "La menor (Am): 2-0-0-0 — dedo 2 en la 4ª cuerda, traste 2.",
+        "Fa mayor (F): 2-0-1-0 — dedo 2 en 4ª cuerda traste 2 + dedo 1 en 2ª cuerda traste 1.",
+        "Sol mayor (G): 0-2-3-2 — forma triangular en trastes 2 y 3."
+      ]
+    },
+    {
+      "id": "cejillas-y-trastes-altos",
+      "heading": "Cómo interpretar cejillas y acordes fuera de la primera posición",
+      "paragraphs": [
+        "Cuando un diagrama muestra una línea curva o una barra sólida que une dos, tres o las cuatro cuerdas en el mismo traste, indica una cejilla (barre). En Si bemol (Bb = 3-2-1-1), por ejemplo, haces una media cejilla tumbando la yema del dedo 1 sobre el primer traste de las dos primeras cuerdas (E y A) mientras el dedo 2 pisa el traste 2 de la cuerda C y el dedo 3 el traste 3 de la cuerda G.",
+        "Por último, si la línea superior del diagrama es fina (no doble ni gruesa) y aparece un número a la izquierda como '5fr' o 'V', significa que la caja no empieza en la cejuela sino en el traste 5. Cuenta cinco trastes desde el clavijero antes de colocar tus dedos."
+      ]
+    },
+    {
+      "id": "diagramas-para-zurdos",
+      "heading": "Atención si eres zurdo: cómo adaptar los gráficos estándar",
+      "paragraphs": [
+        "Si tocas un ukelele montado para zurdos (con las cuerdas invertidas para rasguear con la izquierda y pisar con la derecha), los diagramas estándar están dibujados en espejo respecto a tu instrumento. En tu caso, la línea izquierda del gráfico sigue siendo la cuarta cuerda (G, la más cercana a tu cara), pero al mirar el mástil tu primera cuerda queda a la izquierda.",
+        "La solución más sencilla es usar aplicaciones o generadores de acordes con modo 'Left-handed' (zurdos), o leer siempre pensando en el orden de cuerdas G-C-E-A y no en la posición visual izquierda-derecha."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un diagrama de acorde y una tablatura (TAB)?",
+      "answer": "El diagrama de acorde es vertical y muestra una foto fija de dónde poner los dedos para tocar todas las cuerdas a la vez. La tablatura se dibuja en cuatro líneas horizontales y se lee de izquierda a derecha en el tiempo para tocar melodías nota a nota o arpegios."
+    },
+    {
+      "question": "¿Por qué algunos diagramas muestran el acorde en horizontal en vez de vertical?",
+      "answer": "Es menos común, pero algunos libros antiguos dibujan el mástil tumbado en horizontal con la cejuela a la izquierda; en ese caso la cuerda inferior del dibujo es la cuarta (G) y la superior es la primera (A), igual que una tablatura."
+    },
+    {
+      "question": "¿Qué hago si un punto negro está muy pegado a la línea del traste?",
+      "answer": "En la práctica, debes pisar siempre justo detrás de la varilla metálica del traste (hacia la caja, nunca encima del metal ni pegado al traste anterior) para lograr el sonido más limpio con la menor fuerza posible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-soprano-calidad-precio",
+    "mejores-ukeleles-para-principiantes-kits",
+    "kala-ka-15s-ukelele-soprano-analisis-opiniones",
+    "makala-mk-s-ukelele-soprano-analisis",
+    "mejores-ukeleles-concierto-calidad-precio"
+  ]
+}

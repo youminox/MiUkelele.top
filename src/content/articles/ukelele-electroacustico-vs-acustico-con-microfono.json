@@ -1,0 +1,170 @@
+{
+  "id": 82,
+  "slug": "ukelele-electroacustico-vs-acustico-con-microfono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Ukelele electroacústico vs acústico microfoneado: cuál elegir para directo",
+  "metaDescription": "Cuándo compensa llevar previo piezoeléctrico integrado (bares, calle, pedales) y cuándo gana un micrófono de condensador en estudio.",
+  "primaryKeyword": "ukelele electroacustico vs microfono",
+  "secondaryKeywords": [
+    "ukelele electroacustico vs microfono paso a paso",
+    "ukelele electroacustico vs microfono principiantes",
+    "guia ukelele electroacustico vs microfono"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"ukelele electroacustico vs microfono\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Kala KA-CEM",
+    "Shure SM57 / Audio-Technica AT2020"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Concierto, Tenor y Barítono",
+    "wood": "Cualquier madera con o sin previo",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Directo, bares y home studio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ukelele electroacústico con pastilla piezoeléctrica gana en directo, bares ruidosos y escenarios con otros instrumentos porque te permite moverte con libertad, usar pedales de efectos y evitar acoples (feedback). En cambio, un ukelele acústico puro grabado o amplificado con un micrófono externo (condensador de diafragma pequeño o dinámico) ofrece un timbre mucho más natural, aéreo y fiel a la madera en estudio casero o recitales silenciosos.",
+  "comparisonTable": {
+    "caption": "Comparativa práctica entre amplificar con previo integrado o con micrófono externo",
+    "headers": [
+      "Criterio",
+      "Ukelele electroacústico (Piezo + Previo)",
+      "Ukelele acústico + Micrófono externo"
+    ],
+    "rows": [
+      [
+        "Fidelidad del timbre natural",
+        "Media (sonido más directo y seco)",
+        "Muy alta (capta madera, aire y armónicos)"
+      ],
+      [
+        "Resistencia a acoples (feedback)",
+        "Alta en bares y escenarios con monitores",
+        "Baja a volumen alto o con banda"
+      ],
+      [
+        "Libertad de movimiento",
+        "Total (puedes caminar con cable largo o inalámbrico)",
+        "Limitada (debes mantenerte a 20-30 cm del micro)"
+      ],
+      [
+        "Uso de loopers y pedales",
+        "Directo y sencillo por cable jack 6,35 mm",
+        "Requiere previo de micro o mesa de mezclas"
+      ],
+      [
+        "Grabación en casa / YouTube",
+        "Útil como apoyo, pero suena algo eléctrico",
+        "Estándar profesional incluso con micros económicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-CE Concierto Electroacústico",
+      "badge": "Estándar fiable para directo",
+      "bestFor": "Músicos que tocan en bares, bodas o ensayos con banda y necesitan enchufarse en 10 segundos",
+      "sizeSpec": "Concierto (23\")",
+      "woodSpec": "Caoba laminada con ribete crema",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "Escala 378 mm, previo Kala UK-300TR integrado",
+      "priceRange": "155 € - 185 € / 159 $ - 189 $",
+      "keySpecs": [
+        "Pastilla piezoeléctrica bajo selleta + previo UK-300TR",
+        "Ecualizador activo de 2 bandas (graves y agudos) + volumen",
+        "Afinador cromático integrado con pantalla LCD",
+        "Salida jack estándar de 6,35 mm"
+      ],
+      "pros": [
+        "Cero complicaciones técnicas en pruebas de sonido rápidas",
+        "Muy resistente a acoples incluso tocando cerca de un altavoz",
+        "Afinador integrado muy útil en escenarios con poca luz"
+      ],
+      "cons": [
+        "Necesita dos pilas botón CR2032 de repuesto en la funda",
+        "El corte del previo en el aro resta ligeramente peso acústico desenchufado"
+      ],
+      "analysis": "El Kala KA-CE demuestra por qué tantos músicos de directo eligen un electroacústico dedicado aunque en casa tengan modelos de gama superior. Su previo UK-300TR no intenta reinventar la rueda: entrega una señal limpia, sin ruido de fondo, con control rápido de graves para domar el típico sonido nasal del piezo y un afinador que silencia la salida al activarse. En un bar con murmullo de público o acompañando a un cajón flamenco y una guitarra, enchufar un jack te ahorra el 90% de los problemas de acople que sufrirías con un micrófono de condensador.",
+      "queryES": "Kala KA-CE ukelele electroacustico",
+      "queryUS": "Kala KA-CE concert acoustic electric ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-electroacustico",
+      "heading": "Cómo suena realmente un ukelele electroacústico con piezo",
+      "paragraphs": [
+        "La inmensa mayoría de los ukeleles electroacústicos de Amazon utilizan una pastilla piezoeléctrica colocada justo debajo de la selleta del puente. Este cristal piezoeléctrico convierte la presión mecánica directa de las cuerdas en señal eléctrica, sin captar prácticamente el aire que vibra dentro de la caja de resonancia.",
+        "¿El resultado? Un sonido muy definido, con ataque rápido y cero captación del ruido ambiental de la sala, pero con ese característico matiz brillante y comprimido conocido como 'quack' piezoeléctrico. Para tocar en directo, usar pedales de reverb o grabar pistas rítmicas en un looper funciona de maravilla, sobre todo si recortas un poco los medios-altos alrededor de 2 kHz en el amplificador o mesa de mezclas."
+      ]
+    },
+    {
+      "id": "cuando-gana-microfono-externo",
+      "heading": "Cuándo gana un ukelele acústico con micrófono de condensador o dinámico",
+      "paragraphs": [
+        "Si tu objetivo es grabar vídeos para YouTube, maquetas en casa o tocar en un auditorio silencioso donde la prioridad es escuchar la madera real del ukelele, un micrófono externo barre a cualquier piezo de gama media. Al captar las ondas sonoras a 20 o 30 centímetros de distancia, el micrófono recoge el equilibrio real entre la tapa armónica, la boca y la sala.",
+        "En estudio casero, un micrófono de condensador de diafragma pequeño (o uno de diafragma grande económico como el Audio-Technica AT2020) apuntando hacia el traste 12 o al borde de la boca logra una dulzura imposible por línea. Si tocas en directo en un escenario pequeño pero con algo de ruido de fondo, un micrófono dinámico clásico como el Shure SM57 aguanta mucho más volumen antes de acoplarse que un condensador."
+      ],
+      "bullets": [
+        "Posición recomendada en grabación: entre 20 y 30 cm apuntando a la unión entre mástil y caja (traste 12-14), nunca justo delante de la boca para evitar graves retumbones.",
+        "Micrófonos de pinza (clip-on): solución híbrida que se engancha al aro del ukelele, ofreciendo mejor timbre que un piezo pero más sensibilidad a golpes en la caja."
+      ]
+    },
+    {
+      "id": "problema-acople-y-movimiento",
+      "heading": "El factor decisivo en directo: acoples (feedback) y libertad de movimiento",
+      "paragraphs": [
+        "En un concierto en un bar o fiesta privada rara vez hay un técnico de sonido ajustando frecuencias durante diez minutos. Si llegas con un ukelele acústico puro y un micrófono en un pie, basta con que te acerques diez centímetros o gires el cuerpo hacia el monitor de suelo para que salte un pitido agudo de acople.",
+        "Además, el micrófono te ata físicamente a un punto fijo del escenario: si das un paso atrás para cantar o te mueves al ritmo de la canción, el volumen del ukelele cae en picado. Con un electroacústico conectado por cable o transmisor inalámbrico, el nivel de salida permanece constante te muevas donde te muevas."
+      ],
+      "callout": {
+        "label": "Truco de escenario",
+        "text": "Si usas un electroacústico en directo y notas un zumbido grave constante, coloca un tapón de goma (feedback buster) en la boca o invierte el botón de fase (Phase) si tu previo o caja de inyección lo incluye."
+      }
+    },
+    {
+      "id": "solucion-intermedia-pastilla-pasiva",
+      "heading": "La tercera vía: instalar una pastilla pasiva sin agujerear el aro",
+      "paragraphs": [
+        "Si ya tienes un ukelele acústico de tapa maciza que te encanta y no quieres comprar otro instrumento ni recortar un agujero rectangular en el lateral para un previo con pilas, existe una alternativa muy popular entre lutieres: las pastillas pasivas internas (como las K&K Aloha Twin o transductores de contacto).",
+        "Estas pastillas se pegan por dentro bajo el puente y solo requieren perforar un orificio de 12 mm en el taco trasero para sacar la clavija jack que, además, hace de botón para la correa. Conservan el 100% de la estética acústica, no llevan pilas y captan más madera que un piezo bajo selleta, aunque necesitan un previo externo (DI) para ganar volumen antes de entrar a mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un ukelele electroacústico suena peor desenchufado que uno acústico normal?",
+      "answer": "La diferencia es mínima en modelos bien construidos, aunque el peso adicional del previo en el aro y los cables internos pueden restar una pizca de resonancia frente al mismo modelo en versión puramente acústica."
+    },
+    {
+      "question": "¿Puedo conectar un ukelele electroacústico a un amplificador de guitarra eléctrica?",
+      "answer": "Funciona, pero no es lo ideal porque los amplificadores de guitarra eléctrica recortan los agudos cristalinos y colorean demasiado el sonido. Suena mucho mejor en un amplificador de guitarra acústica, un altavoz autoamplificado FRFR o directo a mesa de mezclas."
+    },
+    {
+      "question": "¿Qué es mejor para grabar en casa: cable jack o micrófono USB/XLR?",
+      "answer": "Para grabar en casa gana claramente un micrófono externo (incluso un condensador USB o XLR de gama de entrada), porque captura el timbre natural de la madera sin el sonido metálico del piezo."
+    },
+    {
+      "question": "¿Qué pila suelen llevar los ukeleles electroacústicos?",
+      "answer": "Los previos compactos modernos suelen usar dos pilas de botón CR2032 de 3V, mientras que los previos más grandes utilizan una pila rectangular de 9V. Conviene llevar siempre un repuesto en la funda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

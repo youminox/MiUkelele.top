@@ -1,0 +1,158 @@
+{
+  "id": 238,
+  "slug": "fondo-arqueado-vs-fondo-plano-ukelele-sonido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Fondo arqueado (arched back) vs fondo plano en ukeleles: impacto acústico",
+  "metaDescription": "Por qué marcas como Flight, Lohanu y Makala curvan la tapa trasera para proyectar más volumen sin añadir refuerzos internos.",
+  "primaryKeyword": "fondo arqueado ukelele que es",
+  "secondaryKeywords": [
+    "fondo arqueado ukelele que es paso a paso",
+    "fondo arqueado ukelele que es principiantes",
+    "guia fondo arqueado ukelele que es"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"fondo arqueado ukelele que es\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Laminados moldeados vs Maderas macizas",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Curiosidad técnica y compra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ukelele con fondo arqueado (arched back) tiene la tapa trasera ligeramente curvada hacia fuera como un cuenco en lugar de ser plana. Esta geometría, moldeada mediante prensa térmica en maderas laminadas, elimina la necesidad de barras de refuerzo internas en el fondo y actúa como un reflector acústico parabólico, proyectando mayor volumen y brillo hacia la boca sin aumentar el grosor ni el peso del instrumento.",
+  "comparisonTable": {
+    "caption": "Comparativa acústica y constructiva: Fondo Arqueado vs Fondo Plano",
+    "headers": [
+      "Aspecto técnico",
+      "Fondo Arqueado (Arched Back)",
+      "Fondo Plano (Flat Back)"
+    ],
+    "rows": [
+      [
+        "Refuerzos internos (varetaje)",
+        "Sin varetas en el fondo (la curva da rigidez)",
+        "2 o 3 barras transversales de madera"
+      ],
+      [
+        "Proyección del sonido",
+        "Más focalizada hacia delante y mayor volumen",
+        "Más abierta y envolvente alrededor de la caja"
+      ],
+      [
+        "Material habitual",
+        "Madera laminada prensada o ABS",
+        "Madera maciza o laminada tradicional"
+      ],
+      [
+        "Respuesta de frecuencias",
+        "Medios y agudos brillantes con ataque rápido",
+        "Mayor calidez y graves más profundos en macizos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Flight NUC310 Concierto (Fondo Arqueado)",
+      "badge": "Ejemplo de referencia",
+      "bestFor": "Escuchar en primera persona cómo proyecta un fondo arqueado en tamaño concierto",
+      "sizeSpec": "Concierto (23 pulgadas)",
+      "woodSpec": "Sapele laminado con fondo trasero curvado sin varetas",
+      "tuningSpec": "G-C-E-A (High-G)",
+      "scaleSpec": "Escala 380 mm · 17 trastes",
+      "priceRange": "65 – 79 € / $75",
+      "keySpecs": [
+        "Fondo arqueado moldeado por prensa que maximiza la proyección acústica",
+        "Cejuela y selleta de hueso sintético PPS",
+        "Cuerdas Aquila Nylgut de fábrica",
+        "Incluye funda acolchada Flight de serie"
+      ],
+      "pros": [
+        "Volumen sorprendentemente alto para un ukelele laminado económico",
+        "Gran resistencia estructural ante golpes en el fondo",
+        "Acabado natural satinado cómodo y ligero"
+      ],
+      "cons": [
+        "Menos complejidad armónica que un ukelele de tapa maciza",
+        "El fondo curvado hace que baile un poco si lo apoyas plano sobre una mesa"
+      ],
+      "analysis": "El Flight NUC310 es el caso de estudio perfecto para entender por qué el fondo arqueado se ha vuelto tan popular en ukeleles concierto de iniciación y gama media. Al curvar la lámina trasera de sapele mediante calor y presión, Flight elimina las varetas internas que normalmente frenan parte de la vibración y consigue una pequeña cámara parabólica que empuja las ondas hacia la boca. El resultado al rasguear es un instrumento vivo, con un ataque ágil que destaca fácilmente cuando tocas acompañado de otros músicos o al aire libre.",
+      "queryES": "Flight NUC310 ukelele concierto",
+      "queryUS": "Flight NUC310 concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-reflector-parabolico-caja",
+      "heading": "La física detrás de la curva: por qué proyecta más volumen",
+      "paragraphs": [
+        "La idea de curvar el fondo de un instrumento acústico no es nueva: las guitarras Ovation de los años setenta o las mandolinas tradicionales ya explotaban este principio. Cuando la tapa armónica vibra al pulsar las cuerdas, envía ondas de presión aérea hacia el interior de la caja de resonancia.",
+        "En un fondo plano convencional, parte de esa energía se dispersa o es absorbida por las barras de refuerzo internas necesarias para que la madera fina no se hunda. En un fondo arqueado, la propia geometría curva aporta rigidez estructural (como el arco de un puente), permitiendo prescindir de barras internas y rebotar el sonido directamente hacia la boca como un espejo parabólico."
+      ],
+      "callout": {
+        "label": "No confundir con deformación por humedad",
+        "text": "En un ukelele de fondo arqueado, la curva es suave, simétrica y continua de un aro al otro. Si ves un abombamiento irregular solo detrás del puente en un ukelele de fondo plano, eso sí es un problema de tensión o humedad excesiva."
+      }
+    },
+    {
+      "id": "por-que-no-se-usa-en-maderas-macizas-baratas",
+      "heading": "Por qué el fondo arqueado casi siempre es de madera laminada",
+      "paragraphs": [
+        "Curvar una lámina de madera contrachapada en un molde caliente a alta presión es rápido y económico en fábrica, y además mantiene la forma estable durante décadas sin rajarse.",
+        "Lograr un fondo arqueado en madera maciza auténtica exige tallar la curva a mano o con fresadora CNC a partir de un bloque grueso (como en un violín o una guitarra archtop de jazz), lo que dispararía el precio del ukelele por encima de los 800-1.000 euros. Por eso, en el mercado comercial, el fondo arqueado es un recurso genial reservado casi en exclusiva a ukeleles laminados de entre 50 y 180 euros."
+      ]
+    },
+    {
+      "id": "ventajas-y-desventajas-en-uso-real",
+      "heading": "Qué ganas y qué pierdes frente a un ukelele de fondo plano",
+      "paragraphs": [
+        "Si tocas al aire libre, en reuniones de amigos o cantando con rasgueos alegres, el fondo arqueado te da una sensación inmediata de mayor volumen y claridad en medios. Además, al no tener varetas pegadas en el fondo y contar con esa tensión curva natural, soporta mejor los cambios de humedad y pequeños golpes traseros.",
+        "Por el contrario, si buscas un sonido más íntimo, dulce y con graves redondos para grabar cerca de un micrófono de condensador o tocar fingerstyle lento en casa, un fondo plano tradicional (sobre todo combinado con tapa maciza) ofrece mayor sustain y matices armónicos."
+      ],
+      "bullets": [
+        "Elige fondo arqueado si buscas máximo volumen en un ukelele laminado resistente para llevar a todas partes.",
+        "Elige fondo plano si das prioridad a la calidez tradicional y vas a invertir en tapa maciza o madera sólida."
+      ]
+    },
+    {
+      "id": "cuidado-y-apoyo-del-ukelele-arqueado",
+      "heading": "Cómo apoyar y guardar un ukelele de fondo arqueado sin dañarlo",
+      "paragraphs": [
+        "Al no tener una superficie trasera completamente plana, un ukelele con fondo arqueado tiende a balancearse si lo dejas tumbado boca arriba sobre una mesa de madera o un escritorio. Un golpe accidental en ese punto puede hacerlo girar y caer al suelo.",
+        "Utiliza siempre un soporte de suelo plegable en forma de A con apoyos de espuma, un colgador de pared sujeto por la pala o guárdalo dentro de su funda acolchada cuando termines de practicar. En el soporte y en la funda, la curvatura trasera no afecta en absoluto a la estabilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El fondo arqueado es más incómodo contra el pecho al tocar?",
+      "answer": "Al contrario, muchos ukelelistas encuentran la curvatura suave ligeramente más ergonómica porque se adapta mejor al contorno del torso sin clavar el canto trasero."
+    },
+    {
+      "question": "¿Un ukelele con fondo arqueado cabe en un estuche rígido plano?",
+      "answer": "Sí, casi todos los estuches rígidos estándar tienen suficiente acolchado de espuma en la base para absorber esos 8-12 milímetros extra de curvatura trasera sin presionar la tapa."
+    },
+    {
+      "question": "¿Marca mucha diferencia en un ukelele soprano pequeño?",
+      "answer": "Precisamente en los sopranos y conciertos es donde más se nota su efecto positivo, ya que ayuda a compensar el menor volumen de aire interno de las cajas pequeñas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

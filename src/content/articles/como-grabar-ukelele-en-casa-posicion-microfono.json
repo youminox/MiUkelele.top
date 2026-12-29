@@ -1,0 +1,177 @@
+{
+  "id": 202,
+  "slug": "como-grabar-ukelele-en-casa-posicion-microfono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cómo grabar un ukelele en casa con sonido de estudio: posición del micro",
+  "metaDescription": "Colocación óptima de un micrófono de condensador apuntando al traste 12 a 20–30 cm para evitar el retumbe grave de la boca.",
+  "primaryKeyword": "como grabar ukelele en casa",
+  "secondaryKeywords": [
+    "como grabar ukelele en casa paso a paso",
+    "como grabar ukelele en casa principiantes",
+    "guia como grabar ukelele en casa"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como grabar ukelele en casa\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Captura acústica fiel en habitación doméstica",
+    "tuning": "Posición traste 12–14 a 20–30 cm",
+    "level": "Home studio / Creadores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar un ukelele en casa con sonido equilibrado y sin retumbes, apunta un micrófono de condensador cardioide hacia el traste 12 (donde el mástil se une al cuerpo) a una distancia de entre 20 y 30 cm, evitando apuntar directamente al centro de la boca de resonancia. Ajusta la ganancia para que los picos marquen entre -12 dB y -6 dB y aplica un filtro paso alto suave entre 80 y 100 Hz.",
+  "comparisonTable": {
+    "caption": "Posiciones de micrófono para grabar ukelele en casa y resultado sonoro",
+    "headers": [
+      "Posición del micrófono",
+      "Distancia recomendada",
+      "Carácter sonoro",
+      "Uso ideal",
+      "Precaución principal"
+    ],
+    "rows": [
+      [
+        "Apuntando al traste 12 (ligero ángulo al puente)",
+        "20 – 30 cm",
+        "Equilibrado, definido, aireado",
+        "Rasgueos y fingerpicking estándar",
+        "Mantener postura fija al grabar"
+      ],
+      [
+        "Frente al puente / lóbulo inferior",
+        "25 – 35 cm",
+        "Cálido, con cuerpo, menos ataque de uña",
+        "Ukelele soprano muy brillante",
+        "Puede perder claridad en punteos rápidos"
+      ],
+      [
+        "Directo frente a la boca de resonancia",
+        "15 – 20 cm",
+        "Exceso de graves (efecto proximidad)",
+        "No recomendado como toma principal",
+        "Produce bola de graves en 150–250 Hz"
+      ],
+      [
+        "Por encima del hombro derecho (POV)",
+        "25 – 30 cm",
+        "Natural, similar a lo que oye el músico",
+        "Videos acústicos y voz + ukelele",
+        "Capta más ruido de respiración o ropa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica AT2020 (XLR) o AT2020USB-X",
+      "badge": "Estándar Home Studio",
+      "bestFor": "Grabar ukelele acústico y voz en habitaciones sin tratamiento profesional",
+      "sizeSpec": "Condensador cardioide de diafragma medio",
+      "woodSpec": "Respuesta plana 20 Hz – 20 kHz que respeta el timbre de la caoba o koa",
+      "tuningSpec": "Patrón polar cardioide que rechaza ecos traseros de la habitación",
+      "scaleSpec": "Soporta hasta 144 dB SPL sin distorsionar rasgueos fuertes",
+      "priceRange": "95 – 145 € / $99 – $149",
+      "keySpecs": [
+        "Patrón cardioide preciso que reduce el ruido ambiental doméstico",
+        "Alta sensibilidad para capturar matices suaves de fingerpicking",
+        "Versión XLR (para interfaz de audio) y USB-X (conexión directa a ordenador)",
+        "Construcción metálica robusta con soporte pivotante incluido"
+      ],
+      "pros": [
+        "Claridad sobresaliente en medios-agudos sin sonar estridente",
+        "Muy fácil de colocar en un brazo articulado o pie de micro estándar",
+        "Excelente relación calidad-precio para grabaciones limpias en casa"
+      ],
+      "cons": [
+        "La versión XLR requiere interfaz de audio con alimentación Phantom +48V",
+        "Sensible a golpes en el escritorio si no usas araña antivibratoria"
+      ],
+      "analysis": "El Audio-Technica AT2020 se ha consolidado como el micrófono de referencia para músicos que graban instrumentos acústicos en dormitorios o estudios caseros. Su diafragma de tamaño medio responde con mucha agilidad a los transitorios rápidos de las cuerdas de nylon o fluorocarbono, capturando el ataque de los dedos sin endurecer los agudos de un ukelele soprano. Al contar con patrón cardioide, atenúa bastante el rebote de las paredes detrás del micrófono, algo fundamental cuando grabas sin paneles acústicos. Si ya dispones de una interfaz de audio básica (como una Focusrite Scarlett o Steinberg UR), la versión XLR te dará más margen de crecimiento; si buscas simplicidad absoluta para grabar en tu portátil o hacer directos, el modelo USB-X ofrece la misma cápsula con monitorización sin latencia.",
+      "queryES": "Audio-Technica AT2020 microfono condensador",
+      "queryUS": "Audio-Technica AT2020 condenser microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-apuntar-a-la-boca",
+      "heading": "Por qué nunca debes apuntar el micrófono directo a la boca del ukelele",
+      "paragraphs": [
+        "El instinto natural al colocar un micrófono frente a cualquier instrumento acústico es apuntarlo justo al agujero central pensando que ahí está todo el volumen. Sin embargo, la boca de resonancia actúa como un resonador Helmholtz que concentra el aire desplazado en frecuencias graves-medias (entre 150 y 300 Hz). Si colocas un micrófono cardioide a 15 cm frente a la boca, el efecto de proximidad multiplica esa zona y la grabación suena turbia, encajonada y sin definición.",
+        "La solución universal de los ingenieros de sonido consiste en apuntar la cápsula hacia el traste 12 (la unión del mástil con la caja) a una distancia de entre 20 y 30 cm, inclinando ligeramente el micrófono unos 15 grados hacia el puente si quieres más calidez, o hacia la cejuela si buscas un sonido más percusivo y brillante."
+      ]
+    },
+    {
+      "id": "condensador-vs-dinamico-vs-pastilla",
+      "heading": "Micrófono de condensador vs. dinámico vs. pastilla piezoeléctrica",
+      "paragraphs": [
+        "Para captar el aire real de la madera en casa, un micrófono de condensador (diafragma pequeño o grande) supera por goleada a la pastilla piezoeléctrica integrada de un ukelele electroacústico. Las pastillas piezo bajo la selleta son fantásticas para tocar en directo con batería y bajo sin acoplamientos, pero en estudio suenan secas y con un chasquido artificial en el ataque.",
+        "Si tu habitación es muy ruidosa (tráfico exterior o ventiladores) y un condensador capta demasiado ambiente, puedes usar un micrófono dinámico clásico acercándolo a 12–15 cm del traste 12 y subiendo ligeramente la ganancia de tu interfaz, aunque perderás parte del brillo natural en las frecuencias por encima de 10 kHz."
+      ],
+      "bullets": [
+        "Condensador cardioide de diafragma pequeño: máxima precisión en arpegios y fingerpicking.",
+        "Condensador de diafragma grande (ej. AT2020): tono algo más redondo, ideal si grabas voz y ukelele.",
+        "Grabación dual (micro + línea): útil solo si luego mezclas un 80 % de micrófono y un 20 % de pastilla para dar cuerpo."
+      ]
+    },
+    {
+      "id": "acondicionamiento-casero-sin-gastar",
+      "heading": "Cómo mejorar la acústica de tu habitación sin comprar paneles",
+      "paragraphs": [
+        "El mayor enemigo de una buena toma doméstica no es el micrófono, sino las paredes paralelas desnudas que devuelven rebotes metálicos. Antes de pulsar el botón de grabar, busca una esquina con estanterías llenas de libros, cortinas gruesas o un armario abierto lleno de ropa detrás de ti. Como el micrófono cardioide capta principalmente lo que tiene delante y rechaza lo que viene de atrás, lo más importante es colocar material absorbente detrás de tu espalda, no detrás del micro.",
+        "Un truco infalible consiste en colocar un edredón o una manta gruesa sobre un perchero o las puertas del armario a un metro detrás de la silla donde te sientas. Con ese gesto gratuito eliminas hasta el 60 % de la reverberación molesta de un dormitorio estándar."
+      ],
+      "callout": {
+        "label": "Dato técnico de ganancia",
+        "text": "Ajusta el preamplificador de tu interfaz para que los rasgueos más fuertes oscilen entre -12 dB y -6 dB en tu DAW (Audacity, GarageBand, Reaper). Nunca grabes rozando los 0 dB porque cualquier pico digital arruinará la toma sin remedio."
+      }
+    },
+    {
+      "id": "grabar-voz-y-ukelele-a-la-vez",
+      "heading": "Cómo grabar voz y ukelele simultáneamente con un solo micrófono",
+      "paragraphs": [
+        "Si cantas mientras tocas y solo dispones de un micrófono de condensador, el equilibrio lo marcas tú moviendo el instrumento y ajustando la altura del pie de micro. Coloca el micrófono a la altura de tu barbilla o ligeramente por encima de la boca del ukelele, a unos 35–40 cm de distancia, apuntando en un ángulo intermedio entre tus labios y el traste 12.",
+        "Si el ukelele suena demasiado fuerte respecto a tu voz (muy común al rasguear con uña o púa), baja el ukelele unos centímetros o toca con la yema del pulgar más cerca del diapasón. Si ocurre lo contrario y tu voz tapa al instrumento, acerca el micro unos centímetros hacia el pecho y canta con menor proyección."
+      ]
+    },
+    {
+      "id": "ecualizacion-basica-mezcla",
+      "heading": "Tres ajustes mínimos de ecualización para que suene profesional",
+      "paragraphs": [
+        "Una toma bien posicionada apenas necesita procesamiento en el ordenador. Empieza aplicando un filtro paso alto (High-Pass Filter) suave entre 80 Hz y 100 Hz para limpiar ruidos graves de pisadas, vibraciones del suelo o golpes en el pie de micro que el ukelele ni siquiera produce.",
+        "Si notas un ligero zumbido cálido excesivo al rasguear fuerte, recorta entre 2 y 3 dB alrededor de los 220–280 Hz con una campana ancha. Por último, una pizca de reverberación tipo Room muy corta (entre 0,6 y 0,9 segundos, al 10–15 % de mezcla) integrará el instrumento de forma orgánica sin convertirlo en un sonido artificial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo grabar un ukelele con el móvil con buena calidad?",
+      "answer": "Sí, si colocas el teléfono en un trípode apuntando al traste 12 a unos 25–30 cm de distancia y grabas en una habitación con alfombra y cortinas. Evita apoyar el móvil sobre la mesa para que no recoja vibraciones y desactiva la compresión automática agresiva si usas una app de grabación de audio."
+    },
+    {
+      "question": "¿Qué distancia es mejor para fingerpicking frente a rasgueo?",
+      "answer": "Para fingerpicking o punteos suaves puedes acercar el micrófono a 15–20 cm del traste 12 para ganar intimidad y detalle; para rasgueos enérgicos conviene alejarlo a 25–35 cm para evitar picos bruscos y captar el cuerpo completo de la caja."
+    },
+    {
+      "question": "¿Necesito un filtro antipop para grabar solo el ukelele?",
+      "answer": "No es obligatorio para el instrumento, aunque si grabas voz y ukelele a la vez con un solo micrófono de condensador, colocar un filtro antipop a unos 10 cm delante de tu boca protegerá la cápsula de las oclusivas (P y B)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

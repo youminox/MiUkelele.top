@@ -1,0 +1,177 @@
+{
+  "id": 206,
+  "slug": "acordes-suspendidos-sus2-sus4-add9-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Acordes suspendidos (sus2, sus4) y add9 en ukelele para embellecer ritmos",
+  "metaDescription": "Cómo añadir movimiento melódico levantando o apoyando un solo dedo sobre acordes básicos como C, G, D y A.",
+  "primaryKeyword": "acordes sus2 sus4 ukelele",
+  "secondaryKeywords": [
+    "acordes sus2 sus4 ukelele paso a paso",
+    "acordes sus2 sus4 ukelele principiantes",
+    "guia acordes sus2 sus4 ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"acordes sus2 sus4 ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor (G-C-E-A)",
+    "wood": "Armonía moderna y adornos melódicos",
+    "tuning": "Cifrado americano y latino (Do, Sol, Re, La)",
+    "level": "Principiante intermedio / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los acordes suspendidos (sus2 y sus4) sustituyen la tercera de un acorde mayor o menor por su segunda o cuarta nota, creando una tensión flotante que pide resolver de vuelta al acorde original. En ukelele (G-C-E-A) puedes tocarlos moviendo un solo dedo: por ejemplo, pasando de C (0003) a Csus4 (0013) apoyando el índice en el traste 1 de la segunda cuerda, o de G (0232) a Gsus4 (0233).",
+  "comparisonTable": {
+    "caption": "Digitaciones esenciales de acordes sus2, sus4 y add9 en ukelele (orden 4ª-3ª-2ª-1ª cuerda / G-C-E-A)",
+    "headers": [
+      "Acorde base",
+      "Variante sus2 (trastes G-C-E-A)",
+      "Variante sus4 (trastes G-C-E-A)",
+      "Variante add9 (trastes G-C-E-A)",
+      "Movimiento de dedo"
+    ],
+    "rows": [
+      [
+        "C / Do mayor (0003)",
+        "Csus2 (0203)",
+        "Csus4 (0013)",
+        "Cadd9 (0203 / 0003+D)",
+        "Índice en traste 1 (2ª) o traste 2 (3ª)"
+      ],
+      [
+        "G / Sol mayor (0232)",
+        "Gsus2 (0230)",
+        "Gsus4 (0233)",
+        "Gadd9 (2232)",
+        "Levantar meñique/anular o añadir en 1ª traste 3"
+      ],
+      [
+        "D / Re mayor (2220)",
+        "Dsus2 (2200)",
+        "Dsus4 (2230)",
+        "Dadd9 (2420)",
+        "Levantar dedo de 2ª cuerda o subir al traste 3"
+      ],
+      [
+        "A / La mayor (2100)",
+        "Asus2 (2400)",
+        "Asus4 (2200)",
+        "Aadd9 (2102)",
+        "Subir 3ª al traste 2 (sus4) o añadir traste 2 en 1ª"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cordoba 15CM Ukelele Concierto",
+      "badge": "Claridad armónica",
+      "bestFor": "Practicar acordes abiertos, voicings suspendidos y adornos melódicos con buena separación de cuerdas",
+      "sizeSpec": "Concierto 23\" (escala 375 mm, 18 trastes)",
+      "woodSpec": "Cuerpo de caoba laminada con roseta de abulón auténtico",
+      "tuningSpec": "G-C-E-A con cuerdas Aquila Nylgut de fábrica",
+      "scaleSpec": "Cejuela de 35 mm y trasteado cómodo para extensiones de dedos",
+      "priceRange": "105 – 135 € / $109 – $139",
+      "keySpecs": [
+        "Escala concierto más espaciosa que el soprano para adornos con el meñique",
+        "Acabado satinado suave que facilita cambios rápidos entre sus4 y acorde base",
+        "Sustain equilibrado para escuchar la resolución de la 4ª a la 3ª",
+        "Ribetes color crema que protegen los cantos del cuerpo"
+      ],
+      "pros": [
+        "Entonación fiable al combinar cuerdas al aire con notas pisadas",
+        "Muy cómodo para practicar hammer-ons y pull-offs",
+        "Estética cuidada y construcción sólida para su precio"
+      ],
+      "cons": [
+        "No incluye funda en el paquete estándar",
+        "Sin botones de correa de fábrica"
+      ],
+      "analysis": "Cuando empiezas a introducir acordes suspendidos (sus2, sus4) y novenas añadidas (add9) en tus canciones, necesitas un ukelele con suficiente espacio entre trastes para que el dedo anular o el meñique puedan estirarse sin apagar las cuerdas adyacentes al aire. El Cordoba 15CM en formato concierto ofrece ese equilibrio ideal: su escala de 375 mm da el respiro justo respecto al soprano de 345 mm, manteniendo intacta la portabilidad. Además, la caoba con acabado satinado proyecta con mucha nitidez el choque armónico característico de intervalos de segunda mayor (como en el Cadd9 o el Gsus2), permitiéndote oír claramente cómo resuelve la melodía interna mientras rasgueas.",
+      "queryES": "Cordoba 15CM ukelele concierto",
+      "queryUS": "Cordoba 15CM Concert Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-suspendido-teoria-facil",
+      "heading": "Qué significa realmente 'suspendido' (sin complicarte con solfeo)",
+      "paragraphs": [
+        "Un acorde básico mayor o menor (como Do mayor / C o Sol mayor / G) se construye con tres notas: la fundamental (1ª), la tercera (3ª) y la quinta (5ª). La tercera es la nota que decide si el acorde suena alegre (mayor) o melancólico (menor). En un acorde suspendido eliminamos temporalmente esa tercera y la sustituimos por la segunda nota de la escala (sus2) o por la cuarta (sus4).",
+        "Al faltar la tercera, el acorde queda en un estado neutro y abierto, como flotando en el aire, lo que genera una pequeña tensión musical que el oído humano quiere ver resuelta regresando al acorde mayor o menor normal. Esa sensación de movimiento —tensión y reposo— es el secreto detrás de miles de introducciones de pop, folk y rock acústico."
+      ]
+    },
+    {
+      "id": "diferencia-sus2-y-add9",
+      "heading": "Diferencia práctica entre sus2 y add9 en el ukelele",
+      "paragraphs": [
+        "Es muy habitual confundir un acorde sus2 con un add9 porque ambos añaden la misma nota (la segunda de la escala, que una octava más arriba se llama novena). La diferencia está en si conservas o no la tercera del acorde. En un Csus2 (Do–Re–Sol) no hay Mi, por lo que suena ambiguo y abierto; en un Cadd9 (Do–Mi–Sol–Re) sí mantienes el Mi junto al Re, logrando un color brillante, moderno y luminoso muy usado en baladas.",
+        "Como el ukelele solo tiene cuatro cuerdas y una afinación reentrante muy compacta (G-C-E-A), a veces una misma digitación funciona de maravilla para sugerir ese color add9, como ocurre al pisar Csus2 (0-2-0-3): aunque técnicamente faltaría el Mi, en contexto de rasgueo alternando con C mayor (0-0-0-3) produce el efecto melódico exacto que buscas."
+      ]
+    },
+    {
+      "id": "tres-adornos-faciles-con-un-dedo",
+      "heading": "Tres trucos de un solo dedo para aplicar hoy en tus canciones",
+      "paragraphs": [
+        "No hace falta memorizar decenas de acordes nuevos de golpe. Empieza integrando adornos de un solo dedo sobre los cuatro acordes que ya tocas en casi cualquier canción (C, G, Am, F o D).",
+        "Sobre Do mayor (C: 0-0-0-3), mantén el anular en el traste 3 de la primera cuerda y apoya y levanta el dedo índice en el traste 1 de la segunda cuerda (Csus4: 0-0-1-3) durante dos tiempos del compás. Sobre Sol mayor (G: 0-2-3-2), apoya el meñique justo delante, en el traste 3 de la primera cuerda, para obtener Gsus4 (0-2-3-3), y luego levántalo para volver a G, o levanta el dedo medio para sonar Gsus2 (0-2-3-0)."
+      ],
+      "bullets": [
+        "Truco sobre G (Sol): alterna G (0232) → Gsus4 (0233) → G (0232) → Gsus2 (0230) en el último compás de una estrofa.",
+        "Truco sobre D (Re): forma D (2220) y añade el meñique en la 2ª cuerda traste 3 (Dsus4: 2230), luego levanta el dedo de la 2ª cuerda (Dsus2: 2200).",
+        "Truco sobre Am (La menor): toca Am (2000) y añade el anular en la 1ª cuerda traste 2 (Am9 / Am add9: 2002) para dar un aire cinematográfico."
+      ],
+      "callout": {
+        "label": "Ejercicio de técnica",
+        "text": "En lugar de rasguear cada cambio, prueba a hacer un 'hammer-on' (ligado ascendente): rasguea C (0003) y, mientras las cuerdas siguen sonando, golpea con firmeza el traste 1 de la 2ª cuerda con el índice para hacer sonar el Csus4 sin volver a mover la mano derecha."
+      }
+    },
+    {
+      "id": "progresion-practica-completa",
+      "heading": "Progresión completa para practicar en compás 4/4",
+      "paragraphs": [
+        "Para interiorizar estos colores armónicos, practica esta rueda en 4/4 usando un rasgueo sencillo (Abajo – Abajo – Arriba – Arriba – Abajo – Arriba): compás 1 en C (0003) con los dos últimos rasgueos en Csus4 (0013); compás 2 en G (0232) alternando Gsus4 (0233) en el tiempo 3; compás 3 en Am (2000) añadiendo Am add9 (2002) al final; y compás 4 en F (2010) levantando el índice en el último tiempo para dejar sonar Fsus2/Fmaj7 abierto (2000).",
+        "Notarás de inmediato cómo una progresión archiconocida (C–G–Am–F / Do–Sol–Lam–Fa) cobra vida propia y suena a arreglo profesional sin haber cambiado ni un solo acorde principal."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-pisar-suspendidos",
+      "heading": "Errores comunes al empezar con acordes sus2 y sus4",
+      "paragraphs": [
+        "El fallo más habitual es ahogar la cuerda adyacente al aire cuando añades un dedo extra (por ejemplo, al pisar el traste 1 de la 2ª cuerda para Csus4 y rozar con la yema la 1ª cuerda). Asegúrate de doblar bien la última falange para atacar casi vertical sobre el diapasón.",
+        "El segundo error es abusar de la suspensión y quedarse en el acorde sus4 sin resolver nunca, salvo que la canción pida expresamente esa tensión indefinida. Usados con buen gusto al final de una frase o antes de entrar al estribillo, estos acordes multiplican la expresividad de tu ukelele."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los acordes sus2 y sus4 sirven tanto para acordes mayores como menores?",
+      "answer": "Sí. Como el acorde suspendido elimina precisamente la tercera (que es la nota que define si un acorde es mayor o menor), un Dsus4 o un Csus2 pueden sustituir o adornar tanto a su versión mayor como a su versión menor según el contexto de la canción."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre Csus4 y F/C en ukelele?",
+      "answer": "Son primos hermanos: Csus4 contiene las notas Do-Fa-Sol (0-0-1-3), mientras que un F mayor tiene Fa-La-Do. El Csus4 carece de La y mantiene el Sol como quinta, por lo que suena claramente como una variación de Do que quiere volver a Do mayor."
+    },
+    {
+      "question": "¿Puedo usar estos mismos diagramas si tengo un ukelele con Low-G?",
+      "answer": "Sí, todas las digitaciones (0013, 0233, 2230, etc.) funcionan exactamente igual en afinación G-C-E-A tanto con cuarta aguda (High-G) como con cuarta grave (Low-G)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

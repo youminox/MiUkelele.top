@@ -1,0 +1,187 @@
+{
+  "id": 262,
+  "slug": "tecnica-triple-strum-rasgueo-triple-hawaiano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Técnica de Triple Strum (rasgueo triple hawaiano) paso a paso",
+  "metaDescription": "Desglose lento del movimiento índice abajo, pulgar abajo e índice arriba popularizado por virtuosos como Jake Shimabukuro.",
+  "primaryKeyword": "triple strum ukelele",
+  "secondaryKeywords": [
+    "triple strum ukelele paso a paso",
+    "triple strum ukelele principiantes",
+    "guia triple strum ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"triple strum ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Kala KA-15C",
+    "Snark ST-8"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano / Concierto / Tenor",
+    "wood": "Cualquier ukelele de 4 cuerdas",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Triple Strum (o rasgueo triple hawaiano) es un adorno rítmico que encaja tres golpes rápidos en el espacio de un solo pulso mediante una secuencia continua de rotación de muñeca: 1) dedo índice hacia abajo, 2) dedo pulgar hacia abajo y 3) dedo índice hacia arriba. Popularizado por figuras como George Formby y Jake Shimabukuro, permite crear cascadas rítmicas fluidas y continuas sin tensar el antebrazo.",
+  "comparisonTable": {
+    "caption": "Secuencia mecánica de los 3 movimientos del Triple Strum en un pulso (tresillo)",
+    "headers": [
+      "Golpe",
+      "Dedo utilizado",
+      "Dirección",
+      "Zona de contacto",
+      "Movimiento de muñeca"
+    ],
+    "rows": [
+      [
+        "1 (ta)",
+        "Dedo índice",
+        "Hacia abajo (de 4ª a 1ª)",
+        "Uña / borde exterior del índice",
+        "Rotación descendente suave (como abrir un grifo)"
+      ],
+      [
+        "2 (ke)",
+        "Dedo pulgar",
+        "Hacia abajo (de 4ª a 1ª)",
+        "Yema suave o borde del pulgar",
+        "Completa la rotación hacia abajo siguiendo al índice"
+      ],
+      [
+        "3 (ti)",
+        "Dedo índice",
+        "Hacia arriba (de 1ª a 4ª)",
+        "Yema interior del índice",
+        "Rotación de regreso a la posición inicial"
+      ],
+      [
+        "Continuación",
+        "Ciclo encadenado",
+        "Vuelve al golpe 1 sin pausa",
+        "Fluidez circular constante",
+        "El brazo no sube y baja; solo gira el antebrazo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15C Ukelele Concierto (Caoba Satinada)",
+      "badge": "Respuesta Rápida",
+      "bestFor": "Practicar rasgueos rápidos como el triple strum gracias a su tensión equilibrada",
+      "sizeSpec": "Concierto (23\" / 61 cm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "378 mm / 18 trastes",
+      "priceRange": "85 – 105 € / $89 – $109",
+      "keySpecs": [
+        "Cuerdas Aquila Super Nylgut con buena resistencia para ataques rápidos",
+        "Boca amplia y caja concierto con equilibrio entre ataque y sustain",
+        "Cejuela Graph Tech NuBone para claridad en acordes repetidos",
+        "Mástil cómodo para cambios rápidos mientras la mano derecha rasguea"
+      ],
+      "pros": [
+        "Separación de cuerdas cómoda para no trabarse al subir con el índice",
+        "Sonido cálido que evita que los rasgueos triples suenen estridentes",
+        "Muy estable de afinación incluso bajo rasgueos enérgicos"
+      ],
+      "cons": [
+        "No incluye funda ni metrónomo de estudio en la caja básica",
+        "Las cuerdas nuevas requieren estirarse antes de soportar rasgueos fuertes"
+      ],
+      "analysis": "Para dominar el triple strum hace falta un instrumento cuyas cuerdas no cedan demasiado bajo el golpe del índice y el pulgar. El Kala KA-15C en formato concierto ofrece una tensión algo más firme que un soprano corto y una separación cómoda en la zona de la boca, permitiendo que el movimiento rotatorio de la muñeca fluya sin engancharse entre cuerdas.",
+      "queryES": "Kala KA-15C ukelele concierto",
+      "queryUS": "Kala KA-15C Concert Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-fisico-rotacion",
+      "heading": "El secreto no está en los dedos, sino en girar el antebrazo",
+      "paragraphs": [
+        "Cuando un estudiante intenta hacer un triple strum por primera vez moviendo todo el brazo arriba y abajo desde el codo, choca contra un muro de velocidad a los pocos segundos. Es físicamente imposible encadenar tres golpes por pulso con el brazo rígido sin generar tensión en el hombro.",
+        "La técnica real utiliza la pronación y supinación del antebrazo: exactamente el mismo giro de muñeca que haces al girar el pomo de una puerta o sacudirte gotas de agua de las manos. Manteniendo los dedos índice y pulgar en una ligera 'L' abierta, al girar la muñeca hacia abajo pasan primero las cuerdas bajo el índice y milisegundos después bajo el pulgar."
+      ]
+    },
+    {
+      "id": "desglose-lento-tres-pasos",
+      "heading": "Desglose en cámara lenta: índice abajo, pulgar abajo, índice arriba",
+      "paragraphs": [
+        "Antes de acelerar, practica los tres golpes separados como si fueran notas independientes mientras sujetas un acorde de Do mayor (C: 0-0-0-3). Coloca la mano sobre la zona donde el mástil se une al cuerpo (alrededor del traste 12–14), donde la tensión de las cuerdas es más uniforme:"
+      ],
+      "bullets": [
+        "Movimiento 1 (Índice abajo): barre las cuatro cuerdas hacia abajo con la uña del dedo índice. Al terminar, tu pulgar queda naturalmente situado arriba, listo sobre la 4ª cuerda.",
+        "Movimiento 2 (Pulgar abajo): sin subir la mano, deja caer el pulgar hacia abajo atravesando las cuatro cuerdas con la parte lateral de la yema. Ahora toda tu mano ha rotado hacia abajo.",
+        "Movimiento 3 (Índice arriba): gira la muñeca de vuelta hacia arriba haciendo que la yema del dedo índice rasguee las cuatro cuerdas de regreso a la posición de partida."
+      ]
+    },
+    {
+      "id": "como-meterlo-en-ritmo-canciones",
+      "heading": "Cómo encajar el Triple Strum dentro de un ritmo de 4/4 sin perder el pulso",
+      "paragraphs": [
+        "El error más común al aprender el triple strum es tocar los tres golpes de forma desigual (por ejemplo, dos muy rápidos y uno lento) o perder la cuenta del compás. Para integrarlo en canciones reales, empieza sustituyendo únicamente el tiempo 2 o el tiempo 4 de un rasgueo estándar.",
+        "Prueba el clásico patrón 'Abajo – [Triple] – Abajo – Arriba' contando '1 – 2-y-a – 3 – 4'. En el tiempo 1 das un rasgueo normal hacia abajo; en el tiempo 2 metes el paquete de tres golpes (índice abajo, pulgar abajo, índice arriba) aterrizando limpio en el tiempo 3. Cuando esto te salga fluido, podrás encadenar triples continuos como en el famoso 'While My Guitar Gently Weeps' de Jake Shimabukuro."
+      ],
+      "callout": {
+        "label": "Usa metrónomo a 60 BPM",
+        "text": "Pon el metrónomo a 60 pulsos por minuto. Tu objetivo es que los tres sonidos ('ta-ke-ti') suenen exactamente con el mismo volumen y la misma separación temporal entre cada clic, evitando que el golpe del pulgar quede demasiado débil."
+      }
+    },
+    {
+      "id": "diferencia-con-fan-stroke",
+      "heading": "Triple Strum vs. Fan Stroke (abanico de 4 o 5 golpes)",
+      "paragraphs": [
+        "El triple strum es la puerta de entrada directa a técnicas aún más espectaculares del ukelele hawaiano como el 'split stroke' de George Formby o el 'fan stroke' (abanico). Mientras que el triple strum emplea 3 golpes por ciclo (índice abajo, pulgar abajo, índice arriba), el abanico añade el dedo anular o meñique abriendo la mano antes del índice para lograr ráfagas de 4 o 5 impactos por pulso.",
+        "Dominar primero la rotación limpia del triple strum te dará el control muscular necesario para abordar después el split stroke o el trémolo rasgueado sin agarrotar la muñeca."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-frenan",
+      "heading": "Tres errores frecuentes que traban el movimiento",
+      "paragraphs": [
+        "Si sientes que el dedo se engancha entre la primera y segunda cuerda al subir, revisa tu postura con estos tres ajustes inmediatos:"
+      ],
+      "bullets": [
+        "Meter demasiado el dedo entre las cuerdas: solo debe rozar las cuerdas los últimos 2 o 3 milímetros de la punta del dedo y la uña.",
+        "Tensar el pulgar hacia atrás: deja el pulgar relajado y ligeramente curvado, no rígido como una antena.",
+        "Tocar justo encima del puente: allí las cuerdas están durísimas; desplaza la mano derecha hacia el borde del diapasón (trastes 12–14) para lograr un rebote mucho más dulce."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito púa para hacer el triple strum?",
+      "answer": "No, de hecho no se puede hacer con una púa convencional porque requiere usar alternativamente el dedo índice y el dedo pulgar de forma independiente. Se toca siempre con los dedos desnudos."
+    },
+    {
+      "question": "¿Hace falta tener uñas largas para que suene bien?",
+      "answer": "No es obligatorio, aunque tener 1 mm de uña en el dedo índice aporta un ataque más definido en el primer golpe descendente. El segundo golpe (pulgar) y el tercero (índice arriba) suenan con la yema."
+    },
+    {
+      "question": "¿Cuánto tiempo se tarda en dominar el triple strum?",
+      "answer": "Con 10 minutos diarios de práctica lenta con metrónomo, la mayoría de estudiantes consigue coordinar el patrón en 1 o 2 semanas y alcanzar velocidades musicales fluidas al cabo de un mes."
+    },
+    {
+      "question": "¿Funciona igual en ukelele tenor o barítono que en soprano?",
+      "answer": "Sí, la mecánica es idéntica en todos los tamaños. En soprano el movimiento es algo más compacto por el ancho estrecho de cuerdas; en concierto y tenor la tensión ligeramente mayor ayuda a controlar el rebote."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

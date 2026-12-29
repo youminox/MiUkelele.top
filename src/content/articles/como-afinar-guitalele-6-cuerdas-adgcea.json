@@ -1,0 +1,198 @@
+{
+  "id": 47,
+  "slug": "como-afinar-guitalele-6-cuerdas-adgcea",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Cómo afinar un guitalele de 6 cuerdas (A-D-G-C-E-A) sin romper cuerdas",
+  "metaDescription": "Equivalencia con una guitarra con cejilla en el 5º traste, lectura de diagramas y error típico de intentar afinarlo en Mi estándar.",
+  "primaryKeyword": "como afinar un guitalele",
+  "secondaryKeywords": [
+    "como afinar un guitalele paso a paso",
+    "como afinar un guitalele principiantes",
+    "guia como afinar un guitalele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como afinar un guitalele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Guitalele 6 cuerdas (escala ~433 mm)",
+    "wood": "Abeto / Meranti / Caoba",
+    "tuning": "A2-D3-G3-C4-E4-A4",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un guitalele de 6 cuerdas se afina estándar en A-D-G-C-E-A (La2 – Re3 – Sol3 – Do4 – Mi4 – La4), lo que equivale exactamente a una guitarra española con cejilla en el 5º traste y a un ukelele Low-G con dos cuerdas graves añadidas. Intentar afinar las cuerdas de serie en Mi estándar (E-A-D-G-B-E) las deja flojas o exige demasiada tensión si se sube de octava.",
+  "comparisonTable": {
+    "caption": "Afinación estándar del guitalele (A-D-G-C-E-A) con frecuencias exactas en Hz",
+    "headers": [
+      "Cuerda (de arriba abajo)",
+      "Nota (Americano / Latino)",
+      "Frecuencia (Hz)",
+      "Equivalencia guitarra",
+      "Equivalencia ukelele"
+    ],
+    "rows": [
+      [
+        "6ª cuerda (más gruesa)",
+        "A2 (La2)",
+        "110,00 Hz",
+        "6ª cuerda en traste 5",
+        "Bajo adicional (cuarta abajo de D)"
+      ],
+      [
+        "5ª cuerda",
+        "D3 (Re3)",
+        "146,83 Hz",
+        "5ª cuerda en traste 5",
+        "Bajo adicional"
+      ],
+      [
+        "4ª cuerda",
+        "G3 (Sol3)",
+        "196,00 Hz",
+        "4ª cuerda en traste 5",
+        "4ª cuerda de ukelele Low-G"
+      ],
+      [
+        "3ª cuerda",
+        "C4 (Do4)",
+        "261,63 Hz",
+        "3ª cuerda en traste 5",
+        "3ª cuerda de ukelele (Do)"
+      ],
+      [
+        "2ª cuerda",
+        "E4 (Mi4)",
+        "329,63 Hz",
+        "2ª cuerda en traste 5",
+        "2ª cuerda de ukelele (Mi)"
+      ],
+      [
+        "1ª cuerda (más fina)",
+        "A4 (La4)",
+        "440,00 Hz",
+        "1ª cuerda en traste 5",
+        "1ª cuerda de ukelele (La)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yamaha GL1 Guitalele",
+      "badge": "Estándar del Mercado",
+      "bestFor": "Guitarristas viajeros que buscan la afinación A-D-G-C-E-A con construcción sólida Yamaha",
+      "category": "Guitalele 6 Cuerdas",
+      "sizeSpec": "Híbrido 1/4 guitarra / tenor (27,5 pulgadas / 70 cm)",
+      "woodSpec": "Tapa de abeto laminado con aros y fondo de meranti",
+      "tuningSpec": "A2-D3-G3-C4-E4-A4 (equivalente a capo en traste 5)",
+      "scaleSpec": "Escala de 433 mm (17 pulgadas) con cejuela ancha de 48 mm",
+      "priceRange": "80 – 105 € / $89 – $115",
+      "keySpecs": [
+        "Cejuela de 48 mm que respeta la separación clásica de 6 cuerdas",
+        "Tapa de abeto que aporta proyección brillante y definida",
+        "Incluye funda blanda de transporte Yamaha de serie",
+        "Clavijero clásico abierto estable para tensión media-alta"
+      ],
+      "pros": [
+        "Comodísimo para tocar punteos complejos con 6 cuerdas en tamaño mochila",
+        "Afinación impecable si se respeta el estándar A-D-G-C-E-A",
+        "Excelente durabilidad y control de calidad de fábrica"
+      ],
+      "cons": [
+        "La cejuela de 48 mm se siente ancha para manos muy acostumbradas al ukelele",
+        "El ajuste de fábrica de la selleta suele venir algo alto"
+      ],
+      "analysis": "El Yamaha GL1 es el instrumento que popularizó el formato guitalele en todo el mundo y la referencia obligada para entender la afinación A-D-G-C-E-A. Con una escala de 433 mm —idéntica a la de un ukelele tenor— pero con seis cuerdas repartidas sobre un diapasón de 48 mm de ancho, permite trasladar al instante cualquier patrón de guitarra española sin perder las notas graves. Su tapa de abeto compensa el tamaño compacto de la caja ofreciendo un ataque claro y un volumen sorprendente, siempre que se respeten las frecuencias correctas y se evite forzar afinaciones impropias.",
+      "queryES": "Yamaha GL1 guitalele",
+      "queryUS": "Yamaha GL1 guitalele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-afina-en-adgcea",
+      "heading": "La lógica física de A-D-G-C-E-A: por qué no es E-A-D-G-B-E",
+      "paragraphs": [
+        "Un guitalele tiene una escala corta de unos 433 mm (similar a un ukelele tenor), frente a los 650 mm de una guitarra clásica normal. Por leyes físicas de vibración de cuerdas, para lograr notas tan graves como el Mi2 (82,4 Hz) en una longitud tan corta, las cuerdas quedarían flojas como fideos y trastearían contra la madera al menor rasgueo.",
+        "La solución de ingeniería de Yamaha y los lutieres fue subir la afinación cinco semitonos, exactamente igual que si pusieras una cejilla (capotasto) en el 5º traste de una guitarra estándar. Así nace A-D-G-C-E-A: mantiene la tensión firme y cómoda de un ukelele tenor, pero con seis cuerdas listas para cualquier acorde o escala de guitarra."
+      ],
+      "callout": {
+        "label": "Conexión directa con el ukelele",
+        "text": "Si ignoras las dos cuerdas más gruesas (6ª y 5ª), las cuatro cuerdas inferiores del guitalele son exactamente G-C-E-A en afinación Low-G."
+      }
+    },
+    {
+      "id": "error-tipico-romper-cuerdas",
+      "heading": "El error clásico al estrenar guitalele: intentar afinarlo como guitarra",
+      "paragraphs": [
+        "Casi la mitad de los compradores primerizos conecta el afinador en modo «Guitarra» (E-A-D-G-B-E) al sacar el guitalele de la caja. Al ver que la 1ª cuerda marca La (A) en lugar de Mi (E), empiezan a girar la clavija apretando sin parar para subir hasta E5, o bajan tanto la 6ª cuerda que queda colgando sin sonido.",
+        "Si intentas subir una cuerda de nailon diseñada para La4 (440 Hz) hasta Mi5 (659 Hz), reventará antes de llegar o arrancará el puente por exceso de tracción. Usa siempre un afinador cromático (modo «C») y busca las notas exactas: A2 – D3 – G3 – C4 – E4 – A4."
+      ]
+    },
+    {
+      "id": "como-leer-acordes-y-transportar",
+      "heading": "Cómo leer diagramas de guitarra en el guitalele sin volverse loco",
+      "paragraphs": [
+        "La relación entre las seis cuerdas sigue siendo la misma (intervalos de cuarta justa y una tercera mayor entre la 3ª y la 2ª), por lo que todas las formas de acordes de guitarra funcionan idénticas. La única diferencia es el nombre real del acorde que sale por la boca del instrumento: todo suena cinco semitonos (una cuarta justa) más agudo.",
+        "Por ejemplo, si pones la forma de Do mayor de guitarra (X-3-2-0-1-0), lo que escucha el público es Fa mayor (F). Si pones la forma de Sol mayor (3-2-0-0-0-3), estás sonando en Do mayor (C). Para tocar solo, usa tus acordes de guitarra de siempre; para tocar con una banda o sobre una pista en tono original, transporta la canción cinco semitonos hacia abajo."
+      ],
+      "bullets": [
+        "Forma de E en guitarra = suena como A mayor.",
+        "Forma de A en guitarra = suena como D mayor.",
+        "Forma de D en guitarra = suena como G mayor.",
+        "Forma de G en guitarra = suena como C mayor.",
+        "Forma de C en guitarra = suena como F mayor."
+      ]
+    },
+    {
+      "id": "se-puede-afinar-en-mi-estandar-con-cuerdas-especiales",
+      "heading": "¿Existe alguna forma segura de afinarlo en Mi estándar (E-A-D-G-B-E)?",
+      "paragraphs": [
+        "Sí, pero nunca con las cuerdas originales. Marcas especializadas como Aquila (juego Aquila Guilele E-A-D-G-B-E o Red Series específicas) o Pepe Romero fabrican juegos con calibres mucho más gruesos y de alta densidad diseñados para soportar una tensión aceptable a escala de 433 mm en afinación estándar de guitarra.",
+        "Ten en cuenta, no obstante, que incluso con cuerdas especiales la 6ª cuerda (Mi2) en una caja tan pequeña pierde definición y tiende a sonar algo apagada o gomosa en comparación con la respuesta brillante y natural de A-D-G-C-E-A."
+      ]
+    },
+    {
+      "id": "pasos-practicos-para-afinar-desde-cero",
+      "heading": "Rutina paso a paso para afinar cuerdas nuevas de guitalele",
+      "paragraphs": [
+        "Cuando cambies las cuerdas del guitalele, combina tres cuerdas entorchadas para los graves (6ª A2, 5ª D3 y 4ª G3) con tres de nailon o fluorocarbono para los agudos (3ª C4, 2ª E4 y 1ª A4). Las tres cuerdas agudas tardarán de tres a cinco días en estabilizar su elasticidad.",
+        "Enciende tu afinador cromático a 440 Hz, sube cada cuerda despacio sin saltarte octavas, estira suavemente cada cuerda tirando un centímetro hacia fuera sobre la boca y vuelve a afinar. Repite esa operación dos veces al día durante los primeros días para lograr una estabilidad sólida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué modo del afinador de pinza debo usar para un guitalele?",
+      "answer": "Debes usar siempre el modo Cromático (indicado con la letra C). Los modos automáticos de «Guitarra» buscan E-A-D-G-B-E y te inducirán a error al afinar."
+    },
+    {
+      "question": "¿Sirven las cuerdas de guitarra española normal para un guitalele?",
+      "answer": "Pueden montarse en caso de emergencia si son de tensión alta o extra alta, pero las cuerdas específicas de guitalele (como las D'Addario EJ96 o Aquila 96C) están calibradas exactamente para la escala de 433 mm en afinación A-D-G-C-E-A."
+    },
+    {
+      "question": "¿Puedo poner una cejilla en el guitalele para tocar en Mi estándar?",
+      "answer": "No hacia abajo: una cejilla solo sube el tono, nunca lo baja. Si pones cejilla en el traste 2 de un guitalele afinado en A-D-G-C-E-A, pasará a sonar en B-E-A-D-F#-B."
+    },
+    {
+      "question": "¿Es más difícil de tocar un guitalele que un ukelele normal?",
+      "answer": "Exige algo más de precisión que un ukelele de 4 cuerdas porque el diapasón tiene 6 cuerdas muy juntas (48 mm) y requiere dominar acordes de guitarra completos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

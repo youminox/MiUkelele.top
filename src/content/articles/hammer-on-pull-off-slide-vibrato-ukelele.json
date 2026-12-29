@@ -1,0 +1,174 @@
+{
+  "id": 148,
+  "slug": "hammer-on-pull-off-slide-vibrato-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Hammer-on, Pull-off, Slide y Vibrato en ukelele: expresión en punteos",
+  "metaDescription": "Cómo ejecutar ligados ascendentes, descendentes y deslizamientos suaves sobre cuerdas de nylon o fluorocarbono sin apagar la nota.",
+  "primaryKeyword": "hammer on pull off slide ukelele",
+  "secondaryKeywords": [
+    "hammer on pull off slide ukelele paso a paso",
+    "hammer on pull off slide ukelele principiantes",
+    "guia hammer on pull off slide ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"hammer on pull off slide ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Martin M600 Fluorocarbono",
+    "Kala KA-15T Tenor"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Concierto y Tenor recomendados",
+    "wood": "Técnica de mano izquierda",
+    "tuning": "G-C-E-A (High G o Low G)",
+    "level": "Principiante a intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cuerdas de nylon y fluorocarbono del ukelele tienen menos sustain natural que las cuerdas de acero de una guitarra, por lo que ejecutar hammer-on, pull-off, slide y vibrato requiere precisión en el punto exacto justo detrás de la varilla del traste. En el pull-off no levantes el dedo hacia arriba: pellizca ligeramente la cuerda hacia abajo al soltar. Y para el vibrato en ukelele funciona mejor el movimiento horizontal (a lo largo del mástil) que estirar la cuerda verticalmente.",
+  "comparisonTable": {
+    "caption": "Guía rápida de técnicas expresivas en tablatura y ejecución en ukelele",
+    "headers": [
+      "Técnica",
+      "Símbolo en tablatura",
+      "Movimiento clave de mano izquierda",
+      "Error más frecuente",
+      "Sonido obtenido"
+    ],
+    "rows": [
+      [
+        "Hammer-on (ligado ascendente)",
+        "h  (ej. 2h4)",
+        "Golpear con la punta del dedo justo detrás del traste",
+        "Pisar lento o en el centro del traste (suena sordo)",
+        "Segunda nota ligada sin pulsar con mano derecha"
+      ],
+      [
+        "Pull-off (ligado descendente)",
+        "p  (ej. 4p2)",
+        "Tirar ligeramente hacia abajo al soltar el dedo",
+        "Solo levantar el dedo hacia arriba (apaga la nota)",
+        "Nota grave nítida con volumen parejo"
+      ],
+      [
+        "Slide (deslizamiento)",
+        "/ o \\  (ej. 3/5)",
+        "Mantener presión constante durante el trayecto",
+        "Aflojar la presión a mitad de camino",
+        "Transición continua y vocal entre notas"
+      ],
+      [
+        "Vibrato",
+        "~  (ej. 5~)",
+        "Oscilación horizontal suave o leve empuje vertical",
+        "Agitar rápido y nervioso (suena desafinado)",
+        "Nota viva con mayor sensación de sustain"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuerdas Martin M600 Fluorocarbono (o Worth Clear)",
+      "badge": "Más sustain para ligados",
+      "bestFor": "Mejorar la respuesta y duración de nota en hammer-on, pull-off y slides",
+      "sizeSpec": "Juego estándar válido para soprano, concierto y tenor",
+      "woodSpec": "Fluorocarbono de alta densidad y superficie ultralisa",
+      "tuningSpec": "G-C-E-A (afinación estable rápidamente)",
+      "scaleSpec": "Calibres equilibrados que facilitan ligados limpios",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Mayor tensión y sustain que el nylon básico para que las notas ligadas no mueran",
+        "Tacto muy liso que facilita los slides sin fricción",
+        "Tono claro y proyectado en trastes agudos (5 al 12)"
+      ],
+      "pros": [
+        "Los hammer-on suenan con mucho más volumen y definición",
+        "Deslizamientos suaves sin chirridos ni asperezas",
+        "Precio muy económico por el salto de calidad que aportan"
+      ],
+      "cons": [
+        "Si vienes de nylon blando las notarás un poco más firmes al principio",
+        "Calibre fino en la 1ª cuerda (requiere buen nudo en el puente)"
+      ],
+      "analysis": "Ejecutar técnicas expresivas de mano izquierda depende tanto de tus dedos como del material de las cuerdas y la altura de acción de tu ukelele. Las cuerdas de fluorocarbono como las Martin M600 o las Worth Clear ofrecen dos ventajas directas para el punteo melódico: su mayor densidad aporta un sustain extra (fundamental para que un pull-off o un slide siga sonando al llegar al traste destino) y su superficie completamente lisa permite deslizar el dedo sin frenazos ni ruidos molestos.",
+      "queryES": "Martin M600 cuerdas ukelele fluorocarbono",
+      "queryUS": "Martin M600 ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hammer-on-martillo-preciso",
+      "heading": "Hammer-on: velocidad de golpe y posición junto al traste",
+      "paragraphs": [
+        "El hammer-on (ligado ascendente) consiste en pulsar una cuerda con la mano derecha y hacer sonar una nota más aguda golpeando el traste superior únicamente con un dedo de la mano izquierda. Como la cuerda del ukelele es blanda y tiene poca masa, si golpeas lento o en mitad del espacio de madera, la nota sonará apagada.",
+        "El secreto está en atacar con la punta firme del dedo (no con la parte plana de la yema) justo 1 o 2 milímetros detrás de la varilla metálica del traste. Practica el ejercicio clásico en la 1ª cuerda: pulsa al aire (0), haz hammer-on en el traste 2 (0h2), y luego del traste 2 al 3 (2h3) buscando que la segunda nota tenga casi el mismo volumen que la pulsada."
+      ]
+    },
+    {
+      "id": "pull-off-el-pellizco-invisible",
+      "heading": "Pull-off: por qué debes tirar ligeramente hacia abajo",
+      "paragraphs": [
+        "El error número uno al aprender pull-off (ligado descendente) es limitarse a levantar el dedo perpendicularmente al diapasón. En una guitarra eléctrica con distorsión eso funciona; en un ukelele acústico la nota desaparece al instante.",
+        "Para que la nota inferior suene clara, el dedo que suelta debe hacer un micro-pellizco hacia el suelo (como si rasgara suavemente la cuerda al retirarse), mientras el dedo que espera en el traste inferior permanece anclado con firmeza para que la cuerda no se mueva de sitio. En la 1ª cuerda (La), ten cuidado de no pasarte tirando para no salirte del borde del diapasón."
+      ],
+      "callout": {
+        "label": "Revisa la altura de tu acción",
+        "text": "Si los hammer-on y pull-off te exigen apretar muchísimo y la cuerda se queda muda, mide la altura en el traste 12. Una acción por encima de 3,5 mm dificulta enormemente los ligados en ukelele; bajarla a 2,5 mm transforma la comodidad."
+      }
+    },
+    {
+      "id": "slide-y-vibrato-en-nylon",
+      "heading": "Slide y vibrato: cómo mantener la nota viva sobre nylon",
+      "paragraphs": [
+        "En el slide (deslizamiento), el truco es mantener una presión constante pero ligera desde el traste de salida hasta el traste de llegada, sin detenerte en los trastes intermedios. Mira siempre hacia el traste destino antes de empezar a mover la mano: tus ojos guían el freno exacto.",
+        "Respecto al vibrato, en ukelele funciona especialmente bien el vibrato clásico horizontal: apoyando el dedo firme sobre la nota, oscilas la muñeca suavemente hacia izquierda y derecha en paralelo a la cuerda. Este movimiento altera sutilmente la tensión de la cuerda creando una ondulación cálida y vocal. En la 2ª y 3ª cuerda también puedes combinarlo con un leve empuje vertical (micro-bend), siempre con control para no desafinar hacia arriba."
+      ]
+    },
+    {
+      "id": "rutina-de-5-minutos-para-solos",
+      "heading": "Rutina diaria de 5 minutos para ganar fluidez",
+      "paragraphs": [
+        "Dedica cinco minutos antes de tocar canciones a combinar estas cuatro articulaciones sobre la escala pentatónica de Do mayor o La menor en las dos primeras cuerdas:"
+      ],
+      "bullets": [
+        "Minuto 1-2: Trinos lentos (0h2p0h2p0) en las cuerdas 1 y 2 usando índice y luego dedo medio para igualar fuerza.",
+        "Minuto 3: Ligados entre dedos débiles (2h4p2) con índice y anular en la 1ª cuerda para fortalecer el anular.",
+        "Minuto 4-5: Slide desde el traste 3 al traste 5 en la 1ª cuerda seguido de 2 segundos de vibrato horizontal suave (3/5~), escuchando cuánto dura el sonido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿En qué tamaño de ukelele es más fácil hacer hammer-on, pull-off y slide?",
+      "answer": "En tamaño concierto (23\") y tenor (26\"). Su mayor longitud de escala aporta algo más de tensión y sustain natural que un soprano de 21\", además de ofrecer más espacio para mover los dedos en los trastes agudos."
+    },
+    {
+      "question": "¿Por qué me chirría la 4ª cuerda cuando hago un slide?",
+      "answer": "Seguramente llevas una cuerda Low G entorchada con alambre redondo (roundwound). El roce de la piel sobre las crestas del metal genera ese chirrido; puedes evitarlo pasando a una cuerda Low G de fluorocarbono liso o entorchado plano (flatwound)."
+    },
+    {
+      "question": "¿Se pueden hacer bendings completos en un ukelele como en guitarra eléctrica?",
+      "answer": "En las cuerdas 2ª y 3ª (Mi y Do) se pueden hacer bendings de medio tono sin problema. En la 1ª cuerda (La) hay poco margen hacia abajo y tiende a salirse del diapasón, por lo que suele sustituirse por un slide rápido de un traste."
+    },
+    {
+      "question": "¿Cuánto tarda en sonar limpio un pull-off sin apagar la cuerda?",
+      "answer": "Con práctica diaria de 5 minutos, en una o dos semanas tu dedo automatiza el ángulo de pellizco hacia abajo y notarás que las notas ligadas suenan casi tan fuertes como las pulsadas con la mano derecha."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

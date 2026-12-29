@@ -1,0 +1,175 @@
+{
+  "id": 136,
+  "slug": "solucionar-chirrido-cuerda-low-g-entorchada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Por qué chirría la 4ª cuerda Low G entorchada al deslizar y cómo evitarlo",
+  "metaDescription": "Diferencias entre bordones entorchados redondos, entorchados planos (flatwound) y fluorocarbono sin entorchar para eliminar ruidos.",
+  "primaryKeyword": "chirrido cuerda low g ukelele",
+  "secondaryKeywords": [
+    "chirrido cuerda low g ukelele paso a paso",
+    "chirrido cuerda low g ukelele principiantes",
+    "guia chirrido cuerda low g ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"chirrido cuerda low g ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Aquila Red Series Low G",
+    "Worth Clear Low G",
+    "Fremont Soloist"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Concierto, Tenor y Barítono",
+    "wood": "Cuerdas Low G (Sol grave 196 Hz)",
+    "tuning": "G3-C4-E4-A4 (afinación lineal)",
+    "level": "Todos los niveles / Grabación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El chirrido metálico en la 4ª cuerda Low G aparece porque el entorchado redondo (roundwound) funciona como una micro-lima cuando deslizas las yemas de la mano izquierda. Para eliminarlo de raíz, puedes cambiar a un bordón entorchado plano (flatwound como Fremont Soloist), pasar a una cuerda de fluorocarbono liso sin entorchar (como Worth Clear Low G), o pulir tu técnica levantando ligeramente el dedo antes de cada cambio de posición.",
+  "comparisonTable": {
+    "caption": "Tipos de cuerda Low G (196 Hz) y su nivel de ruido al deslizar",
+    "headers": [
+      "Tipo de construcción",
+      "Ejemplo comercial",
+      "Nivel de chirrido",
+      "Tacto y grosor aprox.",
+      "Carácter sonoro"
+    ],
+    "rows": [
+      [
+        "Entorchado redondo (Roundwound)",
+        "Aquila New Nylgut Low G / D'Addario EJ99TLG",
+        "Alto al deslizar",
+        "Rugoso, 0,76 - 0,88 mm",
+        "Brillante, ataque metálico y gran proyección"
+      ],
+      [
+        "Entorchado plano (Flatwound)",
+        "Fremont Soloist / Thomastik",
+        "Muy bajo / Casi nulo",
+        "Suave y pulido, 0,74 - 0,82 mm",
+        "Cálido, redondo, estilo jazz"
+      ],
+      [
+        "Fluorocarbono sin entorchar",
+        "Worth Clear/Brown Low G / Living Water",
+        "Cero chirrido",
+        "Totalmente liso, 0,90 - 1,04 mm",
+        "Equilibrado, homogéneo con C-E-A"
+      ],
+      [
+        "Nylgut con polvo metálico (Unwound)",
+        "Aquila Red Series Low G (versión lisa)",
+        "Cero chirrido",
+        "Liso ligeramente mate, 0,86 mm",
+        "Potente y percusivo, algo más rígido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Worth Strings Clear Low G (juego o cuerda suelta)",
+      "badge": "Cero ruido por fricción",
+      "bestFor": "Grabar en estudio o tocar fingerstyle sin ningún chirrido metálico",
+      "sizeSpec": "Longitud válida para soprano, concierto y tenor",
+      "woodSpec": "Fluorocarbono 100 % monofilamento sin entorchado",
+      "tuningSpec": "Low G (Sol3 a 196 Hz) con afinación estable",
+      "scaleSpec": "Escala de 15\" a 17\" (requiere revisar ranura de cejuela)",
+      "priceRange": "14 € - 22 €",
+      "keySpecs": [
+        "Superficie completamente lisa sin alambre enrollado",
+        "Tono claro y sostenido que empasta con las cuerdas agudas",
+        "Alta durabilidad frente al desgaste por trastes"
+      ],
+      "pros": [
+        "Elimina al 100 % el chirrido de arrastre",
+        "No se deshilacha ni se oxida con el sudor",
+        "Respuesta muy homogénea respecto a la 3ª cuerda Do"
+      ],
+      "cons": [
+        "Diámetro algo grueso (~0,91 mm): puede requerir ensanchar levemente la cejuela",
+        "Tacto un poco más firme en el primer traste"
+      ],
+      "analysis": "Si grabas con micrófono cerca de la boca del ukelele o te molesta el roce de los dedos sobre el metal, las Worth Clear o Brown en versión Low G son la solución definitiva. Al tratarse de un monofilamento de fluorocarbono de alta densidad, logran bajar hasta el Sol grave (196 Hz) sin necesidad de enrollar hilo de cobre o bronce alrededor. Esto hace que el tacto sea idéntico al del resto del juego (C-E-A), eliminando el contraste brusco entre una cuarta cuerda metálica y tres cuerdas plásticas.",
+      "queryES": "Worth Strings Low G ukelele fluorocarbono",
+      "queryUS": "Worth Clear Low G ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causa-fisica-del-chirrido",
+      "heading": "Por qué suena ese roce agudo al cambiar de acorde",
+      "paragraphs": [
+        "Una cuerda Low G entorchada tradicional (roundwound) está formada por un núcleo multifilamento de nylon rodeado por una espiral continua de alambre fino de cobre plateado o bronce fosforoso. Al pasar la yema del dedo longitudinalmente por la cuerda —por ejemplo, al deslizar desde un acorde de Fmaj7 hacia un G6 o hacer un slide—, las crestas microscópicas del alambre vibran contra las huellas dactilares.",
+        "Ese sonido de raspado tiene frecuencias altas (entre 2,5 kHz y 6 kHz) que destacan muchísimo sobre la madera cálida del ukelele, especialmente si tocas un instrumento con pastilla piezoeléctrica o grabas con un micrófono de condensador a 30 centímetros."
+      ]
+    },
+    {
+      "id": "comparativa-soluciones-materiales",
+      "heading": "Entorchado plano, fluorocarbono o Nylgut denso: cuál elegir",
+      "paragraphs": [
+        "No todas las cuerdas Low G suenan ni se sienten igual. Antes de resignarte al ruido, conviene conocer las tres alternativas de materiales disponibles hoy en el mercado para afinación lineal G3-C4-E4-A4:"
+      ],
+      "bullets": [
+        "Entorchado plano (Flatwound): en lugar de alambre redondo, el hilo exterior está pulido y aplanado como una cinta. Mantiene la proyección y rapidez de respuesta del metal, pero reduce el chirrido en más de un 80 %. La Fremont Soloist es el referente en ukelele tenor.",
+        "Fluorocarbono sin entorchar (Unwound): cuerdas lisas de mayor densidad que el nylon común. No producen absolutamente ningún chirrido metálico, aunque suelen medir entre 0,90 mm y 1,04 mm de grosor y necesitan una ranura de cejuela bien ajustada para no atascarse.",
+        "Polímero lastrado (como Aquila Red Series): mezcla plástico con polvo metálico para ganar masa sin enrollar alambre. Suena potente y sin chirridos, aunque tiene menor flexibilidad si la doblas en exceso al encordar."
+      ]
+    },
+    {
+      "id": "ajustes-tecnica-mano-izquierda",
+      "heading": "Trucos de técnica y cuidado para reducir el ruido sin cambiar cuerdas",
+      "paragraphs": [
+        "Si acabas de montar un juego con bordón entorchado redondo y no quieres tirarlo todavía, puedes minimizar el chirrido ajustando dos hábitos sencillos de la mano izquierda. El primero consiste en relajar la presión del dedo medio milímetro antes de desplazarte hacia el siguiente traste: no arrastres el dedo apretando contra el diapasón salvo en un slide intencionado.",
+        "El segundo factor es la hidratación y limpieza de la cuerda. El sudor ácido y la piel seca aumentan la fricción. Pasar un paño de microfibra seco por la 4ª cuerda después de cada sesión, o aplicar una mínima gota de lubricante específico para cuerdas (como Fast Fret o aceite mineral muy ligero solo en la cuerda metálica, limpiando el exceso), suaviza el deslizamiento notablemente."
+      ],
+      "callout": {
+        "label": "Precaución en la cejuela",
+        "text": "Si pasas de una cuerda Low G entorchada fina (0,76 mm) a una de fluorocarbono lisa (0,95 mm), comprueba que la nueva cuerda asienta hasta el fondo de la ranura de la cejuela. Si queda alta, la afinación en los trastes 1 y 2 subirá y la notarás dura al pulsar."
+      }
+    },
+    {
+      "id": "cuando-conviene-el-entorchado",
+      "heading": "Cuándo sí merece la pena tolerar un poco de entorchado",
+      "paragraphs": [
+        "A pesar del roce al deslizar, las cuerdas entorchadas siguen siendo las favoritas de muchos intérpretes de ukelele soprano y concierto que quieren montar Low G. El motivo es físico: en una escala corta (350 mm en soprano o 380 mm en concierto), una cuerda lisa de 1,00 mm apenas tiene tensión suficiente y suena algo apagada o gomosa.",
+        "En esos tamaños cortos, un bordón entorchado ofrece mayor definición armónica y un ataque más nítido. En cambio, en escalas tenor (430 mm) o barítono, el fluorocarbono liso y los bordones flatwound rinden con mucha mayor soltura y estabilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la 4ª cuerda entorchada chirría más cuando está nueva?",
+      "answer": "Cuando la cuerda es nueva, las crestas del alambre están completamente limpias y afiladas, y las frecuencias agudas del metal brillan al máximo. Tras 10 o 15 días de uso, el contacto con los dedos suaviza ligeramente el metal y el chirrido disminuye un poco."
+    },
+    {
+      "question": "¿Una cuerda Low G lisa cabe en cualquier ukelele sin modificarlo?",
+      "answer": "En la mayoría de ukeleles tenor y concierto modernos cabe sin problemas, pero en algunos modelos económicos con ranuras de cejuela muy estrechas (cortadas para High G de 0,60 mm) puede quedar atrapada arriba. En ese caso basta pasar suavemente una cuerda entorchada vieja como lima o acudir a un lutier para abrir la ranura unas décimas de milímetro."
+    },
+    {
+      "question": "¿El entorchado plano (flatwound) pierde volumen respecto al redondo?",
+      "answer": "No pierde volumen real, pero sí cambia el timbre: recorta los agudos metálicos estridentes y entrega un grave más cálido y redondo, muy agradecido en jazz, bossa nova y acompañamiento vocal."
+    },
+    {
+      "question": "¿Puedo mezclar una cuerda Low G de otra marca con mis cuerdas actuales?",
+      "answer": "Sí, es una práctica habitual. Muchos músicos usan un juego de fluorocarbono o Nylgut para las cuerdas 1, 2 y 3 (A-E-C) y compran suelta una cuerda Low G flatwound (como Fremont Soloist) o de fluorocarbono liso para la 4ª."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

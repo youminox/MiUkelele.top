@@ -1,0 +1,181 @@
+{
+  "id": 48,
+  "slug": "como-afinar-bajo-ukelele-ubass-eadg",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Cómo afinar un bajo ukelele (U-Bass E-A-D-G) y asentar cuerdas de poliuretano",
+  "metaDescription": "Por qué las cuerdas gruesas tipo goma requieren más días de estiramiento y cómo lubricar la cejuela para que deslicen suave.",
+  "primaryKeyword": "como afinar u-bass bajo ukelele",
+  "secondaryKeywords": [
+    "como afinar u-bass bajo ukelele paso a paso",
+    "como afinar u-bass bajo ukelele principiantes",
+    "guia como afinar u-bass bajo ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como afinar u-bass bajo ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "U-Bass (escala 510–530 mm / 20–21 pulgadas)",
+    "wood": "Caoba / Abeto / Contrachapado acústico",
+    "tuning": "E1-A1-D2-G2 (bajo estándar)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1075,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El bajo ukelele (U-Bass) se afina exactamente igual que un bajo eléctrico o contrabajo de 4 cuerdas: E1 (Mi1, 41,2 Hz) en la 4ª cuerda, A1 (La1, 55,0 Hz) en la 3ª, D2 (Re2, 73,4 Hz) en la 2ª y G2 (Sol2, 98,0 Hz) en la 1ª. Si monta cuerdas gruesas de poliuretano (Pahoehoe/Thundergut), necesitarás entre 7 y 14 días de estiramiento y afinación diaria hasta que pierdan su elasticidad inicial.",
+  "comparisonTable": {
+    "caption": "Frecuencias exactas (Hz) y características de las cuerdas para bajo ukelele (U-Bass E-A-D-G)",
+    "headers": [
+      "Cuerda (de arriba abajo)",
+      "Nota y octava",
+      "Frecuencia exacta (440 Hz)",
+      "Diámetro típico Poliuretano",
+      "Consejo de afinación"
+    ],
+    "rows": [
+      [
+        "4ª cuerda (más gruesa)",
+        "E1 (Mi1)",
+        "41,20 Hz",
+        "4,5 – 5,0 mm",
+        "Lubricar cejuela; requiere más vueltas"
+      ],
+      [
+        "3ª cuerda",
+        "A1 (La1)",
+        "55,00 Hz",
+        "3,8 – 4,1 mm",
+        "Vigilar que no se retuerza en el poste"
+      ],
+      [
+        "2ª cuerda",
+        "D2 (Re2)",
+        "73,42 Hz",
+        "3,1 – 3,3 mm",
+        "Comprobar entonación en traste 12"
+      ],
+      [
+        "1ª cuerda (más fina)",
+        "G2 (Sol2)",
+        "98,00 Hz",
+        "2,5 – 2,7 mm",
+        "No sobrepasar octava hacia G3"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala Wanderer U-Bass",
+      "badge": "Estándar U-Bass",
+      "bestFor": "Bajistas y ukelelistas que buscan sonido de contrabajo portátil con afinación E-A-D-G",
+      "category": "Bajo Ukelele Electroacústico",
+      "sizeSpec": "U-Bass (29,5 pulgadas / 75 cm)",
+      "woodSpec": "Caoba laminada satinada con previo activo Kala",
+      "tuningSpec": "E1-A1-D2-G2 (afinación estándar de bajo)",
+      "scaleSpec": "Escala de 529 mm (20,8 pulgadas) con cuerdas Aquila Thundergut",
+      "priceRange": "295 – 350 € / $319 – $379",
+      "keySpecs": [
+        "Cuerdas Aquila Thundergut de poliuretano de alta densidad y tacto suave",
+        "Previo activo con ecualizador de 3 bandas y afinador integrado en pantalla",
+        "Clavijero personalizado Die-Cast de gran tamaño para alojar cuerdas gruesas",
+        "Incluye funda acolchada Kala de transporte"
+      ],
+      "pros": [
+        "Graves sorprendentes tipo contrabajo al conectarlo a un amplificador",
+        "Afinador integrado calibrado específicamente para frecuencias graves",
+        "Peso pluma frente a un bajo acústico convencional"
+      ],
+      "cons": [
+        "Las cuerdas de poliuretano requieren paciencia las dos primeras semanas",
+        "Volumen puramente desenchufado moderado para ensayos con guitarras"
+      ],
+      "analysis": "El Kala Wanderer es uno de los bajos ukelele más fiables para estrenarse en el mundo subgrave de los 41 Hz sin complicaciones. Su afinador incorporado en el previo resulta clave porque muchos afinadores de pinza baratos se pierden al intentar leer el E1 (41,2 Hz) en una cuerda de goma. Además, viene montado con cuerdas Aquila Thundergut, que conservan esa sensación elástica y ese timbre cálido de contrabajo acústico, aunque exigen una rutina disciplinada de estiramiento y lubricación en la cejuela durante los primeros diez días.",
+      "queryES": "Kala Wanderer U-Bass",
+      "queryUS": "Kala Wanderer U-Bass"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-ubass-necesita-afinador-especial",
+      "heading": "El reto de los 41,2 Hz: cómo afinar un U-Bass sin que el afinador se pierda",
+      "paragraphs": [
+        "La 4ª cuerda de un bajo ukelele vibra a apenas 41,20 Hz (Mi1), una frecuencia tan grave que muchos afinadores de pinza económicos o micrófonos de móvil no logran detectar con precisión. Si tu afinador parpadea sin decidirse o salta de golpe entre notas aleatorias, no es culpa del instrumento: el sensor no está leyendo bien la onda fundamental.",
+        "Para afinar un U-Bass con exactitud, utiliza siempre el afinador integrado del previo (conectado por vibración interna), un afinador de pedal conectando el cable jack, o un afinador de pinza cromático de respuesta rápida en modo «Bass» o «C» colocando la pinza justo detrás de la cejuela. Un truco infalible si el afinador duda en la 4ª cuerda es tocar el armónico natural del traste 12 (rozando la cuerda justo encima de la varilla 12): suena una octava más aguda (82,4 Hz) y cualquier afinador lo lee al instante."
+      ],
+      "callout": {
+        "label": "Truco del armónico en traste 12",
+        "text": "Si tu afinador de pinza no capta el Mi1 (41,2 Hz) al aire, apoya suavemente el dedo sobre el traste 12 sin presionar y pulsa: el afinador leerá Mi2 al instante."
+      }
+    },
+    {
+      "id": "fisica-de-las-cuerdas-de-poliuretano",
+      "heading": "Por qué las cuerdas de poliuretano tardan hasta 2 semanas en estabilizarse",
+      "paragraphs": [
+        "A diferencia del acero de un bajo eléctrico o del nailon rígido de un ukelele soprano, las cuerdas tradicionales de U-Bass (como Pahoehoe o Thundergut) están fabricadas con elastómeros de poliuretano de entre 2,5 mm y 5 mm de grosor. Este material tiene una elasticidad enorme y un efecto memoria muy lento.",
+        "Cuando montas un juego nuevo, parece que nunca terminan de estirarse: las afinas en E-A-D-G y diez minutos después han bajado un tono entero. Es completamente normal. Cada vez que subes la clavija, el polímero se alarga y tarda horas en redistribuir la tensión interna a lo largo de los 529 mm de escala."
+      ]
+    },
+    {
+      "id": "como-estirar-y-asentar-cuerdas-ubass",
+      "heading": "Rutina segura para asentar cuerdas nuevas en menos días",
+      "paragraphs": [
+        "Para acelerar el asentamiento sin dañar el mástil ni las clavijas, realiza estiramientos manuales suaves dos veces al día durante la primera semana. Afina a tono, sujeta cada cuerda por el centro (traste 12) con toda la mano y tira hacia arriba unos 3 centímetros con firmeza pero sin tirones bruscos, recorriendo desde el puente hasta la cejuela.",
+        "Notarás que la afinación cae de golpe casi dos tonos; vuelve a afinar inmediatamente y repite el ciclo tres o cuatro veces seguidas. Al cabo de una semana de sesiones cortas, el poliuretano habrá completado su estiramiento plástico y mantendrá la afinación estable durante semanas."
+      ],
+      "bullets": [
+        "Nunca cortes el sobrante de cuerda en el clavijero durante la primera semana: déjalas enrolladas con 3 o 4 vueltas limpias por si necesitas reajustar.",
+        "Al instalarlas, evita que la cuerda se retuerza sobre su propio eje como un sacacorchos; debe entrar recta desde la cejuela al poste.",
+        "Si prefieres estabilidad inmediata desde el minuto uno, existen cuerdas de U-Bass con núcleo de nailon entorchado (Roundwound), aunque su sonido es más brillante y cercano al bajo eléctrico."
+      ]
+    },
+    {
+      "id": "lubricar-la-cejuela-para-evitar-saltos",
+      "heading": "Lubricar la cejuela: el secreto olvidado para que deslicen suave",
+      "paragraphs": [
+        "Las cuerdas de goma o poliuretano tienen un coeficiente de fricción altísimo contra el plástico o el hueso de la cejuela. Muchas veces giras la clavija y la nota no sube nada hasta que, de repente, pega un salto brusco y se pasa de tono: la cuerda se había quedado mordida en la ranura.",
+        "La solución de lutier tarda treinta segundos: cuando cambies o aflojes las cuerdas, frota la punta de un lápiz de grafito blando (2B o 4B) dentro de las cuatro ranuras de la cejuela y también sobre la selleta del puente, o aplica una microgota de lubricante seco tipo Big Bends Nut Sauce. El grafito actúa como lubricante sólido y hace que la cuerda deslice progresivamente al girar la clavija."
+      ]
+    },
+    {
+      "id": "cuidado-de-la-afinacion-en-directo",
+      "heading": "Estabilidad térmica y comprobación antes de tocar en directo",
+      "paragraphs": [
+        "El poliuretano es sensible a la temperatura ambiente: si sacas el U-Bass de una funda fría y entras en una sala cálida de ensayo, las cuerdas se dilatarán ligeramente y bajarán un poco de tono tras los primeros diez minutos. Llega con margen para dejar que el instrumento se temple y afina justo antes de empezar el bolo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las cuerdas de mi U-Bass se quedan pegadas o suenan gomosas?",
+      "answer": "Es la textura natural del poliuretano para lograr el tono cálido de contrabajo. Si te resulta incómodo o sudas mucho, puedes espolvorear una pizca mínima de talco o maicena en los dedos, o cambiar a cuerdas Aquila Thunderblack / Roundwound entorchadas."
+    },
+    {
+      "question": "¿Puedo usar un afinador normal de ukelele para afinar un U-Bass?",
+      "answer": "Solo si tiene modo cromático (C) o modo Bajo (B) capaz de bajar hasta 41 Hz. Un afinador automático exclusivo de ukelele G-C-E-A no servirá."
+    },
+    {
+      "question": "¿Cuánto duran unas cuerdas de poliuretano en un U-Bass?",
+      "answer": "Muchísimo más que unas cuerdas de ukelele convencional: pueden durar entre 1 y 3 años en perfecto estado si las mantienes limpias con un paño seco tras cada sesión."
+    },
+    {
+      "question": "¿Qué hago si la cuerda más gruesa (E1) no cabe en la ranura de la cejuela?",
+      "answer": "Nunca la fuerces a presión porque puede partir la cejuela. Si cambias a un calibre más grueso, hay que repasar suavemente la ranura con una lima calibrada o lija fina doblada, manteniendo la profundidad original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

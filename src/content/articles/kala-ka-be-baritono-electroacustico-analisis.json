@@ -1,0 +1,237 @@
+{
+  "id": 67,
+  "slug": "kala-ka-be-baritono-electroacustico-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Kala KA-BE Barítono Electroacústico: análisis del previo UK-300TR",
+  "metaDescription": "Análisis técnico del Kala KA-BE con ecualizador de 2 bandas y afinador incorporado para directos acústicos y grabación en línea.",
+  "primaryKeyword": "kala ka-be baritono",
+  "secondaryKeywords": [
+    "kala ka-be baritono amazon",
+    "kala ka-be baritono opiniones",
+    "kala ka-be precio",
+    "comprar kala ka-be baritono"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"kala ka-be baritono\" comparando Kala KA-BE, Kala KA-B, Cordoba 20BM en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Kala KA-BE",
+    "Kala KA-B",
+    "Cordoba 20BM"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Barítono (30\" / 76 cm)",
+    "wood": "Caoba laminada satinada",
+    "tuning": "D-G-B-E (Re-Sol-Si-Mi)",
+    "level": "Intermedio a Directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Kala KA-BE es la referencia más equilibrada de Amazon si buscas un ukelele barítono electroacústico fiable por debajo de los 200 euros. Combina la caja de caoba satinada del clásico KA-B con el previo activo Kala UK-300TR (ecualizador de 2 bandas, volumen y afinador LED integrado), permitiendo enchufarte directo a mesa o amplificador sin perder la calidez grave de la afinación D-G-B-E.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Kala KA-BE frente a Kala KA-B y Cordoba 20BM",
+    "headers": [
+      "Modelo",
+      "Electrónica / Previo",
+      "Madera de tapa y cuerpo",
+      "Escala / Trastes",
+      "Cejuela y selleta",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Kala KA-BE (Protagonista)",
+        "Kala UK-300TR activo (2 bandas + afinador)",
+        "Caoba laminada satinada + ribete crema",
+        "511 mm (20,125\") / 18 trastes",
+        "Graph Tech NuBone",
+        "155 – 195 € / $169 – $199"
+      ],
+      [
+        "Kala KA-B (Versión acústica)",
+        "Sin electrónica (100 % acústico)",
+        "Caoba laminada satinada + ribete crema",
+        "511 mm (20,125\") / 18 trastes",
+        "Graph Tech NuBone",
+        "115 – 145 € / $129 – $149"
+      ],
+      [
+        "Cordoba 20BM",
+        "Sin electrónica (acústico tradicional)",
+        "Tapa maciza de caoba, aros/fondo laminados",
+        "510 mm (20,1\") / 18 trastes",
+        "Compuesto sintético",
+        "170 – 210 € / $179 – $219"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-BE Barítono Electroacústico",
+      "badge": "Mejor relación precio-directo",
+      "bestFor": "Guitarristas y músicos de directo que necesitan enchufarse con afinador integrado",
+      "sizeSpec": "Barítono (30\" / 76 cm)",
+      "woodSpec": "Caoba laminada con ribete crema",
+      "tuningSpec": "D-G-B-E (Re-Sol-Si-Mi)",
+      "scaleSpec": "511 mm (20,125\") / 18 trastes",
+      "priceRange": "155 – 195 € / $169 – $199",
+      "keySpecs": [
+        "Previo activo Kala UK-300TR con controles de Graves, Agudos y Volumen",
+        "Afinador cromático integrado con pantalla LED y botón de muteo",
+        "Cuerdas Aquila Super Nylgut de fábrica (D y G entorchadas)",
+        "Cejuela y selleta Graph Tech NuBone y clavijero cromado sellado"
+      ],
+      "pros": [
+        "Listo para escenario con salida jack de 6,3 mm en el aro inferior",
+        "El afinador integrado silencia la señal al activarse para afinar en silencio",
+        "Construcción muy estable frente a cambios de temperatura en bolos"
+      ],
+      "cons": [
+        "No incluye funda acolchada ni pila CR2032 de repuesto en todos los packs",
+        "Tapa laminada con menos armónicos complejos que el Cordoba 20BM macizo"
+      ],
+      "analysis": "El Kala KA-BE resuelve con nota el salto del salón al escenario. Su cuerpo de caoba laminada ofrece un timbre redondo y controlado, evitando los acoples habituales de las tapas macizas finas cuando tocas cerca de monitores de suelo. El previo UK-300TR monta una pastilla piezoeléctrica bajo la selleta que responde con fidelidad al ataque de púa o dedos; si recortas ligeramente los agudos a las 11 en punto y subes un punto los graves, desaparece ese chasquido metálico típico de los piezos económicos. Además, su escala de 511 mm resulta comodísima para manos acostumbradas a la guitarra española o acústica.",
+      "queryES": "Kala KA-BE baritono electroacustico",
+      "queryUS": "Kala KA-BE baritone ukulele"
+    },
+    {
+      "name": "Kala KA-B Barítono Acústico",
+      "badge": "Alternativa pura sin cables",
+      "bestFor": "Quienes buscan exactamente el mismo tacto y madera ahorrando 40 € al no necesitar amplificación",
+      "sizeSpec": "Barítono (30\" / 76 cm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "D-G-B-E (Re-Sol-Si-Mi)",
+      "scaleSpec": "511 mm (20,125\") / 18 trastes",
+      "priceRange": "115 – 145 € / $129 – $149",
+      "keySpecs": [
+        "Misma caja, mástil de caoba y diapasón de palosanto/nogal que el KA-BE",
+        "Sin perforación lateral para previo, manteniendo la vibración intacta del aro",
+        "Cejuela y selleta Graph Tech NuBone",
+        "Ribete clásico en color crema y acabado satinado de poro abierto"
+      ],
+      "pros": [
+        "Más ligero en peso al prescindir de previo y portapilas",
+        "Ahorro directo si solo tocas en casa o grabas con micrófono",
+        "Estética más limpia sin mandos plásticos en el aro superior"
+      ],
+      "cons": [
+        "Requiere micrófono externo o instalar pastilla aparte para tocar en banda",
+        "Sin afinador integrado"
+      ],
+      "analysis": "Si sabes con certeza que nunca vas a enchufar el instrumento a un amplificador o interfaz de audio, el Kala KA-B es exactamente el mismo ukelele que el KA-BE pero en formato acústico puro. Al no llevar el cajeado lateral del previo UK-300TR ni el peso de las pilas, se siente ligeramente más ágil sobre el regazo y cuesta alrededor de 40 euros menos, margen que puedes invertir en una funda acolchada gruesa y un buen afinador de pinza.",
+      "queryES": "Kala KA-B ukelele baritono",
+      "queryUS": "Kala KA-B baritone ukulele"
+    },
+    {
+      "name": "Cordoba 20BM Barítono (Tapa Maciza)",
+      "badge": "Mejor proyección acústica",
+      "bestFor": "Músicos que priorizan la riqueza armónica de una tapa de caoba maciza en entorno acústico",
+      "sizeSpec": "Barítono (30\" / 76 cm)",
+      "woodSpec": "Tapa maciza de caoba, aros y fondo laminados",
+      "tuningSpec": "D-G-B-E (Re-Sol-Si-Mi)",
+      "scaleSpec": "510 mm (20,1\") / 18 trastes",
+      "priceRange": "170 – 210 € / $179 – $219",
+      "keySpecs": [
+        "Tapa sólida de caoba que madura y gana volumen con los años",
+        "Roseta tradicional con diseño espiga (herringbone) en madera natural",
+        "Acabado satinado fino que deja respirar la fibra de la tapa",
+        "Cuerdas Aquila Nylgut de serie y clavijero estilo clásico"
+      ],
+      "pros": [
+        "Sustain y profundidad de graves superiores al Kala KA-BE desenchufado",
+        "Construcción cuidada con detalles de lutería tradicional española",
+        "Excelente respuesta dinámica para fingerstyle suave"
+      ],
+      "cons": [
+        "No incorpora previo ni salida jack para directo",
+        "La tapa maciza exige controlar la humedad entre 45 % y 55 %"
+      ],
+      "analysis": "El Cordoba 20BM juega en un rango de precio casi idéntico al Kala KA-BE, pero invierte el presupuesto en una tapa maciza de caoba en lugar de electrónica. Desenchufado, el Cordoba proyecta más volumen y ofrece unos medios más complejos y dulces, especialmente al arpegiar sin púa. La decisión entre ambos es sencilla: si necesitas enchufarte en bares, ensayos o grabaciones rápidas por línea, elige el Kala KA-BE; si tocas acústico o grabas con micrófono de condensador en estudio, el Cordoba 20BM suena más rico.",
+      "queryES": "Cordoba 20BM ukelele baritono",
+      "queryUS": "Cordoba 20BM baritone ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "analisis-previo-uk-300tr",
+      "heading": "Cómo rinde el previo Kala UK-300TR en directo y grabación",
+      "paragraphs": [
+        "El corazón diferencial del Kala KA-BE frente al resto de la serie Satin Mahogany es su módulo Kala UK-300TR montado en el aro superior. A diferencia de los previos pasivos sin batería que entregan una señal débil y propensa a zumbidos, el UK-300TR funciona con dos pilas de botón CR2032 (6 V en total), lo que proporciona suficiente margen dinámico (headroom) para conectarse directamente a una caja de inyección (DI), a un amplificador acústico o a una tarjeta de sonido sin necesidad de preamplificadores externos.",
+        "El panel incluye un deslizador de volumen general, dos potenciómetros de ecualización (Bass y Treble) y un pulsador central que activa el afinador cromático LED. Al pulsar el afinador, la salida de audio queda automáticamente silenciada (mute), una función vital en escenarios para corregir la afinación entre canciones sin que el público escuche los tirones de cuerda."
+      ],
+      "callout": {
+        "label": "Ajuste recomendado en mesa",
+        "text": "Para evitar la dureza típica de las pastillas piezoeléctricas bajo selleta, deja el control de volumen al 75 %, sitúa Bass al +15 % y recorta Treble ligeramente hacia el -10 % antes de aplicar un poco de reverb de sala en la mesa de mezclas."
+      }
+    },
+    {
+      "id": "construccion-maderas-y-tacto",
+      "heading": "Construcción en caoba satinada y comodidad para guitarristas",
+      "paragraphs": [
+        "Con una longitud total de 76 cm (30 pulgadas) y una escala de 511 mm, el Kala KA-BE comparte el ADN exacto de las cuatro cuerdas agudas de una guitarra (D-G-B-E, o Re-Sol-Si-Mi). Cualquier guitarrista puede trasladar sus formas de acordes, tríadas y escalas pentatónicas desde el primer minuto sin reaprender posiciones.",
+        "La caja de caoba laminada con acabado satinado de poro abierto resiste sin inmutarse viajes en coche, ensayos en locales húmedos y cambios de estación. El mástil tiene un perfil en C suave con 38 mm de ancho en la cejuela Graph Tech NuBone, ofreciendo espacio suficiente entre cuerdas para evitar roces indeseados al pisar acordes con cejilla."
+      ]
+    },
+    {
+      "id": "cuerdas-entorchadas-y-entonacion",
+      "heading": "Comportamiento de las cuerdas entorchadas y entonación",
+      "paragraphs": [
+        "De fábrica, el Kala KA-BE monta un juego Aquila Super Nylgut específico para barítono donde las cuerdas 4ª (Re/D) y 3ª (Sol/G) llevan entorchado metálico sobre núcleo sintético, mientras que la 2ª (Si/B) y la 1ª (Mi/E) son monofilamento liso.",
+        "Este contraste de materiales hace que, al enchufarlo mediante piezoeléctrico, las dos cuerdas graves suenen con mucha presencia y ataque. Si notas demasiado ruido de arrastre de dedos al deslizar por los trastes con el amplificador puesto, puedes cambiar las cuerdas entorchadas por un juego de fluorocarbono o Nylgut sin entorchado (como las Aquila Red Series o Worth Browns para barítono), suavizando al instante el ruido mecánico en la mezcla."
+      ],
+      "bullets": [
+        "Peso ligero de aproximadamente 850 gramos, equilibrado sobre el muslo derecho.",
+        "18 trastes de latón bien nivelados con marcadores laterales en los trastes 5, 7, 10, 12 y 15.",
+        "Clavijero die-cast cromado con relación 14:1 estable tras el asentamiento inicial de las cuerdas."
+      ]
+    },
+    {
+      "id": "kala-ka-be-frente-a-rivales",
+      "heading": "Kala KA-BE frente a sus rivales directos",
+      "paragraphs": [
+        "Frente al Makala MK-B (la gama económica de la propia Kala), el KA-BE da un salto claro en calidad de cejuela y selleta (NuBone frente a plástico ABS), añade ribete crema protector en los bordes de la tapa y suma el previo activo UK-300TR. Frente a modelos con tapa maciza como el Cordoba 20BM, el Kala sacrifica un punto de resonancia acústica pura a cambio de versatilidad inmediata sobre el escenario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para comprar el Kala KA-BE al mejor precio",
+    "paragraphs": [
+      "Antes de añadir el Kala KA-BE al carrito, comprueba si el vendedor incluye el paquete básico (solo instrumento) o un kit con funda acolchada, cable jack y correa. Dado que su tamaño de 30 pulgadas es mucho mayor que el de un ukelele tenor o concierto, necesitarás una funda específica de barítono o una funda de guitarra infantil 1/2 para proteger el previo de golpes laterales.",
+      "Ten siempre un par de pilas CR2032 nuevas en el bolsillo de la funda: si notas que la luz del afinador parpadea o que el sonido pierde graves y empieza a distorsionar al rasguear fuerte, es señal inequívoca de que las baterías están por debajo de su voltaje óptimo. Recuerda también desenchufar el cable jack tras cada ensayo, ya que el conector actúa como interruptor general de consumo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Kala KA-BE suena bien desenchufado para practicar en casa?",
+      "answer": "Sí. Aunque su punto fuerte es la salida amplificada, conserva exactamente las dimensiones de caja del KA-B, ofreciendo un volumen cálido y suficiente para practicar en una habitación o acompañar la voz sin amplificación."
+    },
+    {
+      "question": "¿Qué pilas usa el previo UK-300TR y cuánto duran?",
+      "answer": "Utiliza dos pilas de botón de litio CR2032 de 3 V alojadas en un cajetín junto al módulo superior. Con un uso normal de 3 a 4 horas semanales y desconectando el cable al terminar, suelen durar entre 4 y 6 meses."
+    },
+    {
+      "question": "¿Se puede afinar un Kala KA-BE en G-C-E-A como un ukelele estándar?",
+      "answer": "Técnicamente sí, comprando un juego de cuerdas específico de tensión alta para barítono afinado en Sol-Do-Mi-La (G-C-E-A), aunque perderás el registro grave característico D-G-B-E para el que está diseñada su caja."
+    },
+    {
+      "question": "¿Trae botón para enganchar correa de fábrica?",
+      "answer": "La mayoría de unidades recientes del Kala KA-BE incluyen el jack de salida en el bloque inferior que permite sujetar una correa con ojal ancho, pero no suelen traer un segundo botón en el tacón del mástil, por lo que conviene usar un cordón bajo el clavijero o instalar un strap button."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

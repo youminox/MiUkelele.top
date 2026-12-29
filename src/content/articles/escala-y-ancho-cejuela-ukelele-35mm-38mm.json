@@ -1,0 +1,189 @@
+{
+  "id": 254,
+  "slug": "escala-y-ancho-cejuela-ukelele-35mm-38mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Qué es la escala y el ancho de cejuela (35 mm vs 38 mm) en ukelele",
+  "metaDescription": "Cómo influyen 3 milímetros extra en la cejuela y la distancia entre cuerdas en la limpieza de tus acordes si tienes manos grandes.",
+  "primaryKeyword": "ancho de cejuela ukelele nut width",
+  "secondaryKeywords": [
+    "ancho de cejuela ukelele nut width paso a paso",
+    "ancho de cejuela ukelele nut width principiantes",
+    "guia ancho de cejuela ukelele nut width"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"ancho de cejuela ukelele nut width\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Cordoba 15CM",
+    "Kala KA-15C"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Concierto / Tenor",
+    "wood": "Cejuela Hueso / NuBone",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ancho de cejuela (nut width) mide el grosor del diapasón justo donde se apoyan las cuerdas en la parte superior del mástil, oscilando normalmente entre 35 mm y 38 mm. Aunque 3 milímetros parezcan insignificantes sobre el papel, en la práctica amplían la separación entre cada cuerda en casi 1 mm, evitando que las yemas de dedos anchos apaguen accidentalmente las cuerdas vecinas al formar acordes cerrados como Sol (G) o Mi menor (Em).",
+  "comparisonTable": {
+    "caption": "Medidas estándar de escala, ancho de cejuela y espaciado entre cuerdas según tamaño de ukelele",
+    "headers": [
+      "Tamaño de ukelele",
+      "Longitud de escala habitual",
+      "Ancho de cejuela estándar",
+      "Ancho de cejuela amplio",
+      "Separación aprox. cuerda a cuerda",
+      "Perfil de mano recomendado"
+    ],
+    "rows": [
+      [
+        "Soprano (21\")",
+        "345 – 350 mm (13,6\")",
+        "34 – 35 mm",
+        "36 mm (poco común)",
+        "8,8 – 9,2 mm",
+        "Manos pequeñas, niños y rasgueo ágil"
+      ],
+      [
+        "Concierto (23\")",
+        "376 – 385 mm (14,8\" – 15,1\")",
+        "35 mm",
+        "37 – 38 mm",
+        "9,3 – 10,2 mm",
+        "Manos medianas y grandes que buscan comodidad"
+      ],
+      [
+        "Tenor (26\")",
+        "430 – 435 mm (17\")",
+        "35 – 36 mm",
+        "38 mm",
+        "9,5 – 10,3 mm",
+        "Fingerstyle, manos grandes y solistas"
+      ],
+      [
+        "Barítono (30\")",
+        "482 – 510 mm (19\" – 20\")",
+        "36 – 38 mm",
+        "38 – 40 mm",
+        "10,0 – 10,8 mm",
+        "Guitarristas y digitación amplia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cordoba 15CM Concierto",
+      "badge": "Cejuela Amplia 38 mm",
+      "bestFor": "Quienes buscan cejuela de 38 mm para tocar acordes limpios con dedos gruesos",
+      "sizeSpec": "Concierto (23\" / 61 cm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "375 mm / Ancho de cejuela 38 mm (1,5\")",
+      "priceRange": "95 – 120 € / $99 – $129",
+      "keySpecs": [
+        "Ancho de cejuela de 38 mm (1,5 pulgadas) con mayor espacio entre cuerdas",
+        "Ribete color crema en tapa y roseta de abalón sintético",
+        "Cuerdas Aquila New Nylgut montadas de serie",
+        "Clavijeros plateados con botones perlados de giro suave"
+      ],
+      "pros": [
+        "Comodidad inmediata en acordes de tres dedos como Sol mayor (G) o Re (D)",
+        "Acabado satinado muy cuidadoso y mástil de perfil C ergonómico",
+        "Equilibrio tonal cálido sin estridencias en agudos"
+      ],
+      "cons": [
+        "No incluye funda acolchada en el paquete básico",
+        "Algo más caro que un concierto de entrada de 35 mm"
+      ],
+      "analysis": "El Cordoba 15CM es uno de los pocos ukeleles concierto de gama media-baja que apuesta de serie por una cejuela de 38 mm en lugar de los 35 mm convencionales. Esa diferencia de 3 milímetros se traduce en un respiro real para la mano izquierda cuando pisas el acorde de Re mayor (D) o Sol séptima (G7) en el segundo traste. Además, su escala de 375 mm ofrece trastes ligeramente más anchos que un soprano, logrando un equilibrio muy natural entre precisión y comodidad sin resultar demasiado largo.",
+      "queryES": "Cordoba 15CM ukelele concierto",
+      "queryUS": "Cordoba 15CM Concert Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-escala-ukelele",
+      "heading": "Qué es la longitud de escala y cómo afecta a la tensión y los trastes",
+      "paragraphs": [
+        "La longitud de escala (scale length) es la distancia exacta que vibra cada cuerda desde el borde interno de la cejuela superior hasta el punto de apoyo en la selleta del puente. En un ukelele soprano estándar mide alrededor de 348 mm (13,7 pulgadas), en un concierto ronda los 380 mm (15 pulgadas) y en un tenor alcanza los 432 mm (17 pulgadas).",
+        "A mayor escala, los trastes están más separados longitudinalmente entre sí y las cuerdas necesitan algo más de tensión para llegar a la misma afinación G-C-E-A. Por eso un tenor suena más proyectado y con mayor rango dinámico, mientras que un soprano se siente más blando bajo los dedos y permite abrir la mano con menos esfuerzo entre el traste 1 y el traste 5."
+      ]
+    },
+    {
+      "id": "diferencia-real-35mm-vs-38mm",
+      "heading": "35 mm vs. 38 mm en la cejuela: la matemática de tus dedos",
+      "paragraphs": [
+        "Cuando ves en una ficha técnica que un ukelele tiene 35 mm frente a 38 mm de cejuela (nut width), no significa que todo ese ancho extra se reparta por igual en una sola cuerda, sino entre los tres espacios que separan las cuatro cuerdas y los dos pequeños márgenes exteriores hasta el borde del diapasón.",
+        "En un mástil de 35 mm, la distancia habitual de centro a centro entre cuerdas vecinas (string spacing) suele rondar los 9,0 mm. Al pasar a una cejuela de 38 mm bien ranurada —como la de modelos de Cordoba, Kanile'a o Flight de gama media— ese espacio sube hasta los 10,0 o 10,2 mm. Ese milímetro adicional por espacio marca la diferencia entre mutear la cuerda inferior con la barriga del dedo índice o dejarla sonar cristalina."
+      ],
+      "callout": {
+        "label": "Dato de lutier",
+        "text": "El ancho total de la cejuela importa, pero también el ranurado (string spacing). Un lutier puede tallar una cejuela nueva de hueso en un mástil de 36 mm aprovechando mejor los bordes laterales para ganar casi 0,8 mm de separación útil sin cambiar el instrumento."
+      }
+    },
+    {
+      "id": "acordes-donde-mas-se-nota",
+      "heading": "Los acordes donde 38 mm marcan una diferencia inmediata",
+      "paragraphs": [
+        "Si tocas principalmente acordes abiertos de un solo dedo como Do mayor (C) o La menor (Am), apenas notarás la diferencia entre 35 mm y 38 mm. Sin embargo, en cuanto avanzas hacia progresiones reales aparecen tres posiciones críticas que ponen a prueba el ancho del diapasón:",
+        "En Re mayor (D: 2-2-2-0), debes alinear tres dedos seguidos dentro del estrecho segundo traste; con 35 mm muchas personas recurren a una mini cejilla con un solo dedo por falta de sitio. Algo parecido ocurre en Sol mayor (G: 0-2-3-2) y Mi menor (Em: 0-4-3-2), donde la yema del dedo anular tiende a rozar la primera cuerda si el espaciado es muy estrecho."
+      ],
+      "bullets": [
+        "Re mayor (D): requiere colocar índice, medio y anular en el traste 2; 38 mm evita que choquen.",
+        "Sol mayor (G): facilita que la primera cuerda (La) vibre libre sin ser rozada por el dedo anular.",
+        "Fingerstyle con pulgar e índice: da más margen para alternar cuerdas con la mano derecha cerca de la boca."
+      ]
+    },
+    {
+      "id": "perfil-mastil-importa-tanto-como-ancho",
+      "heading": "El perfil del mástil: por qué dos ukeleles de 35 mm se sienten distintos",
+      "paragraphs": [
+        "Además de la anchura frontal del diapasón, el grosor trasero del mástil —llamado perfil— altera por completo la sensación en la palma de la mano. Un mástil con perfil en 'C' delgado y cejuela de 35 mm resulta ágil para manos pequeñas o adolescentes, pero puede provocar calambres en la base del pulgar a personas con manos grandes.",
+        "Por el contrario, un perfil en 'D' ligeramente más grueso combinado con una cejuela de 37 o 38 mm llena mejor la palma y permite relajar la pinza del pulgar. Muchos guitarristas que pasan al ukelele prefieren esta combinación porque replica de forma natural la ergonomía de una guitarra acústica o clásica."
+      ]
+    },
+    {
+      "id": "como-medir-tu-ukelele-en-casa",
+      "heading": "Cómo medir la escala y el ancho de cejuela de tu ukelele actual",
+      "paragraphs": [
+        "Si ya tienes un ukelele y quieres saber por qué te resulta cómodo o incómodo antes de comprar otro, solo necesitas una regla milimetrada o un pie de rey. Mide de lado a lado la pieza blanca o negra (cejuela) donde descansan las cuerdas justo antes del clavijero: ese dato en milímetros es tu ancho de cejuela.",
+        "Para comprobar la longitud de escala, mide la distancia exacta desde esa misma cara interna de la cejuela hasta la corona metálica del traste 12, y multiplica el resultado por dos. Por ejemplo, si del traste 0 al traste 12 hay 190 mm, tu escala es de 380 mm (tamaño concierto estándar)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una cejuela de 38 mm es solo para personas con manos gigantes?",
+      "answer": "No necesariamente. Aunque ayuda muchísimo a quienes tienen dedos anchos, muchos músicos de manos medianas prefieren 37 o 38 mm para tocar fingerstyle porque permite articular notas individuales con mayor limpieza y menos roces accidentales."
+    },
+    {
+      "question": "¿Puedo cambiar la cejuela de mi ukelele de 35 mm por una de 38 mm?",
+      "answer": "No puedes colocar una cejuela de 38 mm en un mástil que mide 35 mm de ancho porque sobresaldría 1,5 mm por cada lado y las cuerdas quedarían fuera del diapasón. Lo máximo que puede hacerse es re-ranurar una cejuela nueva de 35 mm acercando un poco las cuerdas exteriores hacia el borde, ganando apenas medio milímetro por lado."
+    },
+    {
+      "question": "¿La escala concierto o tenor exige más fuerza en los dedos?",
+      "answer": "Aumenta ligeramente la tensión de las cuerdas respecto a un soprano, pero la diferencia es muy manejable. De hecho, en manos adultas suele compensarse porque al tener trastes más amplios no necesitas apretar los dedos unos contra otros."
+    },
+    {
+      "question": "¿Qué marcas suelen ofrecer cejuela de 38 mm de serie?",
+      "answer": "Cordoba (como el 15CM), Kanile'a, Pono y varios modelos de Enya y Flight en gama concierto o tenor ofrecen cejuelas entre 36,5 mm y 38 mm. Kala suele mantenerse en 35 mm en su gama de entrada KA-15, aunque sube a 36-38 mm en series superiores y barítonos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

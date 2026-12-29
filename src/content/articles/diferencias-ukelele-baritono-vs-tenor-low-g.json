@@ -1,0 +1,178 @@
+{
+  "id": 210,
+  "slug": "diferencias-ukelele-baritono-vs-tenor-low-g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Ukelele barítono D-G-B-E vs Tenor con Low-G: cuál elegir si buscas graves",
+  "metaDescription": "Comparamos el cambio de digitación de acordes, volumen acústico y portabilidad entre ambos formatos graves.",
+  "primaryKeyword": "baritono vs tenor low g",
+  "secondaryKeywords": [
+    "baritono vs tenor low g paso a paso",
+    "baritono vs tenor low g principiantes",
+    "guia baritono vs tenor low g"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"baritono vs tenor low g\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Barítono (30\") vs Tenor (26\")",
+    "wood": "Comparativa de registro grave y digitación",
+    "tuning": "D-G-B-E lineal vs G-C-E-A con Low-G",
+    "level": "Intermedio / Guitarristas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si quieres ganar graves manteniendo exactamente las mismas posiciones de acordes que ya conoces en ukelele, elige un Tenor con cuerda Low-G (afinado G3-C4-E4-A4). En cambio, si buscas la máxima profundidad acústica, mayor volumen de caja y vienes de tocar la guitarra (o quieres usar sus cuatro cuerdas agudas D-G-B-E tal cual), el ukelele Barítono de 30 pulgadas es superior.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Ukelele Barítono (D-G-B-E) vs. Tenor con Low-G (G-C-E-A)",
+    "headers": [
+      "Característica",
+      "Ukelele Tenor con Low-G",
+      "Ukelele Barítono",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Afinación estándar",
+        "G3 – C4 – E4 – A4 (lineal)",
+        "D3 – G3 – B3 – E4 (lineal)",
+        "Tenor conserva digitación GCEA"
+      ],
+      [
+        "Longitud total / Escala",
+        "~66 cm (26\") / ~432 mm",
+        "~76 cm (30\") / ~510 mm",
+        "Tenor es más fácil de transportar"
+      ],
+      [
+        "Nota más grave disponible",
+        "Sol 3 (G3, 196 Hz)",
+        "Re 3 (D3, 146,8 Hz)",
+        "Barítono baja una cuarta justa más"
+      ],
+      [
+        "Equivalencia con guitarra",
+        "4 primeras cuerdas con cejilla en traste 5",
+        "4 primeras cuerdas sin cejilla",
+        "Barítono ideal para guitarristas"
+      ],
+      [
+        "Compatibilidad con cancioneros",
+        "100 % directo con tabs de ukelele",
+        "Requiere transponer o leer acordes de guitarra",
+        "Tenor es inmediato para ukelelistas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-B Ukelele Barítono (o Makala MK-B)",
+      "badge": "Referencia Barítono",
+      "bestFor": "Guitarristas y cantautores que buscan el cuerpo más grave y cálido de la familia en D-G-B-E",
+      "sizeSpec": "Barítono 30\" (escala 511 mm, 18 trastes)",
+      "woodSpec": "Tapa, aros y fondo de caoba laminada satinada",
+      "tuningSpec": "D-G-B-E con cuerdas Aquila Super Nylgut (3ª y 4ª entorchadas)",
+      "scaleSpec": "Ancho de cejuela 38 mm, comodísimo para dedos anchos",
+      "priceRange": "115 – 150 € / $119 – $149",
+      "keySpecs": [
+        "Caja amplia de 30 pulgadas con proyección acústica casi de guitarra parlour",
+        "Afinación D-G-B-E idéntica a las 4 cuerdas agudas de una guitarra clásica",
+        "Mástil ancho (38 mm) que evita rozar cuerdas vecinas en fingerstyle",
+        "Clavijero cromado sellado preciso y estable"
+      ],
+      "pros": [
+        "Graves ricos y cálidos imposibles de igualar en un tenor",
+        "Transición instantánea si ya sabes acordes de guitarra",
+        "Muy cómodo para acompañar voces graves o de barítono"
+      ],
+      "cons": [
+        "Las posiciones de acordes cambian de nombre respecto al ukelele G-C-E-A",
+        "Tamaño de 76 cm menos práctico para meter en mochilas pequeñas"
+      ],
+      "analysis": "El Kala KA-B es el estándar más fiable para estrenarse en el formato barítono sin hacer una gran inversión. Su caja de caoba satinada de 30 pulgadas entrega una calidez y un cuerpo que llenan una habitación sin esfuerzo, situándose a medio camino entre un ukelele tenor y una guitarra clásica pequeña. Al afinar en D-G-B-E con las cuerdas cuarta y tercera entorchadas, ofrece una respuesta de graves muy definida ideal para tocar blues acústico, bossa nova o acompañar canciones cantando sin que el instrumento suene agudo. Si buscas un sonido profundo y ya te manejas con formas de acordes de guitarra, es una auténtica delicia.",
+      "queryES": "Kala KA-B ukelele baritono",
+      "queryUS": "Kala KA-B Mahogany Baritone Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-afinacion-y-rango-sonoro",
+      "heading": "Diferencia real en notas y rango grave: Sol3 frente a Re3",
+      "paragraphs": [
+        "Cuando cambias la cuarta cuerda aguda (G4) de un ukelele tenor por una cuerda grave entorchada o de fluorocarbono grueso (G3, una octava más baja, a 196 Hz), pasas de la afinación reentrante tradicional a una afinación lineal ascendente. De golpe ganas cinco semitonos extra hacia abajo respecto al Do central (C4), lo que da mucho más cuerpo a los acordes y permite tocar líneas de bajo sencillas en fingerstyle.",
+        "El ukelele barítono da un paso más allá: su afinación estándar D3–G3–B3–E4 equivale exactamente a bajar cinco semitonos (una cuarta justa) respecto al tenor Low-G. Su cuarta cuerda al aire llega al Re3 (146,8 Hz), exactamente la misma nota que la cuarta cuerda de una guitarra estándar. Sumado a una caja mucho más grande y profunda (unos 76 cm de largo total), el barítono suena más oscuro, redondo y cercano a una guitarra española de cuerdas de nylon."
+      ]
+    },
+    {
+      "id": "el-dilema-de-los-acordes",
+      "heading": "El gran dilema: ¿cambia la forma de los acordes?",
+      "paragraphs": [
+        "Aquí reside el factor decisivo para la mayoría de los músicos. En un Tenor con Low-G, la afinación sigue siendo G-C-E-A. Eso significa que todas las posiciones que ya memorizaste (C en 0003, F en 2010, Am en 2000, G en 0232) siguen llamándose exactamente igual y funcionan en cualquier cancionero o tablatura de internet sin cambiar nada.",
+        "En un Barítono (D-G-B-E), las formas de los dedos son idénticas en geometría, pero suenan cinco semitonos más graves y cambian de nombre. Por ejemplo, la posición que en un tenor llamas C (0003) en un barítono produce un Sol mayor (G). La forma que en un tenor es G (0232) en un barítono suena como Re mayor (D). Si ya tocas la guitarra, esto es una ventaja enorme porque solo usas las cuatro primeras cuerdas de tus acordes de siempre; si solo tocas ukelele, al principio tendrás que reeducar el cerebro."
+      ],
+      "bullets": [
+        "Tenor Low-G: mismas digitaciones, mismos nombres de acordes, cero re aprendizaje.",
+        "Barítono D-G-B-E: mismas digitaciones que las 4 primeras cuerdas de guitarra, distinto nombre que en G-C-E-A.",
+        "Solución híbrida: existen juegos especiales (como Aquila 23U) para afinar un barítono en G-C-E-A si quieres su caja grande con acordes de ukelele."
+      ]
+    },
+    {
+      "id": "volumen-acustico-y-portabilidad",
+      "heading": "Volumen acústico, comodidad física y portabilidad en viaje",
+      "paragraphs": [
+        "El ukelele tenor (26 pulgadas, ~66 cm) sigue siendo muy manejable para llevar en una mochila de viaje o como equipaje de mano en avión, y su espacio entre trastes resulta comodísimo para manos adultas medianas o grandes. Con una cuerda Low-G gana calidez, aunque mantiene la chispa y el carácter ligero del ukelele.",
+        "El barítono (30 pulgadas, ~76 cm) entra ya en el territorio de una guitarra infantil 1/2 o 3/4. Su volumen acústico y proyección en graves son claramente superiores en habitaciones grandes o sesiones sin amplificar, pero requiere una funda más larga y ocupa bastante más espacio al viajar."
+      ],
+      "callout": {
+        "label": "Dato útil para cantantes",
+        "text": "Muchos cantautores prefieren el barítono D-G-B-E cuando cantan canciones pensadas para guitarra sin tener que transportar tonos en su cabeza, o porque el timbre más grave no compite con las frecuencias de una voz aguda o femenina."
+      }
+    },
+    {
+      "id": "puedo-poner-low-g-en-cualquier-tenor",
+      "heading": "¿Puedo convertir mi tenor actual a Low-G sin ir al lutier?",
+      "paragraphs": [
+        "En el 80 % de los casos puedes hacerlo tú mismo en diez minutos. Si eliges una cuerda Low-G lisa de fluorocarbono (unwound, como la de los juegos Worth Brown o Fremont Soloist) o una de nylon entorchado fino, suele entrar en la ranura original de la cejuela sin necesidad de limar.",
+        "Si optas por una cuarta entorchada metálica más gruesa (como las Aquila Red o D'Addario EJ88T), es posible que notes que la cuerda se queda alta en el primer traste o se engancha al afinar. En ese caso, basta pasar suavemente una lija fina doblada (grano 600) un par de veces por la ranura de la 4ª cuerda para ensancharla medio milímetro."
+      ]
+    },
+    {
+      "id": "resumen-cual-elegir-segun-tu-caso",
+      "heading": "Cuál elegir según tu perfil musical",
+      "paragraphs": [
+        "Elige el Tenor con Low-G si ya tienes repertorio en G-C-E-A, tocas en grupos de ukeleles donde todos leen los mismos acordes y quieres ampliar tu rango para hacer arreglos solistas (chord-melody) con una nota grave extra sin perder la portabilidad.",
+        "Elige el Barítono si vienes de la guitarra clásica o acústica, si el ukelele tradicional te suena demasiado agudo o juguetón, o si buscas un instrumento íntimo para acompañar tu voz con graves profundos y cejuela ancha."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierdo el sonido típico de ukelele si pongo Low-G en un tenor?",
+      "answer": "Cambia el carácter: pierdes el efecto campanilleo de la afinación reentrante (donde la 4ª cuerda es más aguda que la 3ª y la 2ª), pero ganas un sonido lineal más lleno, cálido y cercano a una guitarra pequeña muy apreciado en fingerstyle."
+    },
+    {
+      "question": "¿Se puede afinar un ukelele barítono en G-C-E-A como un tenor?",
+      "answer": "Sí, comprando un juego específico de conversión (como el Aquila 23U para barítono en GCEA). Con las cuerdas normales D-G-B-E no debes subirlo a G-C-E-A porque romperías las cuerdas o forzarías demasiado el puente."
+    },
+    {
+      "question": "¿Cuál es más fácil para manos muy grandes?",
+      "answer": "El barítono es ligeramente más espacioso (escala de ~510 mm y cejuela de 38 mm frente a ~432 mm y 35–36 mm del tenor), aunque un tenor ya resulta muy cómodo para casi cualquier adulto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

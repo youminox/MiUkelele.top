@@ -1,0 +1,167 @@
+{
+  "id": 276,
+  "slug": "que-hacer-si-se-rompe-una-cuerda-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Qué hacer si se rompe una cuerda del ukelele: cambiar una o las cuatro",
+  "metaDescription": "Cómo evitar diferencias de brillo y tensión entre cuerdas viejas y nuevas y revisar rebabas ocultas en el puente o clavijero.",
+  "primaryKeyword": "se rompio cuerda ukelele",
+  "secondaryKeywords": [
+    "se rompio cuerda ukelele paso a paso",
+    "se rompio cuerda ukelele principiantes",
+    "guia se rompio cuerda ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"se rompio cuerda ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Aquila New Nylgut",
+    "D'Addario EJ99"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños (Soprano a Barítono)",
+    "wood": "Mantenimiento y cambio de cuerdas",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si se rompe una cuerda del ukelele, decide si cambiar solo esa o las cuatro según su antigüedad: si el juego tiene menos de un mes y es exactamente la misma marca, puedes reponer solo la rota; si llevan más de 3 o 4 meses montadas, cambia las cuatro para evitar diferencias de brillo, volumen y afinación. Antes de instalar la nueva, pasa un hilo dental o lija finísima por la cejuela, el puente y el poste del clavijero para eliminar cualquier rebaba cortante.",
+  "comparisonTable": {
+    "caption": "Diagnóstico según dónde se rompió la cuerda y cómo prevenirlo",
+    "headers": [
+      "Punto de rotura",
+      "Causa más habitual",
+      "Solución preventiva",
+      "¿Cambiar 1 o las 4?"
+    ],
+    "rows": [
+      [
+        "En la clavija (clavijero)",
+        "Borde metálico afilado en el agujero del poste o exceso de tensión",
+        "Suavizar borde con lija fina grano 600; revisar afinador",
+        "1 si son nuevas; 4 si tienen >3 meses"
+      ],
+      [
+        "En la cejuela (traste 0)",
+        "Ranura demasiado estrecha o ángulo brusco",
+        "Lubricar con grafito de lápiz y repasar rebaba",
+        "Las 4 si ya están desgastadas"
+      ],
+      [
+        "Sobre los trastes 1 al 5",
+        "Desgaste normal por presión contra el metal",
+        "Limar trastes ásperos y cambiar juegos cada 5 meses",
+        "Cambiar el juego completo (las 4)"
+      ],
+      [
+        "En la selleta o puente",
+        "Arista afilada en la selleta o nudo mal hecho",
+        "Redondear ligeramente la arista superior con lija 800",
+        "1 si se soltó el nudo; 4 si están viejas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquila New Nylgut (Juego completo de 4 cuerdas)",
+      "badge": "Repuesto Estándar",
+      "bestFor": "Renovar de golpe las 4 cuerdas con timbre equilibrado, cálido y volumen uniforme",
+      "sizeSpec": "Disponible en Soprano (4U), Concierto (7U) y Tenor (10U)",
+      "woodSpec": "Polímero Nylgut de alta estabilidad",
+      "tuningSpec": "G-C-E-A High-G",
+      "scaleSpec": "Longitud universal con margen para nudos",
+      "priceRange": "8 € - 11 € / $8 - $11",
+      "keySpecs": [
+        "Juego completo de 4 cuerdas identificadas por color en la punta",
+        "Misma referencia que montan de fábrica Kala, Cordoba y Ohana",
+        "Ideal para llevar siempre un paquete cerrado de reserva en la funda"
+      ],
+      "pros": [
+        "Evita diferencias de tono al renovar todo el juego por menos de 10 €",
+        "Muy fácil de conseguir en Amazon ES y US"
+      ],
+      "cons": [
+        "Requiere re-afinar con frecuencia durante los primeros 3 días"
+      ],
+      "analysis": "En el ukelele, a diferencia de la guitarra eléctrica donde se venden cuerdas sueltas con facilidad, casi siempre es más práctico y económico tener un juego completo de repuesto en la funda. El pack Aquila New Nylgut cuesta alrededor de 9 € y te asegura que, si se rompe una cuerda tras varios meses de uso, las cuatro queden exactamente con la misma tensión, brillo y altura sonora.",
+      "queryES": "Aquila New Nylgut cuerdas ukelele",
+      "queryUS": "Aquila New Nylgut ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cambiar-una-o-las-cuatro",
+      "heading": "El dilema real: ¿cambio solo la cuerda rota o todo el juego?",
+      "paragraphs": [
+        "Cuando se parte una cuerda de nailon o fluorocarbono, la primera tentación es buscar una cuerda suelta para ahorrar. Sin embargo, cambiar únicamente una cuerda solo funciona bien en dos escenarios: si el juego actual es casi nuevo (menos de 3 o 4 semanas) y compras exactamente la misma marca y calibre, o si necesitas salir de un apuro urgente antes de un ensayo.",
+        "Si tus cuerdas tienen más de tres meses, las tres supervivientes ya han perdido elasticidad, han acumulado grasa de los dedos y tienen pequeñas muescas en la zona de los trastes. Si pones una cuerda nueva junto a tres viejas, esa cuerda sonará mucho más brillante y fuerte, además de estirarse de forma distinta y provocar que el ukelele suene ligeramente desafinado entre acordes."
+      ]
+    },
+    {
+      "id": "revisar-rebabas-antes-de-poner-nueva",
+      "heading": "Paso obligatorio: busca por qué se rompió antes de montar la nueva",
+      "paragraphs": [
+        "Las cuerdas de ukelele rara vez se rompen por pura mala suerte cuando están nuevas. Si una cuerda se parte a las pocas semanas de haberla puesto, casi siempre hay una arista oculta actuando como cuchilla.",
+        "Observa en qué punto exacto se cortó la cuerda rota. Si fue en el agujero del poste metálico del clavijero, pasa un trozo de cuerda vieja o una lija de grano muy fino (600-800) enrollada suavemente para matar el filo metálico. Si se cortó sobre la selleta blanca del puente, revisa con el dedo si hay un borde afilado o una hendidura profunda."
+      ],
+      "callout": {
+        "label": "Error clásico de afinación",
+        "text": "Muchos principiantes rompen la 1ª cuerda (A) o la 4ª (G) al afinar por intentar subirla una octava entera por encima de su tono real. Si notas que la cuerda está durísima al girar la clavija, para y comprueba el afinador."
+      }
+    },
+    {
+      "id": "como-cambiar-cuerdas-sin-perder-tension",
+      "heading": "Cómo cambiar las 4 cuerdas en orden para no mover la selleta",
+      "paragraphs": [
+        "Si decides cambiar el juego completo, un truco sencillo evita sustos: no quites las cuatro cuerdas a la vez si tu ukelele tiene la selleta del puente suelta dentro de la ranura (algo muy común en casi todos los acústicos).",
+        "Cambia las cuerdas de una en una, o por pares (por ejemplo, quita y cambia primero la 4ª y la 3ª, y luego la 2ª y la 1ª). De este modo la selleta nunca se cae ni se coloca al revés, y el mástil mantiene una tensión estable durante todo el proceso."
+      ],
+      "bullets": [
+        "Aprovecha el cambio para limpiar el diapasón con un paño seco de microfibra.",
+        "Da entre 2 y 3 vueltas ordenadas hacia abajo en el poste del clavijero.",
+        "No cortes el sobrante al ras el primer día: deja 1 o 2 cm hasta que el nudo del puente esté 100% firme."
+      ]
+    },
+    {
+      "id": "emergencia-con-cuerda-rota-en-puente",
+      "heading": "Truco de emergencia si se soltó el nudo del puente",
+      "paragraphs": [
+        "A veces la cuerda no está rota por la mitad, sino que simplemente se ha deshecho el nudo en el puente o ha cedido un centímetro justo en la punta. Si te queda suficiente longitud enrollada en el clavijero, puedes recuperarla haciendo un nudo tope más grueso en el extremo (por ejemplo, atando una pequeña cuenta de plástico o un trozo de otra cuerda vieja dentro del bucle) y volviéndola a tensar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso para el mástil que falte una cuerda varios días mientras llega el repuesto?",
+      "answer": "No, el ukelele soporta una tensión total muy baja (alrededor de 12 a 16 kg en total frente a los 70 kg de una guitarra acústica). Que falte una cuerda unos días no dobla ni daña el mástil."
+    },
+    {
+      "question": "¿Puedo usar una cuerda de guitarra clásica para sustituir la del ukelele?",
+      "answer": "Solo como solución de emergencia extrema, porque los calibres y tensiones de guitarra clásica no coinciden exactamente con G-C-E-A (la 1ª, 2ª y 3ª de nailon de guitarra suelen quedar demasiado blandas o demasiado tensas según la nota). Es mejor montar un juego específico de ukelele."
+    },
+    {
+      "question": "¿Por qué se me rompe siempre la misma cuerda (normalmente la 1ª o la 4ª)?",
+      "answer": "La 1ª cuerda (A) es la más fina y la que soporta la nota más aguda; la 4ª (G) en High-G también trabaja a tensión alta. Si siempre rompe en el mismo sitio, hay una rebaba en la selleta, la cejuela o el poste de esa clavija concreta."
+    },
+    {
+      "question": "¿Conviene llevar cuerdas de repuesto en la funda?",
+      "answer": "Siempre. Un paquete cerrado ocupa menos que un pañuelo, no caduca y te salva cualquier ensayo, viaje o reunión con amigos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

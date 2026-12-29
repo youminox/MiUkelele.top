@@ -1,0 +1,189 @@
+{
+  "id": 54,
+  "slug": "como-afinar-ukelele-de-oido-trastes-4-5-7",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Cómo afinar un ukelele de oído sin afinador usando los trastes 4, 5 y 7",
+  "metaDescription": "Método relativo paso a paso partiendo de la 1ª cuerda La o una nota de referencia externa, incluyendo el truco de afinación reentrante.",
+  "primaryKeyword": "afinar ukelele de oido",
+  "secondaryKeywords": [
+    "afinar ukelele de oido paso a paso",
+    "afinar ukelele de oido principiantes",
+    "guia afinar ukelele de oido"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"afinar ukelele de oido\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier construcción",
+    "tuning": "G4-C4-E4-A4 (Reentrante)",
+    "level": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para afinar un ukelele de oído usando el método relativo de los trastes 4, 5 y 7, toma la 3ª cuerda (Do / C) como base: písala en el 4º traste para igualar la 2ª cuerda al aire (Mi / E); pisa la 2ª cuerda en el 5º traste para igualar la 1ª cuerda al aire (La / A); y pisa la 3ª cuerda en el 7º traste para igualar la 4ª cuerda al aire (Sol / G aguda).",
+  "comparisonTable": {
+    "caption": "Mapa de equivalencias entre trastes para afinar el ukelele de oído (G-C-E-A)",
+    "headers": [
+      "Paso",
+      "Cuerda que pisas",
+      "Traste",
+      "Cuerda que afinas al aire",
+      "Nota objetivo (Hz)"
+    ],
+    "rows": [
+      [
+        "1 (Base)",
+        "3ª cuerda (Do) al aire",
+        "0 (al aire)",
+        "Referencia inicial",
+        "C4 (261,6 Hz)"
+      ],
+      [
+        "2",
+        "3ª cuerda (Do)",
+        "Traste 4",
+        "2ª cuerda (Mi / E)",
+        "E4 (329,6 Hz)"
+      ],
+      [
+        "3",
+        "2ª cuerda (Mi)",
+        "Traste 5",
+        "1ª cuerda (La / A)",
+        "A4 (440,0 Hz)"
+      ],
+      [
+        "4 (Reentrante)",
+        "3ª cuerda (Do)",
+        "Traste 7",
+        "4ª cuerda (Sol / G aguda)",
+        "G4 (392,0 Hz)"
+      ],
+      [
+        "Alternativo (desde 1ª)",
+        "4ª cuerda (Sol)",
+        "Traste 2",
+        "1ª cuerda (La / A) al aire",
+        "A4 (440,0 Hz)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Snark ST-8 Super Tight",
+      "badge": "Respaldo de Precisión",
+      "bestFor": "Comprobar tu oído y afinar en entornos ruidosos sin margen de error",
+      "category": "Afinador de Pinza",
+      "sizeSpec": "Pinza universal cromática",
+      "woodSpec": "Carcasa ABS con pantalla LCD rotatoria",
+      "tuningSpec": "Cromático (415 – 466 Hz)",
+      "scaleSpec": "Sensor piezoeléctrico de vibración",
+      "priceRange": "15 – 22 € / $16 – $24",
+      "keySpecs": [
+        "Detecta la vibración directa de la pala aunque haya ruido alrededor",
+        "Pantalla a color de alta visibilidad giratoria 360 grados",
+        "Modo cromático compatible con soprano, concierto, tenor y barítono",
+        "Incluye función de metrónomo visual y calibración de Hz"
+      ],
+      "pros": [
+        "Permite verificar si tu afinación de oído quedó clavada a 440 Hz",
+        "Respuesta rápida sin saltos erráticos en la aguja digital",
+        "Pinza firme que no marca el barniz satinado de la pala"
+      ],
+      "cons": [
+        "Funciona con pila de botón CR2032 (conviene llevar una de repuesto)",
+        "Pantalla algo voluminosa comparada con afinadores micro"
+      ],
+      "analysis": "Entrenar el oído con los trastes 4, 5 y 7 es una habilidad imprescindible para cualquier músico, pero en conciertos, ensayos con ruido o al instalar cuerdas nuevas conviene tener un afinador de pinza piezoeléctrico en la funda. El Snark ST-8 lee la vibración física de la madera en lugar del sonido ambiente, permitiéndote comprobar en cinco segundos si tu referencia inicial de Do o La coincide exactamente con los 440 Hz estándar.",
+      "queryES": "Snark ST-8 afinador ukelele",
+      "queryUS": "Snark ST-8 tuner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "entender-la-afinacion-relativa-y-reentrante",
+      "heading": "Por qué el ukelele usa los trastes 4, 5 y 7 (y no todos el 5 como la guitarra)",
+      "paragraphs": [
+        "Si alguna vez has afinado una guitarra de oído usando siempre el quinto traste (salvo el cuarto para la segunda cuerda), en el ukelele la lógica cambia por dos motivos: los intervalos entre sus cuerdas y la famosa afinación reentrante. En la afinación estándar G4-C4-E4-A4 (Sol4-Do4-Mi4-La4), la tercera cuerda (Do) es la más grave de todas, mientras que la cuarta cuerda (Sol) suena más aguda que ella.",
+        "Esa particularidad impide afinar en escalera descendente simple desde la cuarta cuerda hasta la primera. Por eso los lutieres y profesores utilizan como ancla la tercera cuerda (Do) o bien la primera cuerda (La a 440 Hz, la misma nota que da el tono de llamada telefónico clásico o un diapasón). Con el método relativo de los trastes 4, 5 y 7 lograrás que el ukelele suene perfectamente afinado consigo mismo, incluso si estás en mitad del campo sin móvil ni afinador."
+      ]
+    },
+    {
+      "id": "paso-a-paso-trastes-4-5-y-7",
+      "heading": "Método paso a paso desde la 3ª cuerda (Do) usando trastes 4, 5 y 7",
+      "paragraphs": [
+        "Antes de empezar, asegúrate de que la 3ª cuerda (la más gruesa en un juego estándar High-G) tenga una tensión razonable y no suene floja ni exageradamente tirante. Si tienes un piano, otro instrumento o recuerdas el tono de una canción en Do, úsalo para fijar esa nota base (261,6 Hz); si no, el ukelele quedará afinado de forma relativa respecto a sí mismo.",
+        "A partir de esa cuerda Do estable, sigue exactamente este orden escuchando las pulsaciones (batimentos) entre ambas cuerdas: cuando dos notas están casi afinadas pero no del todo, oirás una especie de vibración ondulante rápida (wah-wah-wah). A medida que giras la clavija hacia el punto exacto, esa ondulación se vuelve cada vez más lenta hasta desaparecer por completo en un sonido limpio y fundido."
+      ],
+      "bullets": [
+        "Paso 1 (de 3ª a 2ª): Pisa la 3ª cuerda (Do) en el traste 4 (nota Mi) y pulsa alternativamente esa nota y la 2ª cuerda al aire. Ajusta la clavija de la 2ª cuerda hasta que suenen idénticas.",
+        "Paso 2 (de 2ª a 1ª): Pisa la 2ª cuerda (Mi) en el traste 5 (nota La) y compárala con la 1ª cuerda al aire. Ajusta la clavija de la 1ª cuerda hasta eliminar los batimentos.",
+        "Paso 3 (de 3ª a 4ª reentrante): Pisa la 3ª cuerda (Do) en el traste 7 (nota Sol aguda) y compárala con la 4ª cuerda al aire. Ajusta la 4ª cuerda hasta que ambas notas coincidan al unísono."
+      ]
+    },
+    {
+      "id": "truco-rapido-desde-la-primera-cuerda",
+      "heading": "El atajo inverso: afinar la 4ª cuerda desde la 1ª usando el traste 2",
+      "paragraphs": [
+        "Muchos intérpretes prefieren partir de la 1ª cuerda (La4 = 440 Hz) porque es la nota más fácil de memorizar o de obtener con un diapasón de horquilla. Si ya tienes la primera cuerda en su sitio, afinar la cuarta cuerda es inmediato sin siquiera tocar la tercera.",
+        "Basta con pisar la 4ª cuerda (Sol) en el traste 2 (lo que produce la nota La) y compararla con la 1ª cuerda al aire. Gira la clavija de la cuarta cuerda hasta que suenen exactamente al unísono. De hecho, en la práctica diaria es el truco más rápido para comprobar si la cuarta cuerda se ha bajado durante una canción."
+      ],
+      "callout": {
+        "label": "Truco de comprobación",
+        "text": "Una vez afinado, toca un acorde de Do mayor (C: 0-0-0-3) y un Fa mayor (F: 2-0-1-0). Si alguno suena ligeramente disonante, revisa la 2ª cuerda en el traste 5 frente a la 1ª al aire."
+      }
+    },
+    {
+      "id": "como-educar-el-oido-con-batimentos-y-armonicos",
+      "heading": "Cómo entrenar el oído: qué pasa si subes o bajas demasiado",
+      "paragraphs": [
+        "Uno de los bloqueos más habituales al principio es saber si la cuerda al aire está más grave o más aguda que la nota pisada de referencia. Un truco infalible consiste en desafinar intencionadamente un poco hacia abajo (aflojando la clavija un cuarto de vuelta) antes de subir poco a poco. Así sabes con seguridad que debes tensar hacia arriba hasta alcanzar el unísono.",
+        "Además, siempre conviene terminar el ajuste de la clavija tensando (subiendo el tono) y nunca aflojando. Si te pasas de largo, baja la nota por debajo del objetivo y vuelve a subir suavemente: esto elimina las holguras mecánicas dentro del engranaje del clavijero y evita que la cuerda se caiga de tono al primer rasgueo fuerte."
+      ]
+    },
+    {
+      "id": "que-cambia-si-usas-cuerda-low-g",
+      "heading": "Qué cambia en el método si tu ukelele lleva cuerda Low-G",
+      "paragraphs": [
+        "Si tocas un ukelele concierto o tenor equipado con cuarta cuerda Low-G (Sol3 grave a 196 Hz en lugar de Sol4 aguda), el paso del traste 7 en la tercera cuerda seguirá dándote la nota Sol, pero una octava más arriba que tu cuarta cuerda al aire.",
+        "Para afinar una cuerda Low-G al unísono real sin depender de octavas, pisa la 4ª cuerda (Sol grave) en el traste 5: esa nota es exactamente Do4 (261,6 Hz), igual que la 3ª cuerda al aire. De este modo recuperas la referencia directa del quinto traste."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar la melodía de 'My Dog Has Fleas' para afinar de oído?",
+      "answer": "Sí, la frase musical tradicional 'My Dog Has Fleas' reproduce los intervalos exactos de la 4ª, 3ª, 2ª y 1ª cuerda al aire (Sol4-Do4-Mi4-La4). Sirve como guía rápida para detectar si una cuerda está muy desviada antes de precisar con los trastes 4, 5 y 7."
+    },
+    {
+      "question": "¿Por qué mi ukelele suena bien al afinarlo con trastes 4, 5 y 7 pero desafinado en acordes?",
+      "answer": "Puede ocurrir por dos razones: cuerdas viejas desgastadas que pierden uniformidad en su grosor, o una cejuela demasiado alta que estira de más las cuerdas al pisar los primeros trastes. También conviene revisar que no hayas confundido el traste 4 con el 5."
+    },
+    {
+      "question": "¿Sirve este método para un ukelele barítono?",
+      "answer": "No con los mismos trastes, porque el barítono se afina D-G-B-E. En un barítono se usa exactamente el método de guitarra: traste 5 de la 4ª para la 3ª, traste 4 de la 3ª para la 2ª, y traste 5 de la 2ª para la 1ª."
+    },
+    {
+      "question": "¿Es mejor afinar siempre tensando la cuerda?",
+      "answer": "Sí. Terminar siempre el giro apretando la clavija asienta los dientes del engranaje y la fricción en la ranura de la cejuela, logrando que la afinación aguante mucho más tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

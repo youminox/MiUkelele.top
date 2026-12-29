@@ -1,0 +1,182 @@
+{
+  "id": 268,
+  "slug": "cuando-llevar-ukelele-luthier-setup-profesional",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cuándo merece la pena hacer un ajuste (setup) de luthier a un ukelele",
+  "metaDescription": "Qué incluye un setup profesional (altura de cejuela, selleta, coronado de trastes), coste habitual y cuánto mejora un modelo económico.",
+  "primaryKeyword": "cuando llevar ukelele a luthier",
+  "secondaryKeywords": [
+    "cuando llevar ukelele a luthier paso a paso",
+    "cuando llevar ukelele a luthier principiantes",
+    "guia cuando llevar ukelele a luthier"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"cuando llevar ukelele a luthier\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "MusicNomad String Action Gauge",
+    "Oasis OH-18 Humidificador"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños (Soprano a Barítono)",
+    "wood": "Lutería, ajuste y mantenimiento",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Merece la pena llevar un ukelele al luthier para un ajuste (setup) profesional cuando la acción en el traste 12 supera los 3.0 mm y te cansa la mano, cuando el traste 1 resulta duro de pisar, si escuchas trasteos metálicos o si los bordes de los trastes raspan al deslizar el dedo. Un setup completo suele costar entre 35 € y 65 € y transforma por completo la comodidad de ukeleles económicos de 60 € a 150 €.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: síntomas del ukelele vs. trabajo que realiza el luthier",
+    "headers": [
+      "Síntoma al tocar",
+      "Causa probable",
+      "Ajuste en el setup",
+      "¿Puedes hacerlo en casa?"
+    ],
+    "rows": [
+      [
+        "Cuerdas muy duras en trastes 1 al 3",
+        "Ranuras de la cejuela demasiado altas",
+        "Rebaje calibrado con limas de precisión",
+        "Solo con experiencia y limas calibradas"
+      ],
+      [
+        "Acción > 3.2 mm en traste 12",
+        "Selleta del puente demasiado alta",
+        "Lijado plano de la base de la selleta",
+        "Sí, lijando con cuidado sobre superficie plana"
+      ],
+      [
+        "Trasteo o zumbido en un traste concreto",
+        "Traste levantado o desnivelado",
+        "Nivelado, coronado y pulido de trastes",
+        "No recomendable sin herramientas de lutería"
+      ],
+      [
+        "Bordes de trastes que pinchan la mano",
+        "Contración del diapasón por aire seco",
+        "Limado biselado de bordes e hidratación",
+        "Parcialmente con humidificador previo"
+      ],
+      [
+        "Acordes desafinados en trastes altos",
+        "Quintado / compensación imprecisa",
+        "Tallado de selleta compensada",
+        "Requiere luthier"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MusicNomad MN602 String Action Gauge (Regla de Acción)",
+      "badge": "Herramienta de Diagnóstico",
+      "bestFor": "Medir en milímetros si tu ukelele necesita realmente un ajuste de cejuela o selleta",
+      "sizeSpec": "Tamaño tarjeta de crédito en acero inoxidable",
+      "woodSpec": "Escala grabada por láser en mm y pulgadas",
+      "tuningSpec": "Válida para ukelele, guitarra acústica y eléctrica",
+      "scaleSpec": "Rango de medición de 0.5 mm a 4.0 mm",
+      "priceRange": "12 € - 18 € / $12 - $17",
+      "keySpecs": [
+        "Lectura precisa de altura de cuerdas en el traste 1 y traste 12",
+        "Tabla de medidas recomendadas impresa en el reverso",
+        "Acero inoxidable antirreflejos de larga duración"
+      ],
+      "pros": [
+        "Evita ir a ciegas al luthier: sabes exactamente cuántos milímetros sobran",
+        "Sirve para comprobar si la selleta está nivelada entre 1ª y 4ª cuerda"
+      ],
+      "cons": [
+        "Es solo una herramienta de medición, no incluye limas"
+      ],
+      "analysis": "Antes de gastar dinero en un taller, lo más inteligente es medir con precisión objetiva cómo está tu instrumento. La regla MusicNomad String Action Gauge permite apoyar la escala directamente sobre la corona del traste 12 y leer al instante si estás en los 2.5 mm ideales o en unos incómodos 3.8 mm. También sirve para comprobar la altura en el primer traste, que debería situarse en torno a 0.4 mm - 0.5 mm para no desafinar al pisar un Fa o un Do.",
+      "queryES": "MusicNomad regla accion cuerdas",
+      "queryUS": "MusicNomad string action gauge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-incluye-setup-profesional",
+      "heading": "Qué hace exactamente un luthier en un setup completo de ukelele",
+      "paragraphs": [
+        "Un ajuste profesional (setup) no es simplemente cambiar las cuerdas y limpiar el polvo. El trabajo principal se centra en la geometría de los tres puntos de apoyo de la cuerda: la cejuela (en el clavijero), la altura de los trastes a lo largo del diapasón y la selleta (en el puente).",
+        "El luthier mide la altura de cada cuerda en el primer traste y rebaja las ranuras de la cejuela con limas calibradas hasta dejar una holgura de apenas medio milímetro. Después, ajusta la base de la selleta para situar la acción en el traste 12 entre 2.2 mm y 2.7 mm según tu fuerza de rasgueo, revisa que ningún traste esté levantado, bisela los bordes metálicos si raspan, hidrata el diapasón y monta un juego nuevo de cuerdas."
+      ]
+    },
+    {
+      "id": "cuando-compensa-en-ukelele-barato",
+      "heading": "¿Compensa pagar 50 € de ajuste en un ukelele de 80 €?",
+      "paragraphs": [
+        "Es la duda más habitual y la respuesta depende de cómo esté fabricado ese ukelele. Si compraste un modelo de 25 € de juguete con puente torcido y clavijas que resbalan, invertir 50 € en un luthier no tiene sentido económico: conviene cambiar de instrumento.",
+        "En cambio, si tienes un ukelele decente de 70 € a 140 € (como un Kala KA-15S, un Makala o un Cordoba 15CM) que afina bien pero viene de fábrica con las cuerdas algo altas, un setup de 40 € a 55 € hace milagros. Tocarás el doble de cómodo que con muchos ukeleles de 250 € mal ajustados de serie."
+      ],
+      "callout": {
+        "label": "Prueba rápida de 10 segundos",
+        "text": "Pisa cada cuerda en el traste 3 y observa cuánta distancia queda entre la cuerda y la corona del traste 1. Si cabe una tarjeta de crédito gruesa con holgura, la cejuela está demasiado alta."
+      }
+    },
+    {
+      "id": "cuando-es-obligatorio-ir-al-taller",
+      "heading": "5 señales claras de que necesitas un luthier cuanto antes",
+      "paragraphs": [
+        "Más allá de la comodidad general, hay situaciones mecánicas donde intentar arreglar el instrumento sin herramientas adecuadas puede provocar daños irreversibles en la madera o en el puente."
+      ],
+      "bullets": [
+        "El puente empieza a despegarse de la tapa armónica (se ve una rendija donde entra un papel).",
+        "Aparece una grieta en la tapa o el fondo de un ukelele de madera maciza tras un invierno seco.",
+        "Varias notas suenan apagadas o con zumbido metálico (trasteo) incluso pisando con firmeza.",
+        "Cambias de afinación High-G a Low-G y la 4ª cuerda gruesa se queda atascada en la ranura estrecha de la cejuela.",
+        "El ukelele miente gravemente en el traste 12 (más de 15 o 20 cents de desviación en el afinador respecto a la cuerda al aire)."
+      ]
+    },
+    {
+      "id": "que-puedes-ajustar-tu-mismo",
+      "heading": "Ajustes sencillos que sí puedes hacer en casa sin riesgo",
+      "paragraphs": [
+        "Si tu único problema es que la acción en el traste 12 está un poco alta (por ejemplo en 3.3 mm) pero el traste 1 es cómodo, puedes bajar la selleta en casa con paciencia. Saca las cuerdas, retira la selleta blanca del puente, mide cuánto quieres bajar y lija únicamente la base plana sobre una lija de grano 320 apoyada en un cristal o mesa totalmente plana.",
+        "Recuerda la regla de oro de lutería: para bajar 1 mm la altura de las cuerdas en el traste 12, debes lijar 2 mm de la base de la selleta. Lija poco a poco, vuelve a montar y comprueba antes de pasarte."
+      ]
+    },
+    {
+      "id": "cambio-de-hueso-en-setup",
+      "heading": "Aprovecha la visita para cambiar cejuela y selleta a hueso",
+      "paragraphs": [
+        "Si ya vas a pagar mano de obra de ajuste en un ukelele de gama media o tapa maciza, pregunta al luthier cuánto cuesta tallar la selleta y la cejuela en hueso natural o TUSQ en lugar de rebajar las piezas de plástico originales. El material cuesta muy poco y el incremento en claridad, volumen y sustain suele notarse desde el primer acorde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta normalmente un ajuste completo de ukelele en España o Latinoamérica?",
+      "answer": "En España un setup básico de ukelele (ajuste de cejuela, selleta, hidratación y cambio de cuerdas) suele costar entre 35 € y 60 €, sin incluir el precio del juego de cuerdas. En Latinoamérica oscila habitualmente entre el equivalente a $25 y $50 USD según la ciudad y si requiere nivelado de trastes."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que llevar el ukelele al luthier?",
+      "answer": "A diferencia de una guitarra con alma metálica en el mástil, un ukelele bien ajustado rara vez necesita otro setup a menos que cambies radicalmente de calibre de cuerdas (como pasar a Low-G) o sufra cambios extremos de humedad que muevan la tapa."
+    },
+    {
+      "question": "¿Las tiendas de música o lutieres de guitarra saben ajustar ukeleles?",
+      "answer": "Cualquier buen luthier de guitarras acústicas o clásicas domina los principios de cejuela, selleta y trastes de un ukelele. Solo asegúrate de indicarle si usas afinación High-G o Low-G y qué juego de cuerdas prefieres."
+    },
+    {
+      "question": "¿Qué altura de cuerdas (acción) es la ideal para pedir al luthier?",
+      "answer": "Para un equilibrio cómodo entre rasgueo sin trasteos y fingerpicking suave, pide una acción de entre 2.3 mm y 2.6 mm en la 4ª cuerda (G) y entre 2.0 mm y 2.3 mm en la 1ª cuerda (A) medidos en el traste 12."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

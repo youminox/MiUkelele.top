@@ -1,0 +1,217 @@
+{
+  "id": 37,
+  "slug": "diferencias-ukelele-soprano-concierto-tenor-baritono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-soprano",
+  "title": "Diferencias entre ukelele soprano, concierto, tenor y barítono",
+  "metaDescription": "Tabla comparativa de medidas, escala en pulgadas, número de trastes, afinación y timbre para saber exactamente qué tamaño de ukelele comprar.",
+  "primaryKeyword": "diferencias ukelele soprano concierto tenor baritono",
+  "secondaryKeywords": [
+    "diferencias ukelele soprano concierto tenor baritono paso a paso",
+    "diferencias ukelele soprano concierto tenor baritono principiantes",
+    "guia diferencias ukelele soprano concierto tenor baritono"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"diferencias ukelele soprano concierto tenor baritono\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Caoba / Abeto / Koa",
+    "tuning": "G-C-E-A y D-G-B-E",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las diferencias entre ukelele soprano, concierto, tenor y barítono residen en la longitud de escala, el tamaño de la caja de resonancia, el número de trastes y, en el caso del barítono, la afinación. Soprano (21\"), concierto (23\") y tenor (26\") comparten la afinación G-C-E-A (Sol-Do-Mi-La), mientras que el barítono (30\") se afina D-G-B-E (Re-Sol-Si-Mi), igual que las cuatro cuerdas agudas de una guitarra.",
+  "comparisonTable": {
+    "caption": "Tabla comparativa de medidas, trastes y afinación por tamaño de ukelele",
+    "headers": [
+      "Tamaño",
+      "Largo total",
+      "Longitud de escala",
+      "Nº de trastes",
+      "Afinación estándar",
+      "Perfil sonoro"
+    ],
+    "rows": [
+      [
+        "Soprano",
+        "~53 cm (21\")",
+        "330 – 350 mm (13\" – 13,8\")",
+        "12 – 15 trastes",
+        "G-C-E-A (Sol-Do-Mi-La)",
+        "Brillante, percusivo y hawaiano clásico"
+      ],
+      [
+        "Concierto",
+        "~58 cm (23\")",
+        "380 – 395 mm (15\" – 15,5\")",
+        "15 – 18 trastes",
+        "G-C-E-A (Sol-Do-Mi-La)",
+        "Equilibrado, cálido y con más cuerpo"
+      ],
+      [
+        "Tenor",
+        "~66 cm (26\")",
+        "430 – 440 mm (17\" – 17,3\")",
+        "18 – 20 trastes",
+        "G-C-E-A (Sol-Do-Mi-La, High o Low G)",
+        "Profundo, con mayor volumen y sustain"
+      ],
+      [
+        "Barítono",
+        "~76 cm (30\")",
+        "480 – 510 mm (19\" – 20\")",
+        "19 – 21 trastes",
+        "D-G-B-E (Re-Sol-Si-Mi)",
+        "Grave y guitarrero, sin afinación reentrante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15S",
+      "badge": "Referencia Soprano",
+      "bestFor": "Quienes buscan el tamaño tradicional hawaiano de 21 pulgadas",
+      "category": "Ukelele Soprano",
+      "sizeSpec": "Soprano 21\" (53,3 cm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "348 mm (13,69\")",
+      "priceRange": "65 – 85 € / $69 – $85",
+      "keySpecs": [
+        "12 trastes de latón con cejuela Graph Tech NuBone",
+        "Cuerdas Aquila Super Nylgut de fábrica",
+        "Clavijero engranado cromado estable",
+        "Peso ligero ideal para niños, viajes y aprendizaje"
+      ],
+      "pros": [
+        "Sonido soprano auténtico con gran relación calidad-precio",
+        "Fácil de transportar en cualquier mochila",
+        "Acción cómoda y entonación fiable"
+      ],
+      "cons": [
+        "Espacio reducido entre trastes si tienes dedos muy anchos",
+        "Solo 12 trastes para solos agudos"
+      ],
+      "analysis": "Si tras comparar las medidas decides empezar por el tamaño clásico, el Kala KA-15S es el punto de partida más equilibrado del mercado. Su escala de 348 mm mantiene la tensión justa para que los acordes abiertos suenen dulces sin resultar duros, y su caoba laminada entrega ese chasquido tradicional que asociamos al ukelele desde el primer rasgueo.",
+      "queryES": "Kala KA-15S ukelele soprano",
+      "queryUS": "Kala KA-15S soprano ukulele"
+    },
+    {
+      "name": "Kala KA-15C",
+      "badge": "Referencia Concierto",
+      "bestFor": "Adultos con manos medianas o grandes que quieren más comodidad",
+      "category": "Ukelele Concierto",
+      "sizeSpec": "Concierto 23\" (58,4 cm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "381 mm (15\")",
+      "priceRange": "80 – 105 € / $85 – $109",
+      "keySpecs": [
+        "18 trastes con mayor separación en las primeras posiciones",
+        "Cejuela Graph Tech NuBone y cuerdas Aquila Super Nylgut",
+        "Caja más profunda que entrega mayor proyección que el soprano",
+        "Misma afinación G-C-E-A que el soprano"
+      ],
+      "pros": [
+        "Más espacio para colocar tres dedos en acordes como Sol mayor (G)",
+        "Volumen superior y medios más llenos para acompañar la voz",
+        "Rango ampliado hasta el traste 18 para melodías"
+      ],
+      "cons": [
+        "Algo menos compacto para meter en equipaje de mano pequeño",
+        "Ligeramente más caro que su equivalente soprano"
+      ],
+      "analysis": "El Kala KA-15C traslada todas las virtudes del KA-15S al formato concierto de 23 pulgadas. Es la opción más recomendable si eres adulto y notas que en un soprano tus dedos se amontonan en los trastes 2 y 3. Al ganar 33 mm de escala, las cuerdas adquieren un punto extra de tensión que mejora la definición en punteos y arpegios.",
+      "queryES": "Kala KA-15C ukelele concierto",
+      "queryUS": "Kala KA-15C concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "longitud-de-escala-y-espacio-entre-trastes",
+      "heading": "Longitud de escala: por qué unos centímetros cambian la digitación",
+      "paragraphs": [
+        "Cuando comparas un ukelele soprano con un concierto o un tenor, el dato técnico que más afecta a tu mano izquierda no es el largo total del instrumento, sino la longitud de escala: la distancia vibrante entre la cejuela y la selleta del puente. En un soprano ronda los 345 mm (13,6 pulgadas), en un concierto sube a unos 381 mm (15 pulgadas) y en un tenor alcanza los 432 mm (17 pulgadas).",
+        "Al aumentar la escala, los trastes se separan progresivamente y la tensión de las cuerdas crece ligeramente para mantener las mismas notas. Eso significa dos cosas prácticas: en un concierto o tenor tienes más hueco para encajar los dedos en acordes cerrados como C-G-Am-F (Do-Sol-Lam-Fa) o Mi menor (Em), mientras que en un soprano los estiramientos largos (por ejemplo del traste 1 al 4) requieren menos apertura de mano."
+      ]
+    },
+    {
+      "id": "ukelele-soprano-el-clasico-21",
+      "heading": "Ukelele soprano (21\"): portabilidad y timbre hawaiano tradicional",
+      "paragraphs": [
+        "El soprano es el formato original que nació en Hawái a finales del siglo XIX. Con apenas 53 cm de largo y un peso cercano a los 400–450 gramos, cabe en casi cualquier mochila y resulta comodísimo para niños a partir de 6 años o adultos que buscan un instrumento ligero para tocar en el sofá.",
+        "Acústicamente, su caja estrecha enfatiza las frecuencias medias-agudas con un decaimiento rápido de la nota. No esperes graves profundos, sino un ataque chispeante y percusivo ideal para ritmos alegres y rasgueo rápido. Sus 12 a 15 trastes cubren de sobra el 90% de las canciones populares."
+      ]
+    },
+    {
+      "id": "ukelele-concierto-el-equilibrio-23",
+      "heading": "Ukelele concierto (23\"): el favorito de la mayoría de adultos",
+      "paragraphs": [
+        "El tamaño concierto (unos 58 cm) añade volumen de aire en la caja de resonancia y estira el mástil hasta ofrecer habitualmente entre 15 y 18 trastes. Conserva la misma afinación G-C-E-A (Sol-Do-Mi-La) que el soprano, por lo que todas las posiciones de acordes y tablaturas son exactamente idénticas.",
+        "En la práctica, el concierto suena más cálido, con mayor proyección sonora y un sustain ligeramente más largo. Para la mayoría de principiantes adultos con manos medianas o grandes, suele ser el punto dulce entre comodidad al pisar las cuerdas y portabilidad."
+      ]
+    },
+    {
+      "id": "ukelele-tenor-y-baritono-26-30",
+      "heading": "Tenor (26\") y barítono (30\"): cuándo dar el salto a cajas grandes",
+      "paragraphs": [
+        "El ukelele tenor (66 cm y 18–20 trastes) es el formato preferido por músicos solistas de fingerstyle y concertistas. Su caja profunda proyecta graves con mucha autoridad y permite aprovechar sin problemas la afinación Low-G (cambiando la cuarta cuerda por un Sol grave entorchado a 196 Hz en lugar de 392 Hz), ampliando el registro melódico hacia abajo.",
+        "El barítono (76 cm) juega en otra liga: se afina D3-G3-B3-E4 (Re-Sol-Si-Mi), exactamente igual que las cuatro cuerdas inferiores de una guitarra española o acústica. Eso implica que las formas de acordes cambian respecto al resto de ukeleles (una postura de Do en soprano suena como Sol en barítono), convirtiéndolo en un instrumento puente ideal para guitarristas."
+      ],
+      "callout": {
+        "label": "Regla rápida de elección",
+        "text": "Si quieres el sonido clásico y el tamaño más portátil, elige soprano. Si tienes dedos anchos o buscas más cuerpo al cantar, ve a por un concierto. Si haces fingerpicking complejo o quieres Low-G, elige tenor."
+      }
+    },
+    {
+      "id": "como-elegir-tu-primer-tamano-sin-equivocarte",
+      "heading": "Cómo elegir tu primer tamaño según tu mano y objetivo musical",
+      "paragraphs": [
+        "Un criterio fiable en taller es medir la comodidad en el acorde de Sol mayor (G) o Re mayor (D), donde tres dedos deben convivir en los trastes 2 y 3. Si tus yemas rozan cuerdas vecinas con facilidad en un soprano de 21 pulgadas, un concierto de 23 pulgadas resolverá el problema sin obligarte a cambiar la afinación.",
+        "Por el contrario, si vienes de tocar la guitarra acústica y solo buscas un instrumento de viaje con el que aplicar tus conocimientos de forma inmediata, el barítono te ahorrará aprender diagramas nuevos, aunque perderás el timbre agudo y reentrante propio del ukelele tradicional."
+      ],
+      "bullets": [
+        "Niños (6–11 años) y viajeros frecuentes: Soprano (21\").",
+        "Adultos principiantes que buscan versatilidad: Concierto (23\").",
+        "Músicos de escenario, fingerstyle o Low-G: Tenor (26\").",
+        "Guitarristas que buscan tono grave y mismos acordes de guitarra: Barítono (30\")."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cambian los acordes entre un ukelele soprano, concierto y tenor?",
+      "answer": "No. Soprano, concierto y tenor utilizan exactamente la misma afinación estándar G-C-E-A (Sol-Do-Mi-La), por lo que cualquier acorde, canción o tablatura se toca en los mismos trastes y con las mismas posiciones de dedos."
+    },
+    {
+      "question": "¿Cuál es el mejor tamaño de ukelele para empezar siendo adulto?",
+      "answer": "El concierto (23\") suele ser la opción más cómoda para adultos porque ofrece un poco más de espacio entre trastes y mayor volumen que el soprano, manteniendo un tamaño muy manejable."
+    },
+    {
+      "question": "¿Por qué el ukelele barítono suena como una guitarra pequeña?",
+      "answer": "Porque además de tener una caja más grande de unas 30 pulgadas, se afina en D-G-B-E (Re-Sol-Si-Mi) de forma lineal de grave a agudo, coincidiendo con las cuatro cuerdas más agudas de la guitarra."
+    },
+    {
+      "question": "¿Un ukelele tenor es demasiado grande para principiantes?",
+      "answer": "No es demasiado grande para un adulto; de hecho muchos principiantes altos o con manos grandes se sienten más cómodos desde el primer día en un tenor que en un soprano, aunque pesa algo más y requiere una funda de 26 pulgadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-soprano-calidad-precio",
+    "mejores-ukeleles-para-principiantes-kits",
+    "kala-ka-15s-ukelele-soprano-analisis-opiniones",
+    "makala-mk-s-ukelele-soprano-analisis",
+    "mejores-ukeleles-concierto-calidad-precio"
+  ]
+}

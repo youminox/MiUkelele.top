@@ -1,0 +1,182 @@
+{
+  "id": 42,
+  "slug": "como-hacer-acorde-si-bemol-bb-bm-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Cómo hacer el acorde Si bemol (Bb) y Si menor (Bm) sin dolor",
+  "metaDescription": "Trucos de rotación del dedo índice, media cejilla relajada en traste 1 y ejercicios diarios para que las 4 cuerdas suenen cristalinas.",
+  "primaryKeyword": "acorde si bemol bb ukelele",
+  "secondaryKeywords": [
+    "acorde si bemol bb ukelele paso a paso",
+    "acorde si bemol bb ukelele principiantes",
+    "guia acorde si bemol bb ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"acorde si bemol bb ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier construcción",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tocar Si bemol (Bb: 3-2-1-1) y Si menor (Bm: 4-2-2-2) en ukelele sin dolor ni trasteos, no aplastes las cuerdas con la parte blanda del dedo índice. Rota ligeramente el índice hacia su canto lateral derecho (más huesudo y recto), colócalo pegado a la varilla metálica del traste y combina el peso del brazo izquierdo con el apoyo del codo derecho sobre el cuerpo del instrumento.",
+  "comparisonTable": {
+    "caption": "Digitaciones y variantes de Si bemol (Bb) y Si menor (Bm) en ukelele",
+    "headers": [
+      "Acorde",
+      "Digitación (4-3-2-1)",
+      "Tipo de cejilla",
+      "Notas resultantes",
+      "Truco de ejecución"
+    ],
+    "rows": [
+      [
+        "Bb (Si bemol mayor)",
+        "3 - 2 - 1 - 1",
+        "Media cejilla en traste 1 (cuerdas 1 y 2)",
+        "Sib - Fa - Sib - Re",
+        "Rotar el índice sobre su filo lateral"
+      ],
+      [
+        "Bb6 (Sustituto fácil)",
+        "0 - 2 - 1 - 1",
+        "Media cejilla sin anular",
+        "Sol - Fa - Sib - Re",
+        "Útil en jazz/pop si cuesta llegar a la 4ª cuerda"
+      ],
+      [
+        "Bm (Si menor)",
+        "4 - 2 - 2 - 2",
+        "Media cejilla en traste 2 (cuerdas 1, 2 y 3)",
+        "Si - Fa# - Si - Re",
+        "Usar anular en 4ª cuerda; índice firme en traste 2"
+      ],
+      [
+        "Bm7 (Sustituto rápido)",
+        "2 - 2 - 2 - 2",
+        "Cejilla completa en traste 2",
+        "La - Fa# - Si - Re",
+        "Ideal en baladas; sonoridad abierta y dulce"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donner DUC-1 Concierto",
+      "badge": "Ajuste Cómodo",
+      "bestFor": "Practicar cejillas en los primeros trastes gracias a su mástil satinado y escala concierto",
+      "category": "Kit Ukelele Concierto",
+      "sizeSpec": "Concierto (23 pulgadas / 58 cm)",
+      "woodSpec": "Caoba africana laminada con acabado poro abierto",
+      "tuningSpec": "G-C-E-A (estándar)",
+      "scaleSpec": "Escala de 380 mm con 18 trastes de latón redondeados",
+      "priceRange": "55 – 75 € / $59 – $79",
+      "keySpecs": [
+        "Diapasón de nogal liso con trastes bien nivelados en zona 1–4",
+        "Mástil de perfil fino que facilita rodear el cuello en Bb y Bm",
+        "Clavijero sellado 18:1 para mantener la afinación al presionar fuerte",
+        "Incluye funda acolchada, afinador de pinza, correa y cuerdas extra"
+      ],
+      "pros": [
+        "Precio muy contenido con todos los accesorios de estudio incluidos",
+        "Espacio suficiente en traste 1 y 2 para colocar índice, medio y anular",
+        "Acabado mate que no se pega a la palma al cambiar de Bb a C"
+      ],
+      "cons": [
+        "Las cuerdas de serie agradecen un cambio a Nylgut tras el primer mes",
+        "Proyección moderada frente a modelos de tapa sólida"
+      ],
+      "analysis": "Cuando un estudiante empieza a pelearse con el acorde de Si bemol (Bb: 3-2-1-1), el principal obstáculo físico suele estar en la altura de la cejuela: si las ranuras de las cuerdas 1 y 2 son demasiado altas en el primer traste, tendrás que hacer una fuerza desproporcionada para que no cerdeen. El Donner DUC-1 ofrece una altura de partida equilibrada para su rango de precio y un mástil mate que permite deslizar el pulgar con soltura entre el primer traste (Bb) y el segundo (Bm). Además, su formato concierto de 23 pulgadas evita que los dedos medio y anular se amontonen sobre la media cejilla del índice.",
+      "queryES": "Donner DUC-1 ukelele concierto",
+      "queryUS": "Donner DUC-1 concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-duelen-las-cejillas-en-traste-1",
+      "heading": "Por qué Bb y Bm fatigan la mano (y no es falta de fuerza)",
+      "paragraphs": [
+        "El acorde de Si bemol (Bb) aparece en cuanto tocas canciones en Fa mayor (F–Bb–C) o Sol menor, mientras que Si menor (Bm) es imprescindible en tonalidad de Re mayor (D–G–Bm–A). Ambos comparten el mismo reto: exigirle al dedo índice que pise dos o tres cuerdas a la vez mientras los dedos medio y anular se curvan arriba.",
+        "En Bb (3-2-1-1), la dificultad extra reside en que el primer traste está pegado a la cejuela, el punto donde la tensión de las cuerdas es más rígida. Si intentas compensar apretando con el pulgar como un alicate, sobrecargas los tendones de la eminencia tenar en menos de dos minutos."
+      ],
+      "callout": {
+        "label": "Física del mástil",
+        "text": "Cuanto más cerca coloques el dedo índice de la varilla metálica del traste (sin montarte encima), menos presión necesitarás para obtener un sonido limpio."
+      }
+    },
+    {
+      "id": "tecnica-rotacion-lateral-del-indice",
+      "heading": "El truco definitivo: rotar el dedo índice hacia su canto lateral",
+      "paragraphs": [
+        "Mira la yema de tu dedo índice: la parte central es blanda y presenta pliegues justo en las articulaciones. Si colocas esa cara plana sobre las cuerdas 1 y 2 en Bb, alguna cuerda caerá inevitablemente en el hueco del pliegue y sonará sorda o trasteando.",
+        "La solución utilizada por guitarristas clásicos y lutieres es girar el índice unos 20 a 30 grados hacia su lado izquierdo (el borde más cercano al pulgar), donde el dedo es más recto, duro y uniforme. Haz la prueba solo con el índice pisando las cuerdas 1 y 2 en el traste 1: verás que necesitas la mitad de fuerza para que ambas notas suenen nítidas."
+      ]
+    },
+    {
+      "id": "palanca-con-brazo-derecho",
+      "heading": "Usa el peso del brazo en lugar de apretar con el pulgar",
+      "paragraphs": [
+        "Para eliminar el dolor, deja de pellizcar el mástil. Sujeta el cuerpo del ukelele firmemente contra tu torso con el antebrazo derecho (eso empuja ligeramente la pala hacia delante). Al mismo tiempo, tira suavemente del mástil hacia atrás con el brazo izquierdo como si quisieras acercar el ukelele al pecho.",
+        "Esa contrafuerza mecánica hace que las cuerdas se claven contra los trastes casi sin intervención del pulgar izquierdo. De hecho, un ejercicio revelador consiste en formar el acorde de Bb o Bm y separar por completo el pulgar de la parte trasera del mástil durante dos segundos: si las cuerdas siguen sonando limpias, acabas de descubrir la palanca correcta."
+      ],
+      "bullets": [
+        "Bb paso a paso: coloca primero la media cejilla en 1ª y 2ª cuerda (traste 1), luego añade el dedo medio en 3ª (traste 2) y por último el anular en 4ª (traste 3).",
+        "Bm paso a paso: realiza la media cejilla en las tres primeras cuerdas en el traste 2 (o cejilla completa) y pisa el traste 4 de la 4ª cuerda con el anular.",
+        "Chequeo de arpegio: toca cuerda por cuerda (4-3-2-1) antes de rasguear para detectar exactamente qué cuerda falla."
+      ]
+    },
+    {
+      "id": "diferencia-entre-bb-y-bm-en-el-diapason",
+      "heading": "Cómo aprovechar el parentesco directo entre Bb y Bm",
+      "paragraphs": [
+        "Fíjate en la geometría de ambos acordes: Bb es 3-2-1-1 y Bm es 4-2-2-2. Aunque a primera vista parezcan primos lejanos, si tocas Bb desplazado un traste hacia el cuerpo (4-3-2-2) obtienes Si mayor (B). Y si levantas el dedo medio de esa posición dejando la cejilla en el traste 2, aparece automáticamente Bm (4-2-2-2).",
+        "Además, en Bm tienes una alternativa muy agradecida si la mano se cansa en baladas lentas: pisar 4-2-2-2 usando el pulgar ligeramente por arriba para mutear la 4ª cuerda no es necesario, basta con apoyar el índice cubriendo todo el traste 2 (2-2-2-2) y añadir el anular en el traste 4 de la 4ª cuerda. Al cubrir todas las cuerdas con el índice, te aseguras de que la presión sea continua."
+      ]
+    },
+    {
+      "id": "ejercicios-diarios-sin-fatiga",
+      "heading": "Ejercicios diarios de 3 minutos para que suenen cristalinos",
+      "paragraphs": [
+        "No practiques Bb ni Bm durante veinte minutos seguidos el primer día; eso solo inflama la musculatura. Haz series cortas de 60 segundos alternando F (2-0-1-0) con Bb (3-2-1-1), y G (0-2-3-2) con Bm (4-2-2-2). Descansa treinta segundos sacudiendo la mano izquierda por completo entre serie y serie.",
+        "Un último ajuste técnico: si tras dos semanas de buena técnica sigues necesitando una fuerza excesiva en el traste 1, lleva el ukelele a revisar la altura de la cejuela (en muchos instrumentos económicos viene alta de fábrica) o prueba unas cuerdas de menor tensión como las Aquila Super Nylgut o fluorocarbono fino."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo tocar Bb con cejilla completa en el traste 1 (3-2-1-1)?",
+      "answer": "Sí, muchos ukelelistas prefieren pisar las cuatro cuerdas con el índice en el traste 1 (como si fuera 1-1-1-1) y añadir los dedos medio y anular en los trastes 2 y 3, porque resulta más estable que intentar frenar la cejilla justo en la 2ª cuerda."
+    },
+    {
+      "question": "¿Qué hago si la 2ª cuerda en Bb siempre suena apagada?",
+      "answer": "Suele ocurrir porque la 2ª cuerda queda justo bajo el pliegue de la primera articulación del índice. Desliza el dedo índice un par de milímetros hacia arriba o hacia abajo hasta que la parte lisa del filo lateral presione directamente la cuerda."
+    },
+    {
+      "question": "¿Existe un acorde fácil para sustituir a Bm mientras lo aprendo?",
+      "answer": "Puedes usar Bm7 (2-2-2-2), que es una cejilla recta en el segundo traste sin necesidad de estirar el anular hasta el cuarto traste. En el 90 % de las canciones pop y folk encaja perfectamente."
+    },
+    {
+      "question": "¿Por qué me cuesta menos hacer Bm que Bb si Bm lleva más cuerdas en cejilla?",
+      "answer": "Porque Bm se coloca en el segundo traste, más lejos de la cejuela rígida del instrumento. En el traste 2 la cuerda ofrece menos resistencia física al hundirse que en el traste 1."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

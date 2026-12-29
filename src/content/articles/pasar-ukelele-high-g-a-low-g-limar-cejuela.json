@@ -1,0 +1,175 @@
+{
+  "id": 120,
+  "slug": "pasar-ukelele-high-g-a-low-g-limar-cejuela",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Cómo pasar tu ukelele de High G a Low G: ¿hace falta limar la cejuela?",
+  "metaDescription": "Cuándo encaja una cuerda Low-G lisa sin modificaciones y cómo ensanchar suavemente la ranura si usas un bordón entorchado grueso.",
+  "primaryKeyword": "instalar cuerda low g cejuela",
+  "secondaryKeywords": [
+    "instalar cuerda low g cejuela paso a paso",
+    "instalar cuerda low g cejuela principiantes",
+    "guia instalar cuerda low g cejuela"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"instalar cuerda low g cejuela\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Concierto y Tenor (ideal 380-432 mm)",
+    "wood": "Cejuela de plástico, NuBone o hueso",
+    "tuning": "G3-C4-E4-A4 (Low G)",
+    "level": "Intermedio / Mantenimiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la mayoría de ukeleles concierto y tenor actuales, no hace falta limar la cejuela si instalas una cuerda Low G lisa (como Aquila Red Series o Worth Brown fluorocarbono de ~0,90 mm). En cambio, si eliges una cuerda Low G entorchada en metal de calibre grueso (1,00 a 1,15 mm) y queda mordida en la parte superior de la 4ª ranura, sí deberás ensanchar suavemente las paredes laterales con lija fina o una lima calibrada de 1,1 mm.",
+  "comparisonTable": {
+    "caption": "Diámetros habituales de cuerdas Low G y si suelen requerir ajuste de cejuela",
+    "headers": [
+      "Tipo de cuerda Low G",
+      "Ejemplo comercial",
+      "Diámetro aproximado (mm)",
+      "¿Requiere limar cejuela?"
+    ],
+    "rows": [
+      [
+        "Fluorocarbono liso denso",
+        "Worth Brown Low G / Fremont Blackline",
+        "0,86 – 0,92 mm (.034\"–.036\")",
+        "Casi nunca (entra directa en el 90% de ukeleles)"
+      ],
+      [
+        "Nylgut con polvo de cobre (lisa)",
+        "Aquila Red Series 87U / 86U",
+        "0,90 – 0,98 mm (.035\"–.038\")",
+        "Pocas veces (solo en cejuelas muy estrechas)"
+      ],
+      [
+        "Nylon entorchado fino",
+        "Aquila New Nylgut Wound / D'Addario EJ88T",
+        "0,95 – 1,05 mm (.037\"–.041\")",
+        "A veces: comprobar si asienta hasta el fondo"
+      ],
+      [
+        "Entorchado metálico grueso",
+        "Bordones gruesos de ~.042\"–.045\"",
+        "1,07 – 1,15 mm (.042\"–.045\")",
+        "Sí, suele quedar elevada y requiere ensanchar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Worth Brown BM-LG (Fluorocarbono Low G Tenor/Concierto)",
+      "badge": "Low G sin necesidad de limar",
+      "bestFor": "Probar la afinación Low G con un timbre cálido, uniforme y sin ruidos de entorchado ni obras en la cejuela",
+      "sizeSpec": "Juego largo (63 pulgadas, da para dos cambios en concierto o tenor)",
+      "woodSpec": "Compatible con cualquier madera y cejuela estándar",
+      "tuningSpec": "G3-C4-E4-A4 (Low G)",
+      "scaleSpec": "4ª cuerda lisa de fluorocarbono marrón de ~0,91 mm",
+      "priceRange": "15 – 19 € / $16 – $20",
+      "keySpecs": [
+        "100% fluorocarbono marrón de alta densidad y tacto sedoso",
+        "4ª cuerda sin entorchado metálico: cero chirridos al deslizar los dedos",
+        "Calibre contenido que encaja en la ranura original de casi todos los ukeleles",
+        "Longitud doble en el paquete (rinde dos juegos completos)"
+      ],
+      "pros": [
+        "Evita tener que limar la cejuela en la inmensa mayoría de instrumentos",
+        "Volumen equilibrado entre el Sol grave y las tres cuerdas agudas"
+      ],
+      "cons": [
+        "Precio por paquete algo mayor (aunque equivale a dos juegos)",
+        "Si vuelves luego a High G, no trae cuerda aguda extra en ese mismo pack"
+      ],
+      "analysis": "Si quieres pasarte a Low G sin sacar limas ni arriesgarte a estropear la cejuela de fábrica, la clave está en elegir una 4ª cuerda lisa de alta densidad como la Worth Brown Low G o la Fremont Soloist. Al tener un diámetro por debajo de 0,95 mm, asienta perfectamente en el fondo de la ranura estándar y te permite volver a High G en el futuro simplemente cambiando la cuerda, sin que quede holgura.",
+      "queryES": "Worth Brown Low G ukelele",
+      "queryUS": "Worth Brown Low G ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-saber-si-tu-cejuela-necesita-ajuste",
+      "heading": "La prueba visual de 10 segundos para saber si hace falta limar",
+      "paragraphs": [
+        "Antes de tocar la cejuela con ninguna herramienta, retira únicamente la 4ª cuerda antigua y apoya la nueva cuerda Low G dentro de la cuarta ranura (sin tensarla del todo todavía). Observa de cerca el hueco: la cuerda debe bajar suavemente hasta tocar el fondo de la ranura en U, quedando aproximadamente la mitad de su grosor dentro del canal.",
+        "Si ves que la cuerda se queda atrapada arriba en forma de V sin llegar al fondo, o si al afinar escuchas un «clink» seco porque la cuerda se muerde al girar la clavija, entonces la ranura es demasiado estrecha. Intentar forzar una cuerda gruesa ahí dentro provoca dos problemas: acción altísima en el traste 1 (notas desafinadas al pisar) y riesgo de partir la esquina de la cejuela."
+      ],
+      "callout": {
+        "label": "Advertencia irreversible",
+        "text": "Nunca bajes la profundidad del fondo de la ranura si solo quieres ensancharla. Si limas hacia abajo, la 4ª cuerda quedará demasiado baja y trasteeará al aire contra el primer traste."
+      }
+    },
+    {
+      "id": "como-ensanchar-la-ranura-en-casa-sin-estropearla",
+      "heading": "Cómo ensanchar la 4ª ranura paso a paso sin limas de luthier",
+      "paragraphs": [
+        "Un juego profesional de limas calibradas para cejuela cuesta más que muchos ukeleles de iniciación, pero para ensanchar ligeramente una sola ranura de plástico, NuBone o hueso puedes usar un truco casero muy seguro: lija de agua muy fina (grano 400 o 600) o la propia cuerda entorchada vieja.",
+        "Dobla un trocito pequeño de lija de grano 600 por la mitad (con el abrasivo hacia fuera) y pásalo suavemente hacia delante y hacia atrás por las paredes laterales de la 4ª ranura, manteniendo una ligera inclinación hacia las clavijas (nunca completamente horizontal ni hacia la boca). Da solo 4 o 5 pasadas suaves, limpia el polvo y vuelve a probar si la cuerda Low G asienta en el fondo."
+      ],
+      "bullets": [
+        "Protege la madera del diapasón y la pala pegando un trozo de cinta de carrocero justo delante y detrás de la cejuela antes de lijar.",
+        "Si la cuerda Low G es entorchada en metal, puedes usar un trozo de la propia cuerda sobrante pasándola como una sierra suave 3 o 4 veces para pulir las paredes laterales.",
+        "Tras ensanchar, frota la punta de un lápiz de grafito dentro de la ranura para lubricar el paso de la cuerda."
+      ]
+    },
+    {
+      "id": "que-pasa-con-el-puente-y-las-clavijas",
+      "heading": "¿Hay que modificar el puente o la clavija al poner Low G?",
+      "paragraphs": [
+        "En el 95% de los casos no hace falta tocar ni el puente ni las clavijas. En un puente tradicional de nudos, una cuerda Low G de 1 mm pasa sin problemas por el agujero del puente; solo en algún ukelele económico con orificios muy tapados por barniz puede costar pasar el extremo, lo cual se resuelve quemando un segundo la puntita o cortándola en bisel (en diagonal) con unos alicates.",
+        "En el poste de la clavija tampoco hay problema: el orificio de la clavija suele tener entre 1,5 y 2 mm de diámetro, suficiente para cualquier cuerda Low G. Al ser más gruesa, da solo 2 o 3 vueltas limpias alrededor del poste sin montar una encima de otra."
+      ]
+    },
+    {
+      "id": "que-ocurre-si-luego-quieres-volver-a-high-g",
+      "heading": "¿Puedo volver atrás a High G si he ensanchado la cejuela?",
+      "paragraphs": [
+        "Si has ensanchado la ranura con cuidado —solo un par de décimas de milímetro hacia los lados sin profundizar el suelo de la ranura—, puedes volver a montar una cuerda High G estándar (.028\") sin ningún problema. La cuerda fina seguirá apoyando en el fondo a la misma altura correcta.",
+        "El único riesgo de un limado excesivo es que una cuerda High G muy fina baile levemente hacia los lados y haga un zumbido sutil al tocar fuerte (sitar buzz). Por eso es tan importante probar primero una Low G lisa de 0,90 mm o ensanchar lo mínimo imprescindible."
+      ]
+    },
+    {
+      "id": "en-que-tamanos-merece-la-pena-el-cambio-a-low-g",
+      "heading": "Soprano, Concierto o Tenor: dónde funciona mejor la conversión",
+      "paragraphs": [
+        "La afinación Low G (Sol3 a 196 Hz) necesita cierta longitud de escala y volumen de caja para proyectar los graves con claridad. En un ukelele tenor (26\", 432 mm) suena espectacular y equilibrada. En un concierto (23\", 380 mm) funciona muy bien, especialmente si usas cuerdas de fluorocarbono denso o Aquila Red Series.",
+        "En cambio, en un ukelele soprano pequeño (21\", 348 mm) la cuerda Low G queda con poca tensión y la caja pequeña apenas reproduce los 196 Hz, sonando algo floja y apagada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede romper la cejuela si meto una cuerda Low G sin limar?",
+      "answer": "Si entra muy forzada y queda atascada arriba sin llegar al fondo, la tensión lateral puede astillar una esquina de cejuelas de plástico duro o hueso muy finas. Si ves que no baja hasta el suelo de la ranura, ensancha suavemente las paredes."
+    },
+    {
+      "question": "¿Qué medida de lima necesito si quiero hacerlo de forma profesional?",
+      "answer": "Una lima calibrada de luthier de .042\" (1,07 mm) o .045\" (1,14 mm) es la medida exacta para la mayoría de cuerdas Low G entorchadas gruesas."
+    },
+    {
+      "question": "¿Tengo que cambiar las 4 cuerdas o solo la 4ª?",
+      "answer": "Puedes cambiar solo la 4ª cuerda si encuentras un juego suelto (single Low G string) de tensión compatible con las otras tres que ya llevas montadas, aunque cambiar el juego completo garantiza un timbre y desgaste uniformes."
+    },
+    {
+      "question": "¿Por qué algunas cuerdas Low G entorchadas hacen ruido al deslizar los dedos?",
+      "answer": "Es el roce natural de los dedos contra el alambre metálico enrollado alrededor del núcleo. Si ese sonido te molesta al grabar o estudiar, elige una Low G lisa de fluorocarbono (Worth Brown) o de Nylgut con cobre (Aquila Red)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 272,
+  "slug": "como-sacar-acordes-cancion-de-oido-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Cómo sacar los acordes de una canción de oído con el ukelele paso a paso",
+  "metaDescription": "Método en 4 pasos para encontrar la tónica en la primera cuerda, identificar si es mayor o menor y deducir los grados IV, V y vi.",
+  "primaryKeyword": "sacar acordes de oido ukelele",
+  "secondaryKeywords": [
+    "sacar acordes de oido ukelele paso a paso",
+    "sacar acordes de oido ukelele principiantes",
+    "guia sacar acordes de oido ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"sacar acordes de oido ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Cordoba 15CM Concierto",
+    "Korg Pitchclip 2"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Cualquier ukelele (Soprano, Concierto, Tenor)",
+    "wood": "Entrenamiento auditivo y armonía práctica",
+    "tuning": "G-C-E-A estándar",
+    "level": "Principiante intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar los acordes de una canción de oído con el ukelele, primero encuentra la nota de reposo (tónica) deslizando un dedo por la primera cuerda (La) mientras suena el tema. Comprueba si el acorde base es mayor o menor probando ambas posiciones sobre esa nota, y después busca los cambios principales dentro de la familia de 4 acordes de esa tonalidad (grados I, IV, V y vi). Si la tonalidad resulta incómoda, usa una cejilla para transportarla a formas fáciles como Do o Sol.",
+  "comparisonTable": {
+    "caption": "Chuleta de familias de acordes más frecuentes para sacar canciones de oído",
+    "headers": [
+      "Tónica (Grado I)",
+      "Subdominante (IV)",
+      "Dominante (V)",
+      "Relativo menor (vi)",
+      "Acorde ii (menor)"
+    ],
+    "rows": [
+      [
+        "Do mayor (C)",
+        "Fa mayor (F)",
+        "Sol mayor (G / G7)",
+        "La menor (Am)",
+        "Re menor (Dm)"
+      ],
+      [
+        "Sol mayor (G)",
+        "Do mayor (C)",
+        "Re mayor (D / D7)",
+        "Mi menor (Em)",
+        "La menor (Am)"
+      ],
+      [
+        "Fa mayor (F)",
+        "Sib mayor (Bb)",
+        "Do mayor (C / C7)",
+        "Re menor (Dm)",
+        "Sol menor (Gm)"
+      ],
+      [
+        "Re mayor (D)",
+        "Sol mayor (G)",
+        "La mayor (A / A7)",
+        "Si menor (Bm)",
+        "Mi menor (Em)"
+      ],
+      [
+        "La mayor (A)",
+        "Re mayor (D)",
+        "Mi mayor (E / E7)",
+        "Fa# menor (F#m)",
+        "Si menor (Bm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cejilla / Capotasto Rápido para Ukelele (Kyser / D'Addario)",
+      "badge": "Aliado de Transposición",
+      "bestFor": "Adaptar al instante cualquier canción sacada de oído a las posiciones cómodas de C o G",
+      "sizeSpec": "Ancho adaptado a diapasón de ukelele (35-38 mm)",
+      "woodSpec": "Aluminio ligero con goma protectora",
+      "tuningSpec": "Mantiene la entonación sin desafinar cuerdas de nailon",
+      "scaleSpec": "Compatible con Soprano, Concierto y Tenor",
+      "priceRange": "12 € - 20 € / $13 - $22",
+      "keySpecs": [
+        "Presión calibrada para cuerdas de baja tensión sin trasteos",
+        "Cambio rápido con una sola mano entre trastes",
+        "Permite tocar en tonalidades con sostenidos (como Eb o Ab) usando formas de C o F"
+      ],
+      "pros": [
+        "Multiplica tus recursos al sacar canciones pop en tonos complejos",
+        "Pesa muy poco y no desbalancea el mástil"
+      ],
+      "cons": [
+        "No sustituye aprender la cejilla natural con el dedo índice"
+      ],
+      "analysis": "Cuando sacas canciones actuales de oído (especialmente pop o indie moderno), te sorprenderá cuántas están grabadas en tonalidades incómodas para el ukelele como Mi bemol (Eb) o Si mayor (B). Tener una cejilla específica para ukelele te permite encontrar la tónica, colocar el capo en el traste adecuado (por ejemplo, traste 3 para tocar en Eb usando formas de Do mayor) y tocar toda la canción de oído con fluidez.",
+      "queryES": "cejilla capotasto ukelele",
+      "queryUS": "ukulele capo quick change"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-encontrar-la-tonica",
+      "heading": "Paso 1: Localiza la nota 'casa' en la primera cuerda",
+      "paragraphs": [
+        "Antes de probar acordes al azar, necesitas saber en qué tonalidad está la canción. Pon el tema en reproducción y escucha atentamente el final del estribillo o el acorde donde la melodía parece descansar por completo: esa sensación de 'llegada a casa' es la tónica.",
+        "Ahora pulsa suavemente solo la primera cuerda (A / La) de tu ukelele, avanzando traste por traste desde el 0 hasta el 11 mientras tarareas esa nota de reposo. Cuando una nota se funda perfectamente con la grabación sin generar tensión, mira qué nota es (0=A, 2=B, 3=C, 5=D, 7=E, 8=F, 10=G). ¡Ya tienes el nombre de la tonalidad!"
+      ],
+      "callout": {
+        "label": "Truco del bajo",
+        "text": "Si te cuesta oír la tónica en la melodía vocal, sube un poco los graves de tu altavoz o auriculares y escucha la nota más grave del bajo en el primer tiempo de cada compás: casi siempre coincide con la raíz del acorde."
+      }
+    },
+    {
+      "id": "paso-2-mayor-o-menor",
+      "heading": "Paso 2: Decide si el acorde base es Mayor o Menor",
+      "paragraphs": [
+        "Una vez encontrada la nota raíz (supongamos que es el traste 3 de la primera cuerda, es decir, Do / C), toca el acorde de Do mayor (C) sobre la grabación. Si encaja de maravilla y suena abierto y estable, la canción está en Do mayor.",
+        "Si el acorde mayor choca o suena demasiado alegre frente a un tema triste o dramático, prueba inmediatamente su versión menor (Cm). Ese contraste entre mayor (luminoso) y menor (melancólico) se entrena en apenas dos semanas de práctica consciente."
+      ]
+    },
+    {
+      "id": "paso-3-usar-familia-4-acordes",
+      "heading": "Paso 3: Prueba los 4 sospechosos habituales de esa tonalidad",
+      "paragraphs": [
+        "La inmensa mayoría de las canciones populares no inventan acordes aleatorios: utilizan los acordes diatónicos de su familia. Si descubriste que la canción está en Do mayor (C), el 85% de los cambios ocurrirán entre Fa (F), Sol (G), La menor (Am) y, ocasionalmente, Re menor (Dm) o Mi menor (Em).",
+        "En lugar de probar 24 acordes distintos cuando llega un cambio en la estrofa, limítate a alternar entre esos cuatro vecinos de la tabla superior. Verás que aciertas al primer o segundo intento casi siempre."
+      ],
+      "bullets": [
+        "Si el cambio suena a 'tensión que quiere volver a casa', suele ser el grado V (G o G7 en tonalidad de Do).",
+        "Si el cambio abre el estribillo con aire épico o luminoso, suele ser el grado IV (F en tonalidad de Do).",
+        "Si el cambio introduce un giro nostálgico inesperado, casi siempre es el grado vi menor (Am en tonalidad de Do)."
+      ]
+    },
+    {
+      "id": "paso-4-escuchar-acordes-de-paso-y-septimas",
+      "heading": "Paso 4: Afina el oído para séptimas y acordes prestados",
+      "paragraphs": [
+        "Cuando ya tengas el esqueleto básico de la canción, escucha si algún acorde suena con un 'picante' bluesero o jazzístico: muchas veces es un acorde de séptima dominante (como G7 en lugar de G, o A7 antes de pasar a Dm).",
+        "También es muy común en boleros, pop clásico y Beatles encontrar un acorde menor donde esperarías uno mayor (por ejemplo, Fm justo después de F antes de resolver a C). Escucha la dirección cromática de las notas internas y atrévete a probarlo."
+      ]
+    },
+    {
+      "id": "rutina-entrenamiento-10-minutos",
+      "heading": "Cómo entrenar este método en 10 minutos al día",
+      "paragraphs": [
+        "No empieces intentando sacar canciones complejas de jazz o rock progresivo. Elige canciones infantiles, folk tradicional, reggae suave o clásicos pop de tres o cuatro acordes, sin mirar internet. Anota tu propuesta en un papel y solo al final compruébala con una web de acordes: cada acierto refuerza tu oído interno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito tener 'oído absoluto' para sacar canciones de oído?",
+      "answer": "En absoluto. El oído absoluto es rarísimo y no hace falta para tocar música. Lo que necesitas desarrollar es el oído relativo: la capacidad de reconocer la distancia y la sensación entre un acorde I, un IV y un V, algo que cualquier persona puede entrenar."
+    },
+    {
+      "question": "¿Qué hago si mi ukelele está desafinado respecto a la grabación?",
+      "answer": "Antes de intentar sacar una canción, afina tu ukelele a la referencia estándar de 440 Hz con un afinador de pinza. Si aun así notas que toda la canción suena un cuarto de tono desviada, es probable que la grabación original antigua fuera acelerada o ralentizada en cinta."
+    },
+    {
+      "question": "¿Por qué a veces el acorde que saco suena bien pero ligeramente distinto al original?",
+      "answer": "Es normal: muchas canciones usan inversiones de acordes (con otra nota en el bajo) o añaden notas de color como Maj7, sus4 o add9. Si el acorde básico mayor o menor encaja armónicamente, ya tienes el 90% del trabajo hecho."
+    },
+    {
+      "question": "¿Es más fácil sacar acordes con un ukelele High-G o Low-G?",
+      "answer": "Ambos sirven igual de bien, aunque muchos músicos encuentran un poco más intuitivo el Low-G porque la 4ª cuerda grave ayuda a distinguir mejor el movimiento del bajo de la canción original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

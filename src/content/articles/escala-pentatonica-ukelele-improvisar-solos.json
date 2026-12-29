@@ -1,0 +1,187 @@
+{
+  "id": 116,
+  "slug": "escala-pentatonica-ukelele-improvisar-solos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Escala pentatónica menor y mayor en ukelele para improvisar tus solos",
+  "metaDescription": "Mapas claros de las 5 cajas en el diapasón y frases musicales sencillas en La menor y Do mayor para improvisar sobre pistas.",
+  "primaryKeyword": "escala pentatonica ukelele",
+  "secondaryKeywords": [
+    "escala pentatonica ukelele paso a paso",
+    "escala pentatonica ukelele principiantes",
+    "guia escala pentatonica ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"escala pentatonica ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Concierto y Tenor (ideal 15-18 trastes)",
+    "wood": "Cualquier madera",
+    "tuning": "G-C-E-A (High G o Low G)",
+    "level": "Principiante avanzado / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La escala pentatónica elimina los dos semitonos más tensos de la escala tradicional, dejándote solo 5 notas que prácticamente nunca suenan disonantes al improvisar. En afinación estándar G-C-E-A, la pentatónica de La menor (A-C-D-E-G) y su relativa Do mayor (C-D-E-G-A) comparten exactamente las mismas notas y trastes: puedes empezar hoy mismo usando la Posición 1 abierta (trastes 0 y 3 en todas las cuerdas excepto la 4ª) o la caja cerrada en los trastes 5–8.",
+  "comparisonTable": {
+    "caption": "Las 5 posiciones (cajas) de la escala pentatónica de La menor / Do mayor en ukelele G-C-E-A",
+    "headers": [
+      "Posición",
+      "Trastes por cuerda (4ª G - 3ª C - 2ª E - 1ª A)",
+      "Zona del mástil",
+      "Nota tónica (A en menor / C en mayor)",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Caja 1 (Abierta)",
+        "4ª: 0,2 | 3ª: 0,2 | 2ª: 0,3 | 1ª: 0,3",
+        "Trastes 0 a 3",
+        "A (4ª t.2, 1ª al aire) / C (3ª al aire, 1ª t.3)",
+        "Primera posición para empezar y usar cuerdas al aire"
+      ],
+      [
+        "Caja 2",
+        "4ª: 2,5 | 3ª: 2,4 | 2ª: 3,5 | 1ª: 3,5",
+        "Trastes 2 a 5",
+        "A (4ª t.2, 2ª t.5) / C (3ª t.5, 1ª t.3)",
+        "Enlace natural hacia el centro del mástil"
+      ],
+      [
+        "Caja 3",
+        "4ª: 5,7 | 3ª: 4,7 | 2ª: 5,8 | 1ª: 5,7",
+        "Trastes 4 a 8",
+        "A (2ª t.5) / C (3ª t.5, 2ª t.8)",
+        "Solos melódicos con buen vibrato y bendings"
+      ],
+      [
+        "Caja 4",
+        "4ª: 7,9 | 3ª: 7,9 | 2ª: 8,10 | 1ª: 7,10",
+        "Trastes 7 a 10",
+        "A (1ª t.12 vecina, 2ª t.10? No: 3ª t.9=A? Es 4ª t.2+12=14; 1ª t.12=A)",
+        "Zona aguda expresiva para clímax de solo"
+      ],
+      [
+        "Caja 5",
+        "4ª: 9,12 | 3ª: 9,12 | 2ª: 10,12 | 1ª: 10,12",
+        "Trastes 9 a 12",
+        "A (4ª t.14 / 1ª t.12) / C (2ª t.8 vecina / 1ª t.15)",
+        "Puente directo a la octava aguda del traste 12"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15T Ukelele Tenor",
+      "badge": "18 trastes cómodos para solos",
+      "bestFor": "Explorar las cajas pentatónicas desde el traste 0 hasta el traste 15 sin que los dedos se queden sin espacio",
+      "sizeSpec": "Tenor 26\" (escala 432 mm)",
+      "woodSpec": "Caoba laminada con diapasón de nogal",
+      "tuningSpec": "G-C-E-A (compatible High G y Low G)",
+      "scaleSpec": "18 trastes libres con marcadores laterales",
+      "priceRange": "105 – 129 € / $99 – $119",
+      "keySpecs": [
+        "Escala tenor amplia donde los trastes 7 al 14 siguen siendo tocables",
+        "18 trastes con puntos de referencia visuales en trastes 5, 7, 10, 12 y 15",
+        "Buen sustain en notas agudas para hacer vibratos y ligados (hammer-on)",
+        "Cuerdas Aquila Super Nylgut de respuesta limpia"
+      ],
+      "pros": [
+        "Mucho más cómodo que un soprano de 12 trastes para moverse por cajas",
+        "Afinación estable arriba del mástil gracias a la longitud de escala"
+      ],
+      "cons": [
+        "No incluye funda en su versión estándar",
+        "Sin cutaway (aunque el acceso al traste 12 es sencillo)"
+      ],
+      "analysis": "Si intentas improvisar por todo el diapasón en un ukelele soprano de 12 trastes, a partir del traste 7 tus dedos apenas caben y las notas pierden sustain enseguida. Un tenor como el Kala KA-15T te regala 18 trastes con una separación física suficiente para hacer ligados (hammer-on y pull-off), slides y vibratos limpios en las cajas 3, 4 y 5.",
+      "queryES": "Kala KA-15T ukelele tenor",
+      "queryUS": "Kala KA-15T tenor ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-pentatonica-suena-siempre-musical",
+      "heading": "Por qué la pentatónica es la llave rápida de la improvisación",
+      "paragraphs": [
+        "La escala mayor tradicional de Do (C-D-E-F-G-A-B) tiene siete notas, incluidas dos parejas separadas por medio tono (Mi-Fa y Si-Do) que suenan muy tensas si te detienes sobre ellas encima del acorde equivocado. La escala pentatónica elimina precisamente esas dos notas conflictivas (Fa y Si), quedándose con cinco sonidos: Do, Re, Mi, Sol y La.",
+        "Al quitar esos semitonos críticos, prácticamente cualquier combinación rítmica que toques sobre una base de acordes en Do mayor (C – G – Am – F) o La menor (Am – F – C – G) sonará agradable, natural y melódica desde el primer minuto."
+      ],
+      "callout": {
+        "label": "Regla de dos por uno",
+        "text": "La pentatónica de Do mayor y la pentatónica de La menor tienen exactamente las mismas 5 notas. Solo cambia en qué nota descansas al final de la frase: en Do para sonar alegre (mayor) o en La para sonar melancólico (menor)."
+      }
+    },
+    {
+      "id": "diferencia-practica-entre-pentatonica-mayor-y-menor",
+      "heading": "Cómo usar la misma caja para sonar Mayor o Menor",
+      "paragraphs": [
+        "No necesitas memorizar diez diagramas distintos desde el primer día. Toma la Caja 1 abierta de la tabla superior: 4ª cuerda (0, 2), 3ª cuerda (0, 2), 2ª cuerda (0, 3) y 1ª cuerda (0, 3). Si pones de fondo una pista en Do mayor (C – F – G), empieza y termina tus frases en la nota Do (3ª cuerda al aire o 1ª cuerda en el traste 3).",
+        "Ahora pon una base de rock lento o blues en La menor (Am – Dm – Em) y usa exactamente los mismos trastes, pero termina tus frases reposando en la nota La (4ª cuerda traste 2 o 1ª cuerda al aire). Notarás al instante cómo cambia por completo el carácter emocional de las mismas cinco notas."
+      ]
+    },
+    {
+      "id": "como-mover-las-cajas-a-cualquier-tonalidad",
+      "heading": "Cómo transportar la escala a Sol menor, Re menor o Mi menor",
+      "paragraphs": [
+        "Las cajas que no usan cuerdas al aire —como la Caja 3 (trastes 4 a 8)— son transportables como un molde móvil. Si conoces dónde está la nota tónica dentro de ese dibujo (por ejemplo, en la Caja 3 el dedo índice en el traste 5 de la 2ª cuerda es un La, y en la Caja 2 el traste 2 de la 4ª cuerda también es un La), puedes deslizar toda la figura hacia arriba o hacia abajo.",
+        "Por ejemplo, si deslizas la Caja 2 dos trastes hacia el puente (quedando entre los trastes 4 y 7), estarás tocando automáticamente la pentatónica de Si menor (Bm) / Re mayor (D). Si la subes tres trastes desde su sitio original, tendrás Do menor (Cm) / Mi bemol mayor (Eb)."
+      ]
+    },
+    {
+      "id": "tres-frases-y-tecnicas-para-no-sonar-como-un-ejercicio",
+      "heading": "3 recursos para que tus solos suenen a música y no a ejercicio",
+      "paragraphs": [
+        "Subir y bajar la escala en orden de nota grave a aguda suena mecánico. Para sonar expresivo desde el primer solo, aplica tres recursos sencillos de articulación:",
+        "Primero, deja respirar tus frases: toca 4 o 5 notas seguidas y haz una pausa de dos tiempos antes de responder con otra frase corta, igual que canta un vocalista. Segundo, usa ligados (hammer-on) y deslizamientos (slides): por ejemplo, pulsa la 2ª cuerda en el traste 3 y desliza el dedo hasta el traste 5 con un solo toque de púa o pulgar. Tercero, añade la «nota blues» (el traste 1 de la 1ª cuerda o traste 6 de la 2ª cuerda en La menor, es decir, Mi bemol / Re#) solo como nota de paso rápida."
+      ],
+      "bullets": [
+        "Empieza dominando solo la Caja 1 y la Caja 3 unidas mediante un slide en la 2ª cuerda del traste 3 al traste 5.",
+        "Graba con el móvil una vuelta de Am – F – C – G durante 2 minutos e improvisa encima usando únicamente las cuerdas 1ª y 2ª.",
+        "Aplica vibrato suave moviendo la yema de arriba a abajo en las notas largas de la 1ª cuerda."
+      ]
+    },
+    {
+      "id": "high-g-vs-low-g-al-improvisar-con-pentatonica",
+      "heading": "¿Cambia el mapa si tocas con High G o con Low G?",
+      "paragraphs": [
+        "Los trastes y las notas del diapasón son exactamente los mismos tanto en High G como en Low G, así que todos los diagramas de la tabla te sirven igual. Lo que cambia es la dirección melódica en la 4ª cuerda.",
+        "En High G, al subir de la 4ª cuerda hacia la 3ª, el sonido salta hacia abajo porque el Sol4 es más agudo que el Do4, lo que genera giros muy característicos del estilo campanella. En Low G (Sol3), la 4ª cuerda es la nota más grave, permitiéndote frases descendentes continuas muy cercanas al solo de guitarra eléctrica o jazz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas notas tiene la escala pentatónica?",
+      "answer": "Tiene exactamente 5 notas distintas por octava (de ahí el prefijo 'penta'). En La menor son La, Do, Re, Mi y Sol; en Do mayor son exactamente las mismas ordenadas desde Do."
+    },
+    {
+      "question": "¿Puedo improvisar con estas cajas en un ukelele soprano?",
+      "answer": "Sí. Las cajas 1, 2 y 3 (hasta el traste 8) se tocan sin problema en cualquier soprano. Para las cajas 4 y 5 (trastes 9 al 12) resulta mucho más cómodo un concierto o un tenor."
+    },
+    {
+      "question": "¿Con qué dedo de la mano derecha conviene puntear los solos?",
+      "answer": "Puedes usar el pulgar derecho para lograr un tono cálido y redondo, o alternar índice y medio apoyando en las cuerdas si buscas más velocidad en frases rápidas."
+    },
+    {
+      "question": "¿Qué pista de acompañamiento busco en YouTube para practicar?",
+      "answer": "Busca 'A minor backing track 90 bpm' o 'C major acoustic backing track'. Con la Caja 1 abierta y la Caja 3 tendrás material para improvisar durante semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

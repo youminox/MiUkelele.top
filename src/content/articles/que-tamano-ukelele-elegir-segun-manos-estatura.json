@@ -1,0 +1,178 @@
+{
+  "id": 38,
+  "slug": "que-tamano-ukelele-elegir-segun-manos-estatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-soprano",
+  "title": "Qué tamaño de ukelele elegir según tus manos, dedos y estatura",
+  "metaDescription": "Guía ergonómica práctica para medir el ancho de tus dedos frente al ancho de cejuela (35 mm vs 38 mm) y acertar a la primera.",
+  "primaryKeyword": "que tamano de ukelele elegir",
+  "secondaryKeywords": [
+    "que tamano de ukelele elegir paso a paso",
+    "que tamano de ukelele elegir principiantes",
+    "guia que tamano de ukelele elegir"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"que tamano de ukelele elegir\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano (21\"), Concierto (23\"), Tenor (26\"), Barítono (30\")",
+    "wood": "Ergonomía y ancho de cejuela",
+    "tuning": "G-C-E-A y D-G-B-E",
+    "level": "Principiantes y compradores"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño de ukelele ideal depende principalmente del ancho de tus dedos en los primeros trastes y de la comodidad de tu antebrazo al sujetar la caja. Para niños y adultos de manos pequeñas que buscan el sonido clásico, el soprano (21\", cejuela de 34–35 mm) funciona muy bien; para la mayoría de adultos que empiezan desde cero, el concierto (23\", cejuela de 35–36 mm) es el equilibrio más cómodo; y si tienes dedos gruesos o manos grandes, el tenor (26\", cejuela de 36–38 mm) evitará que ahogues cuerdas vecinas.",
+  "comparisonTable": {
+    "caption": "Guía ergonómica de tamaños de ukelele según estatura, manos y ancho de cejuela",
+    "headers": [
+      "Tamaño de ukelele",
+      "Ancho de cejuela típico",
+      "Espacio en traste 1",
+      "Estatura recomendada",
+      "Tipo de mano / dedos ideal"
+    ],
+    "rows": [
+      [
+        "Soprano (21\")",
+        "34 – 35 mm",
+        "~18 – 19 mm",
+        "Niños (6–12 años) y adultos de cualquier talla",
+        "Manos pequeñas o medias; dedos finos"
+      ],
+      [
+        "Concierto (23\")",
+        "35 – 36 mm",
+        "~21 – 22 mm",
+        "Adolescentes y adultos (1,55 m – 1,85 m)",
+        "Manos medias; el comodín más seguro"
+      ],
+      [
+        "Tenor (26\")",
+        "36 – 38 mm",
+        "~24 – 25 mm",
+        "Adultos (1,65 m – 1,95 m+)",
+        "Manos grandes, dedos anchos o guitarristas"
+      ],
+      [
+        "Barítono (30\")",
+        "38 – 39 mm",
+        "~28 – 29 mm",
+        "Adultos (> 1,65 m)",
+        "Manos muy grandes o transición directa desde guitarra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15C Concierto",
+      "badge": "Tamaño más versátil para adultos",
+      "bestFor": "Adultos que dudan entre soprano y tenor y buscan la apuesta ergonómica más segura",
+      "sizeSpec": "Concierto 23\" (58,4 cm de largo total)",
+      "woodSpec": "Caoba laminada satinada con diapasón de nogal",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "378 mm (14,875\") con 18 trastes",
+      "priceRange": "75 – 95 € / $79 – $99",
+      "keySpecs": [
+        "Cejuela de 35 mm con mayor separación entre trastes que un soprano",
+        "Caja de resonancia cómoda que se apoya bien sin correa",
+        "Cuerdas Aquila Super Nylgut de fábrica",
+        "Clavijeros sellados cromados estables"
+      ],
+      "pros": [
+        "Suficiente espacio en trastes 1-3 para acordes como D (Re) o G (Sol) sin apretar los dedos",
+        "Sigue siendo muy ligero y portátil para llevar en mochila"
+      ],
+      "cons": [
+        "No incluye funda acolchada en la versión básica"
+      ],
+      "analysis": "El Kala KA-15C es el ejemplo perfecto de por qué el formato concierto de 23 pulgadas se ha convertido en el favorito para adultos principiantes. Frente al soprano KA-15S, ofrece 3 centímetros extra de longitud vibrante en las cuerdas que marcan una gran diferencia al colocar tres dedos juntos en el segundo traste para formar un acorde de Re mayor (D) o Mi menor (Em). Al mismo tiempo, su caja es lo bastante compacta como para no resultar aparatosa en personas de estatura media o baja.",
+      "queryES": "Kala KA-15C ukelele concierto",
+      "queryUS": "Kala KA-15C concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-mito-de-la-estatura-frente-al-ancho-de-dedos",
+      "heading": "Por qué importa más el grosor de tus dedos que tu estatura total",
+      "paragraphs": [
+        "Mucha gente piensa que una persona alta de 1,90 m necesita obligatoriamente un tenor o un barítono, y no es exactamente así. Como el ukelele es un instrumento pequeño que se sujeta contra el pecho con el antebrazo derecho, un adulto alto puede tocar perfectamente un soprano de 21 pulgadas si tiene dedos delgados —de hecho, grandes virtuosos hawaianos de complexión robusta tocan sopranos diminutos.",
+        "El verdadero cuello de botella ergonómico está en la mano izquierda: concretamente en el ancho de la cejuela (la pieza blanca junto a la pala) y la distancia entre trastes en la zona del traste 1 al 4. Si tus yemas son anchas, en un soprano con cejuela de 34 mm te costará encajar tres dedos dentro del mismo traste para hacer un acorde de Re (D = 2-2-2-0) sin rozar la primera cuerda."
+      ]
+    },
+    {
+      "id": "prueba-rapida-para-medir-tu-mano-en-casa",
+      "heading": "Prueba rápida de 10 segundos para saber si necesitas cejuela de 35 mm o 38 mm",
+      "paragraphs": [
+        "Sin tener un ukelele delante, puedes hacer una comprobación muy fiable con una simple regla. Junta tus dedos índice, corazón y anular de la mano izquierda pegados por las yemas, como si fueras a pisar un acorde en línea, y mide cuántos milímetros ocupan los tres juntos a la altura de las uñas.",
+        "Si tus tres dedos juntos miden menos de 38–40 mm, te adaptarás sin problemas a un soprano o un concierto estándar (cejuela de 35 mm). Si superan los 42–45 mm, notarás un alivio enorme eligiendo un ukelele concierto de mástil ancho (como ciertos modelos de 36–37 mm) o directamente un ukelele tenor con cejuela de 38 mm, donde las cuerdas tienen mayor separación lateral entre sí."
+      ],
+      "bullets": [
+        "Ancho de cejuela 34–35 mm (Soprano y mayoría de Conciertos): separación entre la 4ª y 1ª cuerda de unos 27 mm.",
+        "Ancho de cejuela 38 mm (Tenor ancho y Barítono): separación de unos 30–31 mm; esos 3–4 mm extra evitan que las yemas rocen cuerdas adyacentes."
+      ]
+    },
+    {
+      "id": "que-tamano-elegir-para-ninos-segun-edad",
+      "heading": "Qué tamaño elegir para niños según su edad",
+      "paragraphs": [
+        "Para niños de 4 a 6 años, incluso un soprano de 21 pulgadas puede parecer ligeramente largo de brazo, aunque es manejable sentado con el cuerpo apoyado en el regazo (nunca compres ukuleles de juguete sin trastes metálicos reales). Entre los 6 y los 11 años, el ukelele soprano es el rey indiscutible: pesa apenas 400 gramos, su mástil corto evita que tengan que estirar en exceso el hombro izquierdo y los trastes se ajustan a sus dedos pequeños.",
+        "A partir de los 11 o 12 años, cuando ya han pegado el estirón en longitud de brazos y manos, pueden empezar directamente con un soprano si buscan máxima portabilidad o con un concierto de 23 pulgadas para tener margen de crecimiento hasta la edad adulta."
+      ],
+      "callout": {
+        "label": "Ojo con el peso en niños",
+        "text": "Evita regalar un ukelele electroacústico con previo metálico y pila a niños pequeños: añade peso innecesario y cabeceo en el mástil. Un soprano acústico ligero de madera laminada o policarbonato es mucho más cómodo."
+      }
+    },
+    {
+      "id": "comodidad-de-caja-al-tocar-sin-correa",
+      "heading": "Comodidad del cuerpo en el pecho: Soprano vs Concierto vs Tenor",
+      "paragraphs": [
+        "Además de la mano izquierda, el tamaño de la caja influye en cómo descansa el brazo derecho. Un soprano tiene una caja muy estrecha que a veces tiende a resbalarse del pecho si tocas sentado sin correa, obligándote a sujetar el mástil con la mano izquierda. El concierto (23 pulgadas) ofrece una cintura más definida y algo más de fondo, por lo que se asienta con mucha naturalidad entre el muslo y el antebrazo.",
+        "El tenor (26 pulgadas) y el barítono (30 pulgadas) tienen cajas más profundas y pesadas (entre 650 y 850 gramos), lo que da mucha estabilidad sentado pero hace muy recomendable usar una correa si vas a tocar de pie más de diez minutos."
+      ]
+    },
+    {
+      "id": "resumen-practico-para-decidir-sin-dudas",
+      "heading": "Guía de decisión rápida si vas a comprar tu primer ukelele online",
+      "paragraphs": [
+        "Si estás comprando por primera vez en Amazon sin poder probarlos en una tienda física, el formato Concierto (23\") acierta en el 80 % de los casos para jóvenes y adultos: conserva intacta la afinación G-C-E-A, tiene un sonido cálido con buen volumen y ofrece trastes cómodos sin perder la esencia compacta del ukelele.",
+        "Reserva el Soprano (21\") para niños, viajeros que meten el instrumento dentro de una maleta de cabina o amantes del sonido hawaiano brillante tradicional; y elige el Tenor (26\") si mides más de 1,80 m, tienes manos muy anchas o vienes de tocar la guitarra clásica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Si tengo los dedos cortos, ¿me conviene más un soprano o un concierto?",
+      "answer": "Si tus dedos son cortos y finos, un soprano de 21 pulgadas es comodísimo porque exige menor apertura entre los trastes 1 y 4. Si son cortos pero anchos, un concierto te dará mejor equilibrio."
+    },
+    {
+      "question": "¿El ukelele tenor es demasiado grande para una mujer de estatura baja?",
+      "answer": "En absoluto. Un tenor mide unos 66 cm de largo total (mucho menos que una guitarra infantil) y pesa alrededor de 650 gramos. Muchas mujeres de estatura media-baja prefieren el tenor por su sonido profundo y sus trastes amplios."
+    },
+    {
+      "question": "¿Cambia la dificultad de los acordes entre soprano, concierto y tenor?",
+      "answer": "Las posiciones de los dedos son exactamente las mismas en los tres porque todos se afinan en G-C-E-A. Solo cambia la separación física entre trastes: en el soprano están más juntos y en el tenor un poco más separados."
+    },
+    {
+      "question": "¿Por qué no se recomienda el barítono para principiantes absolutos de ukelele?",
+      "answer": "No es por tamaño, sino por afinación: el barítono se afina D-G-B-E (como una guitarra) en lugar de G-C-E-A, por lo que la mayoría de tutoriales y cancioneros estándar de ukelele no coinciden en tono sin transportar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-soprano-calidad-precio",
+    "mejores-ukeleles-para-principiantes-kits",
+    "kala-ka-15s-ukelele-soprano-analisis-opiniones",
+    "makala-mk-s-ukelele-soprano-analisis",
+    "mejores-ukeleles-concierto-calidad-precio"
+  ]
+}

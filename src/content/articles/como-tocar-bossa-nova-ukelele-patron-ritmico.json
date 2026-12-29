@@ -1,0 +1,190 @@
+{
+  "id": 230,
+  "slug": "como-tocar-bossa-nova-ukelele-patron-ritmico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Cómo tocar bossa nova en ukelele: síncopa brasileña en 4 cuerdas",
+  "metaDescription": "Combinación de pulgar alterno y bloque de dedos sobre acordes maj7 y m7 para lograr el balanceo clásico de Río.",
+  "primaryKeyword": "ritmo bossa nova ukelele",
+  "secondaryKeywords": [
+    "ritmo bossa nova ukelele paso a paso",
+    "ritmo bossa nova ukelele principiantes",
+    "guia ritmo bossa nova ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"ritmo bossa nova ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Concierto, Tenor o Barítono",
+    "wood": "Caoba o Cedro (tono cálido)",
+    "tuning": "G-C-E-A (mejor con Low-G) o D-G-B-E",
+    "level": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ritmo de bossa nova en ukelele se basa en un patrón sincopado de dos compases de 4/4 (clave brasileña 3-2) ejecutado con los dedos de la mano derecha en lugar de rasgueo completo. El pulgar marca el pulso grave constante en la 4.ª o 3.ª cuerda mientras los dedos índice, medio y anular tiran al unísono de las cuerdas agudas anticipando los tiempos fuertes sobre acordes maj7, m7 y 7.",
+  "comparisonTable": {
+    "caption": "Desglose del patrón clásico de Bossa Nova en 2 compases (corcheas en 4/4)",
+    "headers": [
+      "Compás / Pulso",
+      "1",
+      "y",
+      "2",
+      "y",
+      "3",
+      "y",
+      "4",
+      "y"
+    ],
+    "rows": [
+      [
+        "Compás 1 (Pulgar)",
+        "Bajo",
+        "-",
+        "-",
+        "-",
+        "Bajo",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "Compás 1 (Bloque I-M-A)",
+        "Tira",
+        "-",
+        "Tira",
+        "-",
+        "-",
+        "Tira",
+        "-",
+        "Tira"
+      ],
+      [
+        "Compás 2 (Pulgar)",
+        "Bajo",
+        "-",
+        "-",
+        "-",
+        "Bajo",
+        "-",
+        "-",
+        "-"
+      ],
+      [
+        "Compás 2 (Bloque I-M-A)",
+        "-",
+        "-",
+        "Tira",
+        "-",
+        "Tira",
+        "-",
+        "-",
+        "-"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario EJ88T Pro-Arté Carbon Tenor (o Low-G)",
+      "badge": "Tono definido para Bossa",
+      "bestFor": "Conseguir separación clara entre el pulgar y el bloque de acordes en bossa nova",
+      "sizeSpec": "Ukelele Tenor (26 pulgadas) / disponible en Concierto EJ88C",
+      "woodSpec": "Fluorocarbono de alta densidad",
+      "tuningSpec": "G-C-E-A (compatible con cuerda Low-G opcional)",
+      "scaleSpec": "Escala 430 mm (Tenor)",
+      "priceRange": "11 – 14 € / $13",
+      "keySpecs": [
+        "Fluorocarbono extruido con excelente respuesta en dedos sin uña",
+        "Proyección cristalina que resalta las notas de tensión (7, 9, 13)",
+        "Entonación muy precisa en trastes medios y altos",
+        "Estabilidad rápida frente a cambios de temperatura"
+      ],
+      "pros": [
+        "Separa con nitidez las voces de acordes maj7 y m7 sin emborronar",
+        "Calibre algo más fino y cómodo para cejillas de jazz",
+        "Larga vida útil antes de perder el tono"
+      ],
+      "cons": [
+        "Menos calidez tradicional que el Nylgut en rasgueos fuertes",
+        "El paquete estándar EJ88T viene en High-G (si quieres Low-G busca el EJ88TL)"
+      ],
+      "analysis": "Cuando tocas bossa nova en ukelele, los acordes llevan cuatro notas muy juntas (como Fmaj7 o Dm7) y un rasgueo impreciso con cuerdas demasiado gruesas puede hacer que el acorde suene turbio. Las cuerdas de fluorocarbono D'Addario Pro-Arté Carbon aportan justo lo que pide el estilo: definición quirúrgica nota por nota y un ataque rápido al pulsar con la yema del pulgar y los dedos índice, medio y anular. Si además optas por la variante con cuarta cuerda grave entorchada (Low-G), ganarás ese fundamento grave que imita el bordón de la guitarra de João Gilberto.",
+      "queryES": "DAddario EJ88T cuerdas ukelele",
+      "queryUS": "DAddario EJ88T ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clave-bossa-nova-dos-compases",
+      "heading": "El secreto de la bossa nova: la síncopa en dos compases",
+      "paragraphs": [
+        "A diferencia del pop o el folk que repiten un mismo patrón cada compás de cuatro tiempos, la bossa nova respira en frases de dos compases. Esa asimetría entre el primer compás (más cargado de golpes anticipados) y el segundo compás (más espaciado) es lo que crea el balanceo hipnótico característico de Río de Janeiro.",
+        "No intentes tocar este ritmo con púa ni con rasgueo hacia abajo y arriba. La técnica auténtica exige usar la mano derecha en posición de arpegio: el pulgar (p) se encarga exclusivamente de la nota más grave disponible, mientras los dedos índice (i), medio (m) y anular (a) tiran hacia arriba al unísono de las tres cuerdas restantes."
+      ],
+      "callout": {
+        "label": "Truco del corte seco (staccato)",
+        "text": "Después de tirar de las cuerdas con los dedos i-m-a, relaja ligeramente la presión de la mano izquierda sobre el mástil o vuelve a apoyar los dedos derechos sobre las cuerdas para silenciar el acorde de golpe. Ese silencio breve le da el 'swing' brasileño."
+      }
+    },
+    {
+      "id": "acordes-esenciales-maj7-m7-y-7",
+      "heading": "Cuatro acordes reales para estrenar el patrón hoy mismo",
+      "paragraphs": [
+        "La bossa nova suena inmediatamente reconocible en cuanto cambias las tríadas básicas (C, G, Am, F) por acordes cuatríadas con séptima mayor o menor. La buena noticia es que en el ukelele muchos de estos acordes son incluso más fáciles que los acordes básicos de guitarra.",
+        "Prueba esta progresión clásica de II - V - I en Do mayor (como en 'La chica de Ipanema' o 'Wave'): Dm7 (2-2-1-3) seguido de G7 (0-2-1-2) y resolviendo en Cmaj7 (0-0-0-2). Si quieres darle un aire aún más sofisticado, añade un A7 (0-1-0-0) al final para volver a empezar el ciclo."
+      ],
+      "bullets": [
+        "Cmaj7: 0-0-0-2 (solo un dedo en el segundo traste de la primera cuerda).",
+        "Dm7: 2-2-1-3 (la versión más llena de color y fácil de enlazar).",
+        "G7: 0-2-1-2 (tensión clásica que pide resolver en Do).",
+        "Fmaj7: 2-4-1-3 o la versión sencilla 2-0-1-0 para empezar."
+      ]
+    },
+    {
+      "id": "high-g-vs-low-g-para-bossa",
+      "heading": "¿Necesitas cuerda Low-G o sirve la afinación estándar High-G?",
+      "paragraphs": [
+        "Puedes tocar bossa nova perfectamente con un ukelele en afinación estándar reentrante (High-G). En ese caso, el truco está en usar la 3.ª cuerda (Do) como bajo principal en la mayoría de acordes, o pulsar suavemente la 4.ª cuerda para que el contraste rítmico siga funcionando aunque sea aguda.",
+        "Sin embargo, si te enamoras del género, montar una 4.ª cuerda entorchada Low-G (una octava más grave) transforma el instrumento. De repente el pulgar tiene un auténtico bajo real en todas las posiciones y puedes alternar entre la 4.ª y la 3.ª cuerda en los tiempos 1 y 3, acercándote muchísimo al sonido de la guitarra brasileña."
+      ]
+    },
+    {
+      "id": "como-practicar-lentamente-sin-perderse",
+      "heading": "Método en 3 fases para coordinar pulgar y dedos",
+      "paragraphs": [
+        "Intentar juntar el pulgar constante y el bloque sincopado desde el primer minuto suele provocar bloqueos mentales. Divide el aprendizaje en tres bloques de tres minutos cada uno a un tempo muy cómodo de 70 BPM.",
+        "Primero, toca solo el pulgar en los tiempos 1 y 3 durante un minuto sobre el acorde Cmaj7 (0-0-0-2). Segundo, olvida el pulgar y canta en voz alta el ritmo de los dedos ('1 - 2 - y3 - y4 / 2 - 3'). Tercero, une ambas partes muy despacio hasta que el pulgar funcione en piloto automático como el bombo de una batería."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la velocidad (BPM) ideal para tocar bossa nova?",
+      "answer": "La mayoría de temas clásicos de João Gilberto o Tom Jobim se mueven entre 110 y 135 BPM, pero debes empezar a practicar el patrón entre 65 y 80 BPM para asegurar que las síncopas caen exactamente en la mitad del pulso."
+    },
+    {
+      "question": "¿Qué tamaño de ukelele suena mejor para bossa nova?",
+      "answer": "Los ukeleles Concierto y Tenor (especialmente en caoba o cedro) ofrecen el mejor equilibrio entre comodidad para acordes con cejilla y calidez de medios. El Barítono (D-G-B-E) también es fantástico por su registro grave."
+    },
+    {
+      "question": "¿Puedo tocar bossa nova rasgueando con el pulgar?",
+      "answer": "Sí, aunque pierde parte de la limpieza contrapuntística, puedes adaptar el ritmo haciendo rasgueos muy suaves con la yema del pulgar en los tiempos del bajo y pellizcando hacia arriba con índice y medio en las síncopas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

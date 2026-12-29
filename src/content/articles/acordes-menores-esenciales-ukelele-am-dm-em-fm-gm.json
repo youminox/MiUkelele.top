@@ -1,0 +1,187 @@
+{
+  "id": 110,
+  "slug": "acordes-menores-esenciales-ukelele-am-dm-em-fm-gm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Acordes menores esenciales en ukelele (Am, Dm, Em, Fm, Gm)",
+  "metaDescription": "Digitaciones claras con cifrado latino y americano, secuencias emotivas comunes y consejos para no mutear la primera cuerda.",
+  "primaryKeyword": "acordes menores ukelele",
+  "secondaryKeywords": [
+    "acordes menores ukelele paso a paso",
+    "acordes menores ukelele principiantes",
+    "guia acordes menores ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"acordes menores ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier madera",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cinco acordes menores esenciales en ukelele con afinación estándar G-C-E-A son Am (La menor: 2-0-0-0), Dm (Re menor: 2-2-1-0), Em (Mi menor: 0-4-3-2), Fm (Fa menor: 1-0-1-3) y Gm (Sol menor: 0-2-3-1). Dominar sus digitaciones y el arco de los dedos evita que las yemas rocen y silencien la primera cuerda al aire, abriendo cientos de canciones pop, folk y boleros.",
+  "comparisonTable": {
+    "caption": "Tabla de digitaciones de los 5 acordes menores esenciales (de 4ª a 1ª cuerda: G-C-E-A)",
+    "headers": [
+      "Acorde (Americano / Latino)",
+      "Trastes (4ª-3ª-2ª-1ª)",
+      "Dedos recomendados (1=Índice, 2=Medio, 3=Anular, 4=Meñique)",
+      "Notas que lo forman",
+      "Dificultad"
+    ],
+    "rows": [
+      [
+        "Am / Lam",
+        "2 - 0 - 0 - 0",
+        "Dedo 2 en traste 2 de la 4ª cuerda",
+        "La - Do - Mi",
+        "Muy fácil (1 dedo)"
+      ],
+      [
+        "Dm / Rem",
+        "2 - 2 - 1 - 0",
+        "Dedo 2 en 4ª (t.2), Dedo 3 en 3ª (t.2), Dedo 1 en 2ª (t.1)",
+        "Re - Fa - La",
+        "Fácil / Media"
+      ],
+      [
+        "Em / Mim",
+        "0 - 4 - 3 - 2",
+        "Dedo 1 en 1ª (t.2), Dedo 2 en 2ª (t.3), Dedo 3 en 3ª (t.4)",
+        "Mi - Sol - Si",
+        "Media (escalera)"
+      ],
+      [
+        "Fm / Fam",
+        "1 - 0 - 1 - 3",
+        "Dedo 1 en 4ª (t.1), Dedo 2 en 2ª (t.1), Dedo 4 en 1ª (t.3)",
+        "Fa - Lab - Do",
+        "Media (apertura)"
+      ],
+      [
+        "Gm / Solm",
+        "0 - 2 - 3 - 1",
+        "Dedo 1 en 1ª (t.1), Dedo 2 en 3ª (t.2), Dedo 3 en 2ª (t.3)",
+        "Sol - Sib - Re",
+        "Media"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cordoba 15CM Ukelele Concierto",
+      "badge": "Espacio extra para dedos en acordes cerrados",
+      "bestFor": "Practicar acordes de tres dedos como Dm, Em o Gm sin que los dedos choquen entre sí en los primeros trastes",
+      "sizeSpec": "Concierto 23\" (escala 375 mm)",
+      "woodSpec": "Caoba laminada con acabado satinado y roseta de abulón",
+      "tuningSpec": "G-C-E-A (cuerdas Aquila New Nylgut)",
+      "scaleSpec": "Ancho de cejuela de 35 mm con 18 trastes",
+      "priceRange": "110 – 135 € / $109 – $129",
+      "keySpecs": [
+        "Escala concierto más amplia que un soprano para digitaciones cómodas",
+        "Mástil de perfil en C suave que facilita arquear los dedos",
+        "Clavijas cromadas estables con botones perlados",
+        "Binding color crema en cuerpo y diapasón"
+      ],
+      "pros": [
+        "Evita que el dedo medio y el anular se amontonen al pulsar Dm o Em",
+        "Tono cálido y equilibrado ideal para progresiones menores"
+      ],
+      "cons": [
+        "No incluye funda acolchada en la versión básica (sí en el pack 15CM-E o kit)",
+        "Un poco más largo de transportar que un soprano"
+      ],
+      "analysis": "Cuando pasas de acordes de un solo dedo como Am a digitaciones de tres dedos como Dm (2-2-1-0) o Gm (0-2-3-1), un ukelele soprano muy estrecho puede hacer que tus yemas tropiecen y apaguen las cuerdas vecinas. El tamaño concierto del Cordoba 15CM te da unos milímetros extra entre el primer y tercer traste que facilitan colocar los dedos en ángulo recto sobre el diapasón y lograr que todas las notas suenen limpias desde el primer día.",
+      "queryES": "Cordoba 15CM ukelele concierto",
+      "queryUS": "Cordoba 15CM concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-sonora-y-teorica-entre-acorde-mayor-y-menor",
+      "heading": "Qué convierte a un acorde en menor y cómo se nota al oído",
+      "paragraphs": [
+        "Mientras que los acordes mayores (C, F, G) transmiten sensación luminosa, abierta y estable, los acordes menores aportan un matiz melancólico, íntimo o dramático. La diferencia matemática es mínima: basta con bajar medio tono (un solo traste hacia el clavijero) la tercera nota de la tríada.",
+        "Por ejemplo, un La mayor (A: 2-1-0-0) tiene la nota Do# en la 3ª cuerda, traste 1. Si levantas ese dedo para dejar la cuerda al aire (Do natural), obtienes inmediatamente un La menor (Am: 2-0-0-0). Entender este truco visual de bajar un traste la tercera te ayudará a memorizar las formas sin depender siempre de diagramas."
+      ],
+      "callout": {
+        "label": "Cifrado latino vs americano",
+        "text": "En partituras en español verás 'Lam' o 'LAm' (La menor), que equivale exactamente a 'Am' en cifrado internacional. La 'm' minúscula siempre indica menor."
+      }
+    },
+    {
+      "id": "como-colocar-am-dm-em-sin-apagar-cuerdas",
+      "heading": "Paso a paso: Am, Dm y Em sin silenciar la primera cuerda",
+      "paragraphs": [
+        "El acorde de Am (2-0-0-0) es el punto de partida perfecto: pulsa con el dedo corazón (dedo 2) la 4ª cuerda en el traste 2. Usar el dedo corazón en lugar del índice te deja el dedo 1 libre para pasar en un instante a Fa mayor (F: 2-0-1-0) o a Re menor (Dm).",
+        "Para el Dm (2-2-1-0), el error clásico es tumbar la falange del dedo 1 (situado en la 2ª cuerda, traste 1) y apagar sin querer la 1ª cuerda al aire (La). La solución consiste en girar ligeramente el codo hacia tu cuerpo y apoyar la yema verticalmente justo detrás de la barrita metálica del traste. En el Em (0-4-3-2), dibuja una escalera diagonal con los dedos 1, 2 y 3 desde el traste 2 de la 1ª cuerda hasta el traste 4 de la 3ª cuerda."
+      ]
+    },
+    {
+      "id": "trucos-para-fm-y-gm-sin-tension-en-la-muneca",
+      "heading": "Cómo dominar Fm y Gm sin forzar la muñeca",
+      "paragraphs": [
+        "Fa menor (Fm: 1-0-1-3) suele intimidar al principio porque exige abrir la mano entre el traste 1 y el traste 3. Coloca el dedo índice en la 4ª cuerda (traste 1), el dedo medio en la 2ª cuerda (traste 1) y estira el meñique (dedo 4) hasta el traste 3 de la 1ª cuerda. Si intentas usar el anular en lugar del meñique, la muñeca se girará en exceso y perderás fuerza.",
+        "En Sol menor (Gm: 0-2-3-1), la forma recuerda a un triángulo invertido: índice en 1ª cuerda traste 1, corazón en 3ª cuerda traste 2 y anular en 2ª cuerda traste 3. Si vienes de tocar la guitarra, te resultará familiar porque reproduce exactamente la misma postura que un Re menor (Dm) en guitarra."
+      ],
+      "bullets": [
+        "Baja el pulgar izquierdo detrás del centro del mástil al poner Fm o Gm; nunca lo dejes asomando por encima del borde superior.",
+        "Comprueba cuerda por cuerda (arpegio lento) antes de rasguear para detectar qué dedo está rozando una cuerda vecina.",
+        "Si un traste suena zumbón o apagado, acerca el dedo unos milímetros hacia la barrita metálica derecha del traste."
+      ]
+    },
+    {
+      "id": "progresiones-famosas-con-acordes-menores",
+      "heading": "4 progresiones emotivas para practicar hoy mismo",
+      "paragraphs": [
+        "Memorizar acordes sueltos sirve de poco si no los enlazas dentro de un pulso musical. Empieza con un rasgueo sencillo hacia abajo (4 tiempos por acorde) a 70 BPM usando estas secuencias muy habituales en música pop, rock acústico y boleros:",
+        "La más universal es la progresión en Do mayor que introduce Am y Em: C – G – Am – F (o con puente menor: C – Em – Am – F). Si quieres un ambiente puramente melancólico en tonalidad menor, prueba Am – F – C – G, o bien la cadencia clásica en Re menor: Dm – Gm – A7 – Dm, donde notarás la tensión dramática que resuelve al volver a Dm."
+      ]
+    },
+    {
+      "id": "que-hacer-cuando-un-acorde-menor-trastea",
+      "heading": "Por qué a veces suena metálico o apagado al cambiar rápido",
+      "paragraphs": [
+        "Cuando pasas de Am a Em o de F a Fm a velocidad real, es normal que durante las primeras semanas la 4ª o la 1ª cuerda suenen sordas. Casi siempre ocurre porque levantamos todos los dedos a la vez y los posamos de golpe en desorden.",
+        "Practica la técnica del «dedo guía»: por ejemplo, para pasar de F (2-0-1-0) a Dm (2-2-1-0), no levantes el dedo 2 de la 4ª cuerda ni el dedo 1 de la 2ª cuerda; déjalos quietos en su sitio y solo añade el anular en el traste 2 de la 3ª cuerda. Aprovechar dedos comunes reduce a la mitad el esfuerzo de coordinación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la forma más fácil de tocar Em si me cuesta la escalera 0-4-3-2?",
+      "answer": "Si te resulta difícil al principio, puedes tocar Em7 (0-2-0-2) que solo usa dos dedos y funciona muy bien como sustituto en la mayoría de canciones pop, mientras vas entrenando la apertura para el Em completo."
+    },
+    {
+      "question": "¿Por qué en algunos cancioneros Fm aparece como 1-0-1-0?",
+      "answer": "La postura 1-0-1-0 corresponde en realidad a un Fm6 (añade la nota La al aire), no a un Fm puro. Suena muy bien en jazz o bossa nova, pero en canciones pop estándar el Fm limpio requiere pisar el traste 3 de la primera cuerda (1-0-1-3)."
+    },
+    {
+      "question": "¿Sirven estos mismos diagramas para ukelele barítono?",
+      "answer": "No con el mismo nombre de acorde. El barítono se afina D-G-B-E (como las 4 primeras cuerdas de la guitarra), así que las digitaciones cambian: por ejemplo, la forma 2-2-1-0 de Dm en soprano suena como un Am en barítono."
+    },
+    {
+      "question": "¿Es mejor practicar estos acordes en un soprano o en un concierto?",
+      "answer": "Ambos son válidos y usan exactamente las mismas digitaciones. Sin embargo, si tienes dedos medianos o anchos, la escala concierto (380 mm) ofrece trastes ligeramente más anchos que facilitan Dm, Em y Gm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

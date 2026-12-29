@@ -1,0 +1,164 @@
+{
+  "id": 232,
+  "slug": "como-quitar-cuerdas-viejas-sin-danar-puente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Cómo retirar cuerdas viejas del ukelele sin rayar la tapa ni soltar la selleta",
+  "metaDescription": "Por qué conviene cambiarlas de una en una o sujetar la selleta suelta y proteger el barniz con un paño bajo el puente.",
+  "primaryKeyword": "quitar cuerdas ukelele sin rayar",
+  "secondaryKeywords": [
+    "quitar cuerdas ukelele sin rayar paso a paso",
+    "quitar cuerdas ukelele sin rayar principiantes",
+    "guia quitar cuerdas ukelele sin rayar"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"quitar cuerdas ukelele sin rayar\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Cualquier acabado (mate o brillo)",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Mantenimiento básico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar las cuerdas viejas del ukelele sin rayar la tapa ni perder la posición de la selleta, destensa primero cada cuerda por completo desde la clavija antes de cortarla, coloca un paño suave detrás del puente para proteger el barniz y cámbialas de una en una si no necesitas limpiar el diapasón. Así mantienes la tensión del mástil y evitas que la selleta suelta caiga y se pierda o se coloque al revés.",
+  "comparisonTable": {
+    "caption": "Método de retirada de cuerdas según el tipo de puente de tu ukelele",
+    "headers": [
+      "Tipo de puente",
+      "Cómo sale la cuerda",
+      "Riesgo principal",
+      "Solución preventiva"
+    ],
+    "rows": [
+      [
+        "Puente de ranura (Slotted / Tie-bar)",
+        "Deslizar el nudo hacia arriba tras destensar",
+        "Arañar la tapa al tirar del nudo duro",
+        "Poner paño de microfibra tras el puente"
+      ],
+      [
+        "Puente clásico (agujeros pasantes)",
+        "Empujar la cuerda hacia atrás para deshacer el lazo",
+        "Latigazo de la punta contra el barniz",
+        "Sujetar la punta al sacarla y cortar al ras"
+      ],
+      [
+        "Puente con pines (Bridge pins)",
+        "Extraer el pin verticalmente con extractor",
+        "Marcar la madera usando alicates metálicos",
+        "Usar extractor plástico de manivela"
+      ],
+      [
+        "Puente con selleta flotante o suelta",
+        "Cualquier sistema anterior",
+        "Que la selleta caiga y se invierta su orientación",
+        "Cambiar de 1 en 1 o marcar el lado de la 1.ª cuerda"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario Pro-Winder (Manivela y cortacuerdas)",
+      "badge": "Herramienta 3 en 1",
+      "bestFor": "Destensar rápido, extraer pines sin marcar el puente y cortar sobrantes limpio",
+      "sizeSpec": "Universal para ukelele, guitarra acústica y clásica",
+      "woodSpec": "Polímero de alta resistencia con cabezal recubierto",
+      "tuningSpec": "Compatible con todo tipo de clavijeros abiertos y sellados",
+      "scaleSpec": "Tamaño compacto de bolsillo",
+      "priceRange": "12 – 16 € / $14",
+      "keySpecs": [
+        "Bobinador de clavijas ergonómico que ahorra la mitad de tiempo al destensar",
+        "Cortacuerdas de acero templado integrado en el mango",
+        "Extractor de pines moldeado para puentes con tapones",
+        "Diseño ergonómico que no raya la madera de la pala"
+      ],
+      "pros": [
+        "Sustituye a tres herramientas distintas dentro de la funda",
+        "Corta cuerdas de nailon, fluorocarbono y entorchadas sin deshilachar",
+        "Evita usar alicates metálicos peligrosos cerca del puente"
+      ],
+      "cons": [
+        "La boca del bobinador es un poco holgada en clavijas mini de soprano, aunque gira bien",
+        "Algo más caro que una manivela básica de plástico simple"
+      ],
+      "analysis": "Muchos arañazos accidentales en la tapa del ukelele ocurren por usar tijeras de cocina, cortaúñas o alicates de ferretería para quitar las cuerdas viejas. El D'Addario Pro-Winder reúne en una sola pieza segura todo lo que necesitas: una manivela para destensar las cuatro cuerdas en segundos sin cansar la muñeca, un extractor de pines redondeado que no muerde la madera del puente y un cortacuerdas preciso que deja un corte limpio. Es una inversión única de unos 14 euros que dura toda la vida y cabe en cualquier bolsillo lateral de la funda.",
+      "queryES": "DAddario Pro Winder cortacuerdas",
+      "queryUS": "DAddario Pro Winder string cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nunca-cortar-cuerdas-en-tension",
+      "heading": "Por qué nunca debes cortar una cuerda mientras está tensa",
+      "paragraphs": [
+        "Aunque las cuerdas de nailon o Nylgut tienen menos tensión que las de acero de una guitarra acústica, siguen acumulando entre 3 y 4 kilos de tiro por cuerda. Si metes unas tijeras sobre el traste 12 con la cuerda afinada, el latigazo instantáneo puede golpear la tapa de madera blanda (como el abeto o el cedro) y dejar una abolladura permanente.",
+        "Además, soltar la tensión de golpe en los cuatro puntos a la vez somete al puente pegado a un cambio brusco de estrés mecánico. Gira siempre las clavijas hasta que cada cuerda quede completamente floja y ondulada antes de tocarla con un cortacuerdas."
+      ],
+      "callout": {
+        "label": "Protección de emergencia",
+        "text": "Coloca un paño de microfibra doblado o un trozo de cartulina fina justo detrás del puente (entre la madera de la tapa y el borde del puente) antes de sacar los nudos viejos. Si la punta de la cuerda resbala, golpeará la tela y no el barniz."
+      }
+    },
+    {
+      "id": "cambio-de-una-en-una-vs-todas",
+      "heading": "¿Conviene quitar las cuatro cuerdas a la vez o cambiarlas de una en una?",
+      "paragraphs": [
+        "Si tu objetivo es simplemente renovar las cuerdas viejas y tu diapasón está limpio, cambiarlas de una en una es el método más seguro para principiantes. Al mantener siempre tres cuerdas tensas, la selleta (esa barrita blanca de hueso o plástico sobre el puente) queda sujeta en su sitio y no corre riesgo de caerse al suelo.",
+        "Solo debes quitar las cuatro cuerdas a la vez cuando quieras limpiar a fondo la suciedad acumulada junto a los trastes o hidratar un diapasón reseco de palosanto o nogal con aceite específico. En ese caso, presta máxima atención a la selleta."
+      ],
+      "bullets": [
+        "Método 1 a 1: ideal para cambios rápidos, protege la selleta y mantiene la cejuela en su sitio.",
+        "Método completo (quitar las 4): necesario para limpiar el diapasón y pulir trastes oxidados.",
+        "En ambos casos, destensa primero con calma antes de deshacer los nudos."
+      ]
+    },
+    {
+      "id": "cuidado-con-la-selleta-y-cejuela",
+      "heading": "El peligro oculto: la selleta suelta y su orientación compensada",
+      "paragraphs": [
+        "En el 95 % de los ukeleles del mercado, la selleta del puente no está pegada con cola; se mantiene encajada en su ranura únicamente por la presión vertical que ejercen las cuerdas desde arriba. En cuanto aflojas las cuatro cuerdas, la selleta puede deslizarse fuera si inclinas el instrumento.",
+        "Lo más importante es recordar su orientación exacta antes de sacarla: muchas selletas modernas tienen un pequeño rebaje o inclinación compensada en la segunda cuerda (Mi) para mejorar la afinación. Si la vuelves a colocar girada 180 grados, el ukelele empezará a desafinar al pisar trastes altos. Haz una foto rápida con el móvil o marca con lápiz suave el lado que apunta hacia la primera cuerda."
+      ]
+    },
+    {
+      "id": "como-deshacer-nudos-duros-puente",
+      "heading": "Cómo sacar nudos apretados en el puente sin forzar la madera",
+      "paragraphs": [
+        "Tras meses de uso, el nailon o el Nylgut se aplasta formando un nudo compacto que parece soldado al puente. Nunca hagas palanca con un destornillador o tijeras apoyándote sobre la tapa armónica.",
+        "En puentes de ranura (tie-bar), basta con destensar la cuerda, empujar un par de centímetros desde el diapasón hacia el puente para crear holgura y levantar el nudo hacia arriba con las yemas de los dedos. Si está muy encajado en un puente de agujeros pasantes, corta la cuerda por encima de la boca, tira suavemente desde el lado del nudo y deslízala hacia atrás."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede romper el mástil si quito las cuatro cuerdas a la vez?",
+      "answer": "No, un ukelele no sufre ningún daño estructural por estar sin cuerdas durante 15 o 30 minutos mientras limpias el diapasón. El único cuidado necesario es no perder la selleta suelta."
+    },
+    {
+      "question": "¿Qué hago si la selleta se me ha caído y no sé de qué lado iba?",
+      "answer": "Observa la parte superior de la selleta: suele tener una pendiente inclinada hacia atrás (hacia la parte trasera del puente) o una muesca compensada en una de las cuerdas centrales (la 2.ª cuerda, E). Además, la base puede tener una ligera marca de desgaste que coincide con la ranura."
+    },
+    {
+      "question": "¿Puedo reutilizar las cuerdas viejas que acabo de quitar?",
+      "answer": "No es recomendable porque la zona donde pisabas los trastes y donde estaba enrollada en la clavija ya está deformada y fatigada, lo que provoca problemas de afinación y roturas rápidas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

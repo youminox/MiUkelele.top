@@ -1,0 +1,176 @@
+{
+  "id": 168,
+  "slug": "puedo-poner-cuerdas-guitarra-clasica-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "¿Puedo poner cuerdas de guitarra clásica en un ukelele? Equivalencias reales",
+  "metaDescription": "Qué cuerdas de guitarra clásica coinciden en tensión con un tenor o barítono y por qué nunca debes montar cuerdas metálicas acústicas.",
+  "primaryKeyword": "cuerdas de guitarra en ukelele",
+  "secondaryKeywords": [
+    "cuerdas de guitarra en ukelele paso a paso",
+    "cuerdas de guitarra en ukelele principiantes",
+    "guia cuerdas de guitarra en ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"cuerdas de guitarra en ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "D'Addario EJ45 Pro-Arte",
+    "D'Addario EJ88T"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Tenor y Barítono (compatibles con reservas)",
+    "wood": "Solo cuerdas de nailon clásica (NUNCA acero acústico)",
+    "tuning": "G-C-E-A o D-G-B-E",
+    "level": "Intermedio / Bricolaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes usar las cuatro primeras cuerdas de un juego de guitarra clásica de nailon en un ukelele barítono (afinado en D-G-B-E) e incluso adaptar la 1ª, 2ª y 3ª de clásica en un ukelele tenor como emergencia. En cambio, está terminantemente prohibido montar cuerdas metálicas de guitarra acústica o eléctrica en un ukelele de madera tradicional: multiplican la tracción por tres y arrancan el puente.",
+  "comparisonTable": {
+    "caption": "Equivalencias reales entre cuerdas de guitarra clásica (tensión normal) y ukelele",
+    "headers": [
+      "Cuerda de Guitarra Clásica",
+      "Calibre típico (pulgadas)",
+      "Equivalencia en Barítono (D-G-B-E)",
+      "Equivalencia en Tenor (G-C-E-A)",
+      "Viabilidad real"
+    ],
+    "rows": [
+      [
+        "1ª cuerda (Mi4 / E4)",
+        ".028\"",
+        "1ª cuerda (Mi4 / E4)",
+        "1ª (La4) o 4ª (Sol4)",
+        "Totalmente viable en Barítono; alta tensión en Tenor"
+      ],
+      [
+        "2ª cuerda (Si3 / B3)",
+        ".032\"",
+        "2ª cuerda (Si3 / B3)",
+        "3ª cuerda (Do4)",
+        "Viable en Barítono y Tenor"
+      ],
+      [
+        "3ª cuerda (Sol3 / G3)",
+        ".040\"",
+        "3ª cuerda (Sol3 / G3)",
+        "2ª (Mi4) -> demasiado gruesa",
+        "Viable en Barítono; no sirve para la 2ª de Tenor"
+      ],
+      [
+        "4ª cuerda (Re3 / D3 entorchada)",
+        ".029\" (entorchada)",
+        "4ª cuerda (Re3 / D3)",
+        "4ª Low G (Sol3) -> queda floja",
+        "Perfecta en Barítono; aceptable en Tenor Low G"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario EJ88T Nyltech Tenor (o EJ88B Barítono)",
+      "badge": "Alternativa calibrada específica para ukelele",
+      "bestFor": "Evitar experimentos de tensión y obtener la entonación exacta sin recortar cuerdas de guitarra",
+      "sizeSpec": "Específicas para Tenor (432 mm) o Barítono (510 mm)",
+      "woodSpec": "Nyltech (mezcla patentada desarrollada junto a Aquila)",
+      "tuningSpec": "G-C-E-A (EJ88T) o D-G-B-E (EJ88B)",
+      "scaleSpec": "Calibres precisos (.024 - .030 - .036 - .026 en Tenor)",
+      "priceRange": "9 – 13 € / $9 – $12",
+      "keySpecs": [
+        "Tensión calculada exactamente para la longitud de escala del ukelele",
+        "Superficie rectificada de alta precisión para evitar falsos armónicos",
+        "Tono cálido y percusivo superior al nailon simple de guitarra",
+        "Longitud justa sin desperdicio de material"
+      ],
+      "pros": [
+        "Cuestan prácticamente lo mismo que un juego de guitarra clásica",
+        "No sobrecargan las ranuras de la cejuela ni el puente",
+        "Afinación más estable y mejor octavación en trastes altos"
+      ],
+      "cons": [
+        "No sirven para un apuro si solo tienes una tienda de guitarras cerca",
+        "Las versiones Barítono tienen menos stock en tiendas pequeñas"
+      ],
+      "analysis": "Aunque conocer las equivalencias con cuerdas de guitarra clásica te saca de un apuro en mitad de una gira o en un pueblo sin repuestos específicos, usar un juego calibrado como los D'Addario Nyltech (EJ88T para tenor o EJ88B para barítono) sigue siendo la opción más saludable para tu instrumento. Cuestan prácticamente lo mismo que unas cuerdas D'Addario EJ45 de guitarra clásica, pero evitan tener que limar las ranuras de la cejuela y aseguran que la tensión sobre la tapa armónica se mantenga dentro de los 18 a 22 kg recomendados por el fabricante.",
+      "queryES": "D'Addario EJ88T cuerdas ukelele tenor",
+      "queryUS": "D'Addario EJ88T Nyltech tenor ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-nunca-cuerdas-acero",
+      "heading": "La regla inquebrantable: nunca pongas cuerdas de guitarra acústica o eléctrica",
+      "paragraphs": [
+        "Antes de hablar de equivalencias, hay una advertencia crítica de lutería: si alguien te ofrece cuerdas metálicas de guitarra acústica (bronce/fósforo) o guitarra eléctrica (acero niquelado) para tu ukelele tradicional, recházalas de inmediato. Un ukelele acústico de madera no tiene alma de acero ajustable dentro del mástil ni varetaje reforzado para soportar carga metálica.",
+        "Mientras cuatro cuerdas de nailon en un ukelele ejercen una tracción total de entre 16 y 24 kilogramos, cuatro cuerdas finas de acero equivalentes pueden superar fácilmente los 45 a 60 kilogramos de tensión. El resultado en cuestión de días (o minutos) es el arqueamiento irreversible del mástil, el despegue del puente de madera o el hundimiento de la tapa armónica."
+      ],
+      "callout": {
+        "label": "Única excepción",
+        "text": "Solo los ukeleles eléctricos de cuerpo sólido con pastillas magnéticas (como el Flight Pathfinder o Flight Centurion) o los pocos modelos híbridos diseñados explícitamente para ello admiten cuerdas metálicas de guitarra eléctrica."
+      }
+    },
+    {
+      "id": "caso-ukelele-baritono-compatibilidad-total",
+      "heading": "Ukelele Barítono (D-G-B-E): compatibilidad casi del 100%",
+      "paragraphs": [
+        "Si tocas un ukelele barítono, estás de suerte. Su afinación estándar (Re-Sol-Si-Mi / D3-G3-B3-E4) coincide nota por nota y octava por octava con las cuatro cuerdas más agudas de una guitarra clásica española. Por eso, las cuerdas 1ª, 2ª, 3ª y 4ª de un juego de guitarra clásica de tensión normal (como unas D'Addario EJ45 o Savarez 500CR) funcionan sorprendentemente bien.",
+        "El único matiz técnico es la longitud de escala: una guitarra clásica mide unos 650 mm entre cejuela y puente, mientras que un ukelele barítono mide entre 480 y 510 mm. Al ser la escala más corta, una cuerda de guitarra clásica de 'tensión normal' se sentirá ligeramente más blanda en el barítono; por ello muchos lutieres prefieren usar juegos de guitarra clásica de 'tensión alta' (Hard Tension) cuando adaptan cuerdas al barítono."
+      ]
+    },
+    {
+      "id": "caso-soprano-concierto-y-tenor",
+      "heading": "Qué pasa si intentas adaptarlas a un soprano, concierto o tenor",
+      "paragraphs": [
+        "En un ukelele afinado en G-C-E-A (soprano, concierto o tenor), la historia cambia porque las notas están una cuarta justa más agudas que las de la guitarra clásica. Si tomas la 1ª cuerda de guitarra (.028\", afinada originalmente en Mi4) y la subes cinco semitonos hasta La4 en un ukelele tenor, la tensión se dispara y la cuerda puede quedar rígida o incluso romperse.",
+        "Sin embargo, como solución de emergencia en un concierto si se te rompe la 3ª cuerda (Do4) o la 4ª Low G (Sol3), puedes recurrir a la caja de guitarra clásica:"
+      ],
+      "bullets": [
+        "Para la 3ª cuerda (Do4): la 2ª cuerda de guitarra clásica (.032\") afinada un semitono arriba (de Si3 a Do4) funciona con una tensión muy natural.",
+        "Para la 4ª cuerda en Low G (Sol3): la 3ª cuerda de nailon grueso (.040\") o la 4ª entorchada de guitarra (.029\" en Re3 subida a Sol3, aunque aquí la entorchada sufrirá más) puede sacarte del apuro.",
+        "Para Soprano y Concierto: al tener escalas muy cortas (345–381 mm), los calibres de guitarra resultan excesivamente gruesos y pierden brillo, sonando apagados y gomosos."
+      ]
+    },
+    {
+      "id": "problema-ranuras-cejuela-y-nudos",
+      "heading": "Problemas ocultos: ranuras de la cejuela y entonación",
+      "paragraphs": [
+        "Incluso cuando las notas coinciden, existe un obstáculo físico que muchos pasan por alto: el grosor del surco de la cejuela. Un ukelele soprano o concierto tiene ranuras talladas para calibres de .024\" a .036\". Si intentas encajar a la fuerza una cuerda de guitarra de .040\", quedará pellizcada en la cejuela, provocando chasquidos al afinar y empeorando la afinación en los primeros trastes.",
+        "Por último, recuerda que las cuerdas de nailon de guitarra clásica vienen sin bolita y con una longitud de casi un metro. Al instalarlas en un ukelele, corta el sobrante dejando unos 4–5 cm para dar vueltas en el clavijero, pero nunca limes la cejuela de tu ukelele para adaptar una cuerda de emergencia si luego planeas volver a sus cuerdas originales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar la 5ª y 6ª cuerda de una guitarra clásica en un ukelele?",
+      "answer": "No. La 5ª (La2) y la 6ª (Mi2) de guitarra clásica son bordones demasiado gruesos para las ranuras de la cejuela y los agujeros del puente de cualquier ukelele, y a esa tensión sonarían completamente flojas o destruirían la entonación."
+    },
+    {
+      "question": "¿Las cuerdas de guitarra clásica suenan igual de bien que las de ukelele en un barítono?",
+      "answer": "Suenan muy bien y de hecho muchos guitarristas clásicos que tocan ukelele barítono las prefieren porque ofrecen un tono más dulce y menos brillante que el Nylgut, además de estar disponibles en cualquier tienda de música del mundo."
+    },
+    {
+      "question": "¿Qué pasa si pongo cuerdas de nailon de guitarra en un ukelele soprano?",
+      "answer": "No romperás el ukelele (porque el nailon tiene poca tensión en una escala de 345 mm), pero el grosor excesivo respecto a la corta longitud vibrante hará que el ukelele suene apagado, sordo y con problemas de afinación al pisar los trastes."
+    },
+    {
+      "question": "¿Puedo usar cuerdas de guitalele en un ukelele tenor?",
+      "answer": "Un guitalele tiene 6 cuerdas afinadas en A-D-G-C-E-A (escala de ~433 mm, prácticamente igual que un tenor). Sus cuatro cuerdas más agudas (D-G-C-E-A -> concretamente G-C-E-A) coinciden exactamente en afinación y escala con un ukelele tenor Low G, así que sí son compatibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": 158,
+  "slug": "tecnica-cejilla-barre-chords-ukelele-limpia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Técnica de cejilla (barre chords) en ukelele limpia y sin fatiga",
+  "metaDescription": "Posición baja del pulgar trasero, uso del canto óseo lateral del índice y efecto palanca del brazo derecho para evitar trasteos.",
+  "primaryKeyword": "como hacer cejilla ukelele",
+  "secondaryKeywords": [
+    "como hacer cejilla ukelele paso a paso",
+    "como hacer cejilla ukelele principiantes",
+    "guia como hacer cejilla ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como hacer cejilla ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Técnica de mano izquierda y ergonomía",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer una cejilla (barre chord) limpia y sin dolor en el ukelele, no aprietes solo con la pinza de los dedos: baja el pulgar por detrás del mástil frente al dedo medio, gira ligeramente el índice hacia su canto lateral más duro (el lado del pulgar), colócalo justo detrás de la varilla del traste y ayuda tirando suavemente del mástil hacia ti con el efecto palanca del brazo derecho.",
+  "comparisonTable": {
+    "caption": "Acordes con cejilla esenciales en ukelele (cifrado americano y latino)",
+    "headers": [
+      "Acorde",
+      "Traste de la cejilla",
+      "Cuerdas pisadas (4ª-3ª-2ª-1ª)",
+      "Dificultad",
+      "Consejo clave de limpieza"
+    ],
+    "rows": [
+      [
+        "Bb (Sib)",
+        "Traste 1 (media cejilla en 2ª y 1ª)",
+        "3 - 2 - 1 - 1",
+        "Media",
+        "Inclina el índice ligeramente hacia el clavijero"
+      ],
+      [
+        "Bm (Sim)",
+        "Traste 2 (cejilla completa)",
+        "4 - 2 - 2 - 2",
+        "Media-Alta",
+        "Usa el anular en 4ª cuerda traste 4 sin encoger el índice"
+      ],
+      [
+        "B (Si mayor)",
+        "Traste 2 (media o completa)",
+        "4 - 3 - 2 - 2",
+        "Alta",
+        "Baja el pulgar al centro trasero del mástil"
+      ],
+      [
+        "Cm (Dom)",
+        "Traste 3 (media cejilla en 3ª, 2ª y 1ª)",
+        "0 - 3 - 3 - 3",
+        "Media",
+        "Deja la 4ª cuerda al aire si buscas cejilla parcial"
+      ],
+      [
+        "D (Re) con cejilla",
+        "Traste 2 (alternativa)",
+        "2 - 2 - 2 - 5",
+        "Media",
+        "Ideal para manos grandes que no caben en 2-2-2-0"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cordoba 15CM Ukelele Concierto",
+      "badge": "Mástil cómodo para cejillas",
+      "bestFor": "Quienes sufren haciendo cejillas en un soprano estrecho y buscan un mástil de concierto bien ajustado con acción cómoda",
+      "sizeSpec": "Concierto 23\" (escala 375 mm, 35 mm en cejuela)",
+      "woodSpec": "Caoba laminada con diapasón de pau ferro / palosanto suave",
+      "tuningSpec": "G-C-E-A con cuerdas Aquila",
+      "scaleSpec": "18 trastes y perfil de mástil en C muy manejable",
+      "priceRange": "105 – 125 € / $105 – $125",
+      "keySpecs": [
+        "Acción de fábrica equilibrada que facilita pisar el traste 1 (Bb) sin fatiga",
+        "Diapasón con bordes redondeados y trastes bien nivelados",
+        "Tamaño concierto con mayor espacio entre trastes que el soprano"
+      ],
+      "pros": [
+        "Muy cómodo para practicar Bb, Bm y Cm sin calambres en la mano",
+        "Sonido cálido y definido en todo el registro",
+        "Excelente control de calidad en cejuela y selleta"
+      ],
+      "cons": [
+        "No incluye funda en la versión estándar básica",
+        "Algo más caro que los kits de iniciación"
+      ],
+      "analysis": "Muchas veces el bloqueo con la cejilla no es solo falta de fuerza, sino luchar contra un mástil con cejuela altísima en un ukelele de 35 euros. Un concierto bien ajustado como el Cordoba 15CM ofrece el espacio justo entre los dedos para colocar el índice recto sin chocar con el anular, y una altura de cuerdas razonable en los primeros trastes para que el acorde de Bb (Sib) suene limpio desde los primeros días de práctica.",
+      "queryES": "cordoba 15cm ukelele concierto",
+      "queryUS": "Cordoba 15CM concert ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-trastea-cejilla",
+      "heading": "Por qué suena apagada o trastea la cejilla aunque aprietes fuerte",
+      "paragraphs": [
+        "Cuando empiezas a practicar acordes como Bb (Sib) o Bm (Sim), la reacción instintiva es apretar cada vez más fuerte con el dedo índice hasta que duele la base del pulgar. Sin embargo, si colocas la parte plana y blanda de la yema justo en mitad del espacio entre trastes, la carne se hunde entre las cuerdas y deja la 2ª o la 3ª cuerda muda.",
+        "La limpieza de una cejilla no depende de tener fuerza de tenaza, sino de tres palancas mecánicas: usar el borde rígido del dedo, acercarse al metal del traste y repartir el esfuerzo con el brazo derecho."
+      ]
+    },
+    {
+      "id": "canto-oseo-del-indice",
+      "heading": "1. Usa el canto óseo lateral del índice, nunca la parte blanda",
+      "paragraphs": [
+        "Estira tu dedo índice frente a ti y míralo por la cara interna: verás que justo en las articulaciones hay pliegues blandos donde la cuerda se esconde sin llegar a tocar el traste. Ahora gira ligeramente el dedo hacia el lado del pulgar (unos 20 a 30 grados hacia la pala del ukelele).",
+        "Ese lateral es mucho más recto, firme y óseo. Al apoyar ese canto lateral sobre las cuerdas —como si cortaras suavemente el diapasón— todas las cuerdas reciben presión uniforme con la mitad de fuerza muscular."
+      ]
+    },
+    {
+      "id": "posicion-pulgar-y-traste",
+      "heading": "2. Pulgar bajo detrás del mástil y dedo pegado a la varilla metálica",
+      "paragraphs": [
+        "Si asomas el pulgar por encima del diapasón como si agarraras un bate de béisbol, tu dedo índice pierde alcance y se dobla en arco. Baja el pulgar hasta la línea central trasera del mástil, aproximadamente a la altura del dedo medio o entre el índice y el medio.",
+        "A la vez, coloca la barra del índice lo más cerca posible de la varilla metálica del traste (sin subirse encima de ella). Cuanto más cerca del metal pises, menos distancia vertical debe bajar la cuerda para sonar nítida."
+      ],
+      "callout": {
+        "label": "Ejercicio de 2 minutos sin otros dedos",
+        "text": "Antes de intentar Bm o B completo, coloca solo el índice en el traste 2 cubriendo las 4 cuerdas. Pulsa cuerda por cuerda (4ª, 3ª, 2ª, 1ª). Si alguna suena muda, desliza el índice un milímetro arriba o abajo hasta encontrar el punto donde suenan las cuatro claras con la mínima presión."
+      }
+    },
+    {
+      "id": "efecto-palanca-brazo-derecho",
+      "heading": "3. El secreto sin esfuerzo: el efecto palanca del brazo derecho",
+      "paragraphs": [
+        "Aquí está el truco que cambia por completo la resistencia de tu mano izquierda: mientras tu antebrazo derecho abraza el cuerpo del ukelele contra tu pecho o costillas, ejerce una ligera presión hacia atrás sobre la caja del instrumento.",
+        "Por simple física de palanca, empujar el cuerpo del ukelele hacia tu torso proyecta el mástil ligeramente hacia delante contra tu dedo índice. De ese modo, el peso de tu brazo izquierdo tirando suavemente hacia ti hace el 60 % del trabajo sin que el pulgar tenga que apretar como una pinza."
+      ]
+    },
+    {
+      "id": "truco-bb-mayor-empezar",
+      "heading": "4. Cómo dominar el temido Bb (Sib) antes de pasar al Bm (Sim)",
+      "paragraphs": [
+        "El acorde de Bb (3-2-1-1) es la puerta de entrada a las cejillas porque solo requiere que el índice pise las dos cuerdas inferiores (2ª Mi y 1ª La) en el traste 1, que es precisamente la zona más dura junto a la cejuela. Si te cuesta, practica primero hacer la misma forma en el traste 3 (que corresponde al acorde de C mayor, 5-4-3-3), donde las cuerdas están mucho más blandas.",
+        "Una vez te suene limpio en el traste 3, ve bajando al traste 2 (B) y finalmente al traste 1 (Bb). Si tu ukelele tiene cuerdas muy viejas o una cejuela altísima en el traste 1, recuerda que pasar a cuerdas de fluorocarbono finas reduce muchísimo el esfuerzo necesario."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué me duele el músculo entre el pulgar y el índice al hacer cejillas?",
+      "answer": "Porque estás apretando en pinza usando solo la mano en lugar de bajar el pulgar al centro del mástil y usar el peso del brazo izquierdo combinado con el apoyo del brazo derecho."
+    },
+    {
+      "question": "¿Es más fácil hacer la cejilla en un ukelele soprano, concierto o tenor?",
+      "answer": "Suele resultar más cómoda en un concierto o tenor bien ajustado: tienen algo más de peso en la caja para hacer palanca estable y mayor espacio para acomodar los dedos medio y anular junto al índice."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda en salir limpia la cejilla de Bb o Bm?",
+      "answer": "Con 5 minutos diarios de práctica enfocada en el ángulo lateral del índice (sin forzar hasta el dolor), la mayoría de estudiantes consigue un sonido limpio en 2 a 4 semanas."
+    },
+    {
+      "question": "¿Puedo usar el dedo medio encima del índice para ayudar a apretar en Bm?",
+      "answer": "Sí, en Bm (4-2-2-2) el dedo medio queda libre y puedes apoyarlo suavemente encima del índice como refuerzo mientras el anular pisa la 4ª cuerda en el traste 4."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

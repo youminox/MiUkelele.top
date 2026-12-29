@@ -1,0 +1,197 @@
+{
+  "id": 53,
+  "slug": "cifrado-americano-a-latino-ukelele-tabla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "afinadores-cejillas",
+  "title": "Cifrado americano a latino en ukelele (C-D-E-F-G-A-B a Do-Re-Mi-Fa-Sol-La-Si)",
+  "metaDescription": "Tabla de conversión instantánea y trucos visuales para leer cancioneros internacionales sin confundir Si (B) con Si bemol (Bb).",
+  "primaryKeyword": "cifrado americano ukelele do re mi",
+  "secondaryKeywords": [
+    "cifrado americano ukelele do re mi paso a paso",
+    "cifrado americano ukelele do re mi principiantes",
+    "guia cifrado americano ukelele do re mi"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"cifrado americano ukelele do re mi\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Lectura universal de tablaturas",
+    "tuning": "G-C-E-A (Sol-Do-Mi-La)",
+    "level": "Principiante a Intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cifrado americano asigna las letras A-B-C-D-E-F-G a las notas del sistema latino empezando por La: A = La, B = Si, C = Do, D = Re, E = Mi, F = Fa y G = Sol. En ukelele estándar, las cuatro cuerdas al aire (G-C-E-A) equivalen exactamente a Sol-Do-Mi-La, y la letra minúscula 'm' indica acorde menor (como Am = La menor).",
+  "comparisonTable": {
+    "caption": "Tabla de conversión directa entre cifrado americano (anglosajón) y cifrado latino para ukelele",
+    "headers": [
+      "Cifrado americano",
+      "Nota / Acorde latino",
+      "Ejemplo en ukelele",
+      "Digitación rápida (4ª-3ª-2ª-1ª cuerda)"
+    ],
+    "rows": [
+      [
+        "C",
+        "Do (Do mayor)",
+        "C / Cmaj7 / C7",
+        "0-0-0-3 (dedo 3 en traste 3, 1ª cuerda)"
+      ],
+      [
+        "D",
+        "Re (Re mayor)",
+        "D / Dm / D7",
+        "2-2-2-0 (tres dedos o minicejilla traste 2)"
+      ],
+      [
+        "E",
+        "Mi (Mi mayor)",
+        "E / Em / E7",
+        "4-4-4-2 o alternativa 1-4-0-2"
+      ],
+      [
+        "F",
+        "Fa (Fa mayor)",
+        "F / Fm / F7",
+        "2-0-1-0 (índice traste 1 de 2ª, medio traste 2 de 4ª)"
+      ],
+      [
+        "G",
+        "Sol (Sol mayor)",
+        "G / Gm / G7",
+        "0-2-3-2 (triángulo clásico en trastes 2 y 3)"
+      ],
+      [
+        "A",
+        "La (La mayor)",
+        "A / Am / A7",
+        "2-1-0-0 (Am es solo 2-0-0-0)"
+      ],
+      [
+        "B",
+        "Si (Si mayor)",
+        "B / Bm / Bb",
+        "4-3-2-2 (¡no confundir B con Bb / Si bemol!)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Snark ST-8 Super Tight",
+      "badge": "Afinador con Letras Claras",
+      "bestFor": "Asociar al instante cada letra del cifrado americano (G-C-E-A) con la afinación real de tu ukelele",
+      "category": "Afinador de Pinza",
+      "sizeSpec": "Pinza universal rotatoria 360°",
+      "woodSpec": "Carcasa ABS compacta con pantalla LCD de alto contraste",
+      "tuningSpec": "Cromático A4 = 415–466 Hz (muestra C, D, E, F, G, A, B y #/b)",
+      "scaleSpec": "Compatible con Soprano, Concierto, Tenor y Barítono",
+      "priceRange": "18 – 24 € / $19 – $25",
+      "keySpecs": [
+        "Pantalla a color que muestra las letras del cifrado americano en grande",
+        "Indicador visual de sostenidos (#) y bemoles (b) para afinar sin dudas",
+        "Sensor piezoeléctrico rápido que capta vibración aunque haya ruido",
+        "Calibración de referencia ajustable en torno a 440 Hz"
+      ],
+      "pros": [
+        "Te obliga a memorizar G-C-E-A cada vez que afinas antes de tocar",
+        "Detecta con claridad la diferencia entre B (Si) y Bb (Si bemol)",
+        "No estorba en la pala ni deja marcas en barnices satinados"
+      ],
+      "cons": [
+        "La pila de botón CR2032 requiere recambio anual con uso diario",
+        "No muestra el nombre latino (Do-Re-Mi), solo letras anglosajonas"
+      ],
+      "analysis": "Casi todos los afinadores de pinza, aplicaciones móviles y cancioneros de ukelele utilizan exclusivamente el cifrado americano. Contar con un afinador preciso como el Snark ST-8 te ayuda a entrenar la vista desde el primer día: al pulsar la cuarta cuerda verás una 'G' (Sol), en la tercera una 'C' (Do), en la segunda una 'E' (Mi) y en la primera una 'A' (La). Esa repetición diaria antes de cada sesión hace que en dos semanas dejes de traducir mentalmente letra por letra y reconozcas los acordes al vuelo mientras lees letras de canciones en español o inglés.",
+      "queryES": "Snark ST-8 afinador ukelele",
+      "queryUS": "Snark ST-8 tuner ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-empieza-por-la",
+      "heading": "Por qué el cifrado americano empieza en La (A) y no en Do (C)",
+      "paragraphs": [
+        "Cuando abres un cancionero de internet para tocar tu ukelele y ves secuencias como C - G - Am - F, estás leyendo exactamente la progresión pop más famosa en Do - Sol - Lam - Fa. El sistema anglosajón (conocido en español como cifrado americano o notación alfabética) deriva de la notación griega antigua y medieval, donde la escala menor natural de La servía como referencia principal. Por eso la primera letra del abecedario, la A, corresponde a La y no a Do.",
+        "Para no bloquear tu lectura al principio, basta con memorizar un punto de anclaje: la letra C es Do. A partir de ahí, el abecedario avanza en orden ascendente: C = Do, D = Re, E = Mi, F = Fa, G = Sol, y al terminar la G vuelves a empezar en A = La y B = Si. En cuestión de días tu cerebro asociará directamente el dibujo de los dedos en el diapasón con la letra escrita encima de la letra de la canción."
+      ],
+      "callout": {
+        "label": "Regla mnemotécnica rápida",
+        "text": "Recuerda la palabra 'CASA' para no perderte: C es Do, A es La. Si además afinas tu ukelele mirando la pantalla del afinador (G-C-E-A), ya tienes cuatro de las siete letras grabadas a fuego: Sol, Do, Mi y La."
+      }
+    },
+    {
+      "id": "simbolos-modificadores-acordes",
+      "heading": "Qué significan la 'm', el '7', los sostenidos (#) y los bemoles (b)",
+      "paragraphs": [
+        "Una letra mayúscula sola siempre representa un acorde mayor. Si lees 'C' o 'G', debes tocar Do mayor o Sol mayor. Cuando la letra va acompañada de una 'm' minúscula pegada a la derecha (Am, Em, Dm), indica que el acorde es menor: La menor, Mi menor o Re menor. Es fundamental respetar las mayúsculas y minúsculas, porque 'M' mayúscula (CM7 o Cmaj7) significa 'séptima mayor', algo muy distinto a 'Cm7' (Do menor séptima).",
+        "Los números como el 7 indican notas añadidas a la tríada básica. Por ejemplo, G7 es Sol séptima (dominante), muy común en blues, boleros y finales de estribillo antes de volver a C. Por último, el símbolo '#' (sostenido) sube medio tono (un traste hacia el puente) y la 'b' minúscula (bemol) baja medio tono (un traste hacia la cejuela). Así, C# equivale a Do sostenido y Bb equivale a Si bemol."
+      ],
+      "bullets": [
+        "Letra sola (F, G, C): acorde mayor brillante y estable.",
+        "Letra + m minúscula (Am, Dm, Em): acorde menor de carácter más melancólico.",
+        "Letra + 7 (C7, G7, A7): acorde de séptima dominante que pide resolver al siguiente acorde.",
+        "Letra + maj7 (Cmaj7, Fmaj7): acorde de séptima mayor con sonoridad jazz o bossa nova.",
+        "Barra diagonal (C/G): acorde de Do mayor con bajo en Sol (en ukelele suele simplificarse tocando el acorde base)."
+      ]
+    },
+    {
+      "id": "trampa-si-b-y-si-bemol-bb",
+      "heading": "La confusión clásica entre B (Si), Bb (Si bemol) y la notación alemana",
+      "paragraphs": [
+        "El tropiezo más habitual entre hispanohablantes que pasan del sistema latino al cifrado americano ocurre con la letra B. Muchos principiantes ven 'B' y piensan automáticamente en 'Bemol', o ven 'Bb' y se bloquean sin saber qué dedo mover. En realidad, 'B' a secas es Si natural (en ukelele se toca con cejilla en el segundo traste: 4-3-2-2), mientras que 'Bb' significa Si bemol (cejilla parcial en el primer traste: 3-2-1-1).",
+        "En canciones en tonalidad de Fa mayor (F), el acorde Bb aparece constantemente dentro de la rueda F - Bb - C7 - F. Si te cuesta la cejilla completa al inicio, recuerda que en Bb solo necesitas tumbar la yema del dedo índice sobre las dos primeras cuerdas (1ª y 2ª en el traste 1), mientras el dedo medio pisa la 3ª cuerda en el traste 2 y el anular la 4ª en el traste 3."
+      ]
+    },
+    {
+      "id": "afinacion-ukelele-y-uso-cejilla",
+      "heading": "Cómo aplicar el cifrado americano al mástil y al usar cejilla (capo)",
+      "paragraphs": [
+        "Comprender las letras también te da superpoderes cuando usas un capotasto o cejilla móvil. Cada traste que subes con la cejilla suma un semitono en el orden cromático: C -> C# -> D -> Eb -> E -> F -> F# -> G -> Ab -> A -> Bb -> B. Si sabes tocar una canción con los acordes fáciles C - G - Am - F pero te queda grave para cantar, colocas la cejilla en el traste 2 y tocas las mismas posturas.",
+        "Aunque tus dedos siguen haciendo el dibujo de C, lo que realmente suena por la boca del ukelele es D - A - Bm - G (dos trastes más agudo). Entender esta equivalencia evita que suenes desafinado cuando acompañas a un guitarrista o a una pista de audio original."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-leer-cancioneros",
+      "heading": "Tres errores al leer tablaturas y cancioneros online",
+      "paragraphs": [
+        "El primer error es buscar acordes de guitarra en lugar de acordes de ukelele: aunque las letras del cifrado americano son idénticas (una C es Do en cualquier instrumento), las posiciones de los dedos cambian por completo porque el ukelele tiene cuatro cuerdas afinadas en Sol-Do-Mi-La y la guitarra seis en Mi-La-Re-Sol-Si-Mi. Asegúrate siempre de filtrar por 'ukulele chords' en plataformas como UkuTabs o Ultimate Guitar.",
+        "El segundo fallo consiste en ignorar las equivalencias enarmónicas: F# y Gb suenan exactamente igual en un ukelele templado, igual que C# y Db. No te asustes si un sitio web escribe G#m y otro Abm; son dos nombres distintos para la misma posición en el mástil. El tercer error es olvidar que las cifras entre paréntesis en afinadores a veces muestran Hercios (440 Hz estándar), que no tienen relación con el nombre del acorde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en algunos cancioneros aparece una 'H' en lugar de 'B'?",
+      "answer": "Esa es la notación alemana tradicional, usada sobre todo en partituras de música clásica y algunos portales europeos antiguos. En el sistema alemán, 'H' equivale a Si natural (B en cifrado americano) y 'B' equivale a Si bemol (Bb). En el 99 % de webs modernas de ukelele se usa exclusivamente el cifrado americano."
+    },
+    {
+      "question": "¿Cambian las letras del cifrado americano si toco un ukelele tenor o barítono?",
+      "answer": "Las letras representan sonidos absolutos, así que C siempre es Do en cualquier instrumento. Sin embargo, como el ukelele barítono se afina D-G-B-E (como las cuatro cuerdas agudas de una guitarra), la misma postura de dedos produce un acorde distinto que en un soprano, concierto o tenor (G-C-E-A)."
+    },
+    {
+      "question": "¿Qué significa 'sus4' o 'add9' junto a la letra del acorde?",
+      "answer": "Son adornos armónicos muy sencillos en ukelele. 'Csus4' (Do suspendido cuarta) cambia la tercera del acorde por la cuarta (por ejemplo, pisar también la 2ª cuerda en el traste 1 junto a C). 'Cadd9' añade la novena (equivale a añadir la nota Re) para dar un color más abierto sin perder la base mayor."
+    },
+    {
+      "question": "¿Cómo memorizo rápido las equivalencias sin mirar la tabla cada minuto?",
+      "answer": "Imprime o anota solo los cuatro acordes de la rueda más común: C (Do), G (Sol), Am (La menor) y F (Fa). Toca cuatro o cinco canciones conocidas con esa secuencia nombrando cada letra en voz alta mientras cambias; en tres sesiones los habrás interiorizado de forma automática."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

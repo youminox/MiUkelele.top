@@ -1,0 +1,180 @@
+{
+  "id": 108,
+  "slug": "medidas-internas-fundas-ukelele-soprano-concierto-tenor-baritono",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-soportes-correas",
+  "title": "Guía de tallas de fundas y estuches para ukelele (21\", 23\", 26\" y 30\")",
+  "metaDescription": "Tabla en centímetros de longitud total, ancho de lóbulo inferior y fondo para que tu instrumento no baile ni quede apretado.",
+  "primaryKeyword": "medidas fundas ukelele pulgadas",
+  "secondaryKeywords": [
+    "medidas fundas ukelele pulgadas paso a paso",
+    "medidas fundas ukelele pulgadas principiantes",
+    "guia medidas fundas ukelele pulgadas"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"medidas fundas ukelele pulgadas\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "21\" (Soprano), 23\" (Concierto), 26\" (Tenor), 30\" (Barítono)",
+    "wood": "Compatible con acústicos, slim y caja ancha",
+    "tuning": "Todos los formatos estándar",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pulgadas comerciales de una funda (21\", 23\", 26\" y 30\") indican la longitud total aproximada del ukelele, no la longitud de su escala. Para acertar sin devoluciones, mide tres cotas internas en centímetros: largo total (54 cm en soprano, 62 cm en concierto, 68 cm en tenor y 78 cm en barítono), ancho del lóbulo inferior y profundidad de caja, dejando 1 a 2 cm de holgura en fundas blandas y ajuste ceñido en estuches rígidos.",
+  "comparisonTable": {
+    "caption": "Medidas internas recomendadas en centímetros para fundas y estuches de ukelele",
+    "headers": [
+      "Tamaño comercial",
+      "Longitud interna (cm)",
+      "Ancho lóbulo inferior (cm)",
+      "Ancho lóbulo superior (cm)",
+      "Profundidad de caja (cm)"
+    ],
+    "rows": [
+      [
+        "Soprano (21\")",
+        "54 – 56 cm",
+        "18 – 19,5 cm",
+        "13,5 – 15 cm",
+        "6,5 – 7,5 cm"
+      ],
+      [
+        "Concierto (23\" / 24\")",
+        "61 – 64 cm",
+        "21 – 22,5 cm",
+        "15,5 – 17 cm",
+        "7 – 8,5 cm"
+      ],
+      [
+        "Tenor (26\" / 27\")",
+        "67 – 70 cm",
+        "23 – 25 cm",
+        "17 – 18,5 cm",
+        "7,5 – 9,5 cm"
+      ],
+      [
+        "Barítono (30\")",
+        "77 – 80 cm",
+        "26 – 28 cm",
+        "19,5 – 21 cm",
+        "8 – 10 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gator Cases Transit Series Funda Acolchada (GT-UKE)",
+      "badge": "Ajuste interno de referencia",
+      "bestFor": "Transportar ukeleles soprano, concierto o tenor con acolchado grueso de 20 mm y bloque interior móvil",
+      "sizeSpec": "Disponible en Soprano (GT-UKE-SOP), Concierto (GT-UKE-CON) y Tenor (GT-UKE-TEN)",
+      "woodSpec": "Interior de microfelpa suave seguro para acabados brillantes y nitrocelulosa",
+      "tuningSpec": "Válido para palas estándar y ranuradas (slotted)",
+      "scaleSpec": "Bloque acolchado extraíble para ajustar el largo",
+      "priceRange": "48 – 65 € / $49 – $69",
+      "keySpecs": [
+        "Espuma de alta densidad de 20 mm con refuerzo inferior de goma",
+        "Almohadilla móvil interior para sujetar el tacón del mástil sin holguras",
+        "Tejido exterior repelente al agua con bolsillo frontal rígido",
+        "Correas tipo mochila acolchadas y asa lateral reforzada"
+      ],
+      "pros": [
+        "Protege casi como un estuche semirrígido sin pesar en exceso",
+        "Sus medidas internas reales encajan con ukeleles estándar y de fondo arqueado"
+      ],
+      "cons": [
+        "Precio superior al de una funda básica de 15 euros",
+        "No hay versión específica para modelos tipo piña muy anchos en soprano"
+      ],
+      "analysis": "Uno de los problemas más habituales al comprar fundas baratas es que el ukelele baila dentro o la cremallera roza la pala al cerrarse. La serie Transit de Gator resuelve ambas cosas combinando paredes gruesas de 20 mm con un cojín interior móvil que fija la base del cuerpo. Antes de elegir talla, basta con confirmar que tu instrumento no supera la longitud de la ficha en centímetros.",
+      "queryES": "Gator Transit ukelele funda",
+      "queryUS": "Gator Cases Transit ukulele gig bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-las-pulgadas-engañan-al-comprar-funda",
+      "heading": "Por qué guiarse solo por las pulgadas (21\", 23\", 26\", 30\") provoca errores",
+      "paragraphs": [
+        "Cuando buscas una funda en internet, casi todas las fichas muestran un único número en pulgadas: 21\" para soprano, 23\" para concierto, 26\" para tenor y 30\" para barítono. Sin embargo, esa cifra es una convención comercial aproximada y no una medida estandarizada entre marcas. Un ukelele soprano con pala larga o estilo «telecaster» puede medir 56 cm en lugar de los 53 cm clásicos, quedándose fuera de una funda de 21 pulgadas.",
+        "Algo parecido ocurre con los modelos concierto de 24 pulgadas o los tenores de caja profunda con fondo arqueado (arched back). Si te fías únicamente de la etiqueta de tamaño sin revisar las cotas internas en centímetros, corres el riesgo de forzar la cremallera sobre el clavijero o dejar el mástil sin apoyo cervical."
+      ],
+      "callout": {
+        "label": "Dato clave",
+        "text": "En estuches rígidos de madera o ABS, un error de 1,5 cm en el lóbulo inferior impide que la tapa cierre. Mide siempre con metro flexible antes de comprar."
+      }
+    },
+    {
+      "id": "como-medir-tu-ukelele-en-tres-pasos",
+      "heading": "Cómo medir tu ukelele en casa en 3 cotas exactas",
+      "paragraphs": [
+        "Coloca el instrumento boca arriba sobre una mesa plana y utiliza una cinta métrica de costura o un metro metálico sin apoyar la punta directamente sobre el barniz. Solo necesitas anotar tres cifras reales en centímetros:",
+        "La primera es la longitud total desde la base inferior del aro (incluyendo el botón de correa si lo tiene) hasta el extremo superior de la pala. La segunda es el ancho máximo del lóbulo inferior (la parte más ancha de la caja). La tercera es la profundidad total en el punto más alto, sumando el puente si sobresale mucho o la curvatura si tiene fondo abombado."
+      ],
+      "bullets": [
+        "Si tu ukelele lleva botón metálico para correa (strap button) en la base, suma 1,5 cm extra al largo total medido.",
+        "En modelos electroacústicos con previo lateral o conector jack en la base, verifica que el cable o la rueda del previo no queden presionados contra el acolchado.",
+        "Para ukeleles tipo piña (pineapple) sin cintura marcada, comprueba el ancho del lóbulo superior: suelen requerir 2 a 3 cm más de anchura arriba que un soprano en forma de 8."
+      ]
+    },
+    {
+      "id": "holgura-ideal-funda-blanda-vs-estuche-rigido",
+      "heading": "Cuánta holgura dejar según el tipo de funda o estuche",
+      "paragraphs": [
+        "No todas las protecciones admiten el mismo margen. En una funda acolchada blanda (gig bag de 10 a 20 mm de espuma), conviene que las medidas internas de la ficha superen en 1 a 2 cm las medidas reales de tu ukelele en largo y ancho. Ese pequeño margen evita que los dientes de la cremallera rocen los bordes del aro o ejerzan tensión sobre las clavijas afinadoras.",
+        "En un estuche rígido (hardcase) moldeado en espuma EPS o madera forrada de terciopelo, ocurre lo contrario: el instrumento no debe moverse ni medio centímetro hacia los lados. El lóbulo inferior debe encajar con presión suave contra el terciopelo, mientras que el mástil debe descansar plenamente sobre la cuna acolchada interna para que la pala quede suspendida en el aire sin tocar el fondo del estuche en caso de caída."
+      ]
+    },
+    {
+      "id": "casos-especiales-banjoleles-guitaleles-y-cuerpos-slim",
+      "heading": "Casos especiales: guitaleles, banjoleles y ukeleles de cuerpo fino",
+      "paragraphs": [
+        "Hay instrumentos híbridos que rompen la tabla estándar. Un guitalele de 6 cuerdas como el Yamaha GL1 tiene una escala similar a la de un barítono (433 mm), pero su longitud total ronda los 70 cm, por lo que suele encajar mejor en fundas de ukelele tenor amplias o fundas específicas de guitalele que en estuches de barítono de 78 cm.",
+        "Por su parte, los ukeleles de viaje ultradelgados (como los Kala Waterman, Flight Travel o Enya Nova U) tienen cajas de apenas 4,5 a 5,5 cm de grosor. Si los guardas en un estuche rígido diseñado para cajas de 8 cm, bailarán de arriba abajo salvo que añadas una toalla de microfibra o un relleno de espuma debajo del cuerpo."
+      ]
+    },
+    {
+      "id": "errores-al-guardar-el-ukelele-en-la-funda",
+      "heading": "Errores frecuentes que dañan el ukelele dentro de su funda",
+      "paragraphs": [
+        "El primer error habitual es dejar el afinador de pinza puesto en la pala al cerrar la cremallera. Incluso en fundas con 2 cm de margen, un golpe lateral presiona la pinza contra el barniz del clavijero o parte la pantalla del afinador.",
+        "El segundo fallo es guardar accesorios rígidos —como una cejilla metálica, cables jack o un juego de llaves Allen— sueltos dentro del compartimento principal junto a la tapa armónica. Usa siempre el bolsillo exterior para accesorios y asegúrate de que el bolsillo tenga acolchado separador si transportas objetos metálicos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe un ukelele concierto de 23\" en una funda de tenor de 26\"?",
+      "answer": "Caber cabe por tamaño, pero no es recomendable para transporte frecuente porque quedará entre 6 y 8 cm de espacio libre arriba y los lados. En un golpe, el ukelele se deslizará y la pala golpeará el interior."
+    },
+    {
+      "question": "¿Qué medida necesito para un ukelele soprano tipo piña (pineapple)?",
+      "answer": "El largo total es similar al soprano clásico (54-55 cm), pero al no tener cintura estrecha el ancho superior ronda los 17-18 cm. Necesitarás una funda blanda de soprano amplia o una específica para formato pineapple."
+    },
+    {
+      "question": "¿Un ukelele con pala ranurada (slotted headstock) necesita una funda más larga?",
+      "answer": "Normalmente mide entre 1 y 2 cm más que un clavijero convencional con clavijas laterales, pero el perfil es más estrecho en la punta. Comprueba el largo total exacto con el metro."
+    },
+    {
+      "question": "¿Las medidas de los anuncios en Amazon son externas o internas?",
+      "answer": "Muchos vendedores económicos publican solo la medida externa. Si una funda de 20 mm de acolchado mide 63 cm por fuera, por dentro tendrá unos 59 cm y no cabrá un concierto estándar de 62 cm. Busca siempre 'interior dimensions' o 'medidas internas'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-acolchadas-estuches-rigidos-ukelele",
+    "mejores-soportes-pared-suelo-ukelele",
+    "mejores-correas-para-ukelele",
+    "gator-cases-transit-y-journeyman-funda-ukelele",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

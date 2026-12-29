@@ -1,0 +1,179 @@
+{
+  "id": 132,
+  "slug": "escalas-do-sol-fa-mayor-ukelele-digitacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Escalas de Do, Sol y Fa mayor en ukelele: digitación limpia y ágil",
+  "metaDescription": "Posiciones en primera y segunda zona del mástil para ganar velocidad, coordinación entre ambas manos y precisión melódica.",
+  "primaryKeyword": "escalas mayores ukelele",
+  "secondaryKeywords": [
+    "escalas mayores ukelele paso a paso",
+    "escalas mayores ukelele principiantes",
+    "guia escalas mayores ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"escalas mayores ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier ukelele afinado en G-C-E-A",
+    "tuning": "G-C-E-A (High G o Low G)",
+    "level": "Principiante / Intermedio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las escalas de Do (C), Sol (G) y Fa (F) mayor son las tres digitaciones esenciales para empezar a puntear melodías y ganar independencia de dedos en el ukelele afinado en G-C-E-A. La escala de Do mayor comienza en la 3ª cuerda al aire (traste 0), la de Fa mayor en la 2ª cuerda traste 1 (o 4ª en Low G), y la de Sol mayor en la 3ª cuerda traste 2, usando siempre la regla de un dedo por traste.",
+  "comparisonTable": {
+    "caption": "Digitación de las escalas mayores de Do (C), Fa (F) y Sol (G) en primera posición (G-C-E-A)",
+    "headers": [
+      "Escala mayor",
+      "Notas de la escala",
+      "Alteraciones",
+      "Secuencia de trastes por cuerda (3ª -> 2ª -> 1ª)",
+      "Dificultad"
+    ],
+    "rows": [
+      [
+        "Do mayor (C)",
+        "Do - Re - Mi - Fa - Sol - La - Si - Do",
+        "Ninguna (todas naturales)",
+        "3ª(0-2) -> 2ª(0-1-3) -> 1ª(0-2-3)",
+        "Muy fácil (sin sostenidos ni bemoles)"
+      ],
+      [
+        "Fa mayor (F)",
+        "Fa - Sol - La - Sib - Do - Re - Mi - Fa",
+        "1 bemol (Sib)",
+        "2ª(1-3) -> 1ª(0-1-3-5-7-8) o con 4ª Low G",
+        "Fácil (excelente para estirar el meñique)"
+      ],
+      [
+        "Sol mayor (G)",
+        "Sol - La - Si - Do - Re - Mi - Fa# - Sol",
+        "1 sostenido (Fa#)",
+        "3ª(2-4) -> 2ª(0-2-3) -> 1ª(0-2-3)",
+        "Media (introduce desplazamiento al traste 4)"
+      ],
+      [
+        "Patrón móvil cerrado (sin al aire)",
+        "Cualquier tonalidad mayor",
+        "Depende de la nota raíz",
+        "3ª(R, R+2) -> 2ª(R-1, R, R+2) -> 1ª(R-1, R+1, R+2)",
+        "Intermedia (transportable a todo el mástil)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15T Ukelele Tenor",
+      "badge": "Tenor equilibrado ideal para escalas y punteo",
+      "bestFor": "Estudiantes que buscan mayor espacio entre trastes para practicar escalas con comodidad",
+      "sizeSpec": "Tenor 26\" (escala 432 mm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (admite fácilmente High G o Low G)",
+      "scaleSpec": "18 trastes con cejuela de 35 mm y diapasón amplio",
+      "priceRange": "95 – 115 € / $89 – $109",
+      "keySpecs": [
+        "Escala tenor de 432 mm que facilita la regla de 'un dedo por traste' sin apretar las yemas",
+        "Cuerdas Aquila Super Nylgut con gran definición nota a nota",
+        "Cejuela y selleta GraphTech NuBone para buena entonación hasta el traste 12"
+      ],
+      "pros": [
+        "Entonación precisa en todo el mástil, clave al subir de la primera a la segunda posición",
+        "Sustain largo que hace brillar las melodías de escalas",
+        "Excelente plataforma si decides pasar a Low G para ampliar el registro grave"
+      ],
+      "cons": [
+        "Se vende sin funda ni afinador incluidos"
+      ],
+      "analysis": "Practicar escalas en un ukelele con trastes diminutos o mala octavación resulta frustrante porque las notas agudas suenan desafinadas y los dedos chocan. El Kala KA-15T en tamaño tenor ofrece la longitud de escala ideal (432 mm) para desplegar los cuatro dedos de la mano izquierda con relajación. Además, su selleta compensada y su construcción sólida mantienen una afinación limpia incluso cuando subes por la primera cuerda hasta los trastes 7, 8 y 10.",
+      "queryES": "Kala KA-15T ukelele tenor",
+      "queryUS": "Kala KA-15T Tenor Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-un-dedo-por-traste-y-postura",
+      "heading": "La regla de 'un dedo por traste' para ganar velocidad sin tensión",
+      "paragraphs": [
+        "Antes de memorizar notas, establece una postura limpia en la mano izquierda: coloca el pulgar apoyado en el centro trasero del mástil —nunca asomando por encima como un puño cerrado— y asigna un dedo a cada traste de la zona que estés tocando. En primera posición: índice (1) para el traste 1, medio (2) para el traste 2, anular (3) para el traste 3 y meñique (4) para el traste 4.",
+        "Este reparto evita que tengas que mover toda la mano arriba y abajo por el diapasón y entrena la independencia del anular y el meñique, que suelen ser los dedos más débiles al principio. Pisar justo detrás de la barrita metálica de cada traste (no en el centro ni encima) requiere la mitad de fuerza y elimina los cerdeos."
+      ],
+      "callout": {
+        "label": "Alternancia de mano derecha",
+        "text": "Para puntear escalas con fluidez, alterna siempre los dedos índice y medio de la mano derecha (i - m - i - m) como si caminaran sobre las cuerdas, evitando repetir todo con el pulgar."
+      }
+    },
+    {
+      "id": "escala-de-do-mayor-primera-octava",
+      "heading": "Escala de Do mayor (C): tu primera escala completa en primera posición",
+      "paragraphs": [
+        "La escala de Do mayor es el punto de partida perfecto porque no tiene sostenidos ni bemoles. Empieza tocando la 3ª cuerda al aire (Do) y pisa el traste 2 con el dedo medio (Re). Baja a la 2ª cuerda al aire (Mi), pisa el traste 1 con el índice (Fa) y el traste 3 con el anular (Sol).",
+        "Por último, pasa a la 1ª cuerda al aire (La), pisa el traste 2 con el dedo medio (Si) y remata en el traste 3 con el anular (Do agudo). Si quieres extender la escala hacia el registro agudo, desliza el índice al traste 5 (Re), anular al 7 (Mi) y meñique al 8 (Fa)."
+      ],
+      "bullets": [
+        "3ª cuerda (C): 0 (Do) -> 2 (Re)",
+        "2ª cuerda (E): 0 (Mi) -> 1 (Fa) -> 3 (Sol)",
+        "1ª cuerda (A): 0 (La) -> 2 (Si) -> 3 (Do)"
+      ]
+    },
+    {
+      "id": "escala-de-sol-mayor-y-fa-sostenido",
+      "heading": "Escala de Sol mayor (G): incorporando el Fa# y el dedo meñique",
+      "paragraphs": [
+        "En Sol mayor aparece la primera alteración: Fa sostenido (Fa#). Para tocarla de forma ascendente empezando desde la 3ª cuerda, pisa el traste 2 con el dedo índice (Sol) y el traste 4 con el anular o meñique (La). Luego pasa a la 2ª cuerda al aire (Si), traste 2 con el índice o medio (Do) y traste 3 con el anular (Re).",
+        "Termina en la 1ª cuerda al aire (Mi), pisa el traste 2 con el dedo medio (Fa#) y el traste 3 con el anular (Sol). Si tienes un ukelele con afinación High G, también puedes aprovechar la 4ª cuerda al aire como punto de partida (Sol), aunque seguir el orden 3ª -> 2ª -> 1ª te acostumbra a una subida melódica más natural y válida también en Low G."
+      ]
+    },
+    {
+      "id": "escala-de-fa-mayor-en-high-g-y-low-g",
+      "heading": "Escala de Fa mayor (F): dos caminos según tu 4ª cuerda",
+      "paragraphs": [
+        "La escala de Fa mayor contiene Si bemol (Sib). Si tocas con afinación estándar High G, la octava más limpia empieza en la 2ª cuerda traste 1 (Fa) con el índice, traste 3 (Sol) con el anular, y continúa en la 1ª cuerda: al aire (La), traste 1 (Sib), traste 3 (Do), traste 5 (Re), traste 7 (Mi) y traste 8 (Fa). Ese desplazamiento por la primera cuerda es fantástico para practicar cambios de posición de la mano izquierda.",
+        "Si en cambio montas afinación Low G (cuarta cuerda grave), puedes tocar toda la escala de Fa mayor sin moverte de los primeros cuatro trastes: 4ª cuerda traste 2 (La no, empieza en 3ª? No: 4ª al aire es Sol, así que empezamos en 2ª cuerda traste 1 o bajamos a 3ª traste 5... ¡mejor aún!: en High G usamos la 4ª cuerda solo si hacemos patrón agudo, mientras que en Low G la 4ª cuerda pisada en el traste 0 es Sol grave, por lo que Fa sigue empezando en 2ª cuerda traste 1 o en el patrón móvil desde 3ª cuerda traste 5)."
+      ]
+    },
+    {
+      "id": "como-practicar-con-metronomo-5-minutos-dia",
+      "heading": "Rutina de 5 minutos diarios con metrónomo para ganar limpieza",
+      "paragraphs": [
+        "Tocar escalas rápido pero sucio no sirve de nada. Pon un metrónomo a 60 BPM (un pulso por segundo) y toca una nota por cada clic (negras), subiendo desde la tónica hasta la octava y bajando sin detenerte en la nota más aguda. Asegúrate de que cada nota dure exactamente hasta que suena la siguiente, sin cortes bruscos.",
+        "Cuando logres tres repeticiones seguidas sin ningún zumbido ni fallo de coordinación entre mano izquierda y derecha, sube el metrónomo a 70 BPM o pasa a tocar dos notas por pulso (corcheas). Practicar las tres escalas (Do, Sol y Fa) en sesiones cortas de cinco minutos cada día transformará tu agilidad para hacer intros, arreglos fingerstyle y solos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre practicar escalas en High G y en Low G?",
+      "answer": "En la zona media y aguda (cuerdas 3, 2 y 1) las digitaciones son idénticas. La ventaja del Low G aparece cuando quieres bajar por debajo del Do central usando la 4ª cuerda grave (Sol-La-Si) como una guitarra."
+    },
+    {
+      "question": "¿Debo usar púa o los dedos para tocar escalas en ukelele?",
+      "answer": "Lo más recomendable es usar los dedos índice y medio alternados (estilo guitarra clásica) o el pulgar para un sonido más cálido. Las púas rígidas de plástico suelen sonar demasiado percusivas sobre cuerdas de nylon."
+    },
+    {
+      "question": "¿Por qué me cuesta tanto usar el dedo meñique en el traste 3 o 4?",
+      "answer": "Es normal al inicio porque tiene menos fuerza independiente. Evita dejarlo colgado lejos del mástil y practica subidas lentas obligándote a mantenerlo arqueado cerca de las cuerdas."
+    },
+    {
+      "question": "¿Estas mismas escalas sirven para improvisar sobre canciones?",
+      "answer": "Sí. Si una canción está en tonalidad de Do mayor (con acordes como C, G, Am, F), cualquier nota de la escala de Do mayor sonará armónica sobre ella."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

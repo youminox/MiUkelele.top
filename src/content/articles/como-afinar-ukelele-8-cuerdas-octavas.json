@@ -1,0 +1,176 @@
+{
+  "id": 98,
+  "slug": "como-afinar-ukelele-8-cuerdas-octavas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "baritono-electroacusticos-hibridos",
+  "title": "Cómo afinar un ukelele de 8 cuerdas (pares en octava y unísono)",
+  "metaDescription": "Esquema exacto de pares dobles en las 4 órdenes (gG-cC-EE-AA) y técnica de pulsación para obtener un sonido rico sin saturar.",
+  "primaryKeyword": "como afinar ukelele 8 cuerdas",
+  "secondaryKeywords": [
+    "como afinar ukelele 8 cuerdas paso a paso",
+    "como afinar ukelele 8 cuerdas principiantes",
+    "guia como afinar ukelele 8 cuerdas"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como afinar ukelele 8 cuerdas\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Aquila 22U Tenor 8-String",
+    "Kala KA-8 Tenor 8 Cuerdas"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Tenor / Concierto 8 cuerdas",
+    "wood": "Caoba, Koa o Abeto",
+    "tuning": "gG-cC-EE-AA (4 órdenes dobles)",
+    "level": "Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ukelele de 8 cuerdas se afina agrupando las cuerdas en 4 órdenes dobles, igual que las 4 cuerdas de un ukelele estándar: los dos primeros pares graves (4ª y 3ª orden) se afinan en octava (g4-G3 y c5-C4, o variantes según el fabricante) y los dos pares agudos (2ª y 1ª orden) van al unísono (E4-E4 y A4-A4). Al tocar, debes pulsar cada par como si fuera una sola cuerda gruesa.",
+  "comparisonTable": {
+    "caption": "Esquema estándar de afinación de un ukelele tenor de 8 cuerdas (gG-cC-EE-AA)",
+    "headers": [
+      "Orden (de arriba abajo)",
+      "Cuerda superior del par",
+      "Cuerda inferior del par",
+      "Relación entre ambas",
+      "Frecuencias (Hz)"
+    ],
+    "rows": [
+      [
+        "4ª orden (Sol / G)",
+        "G4 (Sol agudo fino)",
+        "G3 (Sol grave grueso)",
+        "Octava (High G + Low G)",
+        "392,0 Hz / 196,0 Hz"
+      ],
+      [
+        "3ª orden (Do / C)",
+        "C5 (Do agudo fino)",
+        "C4 (Do central grueso)",
+        "Octava (Do alto + Do medio)",
+        "523,3 Hz / 261,6 Hz"
+      ],
+      [
+        "2ª orden (Mi / E)",
+        "E4 (Mi)",
+        "E4 (Mi)",
+        "Unísono exacto",
+        "329,6 Hz / 329,6 Hz"
+      ],
+      [
+        "1ª orden (La / A)",
+        "A4 (La)",
+        "A4 (La)",
+        "Unísono exacto",
+        "440,0 Hz / 440,0 Hz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquila 22U New Nylgut Tenor 8 Cuerdas",
+      "badge": "Juego de referencia 8 cuerdas",
+      "bestFor": "Reemplazar las cuerdas de un ukelele tenor de 8 cuerdas manteniendo la afinación mixta octava/unísono con entonación estable",
+      "sizeSpec": "Tenor 8 cuerdas (escala 430-435 mm)",
+      "woodSpec": "Compatible con cualquier tapa y puente",
+      "tuningSpec": "g4-G3 / c5-C4 / E4-E4 / A4-A4",
+      "scaleSpec": "Escala Tenor 17\"",
+      "priceRange": "15 – 20 € / $16 – $22",
+      "keySpecs": [
+        "Pack completo de 8 cuerdas codificadas por orden y grosor",
+        "Material New Nylgut con baja absorción de humedad",
+        "Incluye las cuerdas finas de octava (G4 y C5) y las graves correspondientes (G3 y C4)",
+        "Calibres equilibrados para no sobrecargar el puente ni la tapa"
+      ],
+      "pros": [
+        "Evita tener que mezclar juegos sueltos de 4 cuerdas con tensiones incompatibles",
+        "Excelente efecto chorus natural en rasgueos abiertos",
+        "Buena durabilidad y estabilidad tras el estiramiento inicial"
+      ],
+      "cons": [
+        "Las cuerdas más finas (especialmente la C5) exigen cuidado al pasarlas por la clavija",
+        "Tarda unos 3-4 días en estabilizar por completo las 8 clavijas"
+      ],
+      "analysis": "A diferencia de un ukelele de 4 cuerdas, encordar uno de 8 cuerdas con juegos improvisados suele acabar en roturas o descompensación de volumen entre la cuerda fina y la gruesa de cada par. El juego Aquila 22U viene calibrado específicamente para la tensión conjunta de las 8 cuerdas sobre una tapa tenor, asegurando que el par de Do (C5-C4) y el de Sol (G4-G3) suenen empastados sin que una tape a la otra.",
+      "queryES": "Aquila 22U cuerdas ukelele 8 cuerdas",
+      "queryUS": "Aquila 22U 8 string tenor ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-organizan-pares-dobles",
+      "heading": "Cómo se organizan las 4 órdenes dobles (y qué variante usa tu ukelele)",
+      "paragraphs": [
+        "Aunque veas ocho clavijas en la pala (cuatro a cada lado), musicalmente sigues tocando exactamente los mismos acordes y posiciones de un ukelele de cuatro cuerdas. La diferencia es que cada cuerda tradicional se convierte en un par o 'orden' de dos cuerdas separadas por apenas 2 a 2,5 milímetros en la cejuela.",
+        "En la configuración más extendida en modelos como los Kala KA-8 o Lanikai 8 cuerdas, la 4ª orden combina un Sol agudo (G4) y un Sol grave (G3) a una octava de distancia; la 3ª orden combina un Do agudo (C5) y un Do medio (C4); y tanto la 2ª orden (E4-E4) como la 1ª orden (A4-A4) se afinan al unísono. Ojo: algunos fabricantes invierten el orden físico dentro del par (poniendo la cuerda gruesa arriba y la fina abajo, como en una guitarra de 12 cuerdas) para que el pulgar golpee primero la nota grave."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de tensar",
+        "text": "Comprueba siempre el ancho de las ranuras de tu cejuela antes de cambiar el orden de un par: la cuerda gruesa (G3 o C4) debe ir en la ranura más ancha para no atascarse ni desafinar al pulsar."
+      }
+    },
+    {
+      "id": "paso-a-paso-con-afinador",
+      "heading": "Paso a paso para afinar las 8 cuerdas con precisión usando afinador de pinza",
+      "paragraphs": [
+        "El mayor problema al afinar un ukelele de 8 cuerdas con un afinador de pinza cromático es la resonancia por simpatía: cuando tocas una cuerda del par, su compañera que está a 2 mm también vibra y confunde al sensor piezoeléctrico, haciendo que la aguja salte sin parar.",
+        "Para evitarlo, sigue este método sencillo: apoya suavemente la yema de un dedo de tu mano izquierda sobre la cuerda compañera del mismo par para silenciarla (por ejemplo, tapa el G3 mientras afinas el G4), y pulsa con el pulgar derecho cerca del centro de la boca. Pon el afinador en modo Cromático (C) para ver las notas exactas y evitar que el modo Ukelele (U) se líe con la octava C5 (523,3 Hz)."
+      ],
+      "bullets": [
+        "Afina primero todas las cuerdas de forma aproximada, empezando por las más gruesas de cada par.",
+        "Da una segunda pasada completa porque la tensión de las 8 cuerdas cede ligeramente el mástil y baja las primeras.",
+        "En los pares al unísono (E4-E4 y A4-A4), comprueba a oído pulsando ambas a la vez: si oyes una ondulación lenta ('wah-wah'), una está ligeramente más baja que la otra."
+      ]
+    },
+    {
+      "id": "tecnica-mano-izquierda-y-derecha",
+      "heading": "Cómo pisar y rasguear sin que suene embarrado",
+      "paragraphs": [
+        "Pisar un ukelele de 8 cuerdas exige algo más de fuerza y precisión en la mano izquierda que uno de 4, ya que la presión del dedo debe sujetar dos cuerdas a la vez sobre el traste metálico, a menudo de distinto grosor (como ocurre en el par G4-G3). Coloca la yema bien centrada entre las dos cuerdas del par y pisa justo detrás de la varilla del traste.",
+        "En la mano derecha, evita rasguear con demasiada agresividad o con púas rígidas de plástico, porque duplicarás el ataque y saturarás la caja armónica. El ukelele de 8 cuerdas responde de maravilla a rasgueos suaves con la yema del pulgar o el dorso relajado del índice, logrando ese efecto envolvente tipo mandolina o guitarra de 12 cuerdas sin perder claridad rítmica."
+      ]
+    },
+    {
+      "id": "que-pasa-si-quieres-6-cuerdas",
+      "heading": "Diferencia con el ukelele de 6 cuerdas (Lili'u) y consejos de mantenimiento",
+      "paragraphs": [
+        "No confundas el ukelele de 8 cuerdas con el de 6 cuerdas tradicional hawaiano (conocido como Lili'u). El de 6 cuerdas solo duplica la 3ª (Do en octava) y la 1ª (La al unísono), dejando sencillas la 4ª y la 2ª. En cambio, el de 8 cuerdas duplica los cuatro órdenes completos, generando mucha más simetría y volumen.",
+        "Al soportar casi el doble de tensión longitudinal que un tenor estándar (alrededor de 24 a 28 kg en total frente a 13-15 kg), nunca dejes un ukelele de 8 cuerdas al sol o dentro del coche en verano: el puente recibe mucha tracción y el calor excesivo podría debilitar el encolado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los acordes de un ukelele de 8 cuerdas son distintos a los de 4?",
+      "answer": "No, son exactamente los mismos diagramas y digitaciones (C, G, Am, F, etc.). Cada par doble se pisa como si fuera una única cuerda."
+    },
+    {
+      "question": "¿Por qué mi afinador en modo Ukelele (U) no detecta bien la cuerda C5?",
+      "answer": "Muchos afinadores económicos configurados en modo 'U' esperan solo cuatro frecuencias concretas y pueden confundirse con la octava aguda C5 (523,3 Hz). Cambia tu afinador a modo Cromático (C) para afinar las 8 cuerdas sin fallos."
+    },
+    {
+      "question": "¿Se puede usar un ukelele de 8 cuerdas solo con 4 cuerdas puestas?",
+      "answer": "Sí, aunque el puente y la cejuela quedarán con ranuras vacías y el sonido perderá su gracia. Si lo haces temporalmente, instala las 4 cuerdas en las ranuras alineadas de forma uniforme para mantener la comodidad."
+    },
+    {
+      "question": "¿Cuánto cuesta un juego de cuerdas para ukelele de 8 cuerdas?",
+      "answer": "Un juego completo de calidad como el Aquila 22U suele costar entre 15 y 20 euros, algo más que un pack de 4 cuerdas estándar debido a que incluye 8 cuerdas calibradas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-baritono-amazon",
+    "mejores-ukeleles-electroacusticos-directo",
+    "yamaha-gl1-guitalele-analisis-opiniones",
+    "makala-mk-b-ukelele-baritono-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

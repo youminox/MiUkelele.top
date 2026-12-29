@@ -1,0 +1,241 @@
+{
+  "id": 85,
+  "slug": "daddario-ej87-titanium-cuerdas-ukelele",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cuerdas-ukelele",
+  "title": "D'Addario EJ87 Titanium (S/C/T): análisis de brillo y proyección",
+  "metaDescription": "Reseña técnica de las D'Addario EJ87 de monofilamento tintado púrpura: gran volumen, rapidez de afinación y longevidad en clima húmedo.",
+  "primaryKeyword": "daddario ej87 titanium ukelele",
+  "secondaryKeywords": [
+    "daddario ej87 titanium ukelele amazon",
+    "daddario ej87 titanium ukelele opiniones",
+    "d'addario ej87s precio",
+    "comprar daddario ej87 titanium ukelele"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"daddario ej87 titanium ukelele\" comparando D'Addario EJ87S, D'Addario EJ87C, D'Addario EJ87T en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "D'Addario EJ87S",
+    "D'Addario EJ87C",
+    "D'Addario EJ87T"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano (EJ87S), Concierto (EJ87C), Tenor (EJ87T)",
+    "wood": "Ideal para maderas oscuras (caoba, nogal, acacia)",
+    "tuning": "G4-C4-E4-A4 (High-G estándar)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las D'Addario EJ87 Titanium (EJ87S para soprano, EJ87C para concierto y EJ87T para tenor) están fabricadas en monofilamento de nylon denso con tinte translúcido púrpura. Ofrecen mucha mayor proyección, brillo y claridad de ataque que el nylon negro tradicional, y se asientan en afinación bastante más rápido que las Aquila New Nylgut. Son una mejora inmediata para ukeleles de caoba apagados, aunque en tapas muy brillantes de abeto pueden resultar algo agresivas.",
+  "comparisonTable": {
+    "caption": "Especificaciones y calibres de la gama D'Addario EJ87 Titanium según tamaño",
+    "headers": [
+      "Referencia",
+      "Tamaño",
+      "Calibres (G - C - E - A)",
+      "Tensión aproximada",
+      "Perfil sonoro"
+    ],
+    "rows": [
+      [
+        "D'Addario EJ87S",
+        "Soprano (21\")",
+        ".028 - .032 - .037 - .028",
+        "Media-alta firme",
+        "Brillo chispeante y gran ataque percusivo"
+      ],
+      [
+        "D'Addario EJ87C",
+        "Concierto (23\")",
+        ".028 - .033 - .040 - .029",
+        "Equilibrada",
+        "Proyección potente y medios muy definidos"
+      ],
+      [
+        "D'Addario EJ87T",
+        "Tenor (26\")",
+        ".028 - .033 - .040 - .029",
+        "Media-alta estable",
+        "Volumen alto, ideal para rasgueo y carbono"
+      ],
+      [
+        "D'Addario EJ87B (Barítono)",
+        "Barítono (30\")",
+        ".029 - .033 - .033W - .029W (DGBE)",
+        "Tensión media",
+        "Claridad en agudos con 3ª y 4ª entorchadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario EJ87S Titanium (Soprano)",
+      "badge": "Versión Soprano 21\"",
+      "bestFor": "Ukeleles soprano de caoba o laminados que suenan apagados y necesitan volumen extra",
+      "sizeSpec": "Soprano (21\")",
+      "woodSpec": "Compatible con caoba, sapele, tilo y carbono",
+      "tuningSpec": "G4-C4-E4-A4 (High-G)",
+      "scaleSpec": "Calibres .028 / .032 / .037 / .028",
+      "priceRange": "8 € - 12 € / 8 $ - 12 $",
+      "keySpecs": [
+        "Monofilamento denso de color púrpura translúcido",
+        "Tacto muy liso y uniforme bajo la yema",
+        "Rápida estabilización tras la instalación (24-48 horas)",
+        "Bolsa reciclable sellada contra la humedad"
+      ],
+      "pros": [
+        "Despierta al instante ukeleles soprano económicos con tapa gruesa",
+        "Mucho más resistentes a la humedad y sudor que el nylon básico",
+        "Estética púrpura sutil que luce muy bien sobre diapasones oscuros"
+      ],
+      "cons": [
+        "No incluyen cuerda Low-G en el paquete",
+        "Pueden sonar ligeramente finas si buscas un timbre muy oscuro y dulce"
+      ],
+      "analysis": "En formato soprano, donde la caja pequeña suele limitar el volumen natural, las D'Addario EJ87S hacen un trabajo excelente proyectando el sonido hacia delante. Su densidad superior al nylon convencional permite usar calibres ligeramente más finos manteniendo una tensión firme que responde sin fofear al rasgueo rápido. Además, al tener una superficie completamente lisa (sin la textura ligeramente rugosa de las Aquila Red), los cambios de acorde y los deslizados en el mástil corto del soprano se sienten muy rápidos. Si tu soprano vino de serie con cuerdas negras genéricas sin brillo, este cambio de apenas 10 euros transforma el instrumento.",
+      "queryES": "D'Addario EJ87S Titanium cuerdas soprano",
+      "queryUS": "D'Addario EJ87S Titanium soprano ukulele strings"
+    },
+    {
+      "name": "D'Addario EJ87C Titanium (Concierto)",
+      "badge": "Más equilibrado",
+      "bestFor": "Ukeleles concierto de caoba o koa que buscan proyección moderna sin perder suavidad",
+      "sizeSpec": "Concierto (23\")",
+      "woodSpec": "Ideal en caoba, nogal, koa y cedro",
+      "tuningSpec": "G4-C4-E4-A4 (High-G)",
+      "scaleSpec": "Calibres .028 / .033 / .040 / .029",
+      "priceRange": "9 € - 13 € / 9 $ - 13 $",
+      "keySpecs": [
+        "Calibre optimizado para escala concierto (~375-385 mm)",
+        "Gran separación entre la 3ª cuerda (Do) y la 2ª (Mi)",
+        "Alta resistencia al desgaste sobre trastes metálicos",
+        "Fabricadas en Estados Unidos con control láser de grosor"
+      ],
+      "pros": [
+        "Estabilidad de afinación notablemente más rápida que el Nylgut",
+        "Equilibrio muy logrado entre brillo agudo y cuerpo en la 3ª cuerda",
+        "Larga vida útil antes de perder entonación por desgaste"
+      ],
+      "cons": [
+        "Tensión ligeramente más firme que unas cuerdas de nylon clásico blando",
+        "La cuerda Mi (.040) puede requerir un nudo bien apretado en puentes de ranura"
+      ],
+      "analysis": "La versión EJ87C para concierto es probablemente la más versátil de toda la serie. Al aumentar ligeramente el calibre de las cuerdas centrales respecto al soprano (.033 en Do y .040 en Mi), mantiene una tensión uniforme en las cuatro cuerdas sin que la 3ª cuerda quede blanda ni pierda definición. Frente a las Aquila New Nylgut, las Titanium entregan un ataque más nítido y un decaimiento algo más limpio en los agudos, lo que ayuda mucho cuando grabas con el móvil o tocas en grupo con guitarras.",
+      "queryES": "D'Addario EJ87C Titanium cuerdas concierto",
+      "queryUS": "D'Addario EJ87C Titanium concert ukulele strings"
+    },
+    {
+      "name": "D'Addario EJ87T Titanium (Tenor)",
+      "badge": "Estándar en fibra de carbono y tenor",
+      "bestFor": "Ukeleles tenor de madera cálida o modelos de fibra de carbono como el Enya Nova U Pro",
+      "sizeSpec": "Tenor (26\")",
+      "woodSpec": "Caoba, acacia, koa y fibra de carbono",
+      "tuningSpec": "G4-C4-E4-A4 (High-G)",
+      "scaleSpec": "Calibres .028 / .033 / .040 / .029 (longitud tenor)",
+      "priceRange": "9 € - 14 € / 9 $ - 14 $",
+      "keySpecs": [
+        "Longitud ampliada para escalas de 430-440 mm",
+        "Excelente entonación en trastes altos (trastes 7 al 15)",
+        "Material elegido de serie por marcas como Enya en el Nova U Pro",
+        "Inmune a cambios de humedad ambiental"
+      ],
+      "pros": [
+        "Proyección potente que llena una sala sin amplificación",
+        "Mantiene la afinación octavada con gran precisión a lo largo del mástil",
+        "Tacto suave que no corta los dedos pese a su firmeza"
+      ],
+      "cons": [
+        "Solo disponible en High-G en esta referencia estándar",
+        "Sobre tapas de abeto muy finas puede sonar demasiado metálica"
+      ],
+      "analysis": "No es casualidad que fabricantes de ukeleles tenor modernos como Enya monten de serie las D'Addario EJ87T en modelos como el Nova U Pro. En escala tenor (432 mm), este monofilamento de alta densidad ofrece una combinación difícil de igualar entre volumen bruto, claridad en rasgueos complejos y precisión de afinación por encima del traste 10. Si tienes un tenor de caoba que sientes un poco apagado o embarrado en los medios, instalar unas EJ87T le devuelve aire y presencia al instante.",
+      "queryES": "D'Addario EJ87T Titanium cuerdas tenor",
+      "queryUS": "D'Addario EJ87T Titanium tenor ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "material-titanium-que-es",
+      "heading": "Qué es realmente el material Titanium de D'Addario (spoiler: no lleva metal)",
+      "paragraphs": [
+        "A pesar del nombre comercial y de su característico color púrpura translúcido, las D'Addario EJ87 Titanium no contienen alambre ni polvo de titanio en su composición. Se trata de un monofilamento sintético de poliamida (nylon avanzado) de alta densidad extruido con tolerancias láser extremadamente precisas.",
+        "Al aumentar la densidad del polímero respecto al nylon tradicional de toda la vida, D'Addario consigue un sonido más brillante, con armónicos agudos más presentes y una proyección similar a la del fluorocarbono, pero conservando una elasticidad bajo los dedos algo más amable y menos rígida que el fluorocarbono puro."
+      ],
+      "callout": {
+        "label": "Dato importante",
+        "text": "Si buscas cuerdas sin ningún tipo de metal por alergia al níquel o al cobre, las EJ87S, EJ87C y EJ87T son 100% polímero sintético liso, totalmente seguras y libres de oxidación."
+      }
+    },
+    {
+      "id": "ej87-vs-nylgut-vs-fluorocarbono",
+      "heading": "Comparativa sonora frente a Aquila New Nylgut y fluorocarbono (EJ99)",
+      "paragraphs": [
+        "Al comparar las D'Addario EJ87 Titanium con el estándar más extendido del mercado —las Aquila New Nylgut blancas—, las diferencias se notan en los primeros cinco minutos. Las Aquila tienen un tacto ligeramente más grueso y gomoso, tardan entre 4 y 7 días en dejar de desafinarse y ofrecen un timbre más dulce, centrado en los medios. Las EJ87 Titanium se sienten más lisas, estabilizan la afinación en uno o dos días y proyectan con más chispa en los agudos.",
+        "Si las comparamos con el fluorocarbono puro de la misma marca (la serie D'Addario Pro-Arté Carbon EJ99), las EJ99 son aún más delgadas y cristalinas para fingerstyle quirúrgico, mientras que las EJ87 Titanium conservan un punto más de calidez y cuerpo en el rasgueo rítmico con púa de fieltro o con los dedos."
+      ],
+      "bullets": [
+        "Tiempo de asentamiento típico: 24 a 48 horas con estiramiento suave manual.",
+        "Durabilidad media: entre 4 y 8 meses manteniendo buen brillo antes de apagarse.",
+        "Climas húmedos: no absorben humedad ambiental, por lo que no se hinchan ni pierden tono en verano."
+      ]
+    },
+    {
+      "id": "consejos-instalacion-nudos",
+      "heading": "Trucos para instalar las EJ87 sin que resbalen en el puente",
+      "paragraphs": [
+        "Como todas las cuerdas de monofilamento liso, las Titanium son más resbaladizas que las Aquila de superficie mate. Si tu ukelele tiene un puente tradicional de atado directo (tie-bar), hacer una sola vuelta en el lazo del puente puede provocar que la cuerda se escurra al empezar a tensar la 1ª o la 4ª cuerda.",
+        "La solución es sencilla: da al menos dos o tres vueltas sobre sí misma en el lazo del puente y, si quieres seguridad total en la 1ª cuerda (La, la más fina), haz un pequeño nudo simple en la punta extrema de la cuerda antes de pasarla por el puente. En el clavijero, deja sobrante para 3 o 4 vueltas limpias alrededor del poste y estira suavemente cada cuerda hacia arriba unos milímetros durante los dos primeros días para acelerar el asentamiento."
+      ]
+    },
+    {
+      "id": "maderas-donde-brillan-mas",
+      "heading": "En qué ukeleles lucen mejor y cuándo evitarlas",
+      "paragraphs": [
+        "Las D'Addario EJ87 son una herramienta fantástica para equilibrar maderas cálidas y densas: caoba, sapele, nogal, acacia oscura o cuerpos de fibra de carbono. En estos instrumentos, el extra de brillo y ataque de las Titanium compensa la redondez natural de la caja y hace que los acordes suenen abiertos y definidos.",
+        "Por el contrario, si tienes un ukelele con tapa de abeto Sitka o arce muy brillante que ya suena afilado con cuerdas normales, las EJ87 pueden acentuar demasiado las frecuencias agudas y sonar algo estridentes al rasguear fuerte. En esos casos te conviene más una cuerda cálida como Aquila New Nylgut o Worth Brown."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la referencia EJ87 exacta para tu ukelele en Amazon",
+    "paragraphs": [
+      "Aunque las EJ87C (Concierto) y EJ87T (Tenor) comparten calibres casi idénticos en la tabla oficial, la longitud útil de las cuerdas tenor es mayor para cubrir la escala de 432 mm y llegar cómodamente a los cuatro postes del clavijero. Compra siempre la letra final correspondiente a tu tamaño: S para Soprano, C para Concierto, T para Tenor y B para Barítono.",
+      "Comprueba también que tu ukelele esté pensado para afinación estándar High-G (Sol agudo en la 4ª cuerda), ya que los paquetes EJ87S/C/T no incluyen cuerda grave Low-G. Si tocas en grupo o al aire libre y buscas un repuesto duradero y económico, suelen venderse también en packs dobles con descuento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las D'Addario EJ87 Titanium dañan los trastes de plástico o madera?",
+      "answer": "No. Al ser un monofilamento de nylon denso sin polvo metálico ni entorchado, son totalmente seguras para cualquier ukelele, incluidos modelos de fibra de carbono o gamas de entrada."
+    },
+    {
+      "question": "¿Sirven las EJ87T de tenor para un ukelele concierto o soprano?",
+      "answer": "Sí, en caso de emergencia puedes montar unas EJ87T en un concierto o soprano cortando el sobrante, porque los calibres de Concierto y Tenor son idénticos (.028-.033-.040-.029)."
+    },
+    {
+      "question": "¿Cuánto tardan en mantener la afinación las D'Addario Titanium?",
+      "answer": "Normalmente entre 1 y 2 días de uso normal, bastante menos que los 5 a 7 días que suelen tardar unas Aquila New Nylgut recién puestas."
+    },
+    {
+      "question": "¿Se ven realmente moradas una vez puestas en el ukelele?",
+      "answer": "Tienen un tinte púrpura translúcido muy discreto; a la luz del día se aprecia un reflejo violáceo elegante, pero no parecen cuerdas opacas de juguete."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

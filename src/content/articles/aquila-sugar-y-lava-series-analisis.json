@@ -1,0 +1,237 @@
+{
+  "id": 69,
+  "slug": "aquila-sugar-y-lava-series-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cuerdas-ukelele",
+  "title": "Aquila Sugar y Lava Series: análisis de brillo y sustain en ukelele",
+  "metaDescription": "Probamos las series más modernas de Aquila: bio-plástico de caña de azúcar (Sugar) de brillo cristalino y Lava gris volcánico sedoso.",
+  "primaryKeyword": "aquila sugar cuerdas ukelele",
+  "secondaryKeywords": [
+    "aquila sugar cuerdas ukelele amazon",
+    "aquila sugar cuerdas ukelele opiniones",
+    "aquila sugar series precio",
+    "comprar aquila sugar cuerdas ukelele"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"aquila sugar cuerdas ukelele\" comparando Aquila Sugar Series, Aquila Lava Series, Aquila New Nylgut en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Aquila Sugar Series",
+    "Aquila Lava Series",
+    "Aquila New Nylgut"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier ukelele",
+    "tuning": "G-C-E-A (High G)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Aquila Sugar Series son las cuerdas más brillantes y con mayor sustain del catálogo italiano, fabricadas con un bio-plástico transparente derivado de la caña de azúcar que une la proyección del fluorocarbono con la dulzura del Nylgut. Si prefieres un tacto más suave, menor brillo agudo y estética gris volcánico con nácar, las Aquila Lava Series ofrecen el equilibrio perfecto entre calidez clásica y comodidad para los dedos.",
+  "comparisonTable": {
+    "caption": "Comparativa de propiedades acústicas: Aquila Sugar vs Lava vs New Nylgut",
+    "headers": [
+      "Serie Aquila",
+      "Material base",
+      "Color y acabado",
+      "Sustain y brillo",
+      "Tacto bajo los dedos",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Aquila Sugar Series",
+        "Bio-plástico de caña de azúcar",
+        "Transparente cristalino",
+        "Muy alto (similar a fluorocarbono)",
+        "Liso, firme y rápido",
+        "10 – 14 € / $11 – $15"
+      ],
+      [
+        "Aquila Lava Series",
+        "Super Nylgut pigmentado",
+        "Gris volcánico con reflejo nácar",
+        "Medio-alto (cálido y equilibrado)",
+        "Muy sedoso y suave",
+        "9 – 13 € / $10 – $14"
+      ],
+      [
+        "Aquila New Nylgut",
+        "Compuesto sintético Nylgut",
+        "Blanco perla clásico",
+        "Medio (timbre tradicional)",
+        "Ligeramente poroso/mate",
+        "8 – 11 € / $8 – $12"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquila Sugar Series (153U / 154U / 155U)",
+      "badge": "Máximo sustain y brillo",
+      "bestFor": "Fingerstyle, ukeleles de maderas cálidas (caoba/koa) que necesitan más chispa y proyección",
+      "sizeSpec": "Soprano, Concierto y Tenor",
+      "woodSpec": "Ideal para caoba, sapeli y cedro",
+      "tuningSpec": "G-C-E-A (disponible Low G con entorchado)",
+      "scaleSpec": "Calibres finos de alta densidad",
+      "priceRange": "10 – 14 € / $11 – $15",
+      "keySpecs": [
+        "Polímero biológico derivado al 100 % de caña de azúcar fermentada",
+        "Densidad acústica cercana al fluorocarbono con un 24 % más de sustain medido por Aquila",
+        "Superficie pulida ultrarrápida para slides y ligados sin ruido",
+        "Estabilidad de afinación rápida (se asientan en 24–48 horas)"
+      ],
+      "pros": [
+        "Proyección sobresaliente en notas agudas por encima del traste 7",
+        "Claridad excelente en arpegios rápidos y grabaciones con micrófono",
+        "Tacto deslizante sin esa sensación pegajosa de algunos nylons baratos"
+      ],
+      "cons": [
+        "Pueden resultar demasiado brillantes en ukeleles de tapa de abeto muy agudos",
+        "Al ser transparentes y algo más finas, requieren hacer bien el nudo en el puente"
+      ],
+      "analysis": "Las Aquila Sugar nacieron para responder a quienes amaban el ataque cristalino del fluorocarbono (como Worth o Martin) pero echaban de menos el carácter dulce del Nylgut tradicional. Al tocar con ellas se percibe de inmediato un aumento en la cola de resonancia (sustain): los acordes abiertos en Do o Sol siguen vibrando varios segundos más y cada nota de un punteo se separa con nitidez quirúrgica. Funcionan de maravilla para despertar ukeleles laminados de caoba o sapeli que suenan algo apagados de fábrica.",
+      "queryES": "Aquila Sugar cuerdas ukelele",
+      "queryUS": "Aquila Sugar ukulele strings"
+    },
+    {
+      "name": "Aquila Lava Series (112U / 113U / 114U)",
+      "badge": "Tacto más sedoso",
+      "bestFor": "Rasgueo rítmico prolongado, ukeleles oscuros o negros y dedos sensibles",
+      "sizeSpec": "Soprano, Concierto y Tenor",
+      "woodSpec": "Universal (especialmente abeto y acacia)",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "Calibres estándar Super Nylgut",
+      "priceRange": "9 – 13 € / $10 – $14",
+      "keySpecs": [
+        "Formulación Super Nylgut teñida en gris ceniza volcánico con brillo nacarado",
+        "Baja absorción de humedad ambiental para mantener la afinación estable",
+        "Tensión ligeramente más dócil al tacto que las Sugar",
+        "Inspiradas estéticamente en las islas volcánicas de Hawái"
+      ],
+      "pros": [
+        "Acabado muy agradable para la yema de los dedos en sesiones largas",
+        "Sonido redondo sin estridencias en los agudos",
+        "Aspecto visual único sobre diapasones oscuros de palosanto o ébano"
+      ],
+      "cons": [
+        "Menor sustain puro en trastes altos frente a la serie Sugar",
+        "La primera vez tardan un poco más en dejar de estirarse"
+      ],
+      "analysis": "Las Aquila Lava son esencialmente la evolución estética y táctil de las Super Nylgut en un elegante tono gris volcánico. A diferencia de las Sugar, no buscan el máximo brillo ni la máxima tensión, sino un sonido cálido, orgánico y con cuerpo en los medios. Si tocas rasgueando con el dedo índice durante horas o si tienes un ukelele con tapa de abeto que ya suena brillante de por sí, las Lava redondean las frecuencias agudas y hacen que el instrumento se sienta comodísimo bajo la mano izquierda.",
+      "queryES": "Aquila Lava cuerdas ukelele",
+      "queryUS": "Aquila Lava ukulele strings"
+    },
+    {
+      "name": "Aquila New Nylgut (4U / 7U / 10U)",
+      "badge": "El estándar clásico",
+      "bestFor": "Quienes buscan el sonido hawaiano tradicional de referencia y el precio más bajo",
+      "sizeSpec": "Soprano, Concierto, Tenor y Barítono",
+      "woodSpec": "Universal",
+      "tuningSpec": "G-C-E-A / D-G-B-E",
+      "scaleSpec": "Calibres estándar",
+      "priceRange": "8 – 11 € / $8 – $12",
+      "keySpecs": [
+        "Fórmula clásica blanca de Aquila presente de serie en Kala, Cordoba y Flight",
+        "Imita la densidad acústica de la tripa animal tradicional",
+        "Disponibilidad inmediata en cualquier tienda y formato"
+      ],
+      "pros": [
+        "Sonido de ukelele clásico reconocible al instante",
+        "Muy fáciles de encontrar para todos los tamaños y afinaciones",
+        "Precio muy económico"
+      ],
+      "cons": [
+        "Superficie algo más áspera que las Sugar o Lava",
+        "Requieren varios días de reafinación constante tras montarlas"
+      ],
+      "analysis": "Las New Nylgut siguen siendo la referencia con la que se miden todas las cuerdas del mercado. Frente a las Sugar ofrecen menos sustain y un ataque menos incisivo, y frente a las Lava tienen un tacto ligeramente más seco y menos pulido. Sin embargo, si te gusta el sonido cálido tradicional de los ukeleles de caoba sin gastar un euro de más, siguen cumpliendo con total solvencia.",
+      "queryES": "Aquila New Nylgut cuerdas ukelele",
+      "queryUS": "Aquila New Nylgut ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bioplastico-cana-azucar-vs-nylgut",
+      "heading": "Qué cambia en el material: caña de azúcar frente a Super Nylgut",
+      "paragraphs": [
+        "La diferencia sonora entre las Aquila Sugar y las Aquila Lava nace directamente en su química. Las Sugar utilizan un polímero transparente derivado de la caña de azúcar que posee una densidad superior y una elasticidad más rígida bajo tensión. Al vibrar, la cuerda disipa menos energía interna en forma de fricción, lo que se traduce en un sonido más limpio, con armónicos superiores definidos y una caída de volumen mucho más lenta.",
+        "Las Lava parten de la base del Super Nylgut (el compuesto sintético patentado por Mimmo Peruffo en Aquila) al que se añade pigmento gris volcánico y un pulido superficial sedoso. Su respuesta recuerda a la tripa natural clásica: ataque rápido pero redondeado, con mayor énfasis en las frecuencias medias que dan cuerpo al rasgueo."
+      ],
+      "callout": {
+        "label": "Consejo de montaje en puente",
+        "text": "Las cuerdas Aquila Sugar son bastante lisas. Si tu ukelele tiene puente de atado tradicional (tie-bar), da al menos tres vueltas en el nudo final de la 1ª cuerda (A) y haz una pequeña bolita en la punta con cuidado para evitar que resbale al tensar."
+      }
+    },
+    {
+      "id": "como-emparejar-cuerdas-y-maderas",
+      "heading": "Cómo elegir entre Sugar y Lava según la madera de tu ukelele",
+      "paragraphs": [
+        "Cambiar de cuerdas es la mejora más barata y efectiva que puedes hacerle a un ukelele, siempre que compenses el carácter de su tapa armónica. Si tu instrumento es de caoba laminada, sapeli o nogal (maderas con medios cálidos pero algo discretas en brillo), un juego de Aquila Sugar lo transformará por completo, añadiendo volumen y presencia en la primera y segunda cuerda.",
+        "Por el contrario, si tocas un ukelele de tapa de abeto (spruce), arce o un modelo de policarbonato/fibra de carbono, las Sugar pueden volver el sonido excesivamente agudo o «metálico». En esos casos, las Aquila Lava doman el exceso de brillo y aportan esa dulzura orgánica ideal para acompañar la voz."
+      ]
+    },
+    {
+      "id": "estabilidad-y-tiempo-de-asentamiento",
+      "heading": "Tiempo de asentamiento y estabilidad de afinación",
+      "paragraphs": [
+        "Quien haya montado unas Aquila New Nylgut sabe que durante los tres o cuatro primeros días hay que afinar cada diez minutos porque la cuerda cede bastante. En la serie Sugar ese periodo se reduce sensiblemente: tras un par de estiramientos suaves con los dedos y 24 horas en tensión, la afinación se vuelve estable.",
+        "Las Lava se sitúan en un punto intermedio gracias al tratamiento Super Nylgut previo al empaquetado, asentándose en unas 36 a 48 horas de uso normal."
+      ],
+      "bullets": [
+        "Verifica siempre el código de modelo antes de comprar: 153U (Soprano), 154U (Concierto) y 155U (Tenor) para la serie Sugar.",
+        "En la serie Lava, busca 112U (Soprano), 113U (Concierto) y 114U (Tenor).",
+        "No cortes el sobrante de cuerda en el clavijero hasta que hayan pasado 48 horas y la cuerda haya dejado de ceder."
+      ]
+    },
+    {
+      "id": "analisis-tacto-y-fingerstyle",
+      "heading": "Comportamiento en fingerstyle frente a rasgueo rítmico",
+      "paragraphs": [
+        "Para técnicas de punteo con dedos o uñas (fingerstyle, chord melody y arpegios clásicos), las Aquila Sugar ganan por goleada gracias a su respuesta inmediata y su sustain prolongado: las notas ligadas con hammer-on y pull-off mantienen el volumen sin apagarse a mitad de compás.",
+        "En cambio, si tu repertorio se basa en rasgueos rápidos estilo isla/calipso o acompañamiento de canciones pop donde buscas un colchón armónico compacto y sin picos agudos que compitan con tu voz, las Aquila Lava ofrecen un tacto más amable y un timbre más cohesionado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué paquete de Aquila elegir en Amazon",
+    "paragraphs": [
+      "Al buscar cuerdas Aquila en Amazon, fíjate bien en dos detalles del título del producto: el tamaño exacto de tu ukelele (Soprano, Concierto o Tenor, ya que los calibres cambian según la escala) y la afinación de la 4ª cuerda (High G estándar frente a Low G grave).",
+      "Si es la primera vez que cambias cuerdas y buscas un salto de calidad evidente en definición y volumen, elige el pack Aquila Sugar correspondiente a tu escala. Si prefieres priorizar la suavidad en los dedos o tienes un ukelele de tapa clara muy brillante, apuesta por las Aquila Lava."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las Aquila Sugar son iguales que las cuerdas de fluorocarbono?",
+      "answer": "No exactamente. Comparten con el fluorocarbono el aspecto transparente, el diámetro fino y el sustain largo, pero al estar hechas de bio-plástico de caña de azúcar tienen un ataque algo menos seco y un timbre ligeramente más cálido."
+    },
+    {
+      "question": "¿Las Aquila Lava destiñen o manchan los dedos?",
+      "answer": "No. El pigmento gris volcánico está integrado en la propia masa del polímero Super Nylgut antes de extruir el hilo, por lo que no suelta tinta ni mancha el diapasón ni la ropa."
+    },
+    {
+      "question": "¿Cuánto duran unas cuerdas Aquila Sugar o Lava antes de perder brillo?",
+      "answer": "Con un uso diario moderado de 30 a 45 minutos, mantienen su timbre óptimo entre 4 y 6 meses. Cuando notes marcas de trastes debajo de las cuerdas o problemas de entonación en el traste 12, es momento de cambiarlas."
+    },
+    {
+      "question": "¿Se pueden usar cuerdas de Concierto en un ukelele Tenor?",
+      "answer": "No es recomendable. Aunque la longitud del hilo pueda alcanzar el clavijero, los calibres de Concierto tienen menos masa y quedarían demasiado tensos o con desequilibrio sonoro en una escala Tenor más larga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

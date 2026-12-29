@@ -1,0 +1,174 @@
+{
+  "id": 140,
+  "slug": "como-colgar-soporte-pared-ukelele-pladur-ladrillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "fundas-soportes-correas",
+  "title": "Cómo instalar un colgador de pared para ukelele en ladrillo o pladur (drywall)",
+  "metaDescription": "Tacos de expansión metálicos, detección de montantes y distancia segura lejos de radiadores, ventanas y puertas.",
+  "primaryKeyword": "instalar soporte pared ukelele",
+  "secondaryKeywords": [
+    "instalar soporte pared ukelele paso a paso",
+    "instalar soporte pared ukelele principiantes",
+    "guia instalar soporte pared ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"instalar soporte pared ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Hercules GSP38WB / String Swing",
+    "Tacos Fischer DuoPower / Molly"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Pared de ladrillo, hormigón o pladur",
+    "tuning": "Fijación segura sin tensión en la pala",
+    "level": "Instalación doméstica en 15 minutos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ukelele pesa entre 450 gramos y 1 kilo, pero su colgador de pared debe soportar tirones al cogerlo y dejarlo cada día. En pared de ladrillo u hormigón usa tacos de nylon de calidad de 6 mm (como Fischer DuoPower); en pladur o drywall sin montante detrás, sustituye los tacos plásticos incluidos por tacos metálicos de expansión tipo paraguas (Molly) o anclajes autoperforantes de carga media. Colócalo siempre lejos de radiadores, ventanas y recorridos de puertas.",
+  "comparisonTable": {
+    "caption": "Tipo de taco y broca recomendados según el material de tu pared",
+    "headers": [
+      "Tipo de pared",
+      "Anclaje recomendado",
+      "Diámetro de broca",
+      "Carga segura aprox.",
+      "Observación clave"
+    ],
+    "rows": [
+      [
+        "Ladrillo hueco / tabique",
+        "Taco de nylon expansivo 4-zonas (6x30 mm)",
+        "6 mm (sin percutor al inicio)",
+        "15 - 25 kg",
+        "Ideal Fischer DuoPower; no usar percutor en ladrillo fino"
+      ],
+      [
+        "Hormigón o ladrillo macizo",
+        "Taco de nylon estándar o expansión (6x35 mm)",
+        "6 mm (con percutor)",
+        "30+ kg",
+        "Soplar el polvo del agujero antes de meter el taco"
+      ],
+      [
+        "Pladur / Drywall (placa simple)",
+        "Taco metálico de expansión tipo Molly (M4 o M5)",
+        "8 - 10 mm (sin percutor)",
+        "15 - 20 kg",
+        "Aprieta con pinza o destornillador hasta expandir detrás"
+      ],
+      [
+        "Pladur sobre montante de madera",
+        "Tirafondo directo para madera (4,5x45 mm)",
+        "2,5 mm (guía)",
+        "25+ kg",
+        "La fijación más sólida en tabiquería seca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "String Swing CC01UK (o Hercules GSP38WB Plus)",
+      "badge": "Horquilla estrecha para pala de ukelele",
+      "bestFor": "Colgar ukeleles soprano a barítono con seguridad y sin dañar el barniz",
+      "sizeSpec": "Apertura de horquilla estrecha (aprox. 35-42 mm)",
+      "woodSpec": "Base de madera real + horquilla acolchada segura para acabados",
+      "tuningSpec": "Apoyo bajo la pala sin presionar las clavijas",
+      "scaleSpec": "Compatible con palas simétricas y palas tipo Fender 4-en-línea",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Horquilla giratoria que se adapta a palas asimétricas",
+        "Goma especial que no reacciona con lacas ni barnices",
+        "Base estable con dos puntos de atornillado separados"
+      ],
+      "pros": [
+        "Sujeta firmemente incluso palas estrechas de ukelele soprano",
+        "No aprieta las clavijas de afinación",
+        "Acabado elegante en madera natural u oscura"
+      ],
+      "cons": [
+        "Los tacos incluidos suelen ser básicos: conviene mejorarlos si tienes pladur",
+        "No incluye plantilla de papel (hay que marcar con lápiz)"
+      ],
+      "analysis": "Un error habitual es comprar un colgador de pared para guitarra eléctrica creyendo que servirá para el ukelele. Las horquillas de guitarra suelen medir entre 50 y 55 mm de ancho interior, demasiado anchas para una cejuela de ukelele de 35 mm, haciendo que la pala pueda colarse hacia delante. Modelos específicos como el String Swing CC01UK o soportes con adaptadores estrechos como el Hercules GSP38WB Plus abrazan el mástil justo debajo de la pala sin tocar las clavijas y con un ángulo ligeramente ascendente para evitar caídas.",
+      "queryES": "soporte pared ukelele madera",
+      "queryUS": "String Swing ukulele wall hanger"
+    }
+  ],
+  "sections": [
+    {
+      "id": "elegir-pared-y-ubicacion",
+      "heading": "Dónde NO colgar tu ukelele: humedad, sol y corrientes",
+      "paragraphs": [
+        "Antes de sacar el taladro, observa bien la habitación. Una pared exterior mal aislada sufre cambios bruscos de temperatura entre el día y la noche, lo que provoca condensación y desajusta la madera de un ukelele con tapa maciza. Siempre es preferible una pared interior divisoria.",
+        "Evita colocar el soporte encima de un radiador, cerca de rejillas de aire acondicionado o frente a una ventana donde dé el sol directo durante horas. También calcula el radio de apertura de puertas y ventanas abatibles para que ningún portazo golpee el instrumento, y deja al menos 15 cm libres por debajo del aro inferior respecto a mesas o estanterías."
+      ]
+    },
+    {
+      "id": "instalacion-en-ladrillo-hormigon",
+      "heading": "Paso a paso en pared de ladrillo o cemento",
+      "paragraphs": [
+        "En España y gran parte de Latinoamérica, las paredes interiores suelen ser de ladrillo hueco revestido de yeso. Aunque el ukelele pesa poco, los tacos de plástico blanco liso que vienen en las cajas económicas suelen girar en falso sobre el yeso blando. Invertir 2 euros en tacos de nylon de cuatro zonas de expansión marca la diferencia."
+      ],
+      "bullets": [
+        "Presenta la base del colgador a la altura deseada (lo ideal es que el centro del ukelele quede a la altura de tus ojos o ligeramente por debajo) y marca los dos agujeros usando un nivel de burbuja.",
+        "Taladra con broca de widia de 6 mm sin percutor los primeros milímetros para no desconchar el yeso ni romper el tabique de ladrillo hueco.",
+        "Aspira o sopla el polvo del interior del orificio, introduce el taco a ras de pared y atornilla la base con tirafondos de 4,5 x 40 mm hasta que quede firme sin crujir."
+      ]
+    },
+    {
+      "id": "instalacion-en-pladur-drywall",
+      "heading": "Cómo fijarlo con total seguridad en pladur o drywall",
+      "paragraphs": [
+        "En tabiques de cartón-yeso (pladur en España, drywall en Latinoamérica), atornillar directamente sobre la placa o usar un taco normal de plástico termina arrancando el soporte al cabo de unas semanas por el pequeño movimiento diario al descolgar el ukelele.",
+        "Tienes dos opciones profesionales: localizar un montante vertical (de madera o perfil metálico) con un detector de vigas o un imán potente para buscar los tornillos de la placa, o utilizar tacos metálicos de expansión tipo Molly (paraguas). Estos tacos se abren detrás del panel formando una estrella metálica que reparte el peso sobre una superficie amplia, soportando más de 15 kg sin ceder."
+      ],
+      "callout": {
+        "label": "Cuidado con las tuberías y cables",
+        "text": "Antes de perforar, recuerda que los cables eléctricos suben verticalmente desde los enchufes e interruptores. Evita taladrar justo encima de un interruptor o en la franja de 20 cm pegada al techo."
+      }
+    },
+    {
+      "id": "compatibilidad-palas-y-clavijas",
+      "heading": "Comprueba la anchura de tu pala antes de colgarlo",
+      "paragraphs": [
+        "La mayoría de ukeleles clásicos tienen palas simétricas con 2 clavijas a cada lado, donde la transición desde el mástil (35-38 mm) hasta la pala (55-65 mm) ofrece un hombro muy claro donde apoya la horquilla. Sin embargo, si tienes un ukelele con pala tipo guitarra eléctrica de 4 clavijas en línea (como los Fender Venice o Fullerton), un lado de la pala es recto.",
+        "Para esas palas asimétricas necesitas un colgador cuya horquilla gire libremente sobre su eje (como los modelos de Hercules o String Swing con brazo pivotante), de modo que los dos brazos acolchados se adapten al ángulo desigual sin que el instrumento quede torcido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se deforma el mástil por colgar el ukelele del clavijero?",
+      "answer": "No. Un ukelele pesa entre 450 y 950 gramos, mientras que la tensión de sus cuatro cuerdas ejerce entre 15 y 18 kg continuos sobre el mástil. Colgar su propio peso desde la pala no supone ningún esfuerzo adicional para la madera."
+    },
+    {
+      "question": "¿Sirve un colgador de guitarra eléctrica para un ukelele soprano?",
+      "answer": "Por lo general no. La horquilla de guitarra suele medir 50-55 mm de ancho y un ukelele soprano tiene una cejuela de 34-35 mm y una pala estrecha, por lo que podría resbalar y caer al suelo. Usa un soporte específico de ukelele o uno con reductores de goma incluidos."
+    },
+    {
+      "question": "¿Puedo pegar el soporte a la pared con cinta de doble cara sin taladrar?",
+      "answer": "Es muy arriesgado. Aunque las cintas acrílicas de alta adherencia aguantan mucho peso sobre azulejo o cristal, en paredes pintadas suelen arrancar la pintura o el temple con el tiempo por el brazo de palanca que ejerce el soporte. Para instrumentos musicales siempre es recomendable anclaje mecánico."
+    },
+    {
+      "question": "¿A qué altura es mejor colocar el colgador?",
+      "answer": "Una altura cómoda para la mayoría de adultos es colocar la horquilla entre 1,55 m y 1,70 m del suelo, de forma que cojas el mástil con naturalidad sin estirar demasiado el hombro y manteniendo el aro inferior fuera del alcance de niños pequeños o mascotas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-fundas-acolchadas-estuches-rigidos-ukelele",
+    "mejores-soportes-pared-suelo-ukelele",
+    "mejores-correas-para-ukelele",
+    "gator-cases-transit-y-journeyman-funda-ukelele",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

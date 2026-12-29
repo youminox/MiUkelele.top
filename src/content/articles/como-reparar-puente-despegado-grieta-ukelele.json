@@ -1,0 +1,169 @@
+{
+  "id": 282,
+  "slug": "como-reparar-puente-despegado-grieta-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Qué hacer si se despega el puente o aparece una grieta en la tapa del ukelele",
+  "metaDescription": "Primeros auxilios inmediatos (aflojar cuerdas, estabilizar humedad, jamás usar pegamento instantáneo) antes de la reparación definitiva.",
+  "primaryKeyword": "puente despegado ukelele que hacer",
+  "secondaryKeywords": [
+    "puente despegado ukelele que hacer paso a paso",
+    "puente despegado ukelele que hacer principiantes",
+    "guia puente despegado ukelele que hacer"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"puente despegado ukelele que hacer\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños (madera laminada o maciza)",
+    "wood": "Tapa armónica y puente de nogal/palosanto",
+    "tuning": "G-C-E-A (Aflojar inmediatamente)",
+    "level": "Mantenimiento / Lutier"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si notas que el puente de tu ukelele se levanta o aparece una grieta en la tapa, lo primero es aflojar las cuatro cuerdas por completo de inmediato para eliminar los 20-25 kg de tensión acumulada. Jamás apliques cianoacrilato (pegamento instantáneo) ni cola blanca escolar: estabiliza la humedad al 45-55 % en una funda cerrada y repara únicamente con cola alifática de madera (Titebond Original) y sargentos de cuello largo o acude a un lutier.",
+  "comparisonTable": {
+    "caption": "Protocolo de diagnóstico rápido: puente levantado vs grieta en tapa armónica",
+    "headers": [
+      "Síntoma detectado",
+      "Causa más habitual",
+      "Acción inmediata (minuto 1)",
+      "Qué NO hacer nunca",
+      "Solución definitiva"
+    ],
+    "rows": [
+      [
+        "Puente despegado por detrás (cabe un papel)",
+        "Tensión continua + calor en coche o mal pegado",
+        "Aflojar cuerdas hasta que queden flojas",
+        "Meter pegamento rápido por la rendija",
+        "Retirar puente, limpiar barniz y pegar con Titebond"
+      ],
+      [
+        "Grieta fina longitudinal en tapa maciza",
+        "Sequedad extrema (< 35 % HR) en invierno",
+        "Aflojar cuerdas y meter en funda con humidificador",
+        "Rellenar la grieta con masilla o cera",
+        "Rehidratar 5-7 días y sellar si sigue abierta"
+      ],
+      [
+        "Tapa hundida tras la boca",
+        "Falta prolongada de humedad en madera sólida",
+        "Aflojar tensión y humidificar lentamente",
+        "Forzar la tapa hacia arriba con objetos",
+        "Rehidratación progresiva 1-2 semanas"
+      ],
+      [
+        "Grieta por golpe físico en aro o tapa",
+        "Impacto directo o caída sin funda",
+        "Aflojar cuerdas y recoger astillas sueltas",
+        "Seguir tocando con el instrumento tenso",
+        "Refuerzo interior con chapas de abeto/caoba"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Titebond Original Wood Glue + Humidificador Oasis OH-18",
+      "badge": "Kit de rescate recomendado",
+      "bestFor": "Estabilizar la humedad de la tapa y realizar reparaciones limpias de lutería",
+      "sizeSpec": "Frasco Titebond 118 ml + Humidificador de boca",
+      "woodSpec": "Cola alifática amarilla reversible con calor y humedad controlada",
+      "tuningSpec": "Compatible con toda madera de ukelele",
+      "scaleSpec": "Unión más fuerte que la propia madera tras 24h de prensado",
+      "priceRange": "18 – 26 €",
+      "keySpecs": [
+        "Titebond Original seca duro (sin efecto goma que apaga la vibración)",
+        "Limpieza fácil con paño húmedo antes de secar y reversible para futuros lutiers",
+        "Humidificador de gel que libera vapor de agua sin gotear sobre la tapa",
+        "Ideal para prevenir nuevas grietas estacionales en tapas macizas"
+      ],
+      "pros": [
+        "Cola estándar utilizada por la inmensa mayoría de talleres de lutería",
+        "Permite prensar con seguridad y retirar restos sin dañar el barniz",
+        "El humidificador cierra grietas por sequedad antes de pegar nada"
+      ],
+      "cons": [
+        "Pegar un puente requiere sargentos profundos que alcancen por la boca",
+        "Si el ukelele vale menos de 50 € puede no compensar comprar herramienta"
+      ],
+      "analysis": "Cuando ocurre un desastre con el puente o la tapa, el peor enemigo no es el golpe ni la sequedad, sino las prisas por pegar con lo primero que hay en casa. Usar cola alifática amarilla como Titebond Original marca la diferencia entre una chapuza irreversible y una unión acústica profesional: al secar cristaliza rígida, transmitiendo toda la energía de las cuerdas a la tapa armónica sin absorber frecuencias agudas como ocurre con la cola blanca escolar o el epoxi blando. Combinada con un humidificador de boca tipo Oasis OH-18 para devolver la madera al 45-50 % de humedad relativa antes de intervenir, resuelves la causa raíz del problema.",
+      "queryES": "Titebond Original cola madera lutier",
+      "queryUS": "Titebond Original wood glue luthier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primeros-auxilios-minuto-uno",
+      "heading": "Primeros auxilios en el minuto uno: por qué debes aflojar las cuerdas ya",
+      "paragraphs": [
+        "Aunque cuatro cuerdas de nailon o fluorocarbono parezcan inofensivas, ejercen entre 20 y 26 kilogramos de tracción constante tirando hacia arriba del puente y comprimiendo la tapa armónica. En el instante en que ves una rendija bajo el borde trasero del puente —por ejemplo, si puedes deslizar la esquina de un folio—, esa fuerza empieza a arrancar las fibras de la madera.",
+        "Gira las cuatro clavijas hasta que las cuerdas cuelguen completamente flojas. No hace falta cortarlas ni quitarlas del todo si vas a llevar el ukelele a un taller, pero sí debes eliminar toda tensión mecánica antes de que el puente salga disparado y arranque un trozo de tapa de abeto o caoba."
+      ],
+      "callout": {
+        "label": "Prohibido absolutamente",
+        "text": "Nunca eches Loctite (cianoacrilato) ni pegamento caliente de silicona debajo del puente. El cianoacrilato quema la madera, sella los poros impidiendo un futuro encolado correcto y suele fallar a los pocos días."
+      }
+    },
+    {
+      "id": "por-que-se-despega-puente",
+      "heading": "Por qué se despegan los puentes en ukeleles nuevos y económicos",
+      "paragraphs": [
+        "Hay dos culpables principales. El primero es el calor extremo: dejar el ukelele en el maletero del coche en verano supera fácilmente los 55 °C, temperatura a la que muchas colas de fábrica se reblandecen y ceden bajo la tensión de las cuerdas.",
+        "El segundo culpable, muy frecuente en instrumentos económicos con acabado brillante, es que el fabricante barnizó toda la tapa antes de pegar el puente. El pegamento adhiere sobre la laca en lugar de madera contra madera, por lo que al cabo de unos meses el puente se despega llevándose una capa de barniz transparente."
+      ]
+    },
+    {
+      "id": "grietas-por-sequedad",
+      "heading": "Grietas en la tapa maciza: cómo saber si se cerrarán solo con humedad",
+      "paragraphs": [
+        "Si tu ukelele tiene tapa maciza (cedro, abeto, koa o caoba sólida) y aparece una grieta recta siguiendo la veta de la madera justo debajo del puente, casi seguro se debe a aire demasiado seco (por debajo del 35 % de humedad relativa).",
+        "No corras a rellenar esa grieta. Guarda el instrumento con las cuerdas flojas dentro de su funda junto a un humidificador de boca (o una esponja húmeda dentro de una bolsa perforada que no toque la madera) durante 5 a 7 días. Al recuperar su humedad natural del 45-50 %, la madera se expande y en el 80 % de los casos la grieta se cierra casi por completo. Solo entonces un lutier aplica una gota de cola fluida por dentro para estabilizarla."
+      ]
+    },
+    {
+      "id": "reparacion-casera-vs-lutier",
+      "heading": "¿Reparar en casa con Titebond o llevarlo a un lutier? Criterio económico",
+      "paragraphs": [
+        "Para encolar correctamente un puente despegado hace falta despegarlo del todo aplicando calor suave, raspar hasta dejar madera virgen limpia tanto en la base del puente como en la silueta de la tapa, aplicar Titebond Original y presionar uniformemente durante 24 horas con dos o tres sargentos profundos de cuello de cisne que entren por la boca del ukelele.",
+        "Si tu instrumento costó entre 150 y 500 euros, vale totalmente la pena pagar entre 45 y 80 euros a un lutier profesional para que quede invisible y bien quintado. Si hablamos de un ukelele de batalla de 45 euros y te atreves con el bricolaje, asegúrate al menos de retirar todo resto de barniz viejo bajo el puente y usar sargentos profundos reales en lugar de libros pesados encima."
+      ],
+      "bullets": [
+        "Presupuesto ukelele > 150 €: acude a lutier; evitarás dañar el barniz y perder valor.",
+        "Presupuesto ukelele < 60 €: buen proyecto DIY con Titebond Original y sargentos de cuello largo.",
+        "Si la madera bajo el puente se ha astillado: requiere parche de refuerzo interior (bridge plate)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar cola blanca escolar o epoxi para pegar el puente del ukelele?",
+      "answer": "No es recomendable. La cola blanca estándar queda ligeramente flexible (efecto 'creep') y acaba cediendo con la tensión continua de las cuerdas, además de apagar el sonido. Usa Titebond Original (cola alifática amarilla) o cola caliente de hueso."
+    },
+    {
+      "question": "¿Es normal que se despegue el puente de un ukelele recién comprado?",
+      "answer": "No es normal y está cubierto por la garantía salvo que haya sufrido calor extremo o golpes. Si ocurre en las primeras semanas o meses tras la compra, no intentes pegarlo tú: tramita el cambio o garantía con la tienda."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para volver a tensar las cuerdas tras pegar un puente?",
+      "answer": "Aunque Titebond Original alcanza su sujeción inicial en unas horas, deja los sargentos puestos al menos 12-24 horas y espera otras 24 horas adicionales sin tensión antes de volver a afinar las cuerdas al tono completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

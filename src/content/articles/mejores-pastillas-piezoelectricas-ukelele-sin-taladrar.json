@@ -1,0 +1,241 @@
+{
+  "id": 171,
+  "slug": "mejores-pastillas-piezoelectricas-ukelele-sin-taladrar",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Mejores pastillas piezoeléctricas y micros de contacto para ukelele",
+  "metaDescription": "Comparativa de soluciones removibles para amplificar un ukelele acústico sin perder garantía ni perforar la tapa: KNA UK-1, Adeline y Myers.",
+  "primaryKeyword": "pastilla para ukelele sin taladrar",
+  "secondaryKeywords": [
+    "pastilla para ukelele sin taladrar amazon",
+    "pastilla para ukelele sin taladrar opiniones",
+    "kna uk-1 precio",
+    "comprar pastilla para ukelele sin taladrar"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en \"pastilla para ukelele sin taladrar\" comparando KNA UK-1, Myers Pickups Feather, Adeline AD-35 en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "KNA UK-1",
+    "Myers Pickups Feather",
+    "Adeline AD-35"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Instalación 100% reversible sin taladros",
+    "tuning": "Piezo pasivo y micrófono condensador",
+    "level": "Todos los niveles / Directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para amplificar un ukelele acústico sin perforar la madera ni anular la garantía, la KNA UK-1 es la opción más limpia y natural si tu instrumento tiene puente de amarre (tie-block), ya que se sujeta con la propia tensión de las cuerdas. Si buscas sonido de estudio sin cables pesados, el Myers Pickups Feather añade un micrófono de condensador con pinza, mientras que el Adeline AD-35 es la alternativa más económica de contacto directo.",
+  "comparisonTable": {
+    "caption": "Comparativa de pastillas y micrófonos removibles para ukelele sin taladrar",
+    "headers": [
+      "Modelo",
+      "Tipo de transductor",
+      "Método de fijación",
+      "Alimentación",
+      "Salida / Conector",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "KNA UK-1",
+        "Piezo pasivo en carcasa de madera",
+        "Tensión de cuerdas en puente tie-block",
+        "Pasiva (sin pila)",
+        "Jack 1/8\" a 1/4\" (cable incluido)",
+        "59 – 75 € / $59 – $69"
+      ],
+      [
+        "Myers Pickups Feather",
+        "Micrófono condensador omnidireccional",
+        "Pinza acolchada o ventosa/masilla",
+        "Activa (pila interna 9V/litio)",
+        "Jack 1/4\" integrado",
+        "145 – 175 € / $139 – $169"
+      ],
+      [
+        "Adeline AD-35",
+        "Piezo de contacto cerámico pasivo",
+        "Adhesivo reutilizable / masilla",
+        "Pasiva (sin pila)",
+        "Jack 1/4\" con rueda de volumen",
+        "16 – 24 € / $15 – $22"
+      ],
+      [
+        "KNA UK-2 (con volumen)",
+        "Piezo pasivo + potenciómetro",
+        "Tensión de cuerdas en puente tie-block",
+        "Pasiva (sin pila)",
+        "Jack 1/8\" a 1/4\" (cable incluido)",
+        "75 – 89 € / $79 – $89"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KNA UK-1 Piezo Ukulele Pickup",
+      "badge": "Mejor pastilla pasiva sin adhesivos",
+      "bestFor": "Ukeleles con puente clásico de amarre (tie-block) que buscan estética discreta y cero pegamentos",
+      "sizeSpec": "Carcasa ultraligera de madera de haya (4 gramos)",
+      "woodSpec": "Sensor piezoeléctrico pasivo encapsulado en madera",
+      "tuningSpec": "Compatible con Soprano, Concierto, Tenor y Barítono (tie-block)",
+      "scaleSpec": "Incluye cable desmontable de 2,4 m (mini-jack 3,5 mm a jack 6,35 mm)",
+      "priceRange": "59 – 75 € / $59 – $69",
+      "keySpecs": [
+        "Se instala sin pegamento, masilla ni tornillos: la sujetan las propias cuerdas",
+        "Pesa apenas 4 gramos, por lo que no amortigua la vibración natural de la tapa",
+        "Fabricada a mano en Europa con acabado natural de madera",
+        "El jack hembra de 3,5 mm queda fijo en el extremo inferior del puente"
+      ],
+      "pros": [
+        "Totalmente invisible y respetuosa al 100% con barnices de nitrocelulosa",
+        "Sonido sorprendentemente equilibrado para ser un piezo pasivo",
+        "No requiere pilas ni mantenimiento de baterías"
+      ],
+      "cons": [
+        "Solo funciona en puentes de amarre (tie-block); no sirve en puentes de ranura o con pines",
+        "Al ser pasiva, rinde mucho mejor conectada a un preamp o DI de alta impedancia"
+      ],
+      "analysis": "La KNA UK-1 (fabricada por Kremona) es una genialidad de ingeniería simple. En lugar de pegar discos sobre la tapa armónica, su finísima lámina piezoeléctrica se desliza debajo del bloque donde anudas las cuerdas en un puente tradicional tie-block. Cuando afinas el ukelele, la tensión de las cuatro cuerdas presiona el sensor contra el puente de madera con una firmeza perfecta. Su timbre capta fielmente la calidez de la caja sin ese chasquido excesivo de los piezos baratos de plástico, y al terminar el bolo simplemente desenchufas el cable fino de 3,5 mm.",
+      "queryES": "KNA UK-1 pastilla ukelele",
+      "queryUS": "KNA UK-1 ukulele pickup"
+    },
+    {
+      "name": "Myers Pickups The Feather (Ukulele Micro-Gooseneck)",
+      "badge": "Mejor fidelidad acústica para grabación y directo suave",
+      "bestFor": "Solistas, fingerstyle y grabaciones donde el sonido natural de aire importa más que el volumen extremo",
+      "sizeSpec": "Cuello de cisne flexible de 7 cm + caja de previo ultraligera",
+      "woodSpec": "Preamplificador activo interno con batería integrada",
+      "tuningSpec": "Válido para cualquier puente (ranura, tie-block o pines)",
+      "scaleSpec": "Fijación mediante ventosa, masilla o clip según versión",
+      "priceRange": "145 – 175 € / $139 – $169",
+      "keySpecs": [
+        "Micrófono de condensador real que capta el aire de la boca y la madera",
+        "Preamplificador activo integrado con salida de baja impedancia lista para mesa",
+        "Cuello de cisne orientable para buscar el punto dulce sin acoples",
+        "Se instala y retira en menos de 30 segundos entre distintos instrumentos"
+      ],
+      "pros": [
+        "Sonido infinitamente más natural, abierto y tridimensional que cualquier piezo",
+        "No depende de qué tipo de puente tenga tu ukelele",
+        "No necesita DI Box activa externa gracias a su previo integrado"
+      ],
+      "cons": [
+        "Más propenso a acoplar (feedback) si tocas en bandas ruidosas con batería",
+        "Precio elevado frente a las pastillas pasivas de contacto"
+      ],
+      "analysis": "Mientras las pastillas piezoeléctricas recogen la vibración mecánica de la madera, The Feather de Myers Pickups es un auténtico micrófono de condensador miniaturizado con su propio preamplificador activo. Basta con fijar su pequeño módulo cerca del borde de la boca o en el aro y apuntar el cuello de cisne hacia los trastes 12-14. El resultado al escucharlo por altavoces es revelador: conserva el chasquido orgánico de los dedos sobre el nailon y la resonancia del aire interior de la caja. Es la herramienta favorita de cantautores acústicos y grabaciones en directo donde no haya monitores de suelo a volumen brutal.",
+      "queryES": "Myers Pickups Feather ukelele",
+      "queryUS": "Myers Pickups Feather ukulele"
+    },
+    {
+      "name": "Adeline AD-35 Piezo Pickup (con control de volumen)",
+      "badge": "Opción económica universal para empezar",
+      "bestFor": "Ensayos ocasionales, clases y principiantes que quieren amplificar por menos de 25 euros",
+      "sizeSpec": "Cápsula compacta con rueda de volumen y salida jack 1/4\"",
+      "woodSpec": "Transductor piezoeléctrico de contacto en carcasa de plástico/madera",
+      "tuningSpec": "Compatible con cualquier ukelele (soprano a barítono) y guitarra",
+      "scaleSpec": "Se fija mediante almohadillas adhesivas de doble cara reutilizables",
+      "priceRange": "16 – 24 € / $15 – $22",
+      "keySpecs": [
+        "Instalación inmediata sobre la tapa armónica cerca del puente",
+        "Potenciómetro de volumen integrado directamente en la cápsula",
+        "No requiere pilas ni herramientas de ningún tipo",
+        "Incluye juego de adhesivos extra para recolocarla"
+      ],
+      "pros": [
+        "Muy barata y compatible con absolutamente cualquier tipo de puente",
+        "La rueda de volumen permite mutear rápidamente en ensayos",
+        "Puedes moverla de un ukelele a otro en segundos"
+      ],
+      "cons": [
+        "El sonido es más nasal y recoge mucho los golpes de los dedos en la tapa",
+        "El peso de un cable jack pesado conectado directamente a la tapa puede tirar de la pastilla"
+      ],
+      "analysis": "La Adeline AD-35 es la puerta de entrada más popular para amplificar un ukelele económico sin gastar más en la pastilla que en el propio instrumento. Su mayor ventaja es que funciona en cualquier superficie plana (da igual si tienes puente de ranura o tie-block) e incorpora una práctica rueda de volumen. Eso sí, requiere dos trucos de uso: colocarla justo detrás o debajo del puente (nunca cerca de la boca donde suena hueca) y sujetar el cable jack a la correa o al aro para que su peso no acabe despegando el adhesivo de la tapa.",
+      "queryES": "Adeline AD-35 pastilla ukelele",
+      "queryUS": "Adeline AD-35 acoustic pickup"
+    }
+  ],
+  "sections": [
+    {
+      "id": "piezo-vs-micro-condensador",
+      "heading": "Piezo de contacto frente a micrófono de condensador: qué cambia en directo",
+      "paragraphs": [
+        "Elegir una pastilla sin taladrar implica decidir entre dos tecnologías físicas opuestas. Los transductores piezoeléctricos (como la KNA UK-1 o la Adeline AD-35) captan únicamente las vibraciones sólidas de la madera. Su gran ventaja es una resistencia altísima al acople (feedback), lo que permite tocar con bastante volumen en bares ruidosos o junto a otros instrumentos.",
+        "Por el contrario, un micrófono de condensador con pinza (como el Myers Feather) capta las ondas de presión en el aire. Su fidelidad tímbrica es muy superior —suena exactamente como tu ukelele al oído humano—, pero si te colocas delante de un altavoz potente empezará a pitar antes que un piezo."
+      ]
+    },
+    {
+      "id": "compatibilidad-puente-tie-block-vs-ranura",
+      "heading": "Revisa tu puente antes de comprar: tie-block vs ranura",
+      "paragraphs": [
+        "Un error muy frecuente al pedir la KNA UK-1 (o UK-2) es no fijarse en cómo se atan las cuerdas en el puente de tu ukelele. La KNA UK-1 necesita obligatoriamente un puente clásico de amarre (tie-block), donde la cuerda pasa por un agujero y se anuda sobre un bloque trasero plano; la pastilla se queda atrapada bajo esos cuatro lazos.",
+        "Si tu ukelele tiene un puente de ranura (slotted bridge, muy común en modelos Kala KA-15S, Makala o Flight de gama básica) donde solo metes un nudo por una muesca superior, no hay bloque donde sujetar la KNA. En ese caso, deberás optar por un sensor adherible (Adeline AD-35 o KNA AP-1) o por un micrófono de pinza como el Myers Feather."
+      ],
+      "callout": {
+        "label": "Protege tu barniz",
+        "text": "Si tu ukelele tiene acabado de goma laca (French polish) o nitrocelulosa, evita cualquier adhesivo acrílico agresivo. Usa únicamente masilla acústica no reactiva (como Blu-Tack o masilla específica de lutier) o la KNA UK-1 que no lleva pegamento."
+      }
+    },
+    {
+      "id": "donde-colocar-pastilla-contacto",
+      "heading": "Dónde colocar una pastilla de contacto para evitar el sonido a lata",
+      "paragraphs": [
+        "Si optas por una pastilla adherible como la Adeline AD-35, la posición sobre la tapa armónica cambia radicalmente la ecualización. Si la pegas cerca de la boca, recogerá resonancias graves retumbantes y los golpes de tus uñas al rasguear.",
+        "El punto dulce en la mayoría de ukeleles de concierto y tenor se encuentra entre 1 y 2 centímetros por detrás del puente (entre el puente y el borde inferior del cuerpo), alineada hacia el lado de la 1ª y 2ª cuerda (lado agudo) o centrada. Haz pruebas moviéndola con masilla mientras escuchas por auriculares hasta encontrar el equilibrio exacto entre cuerpo y claridad."
+      ]
+    },
+    {
+      "id": "impedancia-y-sujecion-del-cable",
+      "heading": "El truco del cable jack y la importancia del preamp en pastillas pasivas",
+      "paragraphs": [
+        "Tanto la KNA UK-1 como la Adeline AD-35 son pasivas: no llevan pila dentro. Por eso, si las enchufas directamente a una entrada de línea de una mesa de mezclas, perderán graves y sonarán delgadas. Conéctalas siempre a un amplificador acústico con entrada de alta impedancia o a una DI Box activa / preamp (mínimo 1 MΩ).",
+        "Además, en las pastillas externas el cable tira hacia abajo por gravedad. Utiliza siempre un cable ligero y pásalo por detrás del botón de la correa o fíjalo con una pequeña pinza para descargar el peso de la tapa armónica y evitar tirones accidentales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu pastilla removible ideal",
+    "paragraphs": [
+      "Mira primero el puente de tu ukelele: si es de amarre tradicional (tie-block) y tocas en directos con otros músicos, la KNA UK-1 (o su hermana KNA UK-2 con control de volumen) es la solución más elegante, limpia e invisible sin taladrar.",
+      "Si tu puente es de ranura o priorizas la máxima naturalidad acústica para grabar vídeos o tocar en acústico suave, el Myers Pickups Feather te dará un sonido de estudio sin cables pesados colgando. Y si solo quieres amplificar de vez en cuando en clase o en casa con un presupuesto mínimo, la Adeline AD-35 cumple su papel por muy poco dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Afecta la pastilla externa al sonido acústico cuando toco desenchufado?",
+      "answer": "En el caso de la KNA UK-1 (4 gramos) o del Myers Feather fijado en el borde, el impacto acústico desenchufado es prácticamente imperceptible. Las pastillas de contacto más grandes con carcasa pesada pegadas en mitad de la tapa pueden amortiguar muy ligeramente los armónicos agudos."
+    },
+    {
+      "question": "¿Puedo dejar la KNA UK-1 instalada de forma permanente?",
+      "answer": "Sí, sin ningún problema. La KNA UK-1 está pensada para instalarse en el siguiente cambio de cuerdas y quedarse fija en el puente indefinidamente, desconectando simplemente el cable mini-jack cuando guardas el ukelele en la funda."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la KNA UK-1 y la KNA UK-2?",
+      "answer": "El sensor piezoeléctrico en madera es idéntico, pero la KNA UK-2 incorpora un pequeño potenciómetro de rueda directamente sobre la carcasa de madera para poder regular el volumen desde el propio puente del ukelele sin ir al amplificador."
+    },
+    {
+      "question": "¿Necesito taladrar el botón de la correa si uso una pastilla sin taladrar?",
+      "answer": "No, ninguna de estas tres opciones requiere taladrar el aro ni el tacón del mástil. Si quieres sujetar el cable jack para que no tire, puedes pasar el cable por la correa si usas correa de boca o sujetarlo con una cinta de velcro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

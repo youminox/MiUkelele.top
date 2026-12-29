@@ -1,0 +1,171 @@
+{
+  "id": 58,
+  "slug": "humedad-ideal-ukelele-45-55-proteger-madera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Humedad ideal para un ukelele (45% a 55% HR): guía contra grietas y sequedad",
+  "metaDescription": "Qué ocurre exactamente cuando baja del 35% por calefacción o sube del 65% en costa y cómo vigilarlo con un higrómetro.",
+  "primaryKeyword": "humedad ideal ukelele",
+  "secondaryKeywords": [
+    "humedad ideal ukelele paso a paso",
+    "humedad ideal ukelele principiantes",
+    "guia humedad ideal ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"humedad ideal ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños",
+    "wood": "Madera maciza (solid top / all solid) y laminada",
+    "tuning": "45 % – 55 % Humedad Relativa (HR)",
+    "level": "Mantenimiento preventivo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La humedad relativa (HR) ideal para conservar un ukelele de madera se sitúa entre el 45 % y el 55 % a una temperatura estable de 18 °C a 24 °C. Por debajo del 35 % HR (muy habitual en invierno con calefacción), la madera pierde agua, se contrae y aparecen trastes afilados, tapa hundida o grietas; por encima del 65 % HR se hincha, sube la acción de las cuerdas y apaga el timbre.",
+  "comparisonTable": {
+    "caption": "Efectos físicos en un ukelele según el porcentaje de humedad relativa (HR)",
+    "headers": [
+      "Rango de humedad (% HR)",
+      "Estado de la madera",
+      "Síntomas visibles o audibles",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "< 30 % (Muy seco)",
+        "Contracción severa",
+        "Trastes pinchan el dedo, tapa hundida, grietas en tapa/fondo",
+        "Guardar en estuche cerrado con humidificador de boca"
+      ],
+      [
+        "30 % – 40 % (Seco)",
+        "Pérdida gradual de agua",
+        "Acción muy baja, trasteo en primeros trastes, sonido metálico",
+        "Usar humidificador de estuche y vigilar con higrómetro"
+      ],
+      [
+        "45 % – 55 % (Zona óptima)",
+        "Equilibrio higroscópico",
+        "Acción cómoda, timbre abierto, mástil estable",
+        "Mantener el entorno o dejarlo en su soporte sin riesgo"
+      ],
+      [
+        "60 % – 70 % (Húmedo)",
+        "Expansión moderada",
+        "Tapa abombada tras el puente, cuerdas algo más altas",
+        "Guardar en estuche con sobres de gel de sílice o Boveda 49%"
+      ],
+      [
+        "> 75 % (Tropical / Costa)",
+        "Saturación hídrica",
+        "Sonido apagado, riesgo de moho y despegado de puente",
+        "Deshumidificador en la habitación o control bidireccional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Oasis OH-18 Humidificador de Ukelele + Higrómetro",
+      "badge": "Control de Humedad",
+      "bestFor": "Proteger ukeleles de tapa maciza o totalmente macizos durante inviernos secos o veranos con aire acondicionado",
+      "category": "Humidificador para Ukelele",
+      "sizeSpec": "Diseñado para bocas de ukelele (diámetro compacto)",
+      "woodSpec": "Tubo con cristales superabsorbentes y carcasa segura sin goteo",
+      "tuningSpec": "Libera vapor de agua de forma gradual dentro del estuche",
+      "scaleSpec": "Compatible con Soprano, Concierto, Tenor y Barítono",
+      "priceRange": "22 – 29 € / $24 – $32",
+      "keySpecs": [
+        "Se suspende entre las cuerdas centrales (Do y Mi) sin tocar el barniz ni las varetas",
+        "El cuerpo del humidificador se contrae visualmente cuando necesita recarga de agua",
+        "Incluye clip estabilizador para que no golpee la tapa al mover el estuche",
+        "Funciona exclusivamente con agua destilada para evitar cal y hongos"
+      ],
+      "pros": [
+        "No gotea si se llena siguiendo las instrucciones del fabricante",
+        "Indica de un vistazo cuándo se ha quedado sin humedad",
+        "Dura entre 1 y 2 semanas por recarga en climas secos"
+      ],
+      "cons": [
+        "Solo funciona dentro de un estuche o funda cerrada (al aire libre se evapora rápido)",
+        "Conviene complementarlo con un higrómetro digital para saber el % exacto"
+      ],
+      "analysis": "Un ukelele de tapa maciza o todo macizo (como un Kala KA-SMH o un Cordoba 20TM) suena espectacular precisamente porque sus fibras de madera no están selladas entre capas de pegamento, pero esa misma virtud lo vuelve sensible al aire seco. El Oasis OH-18 es el estándar entre lutieres porque suspende la humedad justo en el centro de la caja de resonancia mediante cristales retenedores, sin esponjas empapadas que puedan escurrir agua sobre el abeto o la caoba. Guardado en el estuche, crea un microclima estable en torno al 50 % HR incluso cuando la calefacción doméstica baja la sala al 25 %.",
+      "queryES": "Oasis OH-18 humidificador ukelele",
+      "queryUS": "Oasis OH-18 ukulele humidifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-madera-respira",
+      "heading": "Por qué la madera de tu ukelele sigue viva y reacciona al clima",
+      "paragraphs": [
+        "Aunque la madera de un ukelele haya sido talada y secada en horno durante años, sigue siendo un material higroscópico: absorbe humedad cuando el ambiente está cargado y la expulsa cuando el aire está seco. Los fabricantes serios ensamblan sus instrumentos en talleres climatizados precisamente entre el 45 % y el 50 % de humedad relativa (HR) para fijar la geometría del puente, el abombado de la tapa y la altura de los trastes en ese punto neutro.",
+        "Cuando llevas ese ukelele a un apartamento en Madrid, Bogotá o Ciudad de México en pleno invierno con la calefacción encendida —donde la humedad relativa cae fácilmente al 25 % o 30 %—, la madera suelta agua buscando equilibrarse con la habitación. Al secarse, las fibras se encogen transversalmente a la veta, creando tensiones internas capaces de rajar la tapa o desencolar el puente."
+      ]
+    },
+    {
+      "id": "sintomas-sequedad-vs-exceso-humedad",
+      "heading": "Cómo detectar a tiempo si tu ukelele sufre sequedad o exceso de humedad",
+      "paragraphs": [
+        "El primer chivato de que falta humedad no es una grieta, sino tus propios dedos: pasa la yema del dedo suavemente por el borde lateral del diapasón. Si notas los extremos metálicos de los trastes como pequeños dientes de sierra que pinchan, significa que el diapasón de palosanto o nogal se ha encogido mientras el metal del traste mantiene su longitud intacta. También notarás que las cuerdas bajan demasiado cerca de los trastes y empiezan a trastear.",
+        "En el extremo opuesto (ciudades costeras o veranos con más del 65 %–70 % HR), la tapa armónica absorbe agua, se expande y empuja el puente hacia arriba (efecto barriga). La acción de las cuerdas sube, se vuelve incómodo pisar acordes a partir del quinto traste y el sonido pierde brillo, volviéndose sordo y apagado."
+      ],
+      "callout": {
+        "label": "Regla de oro del soporte de pared",
+        "text": "Si la humedad de tu habitación está entre 40 % y 60 %, puedes dejar tu ukelele colgado en la pared para tocar más a menudo. Si baja del 35 % o sube del 65 %, guárdalo dentro de su estuche con control de humedad."
+      }
+    },
+    {
+      "id": "madera-maciza-frente-a-laminada",
+      "heading": "¿Necesitan los mismos cuidados los ukeleles laminados y los macizos?",
+      "paragraphs": [
+        "Los ukeleles laminados (tres capas finas de madera prensadas con vetas cruzadas y resina, como el Kala KA-15S o el Makala MK-S) son muchísimo más resistentes a los cambios de humedad. Las capas cruzadas bloquean el movimiento dimensional, por lo que es muy raro que un laminado se raje por sequedad, aunque sí puede sufrir trastes salientes si pasa meses junto a un radiador.",
+        "En cambio, los ukeleles de tapa maciza (solid top) y especialmente los de construcción totalmente maciza (all solid) requieren vigilancia real. Sus tapas de apenas 1,8 a 2,2 milímetros responden de inmediato al clima. Para ellos, invertir 10 euros en un higrómetro digital y 20 en un humidificador de boca es el mejor seguro de vida posible."
+      ]
+    },
+    {
+      "id": "como-medir-y-corregir-humedad",
+      "heading": "Pasos sencillos para mantener el 45 %–55 % durante todo el año",
+      "paragraphs": [
+        "No confíes en la sensación térmica de tu piel ni en la aplicación del tiempo del móvil: el interior de una casa con aire acondicionado o radiadores tiene una humedad muy distinta a la de la calle. Coloca un pequeño higrómetro digital dentro de la funda o en la estantería donde guardas el instrumento.",
+        "Si el higrómetro marca menos de 40 %, guarda el ukelele en su estuche cerrado con un humidificador de boca (relleno solo con agua destilada) o con sobres bidireccionales como los D'Addario Humidipak / Boveda al 49 %. Si vives en zona muy húmeda (> 65 %), usa sobres bidireccionales que absorben el exceso o mete dos bolsas de gel de sílice dentro del estuche, renovándolas cada pocas semanas."
+      ],
+      "bullets": [
+        "Nunca apoyes el ukelele cerca de radiadores, salidas de aire acondicionado, chimeneas o ventanas con sol directo.",
+        "Usa siempre agua destilada en los humidificadores: el agua del grifo contiene minerales que obstruyen la esponja o los cristales y favorecen el moho.",
+        "Los sobres bidireccionales (49 % HR) son ideales porque tanto humidifican en invierno como deshumidifican en verano sin riesgo de pasarse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El frío sin sequedad rompe el ukelele?",
+      "answer": "El frío moderado por sí solo no suele romper la madera si el cambio de temperatura es gradual. El problema es que el aire frío contiene muy poca agua absoluta y, al entrar en una casa con calefacción a 22 °C, la humedad relativa se desploma por debajo del 30 %."
+    },
+    {
+      "question": "¿Puedo hacer un humidificador casero con una esponja y una bolsa?",
+      "answer": "Sí, en una emergencia sirve una bolsa zip pequeña perforada con varios agujeros de alfiler y una esponja húmeda (escurrida para que no gotee ni una gota) guardada dentro del estuche sin tocar la madera. Aun así, un humidificador específico es más seguro y limpio."
+    },
+    {
+      "question": "¿Los ukeleles de fibra de carbono o plástico ABS necesitan humidificador?",
+      "answer": "No. Modelos como el Enya Nova U (policarbonato con fibra de carbono) o el Kala Waterman (ABS) son inmunes a la humedad, a la sequedad extrema y al calor moderado, por lo que no requieren ningún control ambiental."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "como-rehidratar-ukelele-reseco-tapa-hundida",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

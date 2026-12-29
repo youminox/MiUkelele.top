@@ -1,0 +1,239 @@
+{
+  "id": 145,
+  "slug": "lohanu-lu-t-ukelele-tenor-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ukeleles-tenor",
+  "title": "Lohanu LU-T Tenor Bundle: análisis, proyección y accesorios",
+  "metaDescription": "Probamos el Lohanu LU-T tenor de fondo arqueado con botones de correa y cuerdas Aquila: puntos fuertes y comparativa con Donner DUT-1.",
+  "primaryKeyword": "lohanu lu-t ukelele",
+  "secondaryKeywords": [
+    "lohanu lu-t ukelele amazon",
+    "lohanu lu-t ukelele opiniones",
+    "lohanu lu-t precio",
+    "comprar lohanu lu-t ukelele"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"lohanu lu-t ukelele\" comparando Lohanu LU-T, Donner DUT-1, Flight NUT310 en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Lohanu LU-T",
+    "Donner DUT-1",
+    "Flight NUT310"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Tenor (26\" / escala 432 mm)",
+    "wood": "Sapele laminado con fondo arqueado",
+    "tuning": "G-C-E-A con cuerdas Aquila de serie",
+    "level": "Principiantes adultos y manos grandes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Lohanu LU-T es uno de los packs tenor de iniciación mejor resueltos de Amazon gracias a tres detalles que marcan la diferencia frente a rivales directos como el Donner DUT-1: incluye dos botones de correa metálicos instalados de fábrica, ribete protector en la caja y fondo arqueado que proyecta con fuerza. Con sus 26 pulgadas, cuerdas Aquila Super Nylgut y funda acolchada, es una apuesta muy cómoda para adultos con manos grandes o quienes quieren empezar directamente en tamaño tenor.",
+  "comparisonTable": {
+    "caption": "Comparativa del Lohanu LU-T Tenor frente a Donner DUT-1 y Flight NUT310",
+    "headers": [
+      "Modelo",
+      "Madera de caja",
+      "Fondo / Ribete",
+      "Botones de correa",
+      "Accesorios incluidos",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "Lohanu LU-T Tenor",
+        "Sapele laminado",
+        "Fondo arqueado + ribete ABS",
+        "2 instalados (base y tacón)",
+        "Funda, afinador, correa, cuerdas, púas",
+        "89 € - 115 €"
+      ],
+      [
+        "Donner DUT-1 Tenor",
+        "Caoba laminada",
+        "Fondo arqueado sin ribete",
+        "No instalados (gancho)",
+        "Funda, afinador, correa, cuerdas",
+        "68 € - 85 €"
+      ],
+      [
+        "Flight NUT310 Tenor",
+        "Sapele laminado",
+        "Fondo arqueado sin ribete",
+        "1 o según edición",
+        "Funda acolchada ligera",
+        "72 € - 89 €"
+      ],
+      [
+        "Kala KA-15T (sin kit)",
+        "Caoba laminada",
+        "Fondo plano sin ribete",
+        "No instalados",
+        "Solo instrumento",
+        "85 € - 105 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lohanu LU-T Tenor Ukulele Bundle (26\")",
+      "badge": "Pack más completo en tenor",
+      "bestFor": "Adultos con dedos grandes que quieren un tenor listo para tocar de pie con correa",
+      "sizeSpec": "Tenor 26 pulgadas (escala de 17\" / 432 mm); cejuela de 35 mm",
+      "woodSpec": "Tapa, aros y fondo arqueado de sapele laminado con ribete negro/crema",
+      "tuningSpec": "G-C-E-A con cuerdas Aquila Super Nylgut y clavijeros cerrados 18:1",
+      "scaleSpec": "18 trastes con marcadores frontales y laterales en el mástil",
+      "priceRange": "89 € - 115 €",
+      "keySpecs": [
+        "Dos botones metálicos de correa instalados de fábrica",
+        "Ribete protector ABS en todo el borde de la caja",
+        "Cejuela y selleta de hueso sintético (mejor transferencia que plástico)",
+        "Pack completo con funda acolchada, afinador, correa ajustable y cuerdas extra"
+      ],
+      "pros": [
+        "Ergonomía superior al tocar de pie gracias a sus dos enganches de correa",
+        "Marcadores de posición laterales en el borde del mástil muy útiles para principiantes",
+        "Sonido con gran volumen y proyección gracias al fondo curvo"
+      ],
+      "cons": [
+        "Cuesta entre 20 y 30 euros más que el Donner DUT-1",
+        "Disponibilidad más intermitente en Amazon Europa frente a Estados Unidos"
+      ],
+      "analysis": "El ukelele tenor (26 pulgadas) gana cada vez más adeptos entre principiantes adultos porque su mástil de 432 mm ofrece un espacio generoso entre trastes y un timbre más profundo que el soprano. El Lohanu LU-T aprovecha ese formato y añade una lista de detalles pensados para evitar frustraciones: dos botones de correa ya atornillados en el cuerpo (en lugar de la incómoda correa de gancho en la boca), marcadores de puntos en el lateral superior del mástil para ver dónde estás sin inclinar el instrumento, y cuerdas Aquila instaladas de serie. Su fondo arqueado sin varetaje trasero actúa como una parabólica acústica que proyecta el sonido hacia delante con notable presencia.",
+      "queryES": "Lohanu LU-T ukelele tenor",
+      "queryUS": "Lohanu LU-T Tenor Ukulele"
+    },
+    {
+      "name": "Donner DUT-1 Tenor Ukulele Kit",
+      "badge": "Alternativa económica más vendida",
+      "bestFor": "Quienes buscan entrar en el tamaño tenor gastando menos de 80 euros",
+      "sizeSpec": "Tenor 26\" (escala 432 mm); 18 trastes",
+      "woodSpec": "Caoba africana laminada acabado mate",
+      "tuningSpec": "Clavijero cerrado 18:1 + cuerdas Aquila",
+      "scaleSpec": "Diapasón de laurel/palosanto con acción media-baja",
+      "priceRange": "68 € - 85 €",
+      "keySpecs": [
+        "Incluye funda, afinador, correa de gancho y juego de cuerdas",
+        "Fondo arqueado para mayor proyección acústica",
+        "Acabado satinado sobrio y resistente"
+      ],
+      "pros": [
+        "Precio muy difícil de batir en formato tenor con kit",
+        "Tono cálido y redondo en rasgueo",
+        "Disponibilidad constante en Amazon ES y US"
+      ],
+      "cons": [
+        "Sin botones de correa preinstalados",
+        "Sin ribete protector en los cantos de la caja"
+      ],
+      "analysis": "El Donner DUT-1 es la alternativa lógica si el Lohanu LU-T está agotado o quieres ahorrar unos 25 euros manteniendo el tamaño tenor y las cuerdas Aquila. Acústicamente ambos ofrecen un rendimiento muy parejo dentro de la gama laminada de fondo arqueado, con un timbre cálido y buen volumen. Donde el Lohanu justifica su sobrecoste es en la comodidad extra de los dos botones de correa ya instalados, el ribete perimetral contra golpes y un control de acabado ligeramente más cuidado en los bordes de los trastes.",
+      "queryES": "Donner DUT-1 ukelele tenor",
+      "queryUS": "Donner DUT-1 Tenor Ukulele"
+    },
+    {
+      "name": "Flight NUT310 Tenor Ukulele",
+      "badge": "Mástil muy cómodo",
+      "bestFor": "Quienes prefieren una marca europea centrada en ukeleles con funda ligera",
+      "sizeSpec": "Tenor 26\"; cejuela de 36 mm (un milímetro más ancha)",
+      "woodSpec": "Sapele laminado de poro abierto y mástil de okoume",
+      "tuningSpec": "Clavijero abierto cromado + cuerdas Aquila",
+      "scaleSpec": "18 trastes con cejuela y selleta de hueso",
+      "priceRange": "72 € - 89 €",
+      "keySpecs": [
+        "Cejuela de 36 mm ligeramente más ancha para dedos grandes",
+        "Cejuela y selleta de hueso natural en gama de entrada",
+        "Funda acolchada beige característica de Flight incluida"
+      ],
+      "pros": [
+        "Espacio extra entre cuerdas en el traste 1 gracias a su cejuela de 36 mm",
+        "Hueso natural en puente y cejuela para mejor sustain",
+        "Estética moderna y roseta grabada al láser muy limpia"
+      ],
+      "cons": [
+        "No incluye afinador ni correa en el paquete básico",
+        "Un solo botón de correa o ninguno según la remesa"
+      ],
+      "analysis": "El Flight NUT310 es una opción fantástica en Europa si no necesitas el pack de accesorios de Lohanu (por ejemplo, si ya tienes afinador). Su gran baza es la cejuela de 36 mm con piezas de hueso real, lo que da un milímetro extra de separación entre las cuatro cuerdas respecto a los 35 mm habituales, algo que agradecen muchísimo quienes tienen dedos anchos o practican fingerpicking. Si quieres todo en una caja con dos botones de correa listos, el Lohanu LU-T sigue siendo más completo.",
+      "queryES": "Flight NUT310 ukelele tenor",
+      "queryUS": "Flight NUT310 Tenor Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-empezar-con-tenor-26",
+      "heading": "Por qué muchos adultos eligen un tenor de 26 pulgadas como primer ukelele",
+      "paragraphs": [
+        "Aunque el soprano de 21 pulgadas es el tamaño tradicional, la escala de 432 mm del ukelele tenor (26\") ofrece ventajas ergonómicas claras para manos adultas o guitarristas que se pasan a las cuatro cuerdas. La distancia entre el traste 1 y el traste 5 es lo bastante amplia como para colocar acordes de tres dedos (como G, D o Em) sin que las yemas pisen la cuerda de al lado.",
+        "Además, la caja de resonancia más grande aporta una respuesta en frecuencias medias-graves mucho más llena, convirtiendo al Lohanu LU-T en un acompañante ideal para cantar sin que el instrumento suene demasiado agudo o estridente."
+      ]
+    },
+    {
+      "id": "fondo-arqueado-y-proyeccion",
+      "heading": "El efecto del fondo arqueado y los detalles de construcción del LU-T",
+      "paragraphs": [
+        "Al igual que otros tenores laminados modernos, el Lohanu LU-T prescinde de barras armónicas en la tapa trasera y moldea el sapele en una ligera curva convexa (arched back). Esta curvatura aumenta la rigidez estructural del fondo y refleja las ondas sonoras hacia la boca frontal, logrando un volumen sorprendente para una caja laminada.",
+        "A esto se suma un ribete de ABS en todo el contorno de la tapa y el fondo, un detalle estético que además protege las esquinas del instrumento frente a pequeños roces con mesas o cremalleras."
+      ],
+      "callout": {
+        "label": "Ideal para probar afinación Low G",
+        "text": "Gracias a su escala larga de 432 mm (17 pulgadas), el Lohanu LU-T rinde de maravilla si algún día decides cambiar la 4ª cuerda High G por una cuerda Low G grave: la tensión adicional mantiene el Sol grave (196 Hz) firme y definido sin sensación de cuerda floja."
+      }
+    },
+    {
+      "id": "botones-de-correa-y-ergonomia",
+      "heading": "Dos botones de correa de fábrica: un detalle que se agradece",
+      "paragraphs": [
+        "Un ukelele tenor pesa alrededor de 700 gramos y es más largo que un soprano, por lo que sujetarlo únicamente apretándolo con el antebrazo derecho mientras cambias de acorde puede resultar cansado al principio. La mayoría de kits económicos incluyen una correa con gancho que se engancha al borde de la boca, obligándote a sujetar el instrumento igualmente para que no gire.",
+        "Lohanu resuelve esto instalando de fábrica dos botones metálicos (uno en la culata inferior y otro en el tacón del mástil). Solo tienes que abrochar la correa incluida y el ukelele queda colgado en el ángulo perfecto, dejando tu mano izquierda libre para moverse por todo el diapasón."
+      ]
+    },
+    {
+      "id": "evaluacion-accesorios-del-bundle",
+      "heading": "Qué esperar de la funda, el afinador y las cuerdas extra",
+      "paragraphs": [
+        "La funda acolchada incluida en el bundle del LU-T cumple con creces para guardar el ukelele en casa y llevarlo a clase o de viaje en coche, con bolsillo frontal para partituras y correas de mochila. El afinador de pinza incluido responde bien en ambientes tranquilos, aunque si tocas en sitios con ruido ambiental un afinador de gama media como un Snark ST-8 o D'Addario Micro será más rápido.",
+        "Las cuerdas Aquila Super Nylgut instaladas de serie le sacan el máximo partido acústico desde el primer rasgueo, y el juego de repuesto incluido te da tranquilidad para varios meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir el Lohanu LU-T frente a sus rivales",
+    "paragraphs": [
+      "Elige el Lohanu LU-T si buscas un ukelele tenor completo desde el minuto uno, tocas de pie o quieres la comodidad de los dos botones de correa ya instalados sin tener que taladrar tú mismo la madera. Es especialmente recomendable como regalo completo para adultos o adolescentes.",
+      "Si el presupuesto es más ajustado y no te importa tocar sentado sin correa (o usar gancho de boca), el Donner DUT-1 te ofrecerá un sonido laminado muy similar por unos 20-25 euros menos. Y si ya tienes accesorios y priorizas tener un milímetro extra de anchura en la cejuela con hueso natural, echa un vistazo al Flight NUT310."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Lohanu LU-T tiene tapa maciza o laminada?",
+      "answer": "Es de sapele laminado en tapa, aros y fondo. Esto lo hace muy resistente a cambios de humedad y temperatura, ideal para principiantes y viajes, aunque sin la complejidad armónica de un tenor de tapa maciza de gama superior."
+    },
+    {
+      "question": "¿Trae funda acolchada y afinador incluidos?",
+      "answer": "Sí, el Lohanu LU-T se comercializa habitualmente en formato bundle completo con funda acolchada, afinador de pinza, correa para los dos botones, juego de cuerdas extra y púas."
+    },
+    {
+      "question": "¿Es demasiado grande un tenor de 26 pulgadas para alguien con manos pequeñas?",
+      "answer": "No necesariamente. La cejuela mide 35 mm (igual que muchos sopranos), pero los trastes están más separados longitudinalmente. Si tienes manos muy pequeñas o eres niño menor de 10 años, un concierto (23\") o soprano (21\") te resultará más manejable; para la mayoría de adultos el tenor es comodísimo."
+    },
+    {
+      "question": "¿Qué tal mantiene la afinación el clavijero del LU-T?",
+      "answer": "Sus clavijeros cerrados de relación 18:1 son estables y precisos. Como en todo ukelele con cuerdas Aquila nuevas, las cuerdas se estirarán durante los primeros 5 días antes de estabilizarse por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

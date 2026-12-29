@@ -1,0 +1,172 @@
+{
+  "id": 128,
+  "slug": "historia-del-ukelele-madeira-hawai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-soprano",
+  "title": "Historia del ukelele: del machete de Madeira al icono de Hawái",
+  "metaDescription": "Cómo llegó el braguinha portugués a las islas hawaianas en 1879, por qué significa 'pulga saltarina' y su renacimiento moderno.",
+  "primaryKeyword": "historia del ukelele",
+  "secondaryKeywords": [
+    "historia del ukelele paso a paso",
+    "historia del ukelele principiantes",
+    "guia historia del ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"historia del ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Origen en formato Soprano (21 pulgadas)",
+    "wood": "Koa hawaiana y maderas tradicionales",
+    "tuning": "Evolución de afinación hasta G-C-E-A",
+    "level": "Cultura y divulgación musical"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ukelele nació en Hawái en 1879 a partir de dos pequeños instrumentos de cuerda portugueses —el machete de braga (braguinha) y el rajão— llevados por inmigrantes de la isla de Madeira a bordo del barco Ravenscrag. En hawaiano, 'ukulele' significa literalmente 'pulga saltarina' (uku = pulga, lele = saltar), en referencia al veloz movimiento de los dedos de João Fernandes sobre el diapasón.",
+  "comparisonTable": {
+    "caption": "Hitos cronológicos clave en la historia y evolución del ukelele",
+    "headers": [
+      "Año / Época",
+      "Acontecimiento clave",
+      "Protagonistas",
+      "Impacto en el instrumento"
+    ],
+    "rows": [
+      [
+        "1879",
+        "Llegada del barco SS Ravenscrag a Honolulu",
+        "Manuel Nunes, Augusto Dias, José do Espírito Santo, João Fernandes",
+        "Introducción del braguinha portugués en Hawái"
+      ],
+      [
+        "1886 – 1900",
+        "Adopción por la realeza hawaiana",
+        "Rey David Kalākaua y Reina Liliʻuokalani",
+        "Fabricación en madera de koa y fusión con música hula"
+      ],
+      [
+        "1915",
+        "Exposición Internacional Panamá-Pacífico (San Francisco)",
+        "Jonah Kumalae y George Kia Nahaolelua",
+        "Fiebre del ukelele en EE. UU. y nacimiento del Tin Pan Alley"
+      ],
+      [
+        "1920s – 1950s",
+        "Edad dorada y formatos concierto/tenor/barítono",
+        "C.F. Martin, Kamaka, Roy Smeck, Cliff Edwards",
+        "Estandarización de tamaños grandes y afinación G-C-E-A"
+      ],
+      [
+        "1990s – Actualidad",
+        "Tercera ola global",
+        "Israel Kamakawiwoʻole, Jake Shimabukuro, YouTube",
+        "Popularización masiva como instrumento solista y educativo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15S Soprano",
+      "badge": "El soprano clásico para conectar con la tradición",
+      "bestFor": "Quienes desean experimentar el formato original de 21 pulgadas con timbre cálido",
+      "sizeSpec": "Soprano 21\" (el tamaño histórico original)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La) reentrante",
+      "scaleSpec": "Escala de 346 mm; 12 trastes al cuerpo",
+      "priceRange": "65 – 80 € / $59 – $75",
+      "keySpecs": [
+        "Cuerdas Aquila Super Nylgut de fábrica",
+        "Cejuela y selleta GraphTech NuBone",
+        "Construcción ligera de caoba satinada"
+      ],
+      "pros": [
+        "Conserva las proporciones tradicionales del soprano hawaiano",
+        "Muy estable en afinación y fácil de transportar",
+        "Excelente relación calidad-precio para empezar"
+      ],
+      "cons": [
+        "Acabado sobrio sin adornos de abulón ni funda incluida"
+      ],
+      "analysis": "Si después de conocer la historia del ukelele quieres tener entre las manos el formato exacto que conquistó Honolulu a finales del siglo XIX, el tamaño soprano de 21 pulgadas es la puerta de entrada auténtica. El Kala KA-15S reproduce esa escala compacta y alegre con una construcción fiable en caoba satinada y cuerdas Aquila que proyectan ese timbre percusivo tan característico de la tradición isleña.",
+      "queryES": "Kala KA-15S ukelele soprano",
+      "queryUS": "Kala KA-15S Soprano Ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-barco-ravenscrag-1879-madeira",
+      "heading": "Agosto de 1879: el viaje desde Madeira hasta Honolulu",
+      "paragraphs": [
+        "A finales del siglo XIX, la industria azucarera de Hawái necesitaba mano de obra y atrajo a miles de trabajadores de las islas portuguesas de Madeira y Azores. El 23 de agosto de 1879 atracó en Honolulu el velero británico SS Ravenscrag con más de 400 inmigrantes portugueses tras cuatro meses de travesía.",
+        "Entre los pasajeros viajaba un joven músico llamado João Fernandes, que bajó a tierra tocando un pequeño instrumento de cuatro cuerdas llamado braguinha (o machete de braga) para celebrar la llegada. Junto a él venían tres ebanistas y lutieres de Funchal: Manuel Nunes, Augusto Dias y José do Espírito Santo, quienes pronto abrieron talleres en Honolulu y adaptaron el diseño usando la madera local más preciada: la koa hawaiana."
+      ],
+      "callout": {
+        "label": "Dos raíces portuguesas",
+        "text": "Aunque la forma pequeña proviene del machete (braguinha), la famosa afinación reentrante con la cuarta cuerda aguda (G-C-E-A) heredó la lógica del rajão portugués de cinco cuerdas."
+      }
+    },
+    {
+      "id": "por-que-se-llama-ukelele-pulga-saltarina",
+      "heading": "Por qué se llama 'ukulele': la historia de la pulga saltarina",
+      "paragraphs": [
+        "Los habitantes locales quedaron fascinados al ver lo rápido que se movían los dedos de João Fernandes sobre aquel mástil diminuto y lo bautizaron como 'ukulele', palabra compuesta en hawaiano por 'uku' (pulga) y 'lele' (saltar). Otra interpretación romántica difundida por la reina Liliʻuokalani lo traducía como 'el regalo que vino de lejos' (uku = regalo, lele = venir).",
+        "Sea cual sea la etimología preferida, el apoyo de la corte real resultó decisivo. El rey David Kalākaua, gran mecenas de las artes hawaianas y del renacimiento del baile hula, tocaba el ukelele en sus recepciones reales, legitimando el nuevo instrumento como símbolo cultural de toda la nación."
+      ]
+    },
+    {
+      "id": "explosion-en-estados-unidos-1915-y-martin",
+      "heading": "De San Francisco al mundo: la fiebre de 1915 y los años 20",
+      "paragraphs": [
+        "El salto internacional ocurrió en 1915 durante la Exposición Internacional Panamá-Pacífico celebrada en San Francisco. El pabellón hawaiano ofreció conciertos diarios con orquestas de ukelele y guitarra steel que cautivaron al público estadounidense. En pocos meses, las partituras impresas del Tin Pan Alley empezaron a incluir diagramas de acordes para ukelele encima de la letra.",
+        "Fabricantes continentales como C.F. Martin & Co. y Gibson entraron en el mercado en la década de 1920, perfeccionando el varetaje en abanico y creando tamaños más grandes —concierto, tenor y barítono— para satisfacer a músicos de jazz y vodevil como Roy Smeck y Cliff Edwards ('Ukulele Ike')."
+      ],
+      "bullets": [
+        "1916: Samuel Kamaka funda Kamaka Hawaii, hoy la marca hawaiana más longeva.",
+        "1950s: Arthur Godfrey populariza el ukelele por televisión en millones de hogares.",
+        "1968: Tiny Tim convierte 'Tiptoe Through the Tulips' en un fenómeno pop excéntrico."
+      ]
+    },
+    {
+      "id": "tercera-ola-iz-y-virtuosismo-moderno",
+      "heading": "El renacimiento moderno: de Israel Kamakawiwoʻole a Jake Shimabukuro",
+      "paragraphs": [
+        "Tras un largo declive entre los años sesenta y ochenta frente al auge de la guitarra eléctrica, el ukelele protagonizó una resurrección inesperada en 1993 cuando el músico hawaiano Israel Kamakawiwoʻole grabó en una sola toma su medley de 'Somewhere Over the Rainbow / What a Wonderful World' acompañado únicamente por un ukelele tenor.",
+        "En la década de 2000, la llegada de YouTube y la viralidad de intérpretes virtuosos como Jake Shimabukuro demostraron que aquellas cuatro cuerdas podían abordar rock, jazz, flamenco y música clásica. Al mismo tiempo, marcas accesibles como Kala, Cordoba y Makala lograron fabricar instrumentos bien afinados por debajo de los 80 euros, consolidando al ukelele como el primer instrumento de millones de personas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el braguinha portugués y el ukelele?",
+      "answer": "El braguinha o cavaquinho de Madeira utiliza cuatro cuerdas metálicas afinadas normalmente en D-G-B-D, mientras que los lutieres en Hawái adoptaron cuerdas de tripa (hoy nylon o fluorocarbono) y la afinación reentrante G-C-E-A."
+    },
+    {
+      "question": "¿Cómo se pronuncia correctamente 'ukulele': ukelele o ukulele?",
+      "answer": "En hawaiano se pronuncia aproximadamente 'oo-koo-leh-leh'. En español está plenamente aceptada y recogida por la RAE la forma 'ukelele', mientras que en América también es muy común decir 'ukulele'."
+    },
+    {
+      "question": "¿Por qué la madera de koa es tan famosa en los ukeleles?",
+      "answer": "La Acacia koa es un árbol endémico de Hawái con una veta ondulada espectacular y un timbre equilibrado que gana calidez con los años. Es la madera histórica de los primeros ukeleles de Honolulu."
+    },
+    {
+      "question": "¿Cuál fue el primer tamaño de ukelele que existió?",
+      "answer": "El tamaño soprano (21 pulgadas). Los formatos concierto, tenor y barítono se desarrollaron entre las décadas de 1920 y 1950."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-soprano-calidad-precio",
+    "mejores-ukeleles-para-principiantes-kits",
+    "kala-ka-15s-ukelele-soprano-analisis-opiniones",
+    "makala-mk-s-ukelele-soprano-analisis",
+    "mejores-ukeleles-concierto-calidad-precio"
+  ]
+}

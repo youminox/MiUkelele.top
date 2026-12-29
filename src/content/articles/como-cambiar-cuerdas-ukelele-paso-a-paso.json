@@ -1,0 +1,173 @@
+{
+  "id": 49,
+  "slug": "como-cambiar-cuerdas-ukelele-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Cómo cambiar las cuerdas del ukelele paso a paso (3 tipos de puente)",
+  "metaDescription": "Guía completa para puente de anudado clásico, puente ranurado (slotted) y puente con pines o sin nudos sin dañar la tapa.",
+  "primaryKeyword": "como cambiar cuerdas ukelele",
+  "secondaryKeywords": [
+    "como cambiar cuerdas ukelele paso a paso",
+    "como cambiar cuerdas ukelele principiantes",
+    "guia como cambiar cuerdas ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como cambiar cuerdas ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Compatible con todos los puentes",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Principiante a Avanzado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar las cuerdas del ukelele con seguridad, sustitúyelas de una en una para mantener la tensión del mástil y evitar que la selleta suelta se caiga. Primero identifica tu tipo de puente: en puente de anudado clásico pasa y enlaza la cuerda con 2–3 vueltas; en puente ranurado (slotted) haz un nudo en 8 en el extremo e insértalo en la ranura; y en puente con pines sujeta la cuerda presionando el pasador.",
+  "comparisonTable": {
+    "caption": "Guía rápida de montaje según los 3 tipos de puente en ukeleles",
+    "headers": [
+      "Tipo de puente",
+      "Cómo se fija la cuerda",
+      "Nudo necesario",
+      "Precaución principal",
+      "Marcas habituales"
+    ],
+    "rows": [
+      [
+        "Anudado clásico (Tie-Bar)",
+        "Pasa por agujero horizontal y se enlaza",
+        "Bucle de 2–3 vueltas sobre la parte trasera",
+        "El extremo sobrante no debe tocar la tapa",
+        "Cordoba, Kala gama media-alta, Lanikai"
+      ],
+      [
+        "Ranurado (Slotted / Knot-Slot)",
+        "Se desliza por una hendidura vertical",
+        "Nudo doble o nudo en 8 en la punta",
+        "Comprobar que el nudo no pasa por la ranura",
+        "Kala KA-15, Makala, Donner, Enya"
+      ],
+      [
+        "Con pines (Bridge Pins)",
+        "Entra en orificio vertical y se bloquea con pin",
+        "Nudo tope o bola en la punta",
+        "No sacar los pines con alicates metálicos",
+        "Algunas series Fender, Ortega, acústicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquila New Nylgut Concierto/Soprano (7U / 4U)",
+      "badge": "Cuerdas de Referencia",
+      "bestFor": "Renovar el sonido de fábrica de cualquier ukelele con tacto suave y proyección clara",
+      "category": "Juego de Cuerdas",
+      "sizeSpec": "Disponible para Soprano (4U), Concierto (7U) y Tenor (10U)",
+      "woodSpec": "Material sintético Nylgut de densidad similar a la tripa natural",
+      "tuningSpec": "G-C-E-A (High-G estándar)",
+      "scaleSpec": "Longitud generosa para cualquier tipo de puente y pala",
+      "priceRange": "8 – 13 € / $9 – $14",
+      "keySpecs": [
+        "Cada cuerda viene codificada por colores en el extremo para no confundir calibres",
+        "Mayor estabilidad frente a cambios de humedad que el nailon convencional",
+        "Superficie ligeramente mate que mejora el agarre de los dedos",
+        "Sonido dulce, redondo y con armónicos clásicos hawaianos"
+      ],
+      "pros": [
+        "Mejora drásticamente el timbre de ukeleles económicos de serie",
+        "Fáciles de anudar tanto en puentes ranurados como tie-bar",
+        "Excelente durabilidad antes de perder entonación"
+      ],
+      "cons": [
+        "Tardan 3–4 días en asentarse por completo tras el montaje",
+        "Pueden resultar algo gruesas si prefieres fluorocarbono fino"
+      ],
+      "analysis": "Cambiar unas cuerdas gastadas o de nailon plástico barato por un juego de Aquila New Nylgut es la mejora más rentable que puedes hacerle a un ukelele. Su material compuesto imita la densidad acústica de la tripa natural pero con una resistencia mecánica superior, lo que se traduce en agudos dulces y medios presentes sin sonido metálico. Además, Aquila incluye un código de color distinto en la punta de cada cuerda y longitud sobrada para que puedas practicar el nudo en el puente (ya sea ranurado o clásico) con total comodidad.",
+      "queryES": "Aquila New Nylgut cuerdas ukelele",
+      "queryUS": "Aquila New Nylgut ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-y-orden-de-cambio",
+      "heading": "Preparación previa: por qué cambiarlas de una en una",
+      "paragraphs": [
+        "Antes de cortar nada, reúne un enrollador de clavijas (opcional pero muy práctico), un cortacables o cortaúñas robusto y un paño suave de microfibra para proteger la tapa. Un error muy frecuente es quitar las cuatro cuerdas viejas a la vez: en la mayoría de ukeleles, la selleta blanca del puente (saddle) no va pegada, sino sujeta por la presión de las cuerdas, y puede caerse o perderse al quedar libre.",
+        "Cambiando las cuerdas de una en una —empezando por la 4ª (Sol) y terminando por la 1ª (La)— mantienes la selleta en su sitio, conservas una referencia auditiva del resto de cuerdas y aprovechas para limpiar con un paño seco el polvo acumulado bajo cada zona del diapasón."
+      ],
+      "callout": {
+        "label": "Atención al orden de calibres",
+        "text": "En afinación estándar High-G, la 3ª cuerda (Do / C) es la más gruesa de las cuatro, mientras que la 4ª (Sol / G) es fina casi como la 1ª. Lee siempre la etiqueta del sobre antes de anudar."
+      }
+    },
+    {
+      "id": "puente-anudado-clasico-tie-bar",
+      "heading": "Paso a paso en puente de anudado clásico (Tie-Bar)",
+      "paragraphs": [
+        "El puente tie-bar tiene cuatro pequeños túneles horizontales. Pasa la cuerda desde la boca hacia la parte trasera del puente dejando unos 5 centímetros de sobra. Haz pasar esa punta por debajo de la cuerda principal formando un bucle, y luego enróllala dos o tres veces sobre sí misma en el borde trasero del bloque del puente.",
+        "El detalle profesional: asegúrate de que el último giro quede apoyado en la cara trasera vertical del puente, nunca encima de la parte superior. Al tensar, la propia tracción aprisionará el bucle contra la madera sin que el sobrante golpee la tapa armónica."
+      ]
+    },
+    {
+      "id": "puente-ranurado-y-puente-con-pines",
+      "heading": "Paso a paso en puente ranurado (Slotted) y puente con pines",
+      "paragraphs": [
+        "En los puentes ranurados (muy habituales en Kala, Makala, Donner o Enya), el proceso es aún más rápido. Haz un nudo doble o un nudo en 8 en un extremo de la cuerda, desliza la cuerda por la ranura vertical de modo que el nudo quede encajado debajo de la muesca de la madera, y tira suavemente hacia la pala para verificar que hace tope firme.",
+        "En los puentes con pines (como en guitarras acústicas), extrae el pin con un extractor plástico (nunca con alicates metálicos para no marcar la madera), haz un nudo simple grande en la punta de la cuerda, introdúcelo unos 2 cm en el agujero e inserta el pin presionando mientras tiras de la cuerda hasta que el nudo haga tope contra la base interior del pin."
+      ],
+      "bullets": [
+        "En puente ranurado, si usas cuerdas de fluorocarbono muy finas, añade una pequeña cuenta (bead) o haz un nudo triple para que no se cuele.",
+        "No cortes el sobrante del puente a ras del nudo: deja unos 5 mm de seguridad para evitar que se deshaga."
+      ]
+    },
+    {
+      "id": "como-enrollar-en-el-clavijero",
+      "heading": "Cómo enrollar en el clavijero para no perder afinación",
+      "paragraphs": [
+        "Lleva la cuerda recta hasta su clavija correspondiente. Alinea el orificio del poste en paralelo al mástil, pasa la cuerda de dentro hacia fuera y deja una holgura de unos 3–4 centímetros (aproximadamente dos dedos levantados sobre el traste 12) antes de empezar a girar.",
+        "Para que la cuerda bloquee bien, pasa la primera vuelta por encima del extremo saliente y las siguientes dos o tres vueltas hacia abajo, en dirección a la madera de la pala. En las clavijas del lado izquierdo (4ª y 3ª), las cuerdas deben salir por el lado interior de los postes; en las del lado derecho (2ª y 1ª), también por el interior, formando una línea lo más recta posible desde la cejuela."
+      ]
+    },
+    {
+      "id": "estiramiento-y-corte-final",
+      "heading": "Estiramiento inicial y corte limpio de sobrantes",
+      "paragraphs": [
+        "Una vez montadas las cuatro cuerdas, afina despacio hasta llegar a G-C-E-A. Estira suavemente cada cuerda hacia arriba sobre el traste 12 para eliminar holguras en los nudos y vuelve a afinar. Cuando compruebes tras un par de ciclos que ningún nudo cede, corta los extremos sobrantes de la pala dejando unos 5–8 mm para evitar pinchazos en los dedos o en la funda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar las cuerdas del ukelele?",
+      "answer": "Si tocas a diario, cada 3 a 6 meses notarás que pierden brillo y empiezan a desafinarse en los trastes altos (falta de entonación). Si tocas ocasionalmente, pueden durar entre 6 y 12 meses."
+    },
+    {
+      "question": "¿Puedo poner cuerdas de guitarra clásica en un ukelele?",
+      "answer": "No es recomendable: los calibres y tensiones no coinciden con la escala corta del ukelele. Solo algunas personas usan la 3ª cuerda de guitarra como Low-G improvisada, pero un juego específico de ukelele cuesta muy poco y suena mucho mejor."
+    },
+    {
+      "question": "¿Por qué se me deshizo el nudo en el puente al empezar a tensar?",
+      "answer": "Probablemente dejaste la punta demasiado corta o hiciste un nudo simple pequeño en un puente ranurado. Usa un nudo en 8 o doble vuelta y asegúrate de sujetarlo con los dedos mientras das las primeras vueltas a la clavija."
+    },
+    {
+      "question": "¿Hacia qué lado debo girar las clavijas para apretar?",
+      "answer": "En la mayoría de palas 2+2, las cuerdas deben enrollarse hacia el centro del clavijero: en las clavijas superiores (4ª y 3ª) giras en sentido antihorario para tensar, y en las inferiores (2ª y 1ª) en sentido horario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

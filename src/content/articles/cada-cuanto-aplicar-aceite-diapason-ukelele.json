@@ -1,0 +1,179 @@
+{
+  "id": 122,
+  "slug": "cada-cuanto-aplicar-aceite-diapason-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cada cuánto aplicar aceite al diapasón del ukelele y cuándo evitar limón",
+  "metaDescription": "Frecuencia real (1 a 2 veces al año), aplicación en gotas mínimas y por qué nunca debes aceitar diapasones barnizados de arce.",
+  "primaryKeyword": "aceite para diapason ukelele",
+  "secondaryKeywords": [
+    "aceite para diapason ukelele paso a paso",
+    "aceite para diapason ukelele principiantes",
+    "guia aceite para diapason ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"aceite para diapason ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Todos los tamaños (Soprano, Concierto, Tenor, Barítono)",
+    "wood": "Palosanto, nogal, ébano y techwood sin barniz",
+    "tuning": "Requiere retirar o aflojar cuerdas",
+    "level": "Mantenimiento básico"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes aplicar aceite hidratante al diapasón de tu ukelele únicamente 1 o 2 veces al año, coincidiendo con cambios de cuerdas en climas secos o al inicio del invierno. Basta con 2 o 3 gotas repartidas en un paño de microfibra para todo el mástil. Nunca uses aceite de limón puro de cocina ni lo apliques sobre diapasones de arce barnizados o materiales sintéticos sellados.",
+  "comparisonTable": {
+    "caption": "Guía de compatibilidad y frecuencia de aceite según el material del diapasón",
+    "headers": [
+      "Material del diapasón",
+      "¿Necesita aceite?",
+      "Frecuencia recomendada",
+      "Producto seguro",
+      "Precaución principal"
+    ],
+    "rows": [
+      [
+        "Palosanto (Rosewood) o Nogal",
+        "Sí (madera sin barniz)",
+        "1 – 2 veces al año",
+        "Aceite mineral F-One o Dunlop 65",
+        "Retirar el exceso tras 3 minutos"
+      ],
+      [
+        "Ébano",
+        "Sí, con moderación",
+        "1 vez al año (invierno)",
+        "Aceite mineral neutro sin siliconas",
+        "Madera muy densa; absorbe poco"
+      ],
+      [
+        "Arce (Maple) barnizado",
+        "No (superficie sellada)",
+        "Nunca aceitar",
+        "Paño seco o limpiador de barniz",
+        "El aceite mancha los trastes y queda graso"
+      ],
+      [
+        "Richlite, ABS o Fibra de carbono",
+        "No (material compuesto)",
+        "Nunca aceitar",
+        "Microfibra ligeramente humedecida",
+        "No tiene poros; el aceite solo ensucia las cuerdas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MusicNomad F-One Fretboard Oil",
+      "badge": "Aceite mineral 100% libre de limón",
+      "bestFor": "Hidratar diapasones de palosanto, nogal y ébano sin resecar ni dañar colas",
+      "sizeSpec": "Bote de 60 ml (dura más de 10 años en ukeleles)",
+      "woodSpec": "Seguro para todas las maderas porosas sin acabado",
+      "tuningSpec": "No aplica (producto de mantenimiento)",
+      "scaleSpec": "Fórmula sin ácidos cítricos, siliconas ni destilados de petróleo",
+      "priceRange": "12 – 16 € / $10 – $14",
+      "keySpecs": [
+        "Elaborado con aceites de semillas y frutos naturales 100 % libres de aceite de limón",
+        "No contiene siliconas, ceras ni derivados agresivos del petróleo",
+        "Tapón dosificador de precisión gota a gota"
+      ],
+      "pros": [
+        "Hidrata y oscurece de forma natural la veta sin dejar película pegajosa",
+        "Evita que el ácido cítrico del limón degrade la cola de los trastes con el tiempo",
+        "Un solo frasco de 60 ml rinde para decenas de mantenimientos"
+      ],
+      "cons": [
+        "Ligeramente más caro por mililitro que un aceite básico genérico"
+      ],
+      "analysis": "El MusicNomad F-One es la referencia actual entre lutieres modernos porque prescinde por completo del d-limoneno (aceite de limón) y de los disolventes derivados del petróleo. Aunque la tradición popular bautizó como 'aceite de limón' a cualquier acondicionador de diapasón, los productos comerciales baratos son en realidad aceite mineral con aroma cítrico, y si alguien usa esencia pura de limón corre el riesgo de disolver el adhesivo de los trastes o resecar la madera a medio plazo. Con apenas tres gotas de F-One una vez cada seis o doce meses, un diapasón de nogal o palosanto recupera su tono oscuro satinado, repele el sudor de los dedos y reduce la aparición de trastes afilados en invierno.",
+      "queryES": "MusicNomad F-One aceite diapason",
+      "queryUS": "MusicNomad F-One Fretboard Oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-seca-el-diapason-del-ukelele",
+      "heading": "Por qué se reseca el diapasón y señales de que pide hidratación",
+      "paragraphs": [
+        "En la mayoría de ukeleles acústicos, tanto la tapa como el cuerpo están protegidos por una capa de barniz que frena el intercambio brusco de humedad. Sin embargo, el diapasón y el puente suelen dejarse al natural en maderas porosas como el palosanto, el nogal o el ébano para que el tacto bajo los dedos sea cálido y orgánico.",
+        "Cuando la humedad ambiental cae por debajo del 35 % —algo habitual en pisos con calefacción en invierno o en mesetas secas—, la madera pierde agua y se contrae milimétricamente. La señal visual más clara es un tono grisáceo y apagado entre los trastes; la señal táctil aparece cuando notas las puntas metálicas de los trastes raspando ligeramente el borde del mástil al deslizar la mano."
+      ],
+      "callout": {
+        "label": "Ojo con el exceso",
+        "text": "El aceite no sustituye a un humidificador de boca en climas muy secos. Hidrata la superficie de la madera, pero no evita grietas estructurales en la tapa si el aire está por debajo del 30 % de humedad."
+      }
+    },
+    {
+      "id": "frecuencia-real-no-exagerar",
+      "heading": "Frecuencia exacta: por qué 1 o 2 veces al año es el límite sano",
+      "paragraphs": [
+        "Uno de los errores más frecuentes entre quienes estrenan su primer ukelele es aplicar aceite cada mes, en cada cambio de cuerdas. Saturar el diapasón con aceite de forma continua ablanda las fibras superficiales de la madera, favorece que la suciedad y las células muertas formen una pasta negra junto a los trastes e incluso puede aflojar el asiento de las espigas metálicas en el ranurado.",
+        "En zonas costeras o húmedas (50 % – 65 % de humedad relativa), una única aplicación anual basta y sobra. En climas continentales secos o casas con calefacción fuerte, dos aplicaciones al año —una al empezar el invierno y otra en primavera— mantienen el poro nutrido y protegido sin saturarlo."
+      ]
+    },
+    {
+      "id": "mito-del-aceite-de-limon-puro",
+      "heading": "El mito del aceite de limón: qué usar y qué evitar por completo",
+      "paragraphs": [
+        "Los botes etiquetados como 'Lemon Oil' de marcas musicales conocidas como Dunlop 65 son, en realidad, aceite mineral blanco altamente refinado con un pequeño porcentaje de fragancia cítrica para limpiar grasa y dar buen olor. El problema surge cuando un usuario compra aceite esencial de limón puro en herbolario o productos limpiamuebles domésticos con siliconas y cera.",
+        "El aceite esencial puro de limón es un disolvente ácido muy potente capaz de atacar barnices de goma laca, manchar el binding blanco de plástico y debilitar el pegamento de los trastes. Por su parte, los aerosoles para muebles de hogar contienen siliconas que penetran en la madera e impiden futuras reparaciones de lutería. Apuesta siempre por aceites minerales específicos de guitarra o fórmulas botánicas sin cítricos como MusicNomad F-One."
+      ],
+      "bullets": [
+        "Evita aceite de oliva, girasol o cocina: se enrancian, huelen mal y quedan pegajosos.",
+        "Evita aceite esencial puro de limón: demasiado ácido y agresivo para colas y bindings.",
+        "Evita limpiamuebles con silicona: contaminan la madera de forma permanente."
+      ]
+    },
+    {
+      "id": "cuando-no-aplicar-aceite-nunca",
+      "heading": "Cuándo está terminantemente prohibido aplicar aceite",
+      "paragraphs": [
+        "Antes de destapar el bote, comprueba de qué está hecho tu diapasón. Los ukeleles de arce claro (Maple) casi siempre llevan una capa transparente de barniz satinado o brillante para evitar que la madera clara se manche con el sudor. Si aplicas aceite encima de una superficie sellada, no penetrará en absoluto: solo crearás una película resbaladiza que ensuciará tus cuerdas nuevas en cinco minutos.",
+        "Tampoco necesitan aceite los diapasones modernos de fibra de carbono (como la serie Enya Nova U), ni los compuestos fenólicos de alta densidad como Richlite o ABS moldeado. En todos estos casos, la limpieza se limita a pasar un paño de microfibra seco o apenas humedecido con agua destilada."
+      ]
+    },
+    {
+      "id": "paso-a-paso-aplicacion-sin-manchar",
+      "heading": "Cómo aplicar el aceite paso a paso en menos de 5 minutos",
+      "paragraphs": [
+        "Aprovecha un cambio completo de cuerdas para trabajar con comodidad. Empieza limpiando la suciedad acumulada junto a los trastes con un paño seco o, si hay mucha grasa incrustada, frotando suavemente a lo largo de la veta con un palillo de madera envuelto en microfibra.",
+        "Aplica apenas 2 o 3 gotas de aceite directamente sobre un paño limpio —nunca viertas el líquido a chorro sobre el diapasón— y extiéndelo por todos los trastes en una capa casi invisible. Deja que la madera absorba el producto durante 3 a 5 minutos y, acto seguido, frota enérgicamente con la parte seca del paño hasta que no quede ningún brillo húmedo antes de montar las cuerdas nuevas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo aplicar aceite en el diapasón sin quitar las cuerdas?",
+      "answer": "Se puede hacer aflojando mucho las cuerdas y apartándolas hacia los bordes, pero es mucho menos limpio. Si el aceite toca las cuerdas de nylon o fluorocarbono, apaga ligeramente su tacto y atrae polvo. Lo ideal es hacerlo durante un cambio completo de juego."
+    },
+    {
+      "question": "¿También se puede poner aceite en el puente del ukelele?",
+      "answer": "Si el puente es de palosanto o nogal sin barnizar, puedes pasarle el mismo paño ligeramente impregnado que acabas de usar en el diapasón, pero sin añadir más gotas y secándolo enseguida para no debilitar la unión con la tapa."
+    },
+    {
+      "question": "¿Qué hago si eché demasiado aceite y el mástil está pegajoso?",
+      "answer": "Frota repetidamente con papel absorbente limpio o un paño de algodón seco siguiendo la dirección de la veta hasta retirar todo el sobrante. Si persiste un brillo graso, repite el secado al día siguiente."
+    },
+    {
+      "question": "¿El aceite sirve para limpiar las cuerdas del ukelele?",
+      "answer": "No. Las cuerdas de ukelele (nylon, Nylgut o fluorocarbono) deben limpiarse siempre con un paño seco después de tocar. Aplicar aceite sobre ellas altera su vibración y acumula suciedad rápidamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

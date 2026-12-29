@@ -1,0 +1,191 @@
+{
+  "id": 68,
+  "slug": "como-leer-tablaturas-tabs-ukelele-desde-cero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-tenor",
+  "title": "Cómo leer tablaturas (TABS) de ukelele desde cero sin saber solfeo",
+  "metaDescription": "Guía completa de las 4 líneas A-E-C-G, números de traste y símbolos de expresión (h hammer-on, p pull-off, / slide, ~ vibrato).",
+  "primaryKeyword": "como leer tablaturas ukelele",
+  "secondaryKeywords": [
+    "como leer tablaturas ukelele paso a paso",
+    "como leer tablaturas ukelele principiantes",
+    "guia como leer tablaturas ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como leer tablaturas ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Kala KA-15T / Hal Leonard Ukulele Method",
+    "Cordoba 20TM"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto y Tenor",
+    "wood": "Cualquier material",
+    "tuning": "G-C-E-A (A-E-C-G en TAB)",
+    "level": "Principiante absoluto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tablatura (TAB) de ukelele muestra cuatro líneas horizontales que representan las cuatro cuerdas vistas desde arriba mientras sostienes el instrumento: la línea superior es la 1ª cuerda (A / La, la más cercana al suelo) y la inferior es la 4ª cuerda (G / Sol, la más cercana a tu barbilla). Los números indican en qué traste debes pulsar (0 significa cuerda al aire) y se leen de izquierda a derecha.",
+  "comparisonTable": {
+    "caption": "Diccionario visual de símbolos esenciales en tablaturas de ukelele",
+    "headers": [
+      "Símbolo en TAB",
+      "Nombre técnico",
+      "Cómo se ejecuta en el diapasón",
+      "Ejemplo práctico"
+    ],
+    "rows": [
+      [
+        "0",
+        "Cuerda al aire (Open)",
+        "Tocas la cuerda sin pisar ningún traste con la mano izquierda",
+        "0 en línea A = nota La (A)"
+      ],
+      [
+        "h (ej. 0h2)",
+        "Hammer-on (Ligado ascendente)",
+        "Tocas la primera nota y golpeas el traste siguiente sin volver a pulsar",
+        "0h2 en cuerda C = Do a Re ligado"
+      ],
+      [
+        "p (ej. 3p2)",
+        "Pull-off (Ligado descendente)",
+        "Pisas ambos trastes, tocas el mayor y tiras hacia abajo para sonar el menor",
+        "3p2 en cuerda A = Do a Si ligado"
+      ],
+      [
+        "/ o \\ (ej. 2/5)",
+        "Slide (Deslizamiento)",
+        "Pisas el primer traste y deslizas el dedo sin soltar hasta el traste destino",
+        "2/5 = arrastre ascendente suave"
+      ],
+      [
+        "~ o v",
+        "Vibrato",
+        "Oscilas ligeramente la cuerda arriba y abajo tras pulsar para prolongar la nota",
+        "7~ en cuerda A = nota Mi expresiva"
+      ],
+      [
+        "x",
+        "Nota muerta / Percutiva",
+        "Apoyas el dedo suavemente sin apretar contra el traste para hacer sonido seco",
+        "x en todas las líneas = golpe rítmico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kala KA-15T Tenor (Ideal para aprender punteos y TABS)",
+      "badge": "Más espacio entre trastes",
+      "bestFor": "Principiantes y estudiantes de fingerstyle que leen tablaturas con ligados y cejillas",
+      "sizeSpec": "Tenor (26\" / 66 cm)",
+      "woodSpec": "Caoba laminada satinada",
+      "tuningSpec": "G-C-E-A (Sol-Do-Mi-La)",
+      "scaleSpec": "432 mm (17\") / 18 trastes",
+      "priceRange": "95 – 120 € / $99 – $129",
+      "keySpecs": [
+        "Escala tenor de 432 mm con trastes amplios para dedos adultos",
+        "Cejuela Graph Tech NuBone con surcos bien espaciados",
+        "Cuerdas Aquila Super Nylgut con respuesta clara en notas agudas",
+        "18 trastes accesibles para melodías en posiciones medias"
+      ],
+      "pros": [
+        "Los ligados (hammer-on y pull-off) resultan mucho más cómodos que en un soprano",
+        "Mástil estable con buena entonación hasta el traste 12",
+        "Timbre cálido y definido para arreglos fingerstyle"
+      ],
+      "cons": [
+        "No incluye funda acolchada ni libro de tablaturas en la caja básica",
+        "Tamaño algo menos compacto para llevar en mochila pequeña"
+      ],
+      "analysis": "Aunque puedes leer tablaturas en cualquier tamaño de ukelele, practicar técnicas como hammer-on, pull-off o acordes arpegiados en posiciones del traste 5 al 12 resulta notablemente más cómodo en un ukelele tenor como el Kala KA-15T. Su escala de 432 mm separa lo suficiente los trastes para que dos dedos no se amontonen al hacer ligados en la misma cuerda, ayudándote a limpiar el sonido desde las primeras semanas.",
+      "queryES": "Kala KA-15T ukelele tenor",
+      "queryUS": "Kala KA-15T tenor ukulele"
+    }
+  ],
+  "sections": [
+    {
+      "id": "las-cuatro-lineas-no-estan-al-reves",
+      "heading": "Por qué la línea de arriba es la 1ª cuerda (y no al revés)",
+      "paragraphs": [
+        "La confusión número uno al abrir una tablatura por primera vez es pensar que la línea superior corresponde a la cuerda más cercana a tu cara. En realidad, la tablatura está dibujada como si miraras el mástil desde tu propia perspectiva al bajar la vista mientras tocas: la cuerda de más abajo físicamente (la 1ª, afinada en La / A) queda arriba del todo en el papel.",
+        "De arriba abajo, las líneas en afinación estándar son siempre A (1ª cuerda), E (2ª cuerda), C (3ª cuerda) y G (4ª cuerda). Si usas un ukelele barítono, el orden visual es idéntico pero con las notas E-B-G-D de arriba abajo. Un truco infalible para no equivocarte nunca es leer las letras al inicio del renglón de arriba abajo: «A-E-C-G»."
+      ],
+      "callout": {
+        "label": "Regla mnemotécnica",
+        "text": "Si colocas el ukelele tumbado sobre tus rodillas con las cuerdas mirando al techo, la 1ª cuerda (A) queda arriba y la 4ª (G) queda abajo: exactamente igual que en cualquier tablatura."
+      }
+    },
+    {
+      "id": "numeros-simultaneos-vs-sucesivos",
+      "heading": "Melodías nota a nota frente a acordes apilados",
+      "paragraphs": [
+        "Cuando los números aparecen escalonados de izquierda a derecha, tocas una nota detrás de otra formando una melodía o un arpegio. Por ejemplo, si ves un 0 en la línea C, luego un 2 en C, luego un 0 en E y un 1 en E, estás tocando el inicio de una melodía sencilla paso a paso.",
+        "En cambio, cuando varios números están alineados exactamente en la misma columna vertical (por ejemplo, 0 en G, 0 en C, 0 en E y 3 en A), debes pulsar o rasguear todas esas cuerdas al mismo tiempo: acabas de leer el acorde de Do mayor (C) en formato tablatura."
+      ]
+    },
+    {
+      "id": "simbolos-de-expresion-basicos",
+      "heading": "Dominando los símbolos de expresión: h, p, / y ~",
+      "paragraphs": [
+        "Una vez entiendes los números, las letras intercaladas te explican cómo conectar esas notas para que suenen fluidas y musicales, no robóticas. El hammer-on (h) consiste en pulsar la primera nota con la mano derecha y «martillar» con firmeza el dedo de la mano izquierda en el traste indicado sin volver a rasguear.",
+        "El pull-off (p) es el movimiento opuesto: pellizcas ligeramente la cuerda hacia abajo al levantar el dedo para hacer sonar el traste inferior que ya tienes preparado. Por su parte, la barra inclinada (/) indica un slide o arrastre manteniendo la presión constante sobre la madera del diapasón entre dos trastes."
+      ],
+      "bullets": [
+        "Usa la punta del dedo (cerca de la uña, no la yema plana) para que los hammer-on suenen nítidos.",
+        "En los slides (2/5), mira primero el traste destino (el 5) antes de empezar a deslizar para no pasarte.",
+        "El símbolo «~» (vibrato) se logra moviendo la muñeca suavemente en paralelo al traste o balanceando la cuerda arriba y abajo."
+      ]
+    },
+    {
+      "id": "como-leer-el-ritmo-en-tablaturas",
+      "heading": "El gran secreto: cómo saber el ritmo de una tablatura",
+      "paragraphs": [
+        "La tablatura tradicional de texto plano (ASCII) tiene una limitación importante: indica qué traste pisar y en qué orden, pero no muestra con precisión matemática si una nota dura una negra, una corchea o una blanca. Por eso muchos principiantes tocan las notas correctas pero la canción resulta irreconocible.",
+        "Para resolverlo, tienes dos caminos muy efectivos: el primero es escuchar la canción original o el vídeo de referencia mientras sigues los números con la vista; el segundo es buscar tablaturas híbridas (las más habituales en libros modernos y plataformas como Guitar Pro o MuseScore), que incluyen plicas verticales debajo de los números indicando negras, corcheas y silencios."
+      ]
+    },
+    {
+      "id": "primer-ejercicio-practico-en-tab",
+      "heading": "Tu primer ejercicio de coordinación en 5 minutos",
+      "paragraphs": [
+        "Antes de lanzarte a piezas complejas, practica la escala de Do mayor leyendo las líneas con el pulgar derecho o alternando índice y medio. En la cuerda C (tercera línea contando desde arriba), toca 0 – 2; pasa a la cuerda E (segunda línea) y toca 0 – 1 – 3; sube a la cuerda A (primera línea) y toca 0 – 2 – 3.",
+        "Repite ese recorrido hacia atrás (3 – 2 – 0 en A, 3 – 1 – 0 en E, 2 – 0 en C) manteniendo un pulso constante con el pie. En menos de una semana habrás automatizado la lectura visual entre las cuatro líneas sin tener que pensar qué cuerda es cuál."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor aprender con tablaturas o con diagramas de acordes?",
+      "answer": "Son complementarios. Los diagramas de acordes (cajitas verticales) sirven para acompañar canciones rasgueando, mientras que las tablaturas horizontales son imprescindibles para aprender melodías, intros, punteos y fingerstyle."
+    },
+    {
+      "question": "¿Qué significa un paréntesis alrededor de un número, como (3)?",
+      "answer": "Indica una «nota fantasma» o una nota ligada que sigue sonando del compás anterior y no debe volver a pulsarse con la mano derecha."
+    },
+    {
+      "question": "¿Las tablaturas de guitarra sirven para ukelele?",
+      "answer": "No directamente, porque la guitarra tiene 6 cuerdas y otra afinación. Sin embargo, si tocas un ukelele estándar (G-C-E-A), puedes leer las 4 cuerdas agudas de una tablatura de guitarra transportadas un quinto traste arriba (como si llevaras cejilla en el traste 5)."
+    },
+    {
+      "question": "¿Qué dedo de la mano izquierda debo usar para cada traste?",
+      "answer": "Como regla general en primera posición, asigna un dedo a cada traste: índice al traste 1, corazón al 2, anular al 3 y meñique al 4. Esto evita desplazamientos innecesarios de la mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-tenor-acusticos-madera-maciza",
+    "kala-ka-15t-ukelele-tenor-analisis-opiniones",
+    "cordoba-20tm-tenor-tapa-solida-analisis",
+    "mejores-ukeleles-profesionales-madera-maciza",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

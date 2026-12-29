@@ -1,0 +1,239 @@
+{
+  "id": 139,
+  "slug": "kna-uk-1-pastilla-piezo-ukelele-sin-obra",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "KNA UK-1 Pastilla Piezoeléctrica sin obra: análisis de sonido natural",
+  "metaDescription": "Reseña de la pastilla pasiva KNA UK-1 con carcasa de madera que se fija bajo el nudo de las cuerdas sin agujerear ni modificar tu ukelele.",
+  "primaryKeyword": "kna uk-1 pastilla ukelele",
+  "secondaryKeywords": [
+    "kna uk-1 pastilla ukelele amazon",
+    "kna uk-1 pastilla ukelele opiniones",
+    "kna uk-1 precio",
+    "comprar kna uk-1 pastilla ukelele"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"kna uk-1 pastilla ukelele\" comparando KNA UK-1, Fishman AG-Uke, Ortega MagusUke en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "KNA UK-1",
+    "Fishman AG-Uke",
+    "Ortega MagusUke"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Carcasa de madera laminada + piezo pasivo",
+    "tuning": "Compatible con cualquier afinación",
+    "level": "Directo ocasional, acústico puro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La KNA UK-1 es la mejor solución si quieres amplificar un ukelele acústico de valor sin hacerle un solo agujero ni instalar pilas pesadas en la caja. Se sujeta por la propia tensión de las cuerdas sobre el bloque del puente, captura un sonido orgánico fiel a la madera y pesa menos de 10 gramos. Frente a sistemas internos como la Fishman AG-Uke ofrece instalación reversible en 5 minutos, aunque requiere un cable ligero incluido y un preamplificador externo en escenarios ruidosos.",
+  "comparisonTable": {
+    "caption": "Comparativa de la pastilla KNA UK-1 frente a sistemas internos de amplificación",
+    "headers": [
+      "Modelo",
+      "Tipo de instalación",
+      "Alimentación",
+      "Control de volumen/tono",
+      "Impacto en el ukelele",
+      "Rango de precio"
+    ],
+    "rows": [
+      [
+        "KNA UK-1",
+        "Externa bajo nudo de cuerdas (sin obra)",
+        "Pasiva (sin pila)",
+        "No (requiere previo/ampli)",
+        "Cero taladros ni pegamento",
+        "55 € - 72 €"
+      ],
+      [
+        "Fishman AG-Uke",
+        "Interna bajo selleta (requiere taladro 12 mm)",
+        "Pasiva (recomendado previo)",
+        "No (salida jack en el aro)",
+        "Modificación permanente en puente/aro",
+        "85 € - 115 €"
+      ],
+      [
+        "Ortega MagusUke",
+        "Interna bajo selleta + caja en aro",
+        "Activa (2 pilas CR2032)",
+        "Volumen, tono y afinador",
+        "Corte rectangular en el aro lateral",
+        "50 € - 68 €"
+      ],
+      [
+        "KNA UK-2",
+        "Externa bajo nudo de cuerdas (sin obra)",
+        "Pasiva",
+        "Rueda de volumen en carcasa",
+        "Cero taladros ni pegamento",
+        "68 € - 85 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KNA UK-1 Portable Piezo Pickup for Ukulele",
+      "badge": "Sin taladros ni modificaciones",
+      "bestFor": "Ukeleles acústicos de madera maciza que no quieres perforar",
+      "sizeSpec": "Carcasa compacta sobre el bloque de amarre; jack de 3,5 mm (1/8\")",
+      "woodSpec": "Recubrimiento de madera natural (caoba/laminado) que camufla la pastilla",
+      "tuningSpec": "Capta vibración de tapa y puente por igual en todas las cuerdas",
+      "scaleSpec": "Compatible con puentes tradicionales de amarre (tie-bar) de cualquier tamaño",
+      "priceRange": "55 € - 72 €",
+      "keySpecs": [
+        "Pastilla piezoeléctrica pasiva fabricada en Europa",
+        "Instalación reversible aprovechando el lazo de las 4 cuerdas",
+        "Incluye cable desmontable ligero (de 3,5 mm a jack estándar 6,3 mm)",
+        "No altera la resonancia acústica cuando tocas desenchufado"
+      ],
+      "pros": [
+        "Conserva intacto el valor y la estética de un ukelele bueno",
+        "Sonido sorprendentemente cálido y equilibrado para ser piezo pasivo",
+        "Se instala durante un cambio de cuerdas en apenas 5 minutos"
+      ],
+      "cons": [
+        "No compatible con puentes de pin o sin nudos donde la cuerda entra por un lateral cerrado",
+        "Al ser pasiva, necesita conectar a un ampli acústico o caja DI/previo para máxima ganancia"
+      ],
+      "analysis": "Muchos ukelelistas dudan a la hora de amplificar un instrumento de madera maciza por miedo a cortar el aro para meter un previo de plástico o ensanchar el bloque trasero para un jack. La KNA UK-1 elimina ese dilema de raíz. Su fino sensor piezoeléctrico encapsulado en madera se coloca justo detrás de la selleta, sobre la zona donde se anudan las cuerdas. Al apretar las cuerdas, su propia tensión presiona la pastilla contra el puente de forma firme y silenciosa. Incluye un cable fino de 2,5 metros terminado en jack de 6,3 mm para no añadir peso excesivo colgando del puente. En directo ofrece un timbre mucho más natural y menos 'nasal' que los piezos baratos de ventosa.",
+      "queryES": "KNA UK-1 pastilla ukelele",
+      "queryUS": "KNA UK-1 Ukulele Pickup"
+    },
+    {
+      "name": "Fishman AG-Uke Passive Undersaddle Pickup",
+      "badge": "Estándar profesional oculto",
+      "bestFor": "Músicos de escenario frecuente que prefieren cableado invisible interno",
+      "sizeSpec": "Transductor estrecho bajo selleta + jack en el tacón trasero",
+      "woodSpec": "Cristal piezoeléctrico apantallado de alta salida",
+      "tuningSpec": "Balance cuerda a cuerda muy uniforme si la base de la selleta es plana",
+      "scaleSpec": "Ancho específico para puentes de ukelele",
+      "priceRange": "85 € - 115 €",
+      "keySpecs": [
+        "No requiere cortar el aro lateral para controles",
+        "Salida jack estándar de 6,3 mm que sirve también de enganche de correa",
+        "Excelente rechazo a acoples (feedback) a volumen alto"
+      ],
+      "pros": [
+        "Estética totalmente limpia: desde fuera parece un ukelele acústico puro",
+        "Cero cables finos colgando del puente",
+        "Gran resistencia al acople frente a monitores de escenario"
+      ],
+      "cons": [
+        "Requiere taladrar un orificio de 12 mm en la culata y 2 mm bajo la selleta",
+        "Necesita rebajar la base de la selleta para mantener la acción original"
+      ],
+      "analysis": "La Fishman AG-Uke es la referencia si tocas habitualmente en directo con banda y quieres olvidarte de cables finos en el puente. A diferencia de la KNA UK-1, va oculta bajo el hueso de la selleta y saca la señal por un jack robusto en la base del cuerpo. Su sonido es muy definido y soporta volúmenes altos sin acoplarse con facilidad. El peaje a pagar es la instalación: exige perforar el ukelele y ajustar la altura de la selleta, una tarea que conviene dejar en manos de un lutier si no tienes experiencia.",
+      "queryES": "Fishman AG-Uke pastilla ukelele",
+      "queryUS": "Fishman AG-Uke Ukulele Pickup"
+    },
+    {
+      "name": "Ortega MagusUke Preamp System",
+      "badge": "Todo en uno con afinador",
+      "bestFor": "Ukeleles de iniciación o gama media donde buscas EQ y afinador integrado",
+      "sizeSpec": "Módulo lateral en el aro con pantalla LED",
+      "woodSpec": "Piezo bajo selleta + previo activo",
+      "tuningSpec": "Afinador cromático incorporado",
+      "scaleSpec": "Para cajas concierto, tenor y barítono con aro suficientemente ancho",
+      "priceRange": "50 € - 68 €",
+      "keySpecs": [
+        "Control directo de volumen y tono desde el ukelele",
+        "Afinador integrado visible al tocar",
+        "Alimentación ligera con dos pilas de botón CR2032"
+      ],
+      "pros": [
+        "Precio económico para incluir previo activo y afinador",
+        "Señal fuerte lista para conectar directamente a cualquier mesa o altavoz",
+        "Permite corregir agudos sobre la marcha"
+      ],
+      "cons": [
+        "Requiere abrir un hueco rectangular grande en el aro de madera",
+        "Añade peso al cuerpo y modifica la respuesta acústica de un instrumento fino"
+      ],
+      "analysis": "El Ortega MagusUke representa la filosofía opuesta a la KNA UK-1: sacrifica la integridad intacta del aro para darte la máxima comodidad eléctrica en un único módulo. Si tienes un ukelele laminado de batalla y quieres convertirlo en electroacústico con volumen, tono y afinador sin gastar en un previo externo de pedalera, cumple perfectamente. Sin embargo, para un instrumento de madera maciza de cierto valor, agujerear el aro es irreversible y reduce su valor de reventa, terreno donde la KNA UK-1 gana sin discusión.",
+      "queryES": "Ortega MagusUke previo ukelele",
+      "queryUS": "Ortega MagusUke Ukulele Preamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-fijacion-sin-obra",
+      "heading": "Cómo se sujeta la KNA UK-1 sin pegamento ni tornillos",
+      "paragraphs": [
+        "El ingenio de la KNA UK-1 reside en aprovechar el punto de mayor presión mecánica del puente tradicional de ukelele: el bloque trasero donde se anudan las cuerdas (tie-bar). La pastilla tiene una base plana muy fina y una pestaña superior biselada en madera. Al cambiar las cuerdas, deslizas la pastilla entre el puente y los nudos.",
+        "Cuando tensas las cuerdas hasta la afinación estándar, cada cuerda presiona la carcasa contra la madera del puente con varios kilos de fuerza constante. Esto logra un acoplamiento mecánico excelente para captar las vibraciones de la tapa armónica sin necesidad de adhesivos que puedan levantar el barniz ni ventosas que se despegan en mitad de un concierto."
+      ],
+      "callout": {
+        "label": "Verifica tu tipo de puente antes de comprar",
+        "text": "La KNA UK-1 está diseñada para puentes tradicionales de amarre (tie-block) donde la cuerda da una vuelta alrededor de un bloque rectangular. Si tu ukelele tiene puente con ranuras rápidas sin nudo o puente con pines (como una guitarra acústica), la KNA UK-1 no quedará sujeta."
+      }
+    },
+    {
+      "id": "sonido-pasivo-y-uso-de-previo",
+      "heading": "Calidad de sonido y por qué conviene usar un previo o caja DI",
+      "paragraphs": [
+        "Al tratarse de una pastilla piezoeléctrica pasiva, su impedancia de salida es alta (típica de los sensores cerámicos sin electrónica activa). Si la conectas directamente a una interfaz de audio barata con entrada de línea o a un amplificador de guitarra eléctrica convencional, el sonido puede resultar algo delgado y con poco volumen.",
+        "En cambio, cuando la enchufas a un amplificador específico para instrumentos acústicos, a una mesa de mezclas con entrada Hi-Z o a un preamplificador externo de pedalera (como un Fishman Platinum o un LR Baggs Venue), la respuesta en graves y medios aparece de inmediato. Su tono destaca por ser menos áspero que un piezo bajo selleta mal ajustado, captando un matiz amaderado muy agradable."
+      ]
+    },
+    {
+      "id": "diferencia-entre-uk1-y-uk2",
+      "heading": "KNA UK-1 frente a KNA UK-2: ¿merece la pena el control de volumen?",
+      "paragraphs": [
+        "Dentro del propio catálogo de la marca existe la hermana mayor KNA UK-2. Ambas comparten exactamente el mismo sensor piezoeléctrico pasivo y el mismo sistema de anclaje bajo las cuerdas, pero la UK-2 añade un pequeño potenciómetro giratorio en la carcasa para bajar o subir el volumen directamente desde el puente.",
+        "La UK-1 es algo más ligera, discreta y económica. Si controlas tu volumen desde un pedal afinador, desde el amplificador o desde la mesa, la UK-1 es más limpia visualmente. Si sueles tocar en cafés o jam sessions donde no tienes el amplificador al alcance de la mano, la rueda de volumen de la UK-2 aporta un punto extra de comodidad."
+      ]
+    },
+    {
+      "id": "cuidado-del-cable-y-conector",
+      "heading": "Cuidado del cable desmontable y recomendaciones en directo",
+      "paragraphs": [
+        "Para no sobrecargar el puente con el peso de un cable de instrumento grueso, la KNA UK-1 utiliza un conector minijack hembra de 3,5 mm en la propia pastilla y suministra un cable muy flexible de unos 2,5 metros terminado en jack macho de 6,3 mm. Es fundamental cuidar ese cable y evitar tirones bruscos.",
+        "Un truco muy útil en escenario es pasar un pequeño lazo de seguridad del cable alrededor del botón de correa trasero o sujetarlo al aro con un clip de cable antes de ir hacia el suelo. Así, si pisas el cable por accidente, el tirón lo absorberá la correa y nunca arrancará la pastilla del puente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir la KNA UK-1 frente a una pastilla interna",
+    "paragraphs": [
+      "Fíjate primero en la construcción de tu puente: si tienes un ukelele clásico de cuerda anudada (como la mayoría de Kala, Cordoba, Ohana, Flight o Lanikai de gama media y alta), la KNA UK-1 encajará sin problemas. Si tu ukelele lleva puente ranurado sin nudos (como algunos Fender Venice/Fullerton o modelos económicos con ranura superior), busca una pastilla interna bajo selleta o de boca.",
+      "Elige la KNA UK-1 si valoras mantener tu ukelele 100 % original para tocar en acústico el 90 % del tiempo y solo necesitas enchufarte de forma ocasional en ensayos, clases o pequeños acústicos. Si actúas cada fin de semana en bares con batería o percusión, una Fishman AG-Uke instalada por un lutier te dará mayor inmunidad al acople y un conector jack más robusto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la KNA UK-1 para ukeleles con cuerdas Low G?",
+      "answer": "Sí, funciona perfectamente tanto con afinación estándar High G como con Low G entorchada o de fluorocarbono, así como en ukeleles barítono afinados en D-G-B-E."
+    },
+    {
+      "question": "¿Necesita pilas para funcionar?",
+      "answer": "No. Es una pastilla completamente pasiva, por lo que nunca te quedarás sin batería en medio de una actuación ni añades peso de pilas dentro de la caja."
+    },
+    {
+      "question": "¿Cambia el sonido acústico del ukelele cuando está desenchufado?",
+      "answer": "Al pesar menos de 10 gramos y situarse sobre el bloque rígido del puente (no en el centro vibrante de la tapa), la pérdida de resonancia acústica es prácticamente inapreciable para el oído humano."
+    },
+    {
+      "question": "¿Puedo usar un cable de guitarra estándar en lugar del que viene en la caja?",
+      "answer": "No directamente en el puente, porque la entrada de la pastilla es de 3,5 mm (1/8 de pulgada). Lo que sí puedes hacer es conectar el cable fino incluido a un acoplador hembra-hembra en tu correa o en el suelo y alargarlo desde ahí con tu cable de guitarra habitual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

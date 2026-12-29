@@ -1,0 +1,173 @@
+{
+  "id": 104,
+  "slug": "cada-cuanto-tiempo-cambiar-cuerdas-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Cada cuánto cambiar las cuerdas del ukelele: 5 señales claras de desgaste",
+  "metaDescription": "Cómo detectar pérdida de octavación, muescas bajo los trastes, sonido apagado y dificultad para mantener la afinación.",
+  "primaryKeyword": "cuando cambiar cuerdas ukelele",
+  "secondaryKeywords": [
+    "cuando cambiar cuerdas ukelele paso a paso",
+    "cuando cambiar cuerdas ukelele principiantes",
+    "guia cuando cambiar cuerdas ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"cuando cambiar cuerdas ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Aquila New Nylgut (Soprano/Concierto/Tenor)",
+    "D'Addario EJ99 Pro-Arté Carbon"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Compatible con cualquier instrumento",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Como regla general, conviene cambiar las cuerdas del ukelele cada 4 a 6 meses si tocas 30 minutos diarios, cada 2-3 meses si ensayas o grabas intensamente, o cada 8-12 meses si tocas de forma esporádica. Más allá del calendario, debes cambiarlas de inmediato si detectas muescas bajo los trastes, pérdida de afinación en el traste 12 (octavación), sonido apagado o sensación gomosa.",
+  "comparisonTable": {
+    "caption": "Frecuencia recomendada de cambio según intensidad de uso y material de la cuerda",
+    "headers": [
+      "Perfil de uso",
+      "Nailon clásico / Nylgut",
+      "Fluorocarbono",
+      "Cuerdas entorchadas (Low G / Barítono)"
+    ],
+    "rows": [
+      [
+        "Ocasional (1-2 veces por semana)",
+        "8 – 12 meses",
+        "10 – 14 meses",
+        "6 – 9 meses (vigilar oxidación)"
+      ],
+      [
+        "Regular (20-30 min al día)",
+        "4 – 6 meses",
+        "5 – 8 meses",
+        "3 – 5 meses"
+      ],
+      [
+        "Intensivo / Directo / Estudio",
+        "1 – 2 meses",
+        "2 – 3 meses",
+        "1 – 2 meses"
+      ],
+      [
+        "Ukelele recién comprado de fábrica",
+        "Inmediato si trae cuerdas genéricas negras/transparentes sin marca",
+        "Mantener 3-6 meses si trae Aquila o D'Addario originales",
+        "Revisar si el entorchado presenta manchas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquila New Nylgut (Juego estándar de recambio)",
+      "badge": "Recambio más popular",
+      "bestFor": "Renovar un ukelele con sonido apagado y recuperar el timbre hawaiano cálido y con buena proyección",
+      "sizeSpec": "Disponible en Soprano (4U), Concierto (7U), Tenor (10U) y Barítono (21U)",
+      "woodSpec": "Compatible con cualquier madera o compuesto",
+      "tuningSpec": "G-C-E-A (High G) o D-G-B-E (Barítono)",
+      "scaleSpec": "Escalas estándar 21\", 23\", 26\" y 30\"",
+      "priceRange": "9 – 13 € / $9 – $13",
+      "keySpecs": [
+        "Compuesto sintético formulado para imitar el timbre de la tripa natural",
+        "Menor absorción de humedad que el nailon convencional",
+        "Calibres diferenciados por colores en los extremos para evitar errores al montar",
+        "Gran equilibrio entre ataque percusivo y dulzura en acordes"
+      ],
+      "pros": [
+        "Mejora drásticamente el sonido de ukeleles económicos con cuerdas de fábrica",
+        "Tacto suave y agradable para las yemas",
+        "Muy fácil de encontrar para cualquier tamaño de ukelele"
+      ],
+      "cons": [
+        "Tardan 3-4 días en estabilizar el estiramiento inicial",
+        "Pueden marcarse con muescas antes que el fluorocarbono si pisas muy fuerte"
+      ],
+      "analysis": "Cambiar unas cuerdas viejas y desgastadas por un juego nuevo de Aquila New Nylgut es la mejora más barata y notable que puedes hacerle a tu ukelele. Por alrededor de 10 euros recuperas al instante el brillo armónico, la afinación limpia en los trastes medios y la respuesta dinámica que se va perdiendo poco a poco sin que te des cuenta.",
+      "queryES": "cuerdas Aquila New Nylgut ukelele",
+      "queryUS": "Aquila New Nylgut ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cinco-senales-desgaste",
+      "heading": "Las 5 señales inequívocas de que tus cuerdas están muertas",
+      "paragraphs": [
+        "Como las cuerdas de nailon, Nylgut y fluorocarbono no se oxidan de color marrón como las de acero de una guitarra acústica, muchos principiantes aguantan con el mismo juego dos o tres años pensando que siguen bien. Sin embargo, el desgaste mecánico y el estiramiento desigual arruinan tanto el sonido como la afinación.",
+        "Para comprobar el estado real de tus cuerdas, pasa la yema del dedo índice por la parte inferior de cada cuerda (la cara que mira al diapasón) a la altura de los trastes 1, 2 y 3. Si notas hendiduras o escalones planos donde la cuerda ha chocado contra el metal del traste, ha llegado la hora de cambiarlas."
+      ],
+      "bullets": [
+        "1. Muescas físicas bajo los trastes: deforman la vibración y provocan trasteos o notas falsas.",
+        "2. Pérdida de octavación: la cuerda al aire marca afinación verde (440 Hz), pero al pisar el traste 12 el afinador marca sostenido o bemol.",
+        "3. Sonido opaco y sin sustain: los acordes suenan cortos, secos y pierden los armónicos agudos.",
+        "4. Inestabilidad continua: si llevas meses con ellas y de repente se desafinan entre canción y canción, el núcleo está fatigado.",
+        "5. Decoloración y suciedad incrustada: zonas blanquecinas deshilachadas en el punto de rasgueo o manchas oscuras en entorchados."
+      ]
+    },
+    {
+      "id": "prueba-del-traste-12",
+      "heading": "Cómo hacer la prueba rápida del traste 12 con tu afinador",
+      "paragraphs": [
+        "Esta prueba tarda 20 segundos y no miente nunca. Afina las cuatro cuerdas al aire con total exactitud usando tu afinador de pinza. A continuación, pisa suavemente la 1ª cuerda (La) en el traste 12 y vuelve a pulsarla sin apretar en exceso contra el diapasón.",
+        "En unas cuerdas en buen estado, la nota del traste 12 debe quedar prácticamente clavada en A5 (con un margen de apenas +/- 3 cents). Cuando una cuerda está deformada por muescas o estirada de forma irregular por el uso, su grosor efectivo cambia a lo largo del mástil y el traste 12 se desvía 10, 15 o hasta 25 cents, haciendo que los acordes en zona media suenen desafinados aunque al aire estén perfectos."
+      ],
+      "callout": {
+        "label": "Dato importante",
+        "text": "Si acabas de comprar un ukelele económico de menos de 50 € que traía cuerdas de plástico transparente sin marca, cambiarlas el primer día por Aquila o D'Addario transforma por completo el instrumento."
+      }
+    },
+    {
+      "id": "por-que-cuerdas-entorchadas-duran-menos",
+      "heading": "Por qué las cuerdas entorchadas (Low G y Barítono) duran menos",
+      "paragraphs": [
+        "Si tocas un ukelele tenor con 4ª cuerda Low G entorchada en metal o un barítono (cuyas cuerdas 3ª G3 y 4ª D3 llevan hilo metálico enrollado), notarás que envejecen más rápido que las lisas. Entre las espiras microscópicas del entorchado se acumula grasa de los dedos, polvo y humedad.",
+        "Esa suciedad amortigua la vibración y oxida el baño plateado o de bronce, dejando un tono apagado en cuestión de pocos meses. Limpiar las cuerdas con un paño seco de microfibra después de cada sesión alarga su vida útil casi el doble."
+      ]
+    },
+    {
+      "id": "consejos-cambiar-cuerdas-sin-problemas",
+      "heading": "Buenas prácticas al hacer el cambio de cuerdas",
+      "paragraphs": [
+        "Cuando vayas a instalar el juego nuevo, no cortes todas las cuerdas viejas a la vez si tu ukelele tiene puente o selleta suelta (sin pegar), aunque en la mayoría de ukeleles modernos la selleta va encajada en una ranura. Aun así, cambiarlas de una en una mantiene la tensión constante en el mástil y evita que la selleta se caiga y se pierda.",
+        "Aprovecha que quitas una cuerda para pasar un paño seco por el diapasón y los trastes justo debajo. Y recuerda: no compres juegos sueltos de 'Soprano' para un 'Tenor', porque algunas marcas cortan las cuerdas demasiado justas y no llegarán hasta la 4ª clavija."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo dejar las cuerdas viejas durante años si no se rompen?",
+      "answer": "No daña la madera del ukelele, pero perjudica tu oído y tu disfrute: las cuerdas fatigadas pierden entonación en los trastes, suenan apagadas y pueden rozar los trastes de forma irregular."
+    },
+    {
+      "question": "¿Puedo cambiar solo la cuerda que se ha roto?",
+      "answer": "Sí, si el juego tiene pocos días o semanas. Si las demás cuerdas ya tienen más de 4 o 5 meses, es mucho mejor cambiar las cuatro a la vez para que todas tengan el mismo brillo y tensión equilibrada."
+    },
+    {
+      "question": "¿Qué cuerdas duran más tiempo sin perder el brillo?",
+      "answer": "Las cuerdas de fluorocarbono (como D'Addario EJ99 o Worth) suelen conservar su entonación y claridad ligeramente más tiempo que el nailon clásico o el Nylgut porque apenas absorben humedad ni sudor."
+    },
+    {
+      "question": "¿Cuándo dejan de desafinarse las cuerdas recién puestas?",
+      "answer": "Es normal tener que reajustar la afinación varias veces al día durante los primeros 2 a 4 días mientras el material sintético termina de asentarse en los nudos y clavijas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

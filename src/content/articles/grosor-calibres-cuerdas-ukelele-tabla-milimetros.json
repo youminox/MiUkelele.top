@@ -1,0 +1,186 @@
+{
+  "id": 248,
+  "slug": "grosor-calibres-cuerdas-ukelele-tabla-milimetros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Tabla de calibres de cuerdas de ukelele en pulgadas y milímetros",
+  "metaDescription": "Referencia numérica para comparar juegos soprano, concierto, tenor, Low-G y barítono antes de elegir repuesto.",
+  "primaryKeyword": "calibre cuerdas ukelele tabla",
+  "secondaryKeywords": [
+    "calibre cuerdas ukelele tabla paso a paso",
+    "calibre cuerdas ukelele tabla principiantes",
+    "guia calibre cuerdas ukelele tabla"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"calibre cuerdas ukelele tabla\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Nylgut, Nailon y Fluorocarbono",
+    "tuning": "G-C-E-A (High/Low-G) y D-G-B-E",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los calibres estándar de cuerdas de ukelele oscilan entre 0.50 y 0.66 mm (.020\"–.026\") en la primera cuerda (La / A) y entre 0.78 y 0.92 mm (.031\"–.036\") en la tercera cuerda (Do / C), que suele ser la más gruesa en afinación High-G. Si pasas a una cuarta cuerda Low-G o montas fluorocarbono (más fino que el nailon a igual tensión), revisar los milímetros evita que la cuerda se atasque en la ranura de la cejuela.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia de calibres medios de cuerdas de ukelele en pulgadas (in) y milímetros (mm)",
+    "headers": [
+      "Tamaño / Material",
+      "1ª Cuerda (A / E bar.)",
+      "2ª Cuerda (E / B bar.)",
+      "3ª Cuerda (C / G bar.)",
+      "4ª Cuerda (G / D bar.)"
+    ],
+    "rows": [
+      [
+        "Soprano (Nylgut / Nailon)",
+        ".024\" (0.61 mm)",
+        ".030\" (0.76 mm)",
+        ".034\" (0.86 mm)",
+        ".026\" (0.66 mm) High-G"
+      ],
+      [
+        "Concierto (Nylgut / Nailon)",
+        ".025\" (0.64 mm)",
+        ".032\" (0.81 mm)",
+        ".036\" (0.91 mm)",
+        ".028\" (0.71 mm) High-G"
+      ],
+      [
+        "Tenor High-G (Nylgut)",
+        ".026\" (0.66 mm)",
+        ".032\" (0.81 mm)",
+        ".037\" (0.94 mm)",
+        ".028\" (0.71 mm) High-G"
+      ],
+      [
+        "Tenor Fluorocarbono (High-G)",
+        ".020\" (0.52 mm)",
+        ".026\" (0.66 mm)",
+        ".029\" (0.74 mm)",
+        ".022\" (0.56 mm) High-G"
+      ],
+      [
+        "Tenor Low-G (Entorchada / Lisa)",
+        ".026\" (0.66 mm)",
+        ".032\" (0.81 mm)",
+        ".037\" (0.94 mm)",
+        ".035\"–.041\" (0.89–1.05 mm)"
+      ],
+      [
+        "Barítono D-G-B-E",
+        ".028\" (0.71 mm)",
+        ".033\" (0.84 mm)",
+        ".029\" (0.74 mm) entorch.",
+        ".035\" (0.89 mm) entorch."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "D'Addario EJ99T Pro-Arté Carbon Cuerdas Ukelele Tenor",
+      "badge": "Referencia en fluorocarbono",
+      "bestFor": "Comparar el tacto fino del fluorocarbono frente al Nylgut estándar",
+      "sizeSpec": "Tenor 26\"",
+      "woodSpec": "Fluorocarbono monofilamento",
+      "tuningSpec": "G-C-E-A (High-G)",
+      "scaleSpec": "0.52 / 0.66 / 0.74 / 0.56 mm",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Calibres de alta densidad más delgados que el nailon",
+        "Entonación precisa en trastes altos (traste 7 al 15)",
+        "Brillo moderno con excelente proyección",
+        "Fabricadas en EE. UU. con tolerancia láser"
+      ],
+      "pros": [
+        "Menor grosor en mm que facilita presionar acordes con poco esfuerzo",
+        "Estabilidad de afinación rápida tras el montaje",
+        "Sonido muy definido nota por nota en fingerpicking"
+      ],
+      "cons": [
+        "Pueden sentirse algo cortantes si tienes yemas muy sensibles al principio",
+        "Timbre más moderno y menos cálido que el Nylgut blanco"
+      ],
+      "analysis": "Las D'Addario EJ99T ilustran a la perfección cómo la densidad del material cambia la tabla de calibres. Aunque su tercera cuerda mide apenas 0.74 mm frente a los 0.94 mm de un juego Nylgut equivalente, mantiene una tensión firme gracias a que el fluorocarbono (PVDF) es alrededor de un 55 % más denso que el nailon. Esa reducción de diámetro mejora la entonación en trastes agudos porque la cuerda se deforma menos al bajar hasta el diapasón.",
+      "queryES": "D'Addario EJ99T cuerdas ukelele tenor",
+      "queryUS": "D'Addario EJ99T Pro-Arte carbon tenor ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-pulgadas-y-mm",
+      "heading": "Cómo leer los calibres en pulgadas y milímetros sin confusiones",
+      "paragraphs": [
+        "Los fabricantes estadounidenses como D'Addario o Martin suelen imprimir el grosor en milésimas de pulgada (por ejemplo `.026\"`), mientras que marcas europeas o japonesas como Aquila o Worth suelen indicar milímetros (`0.66 mm`). Para pasar de pulgadas a milímetros basta multiplicar por 25.4.",
+        "Conocer estas cifras te permite identificar de un vistazo qué cuerda es cuál si se mezcla un juego suelto sobre la mesa: en afinación reentrante tradicional (High-G), la cuerda más gruesa es siempre la tercera (Do / C), seguida de la segunda (Mi / E), la cuarta (Sol / G) y la primera (La / A), que es la más fina."
+      ]
+    },
+    {
+      "id": "densidad-material-nylgut-vs-fluorocarbono",
+      "heading": "Por qué el fluorocarbono es más fino que el nailon a igual tensión",
+      "paragraphs": [
+        "Un error habitual al consultar tablas de calibres es pensar que una cuerda más delgada siempre está más blanda. En realidad, la tensión depende de tres factores: la longitud de escala, la nota afinada y la masa lineal (densidad multiplicada por sección).",
+        "El nailon convencional tiene una densidad aproximada de 1.14 g/cm³, el New Nylgut ronda 1.30 g/cm³ y el fluorocarbono (PVDF) alcanza 1.78 g/cm³. Por eso una cuerda de fluorocarbono de 0.52 mm genera la misma tensión que una de nailon de 0.64 mm, pero vibra con mayor claridad y sufre menos desafinación al pisarla."
+      ],
+      "callout": {
+        "label": "Dato útil para lutieres caseros",
+        "text": "Cuanto más gruesa es una cuerda, mayor rigidez presenta y más tiende a subir de tono (quedarse aguda) cuando la presionas contra trastes altos. Un calibre fino bien tensado mejora la afinación por octavas."
+      }
+    },
+    {
+      "id": "ranuras-cejuela-al-cambiar-a-low-g",
+      "heading": "El problema de la cejuela al pasar de High-G (0.71 mm) a Low-G (1.05 mm)",
+      "paragraphs": [
+        "Si decides probar afinación Low-G (cuarta cuerda una octava más grave), pasarás de un calibre de unos 0.56–0.71 mm a una cuerda de entre 0.89 mm (si es entorchada) y hasta 1.05–1.15 mm (si es lisa de nailon o polímero).",
+        "En muchos ukeleles de fábrica, la cuarta ranura de la cejuela viene tallada justo para ~0.72 mm. Si fuerzas una cuerda Low-G de 1.05 mm sin repasar la ranura, la cuerda quedará alta (acción incómoda en el traste 1), desafinará las notas Fa# y Sol en el primer traste y se enganchará al afinar. Si usas una cuerda Low-G lisa gruesa, pasa suavemente una lima calibrada o un trozo doblado de lija fina grano 600 por la ranura hasta que asiente sin apretarse."
+      ]
+    },
+    {
+      "id": "tension-alta-media-baja",
+      "heading": "Tensión baja, media y alta: cómo afecta a tus dedos y a la tapa",
+      "paragraphs": [
+        "Dentro de un mismo tamaño (por ejemplo, concierto o tenor), un juego de calibre ligero (0.58–0.82 mm en nailon) reduce la fatiga en dedos principiantes y facilita los ligados, aunque puede trastear si rasgueas con mucha fuerza.",
+        "Por el contrario, los juegos de tensión alta o calibres gruesos soportan ataques enérgicos con púa o rasgueos flamencos sin perder claridad, pero no conviene montarlos en ukeleles antiguos de madera maciza muy delgada o puentes pegados con holgura."
+      ]
+    },
+    {
+      "id": "calibres-baritono-y-entorchado",
+      "heading": "Particularidades de los calibres en ukelele barítono",
+      "paragraphs": [
+        "El ukelele barítono (escala ~480–510 mm, afinación D-G-B-E como las cuatro primeras cuerdas de una guitarra) invierte la lógica habitual en sus dos cuerdas graves: la tercera (Sol) y la cuarta (Re) suelen ser más finas en diámetro total que la segunda (Si) cuando llevan núcleo de nailon entorchado con cobre plateado o bronce.",
+        "Esto se debe a que el recubrimiento metálico multiplica la masa de la cuerda, permitiendo alcanzar frecuencias graves sin necesitar diámetros gigantescos de plástico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la cuerda más gruesa en un ukelele soprano, concierto o tenor High-G?",
+      "answer": "La tercera cuerda (Do / C4) es siempre la más gruesa del juego en afinación tradicional reentrante High-G, midiendo entre 0.86 y 0.94 mm en Nylgut."
+    },
+    {
+      "question": "¿Cómo sé qué cuerda es cada una si el paquete no trae etiquetas de color?",
+      "answer": "Ordénalas sobre una hoja blanca de más fina a más gruesa: en High-G la más fina es la 1ª (La), la segunda más fina es la 4ª (Sol), la tercera es la 2ª (Mi) y la más gruesa es la 3ª (Do)."
+    },
+    {
+      "question": "¿Puedo medir el calibre de mis cuerdas viejas en casa?",
+      "answer": "Sí, con un pie de rey (calibre digital) barato puedes medir el diámetro en milímetros en el tramo recto cerca del clavijero para pedir exactamente el mismo grosor o ajustarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

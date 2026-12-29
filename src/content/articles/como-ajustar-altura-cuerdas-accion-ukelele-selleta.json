@@ -1,0 +1,176 @@
+{
+  "id": 74,
+  "slug": "como-ajustar-altura-cuerdas-accion-ukelele-selleta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cómo bajar la altura de cuerdas (acción) en un ukelele lijando la selleta",
+  "metaDescription": "Guía metódica de medición en traste 12, regla de lijado 2:1 en la base plana de la selleta y cuándo acudir a un luthier.",
+  "primaryKeyword": "ajustar altura cuerdas ukelele accion",
+  "secondaryKeywords": [
+    "ajustar altura cuerdas ukelele accion paso a paso",
+    "ajustar altura cuerdas ukelele accion principiantes",
+    "guia ajustar altura cuerdas ukelele accion"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"ajustar altura cuerdas ukelele accion\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "MusicNomad Action Gauge / Regla de acción",
+    "Selleta de hueso Graphtech NuBone"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Selleta de hueso, NuBone o plástico",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Mantenimiento intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para bajar la altura de las cuerdas (acción) en un ukelele, mide primero la distancia entre la parte superior del traste 12 y la base de la cuerda (lo ideal es entre 2,2 mm y 2,8 mm). Aplica la regla geométrica 2:1: por cada 1 mm que quieras bajar la acción en el traste 12, debes lijar exactamente 2 mm de la base plana inferior de la selleta, manteniéndola siempre perfectamente perpendicular sobre lija fina.",
+  "comparisonTable": {
+    "caption": "Valores de referencia de acción en el traste 12 según tamaño y estilo de toque",
+    "headers": [
+      "Tamaño de ukelele",
+      "Acción baja (fingerstyle suave)",
+      "Acción estándar equilibrada",
+      "Acción alta (necesita ajuste)",
+      "Altura ideal en traste 1"
+    ],
+    "rows": [
+      [
+        "Soprano (21\")",
+        "2,0 – 2,2 mm",
+        "2,3 – 2,6 mm",
+        "> 3,0 mm",
+        "0,4 – 0,6 mm"
+      ],
+      [
+        "Concierto (23\")",
+        "2,1 – 2,3 mm",
+        "2,4 – 2,8 mm",
+        "> 3,2 mm",
+        "0,4 – 0,6 mm"
+      ],
+      [
+        "Tenor (26\")",
+        "2,2 – 2,5 mm",
+        "2,5 – 2,9 mm",
+        "> 3,3 mm",
+        "0,5 – 0,7 mm"
+      ],
+      [
+        "Barítono (30\")",
+        "2,3 – 2,6 mm",
+        "2,6 – 3,0 mm",
+        "> 3,5 mm",
+        "0,5 – 0,8 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MusicNomad MN602 String Action Gauge (Regla de Acción)",
+      "badge": "Medición exacta al décimo de mm",
+      "bestFor": "Medir la altura de cuerdas en el traste 1 y traste 12 sin errores de paralaje antes de lijar",
+      "sizeSpec": "Tarjeta metálica de precisión",
+      "woodSpec": "Acero inoxidable grabado al láser",
+      "tuningSpec": "Escalas en mm, pulgadas y 64avos",
+      "scaleSpec": "Compatible con ukelele, guitarra y bajo",
+      "priceRange": "12 – 18 € / $12 – $18",
+      "keySpecs": [
+        "Grabado negro sobre acero mate anti-reflejos para lectura rápida",
+        "Tabla de referencia de alturas estándar impresa en la propia tarjeta",
+        "Borde inferior plano para apoyar directamente sobre la corona del traste",
+        "Sirve también para comprobar nivelación de trastes (fret rocker)"
+      ],
+      "pros": [
+        "Elimina las adivinanzas al lijar la selleta",
+        "Escala en milímetros fácil de leer a simple vista",
+        "Dura toda la vida en el cajón de herramientas"
+      ],
+      "cons": [
+        "No incluye papel de lija ni limas (solo herramienta de medición)",
+        "Requiere buena iluminación para leer las líneas de 0,25 mm"
+      ],
+      "analysis": "El error más habitual al ajustar un ukelele en casa es lijar «a ojo» hasta pasarse y provocar trasteos molestos en todo el diapasón. Una regla de acción metálica como la MusicNomad MN602 te permite medir exactamente cuántos milímetros sobran en el traste 12 antes de sacar la selleta. Con el dato exacto en la mano (por ejemplo, 3,4 mm frente a un objetivo de 2,6 mm), sabes al instante que debes rebajar 1,6 mm en la base de la selleta.",
+      "queryES": "MusicNomad MN602 regla accion cuerdas",
+      "queryUS": "MusicNomad MN602 string action gauge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-antes-de-tocar-la-selleta",
+      "heading": "Diagnóstico previo: ¿el problema está en la selleta o en la cejuela?",
+      "paragraphs": [
+        "Muchos principiantes sienten que las cuerdas están durísimas al empezar y corren a lijar la selleta del puente, cuando en realidad el problema está en las ranuras demasiado altas de la cejuela (nut), junto al clavijero. Antes de lijar nada, haz la prueba del traste 3.",
+        "Pisa la cuerda con un dedo en el traste 3 y observa el espacio diminuto que queda entre la cuerda y la parte superior del traste 1. Si puedes pasar una hoja de papel doblada con holgura o notas que al pulsar en el traste 1 necesitas hacer muchísima fuerza y la nota suena desafinada hacia arriba, la cejuela está alta y necesita un ajuste específico con galgas o limas calibradas. Si el traste 1 es cómodo pero a partir del traste 5 las cuerdas se alejan mucho del diapasón, entonces sí toca ajustar la selleta."
+      ],
+      "callout": {
+        "label": "Precaución si llevas previo piezoeléctrico",
+        "text": "Si tu ukelele es electroacústico, debajo de la selleta suele ir alojada una tira piezoeléctrica fina. Es fundamental que la base de la selleta quede 100 % plana y sin inclinación tras lijarla; si queda coja o curva, una o dos cuerdas perderán volumen al enchufarlo."
+      }
+    },
+    {
+      "id": "regla-geometrica-2-a-1",
+      "heading": "La regla matemática 2:1 que evita arruinar la selleta",
+      "paragraphs": [
+        "El puente es el punto de apoyo extremo de la cuerda vibrante, mientras que el traste 12 está exactamente a mitad de camino entre la cejuela y la selleta. Por pura geometría de triángulos semejantes, cualquier rebaje que hagas en la selleta se traduce en la mitad de bajada en el traste 12.",
+        "Por ejemplo, si mides 3,5 mm de acción en el traste 12 y quieres dejar el ukelele cómodo en 2,5 mm, necesitas bajar 1,0 mm en el traste 12. Eso significa que debes rebajar exactamente 2,0 mm de la parte inferior plana de la selleta. Nunca lijes por la parte superior curva donde apoyan las cuerdas, porque destruirías la compensación de quintaje y las cuerdas quedarían con alturas desiguales."
+      ]
+    },
+    {
+      "id": "proceso-paso-a-paso-de-lijado",
+      "heading": "Paso a paso para lijar la selleta con precisión de luthier",
+      "paragraphs": [
+        "Afloja las cuatro cuerdas lo suficiente para retirarlas a un lado del puente (no hace falta quitarlas del clavijero) y extrae la selleta de su ranura con los dedos. Marca con un lápiz fino una línea paralela a la base inferior indicando exactamente los milímetros que vas a rebajar (por ejemplo, 1,5 mm), así tendrás una guía visual constante.",
+        "Coloca un pliego de lija de grano medio-fino (220 para rebajar rápido y 400 para rematar) sobre una superficie totalmente plana como un cristal, mármol o encimera lisa. Sujeta la selleta bien vertical entre el pulgar y el índice y deslízala hacia delante y hacia atrás con presión uniforme, girándola 180 grados cada diez pasadas para evitar que se incline hacia un lado."
+      ],
+      "bullets": [
+        "Lija poco a poco: comprueba la altura montando la selleta y afinando antes de llegar al límite definitivo.",
+        "Si el ukelele tiene pastilla bajo selleta, sopla la ranura del puente antes de volver a colocarla para que no quede polvo de hueso debajo.",
+        "Remata los bordes inferiores con dos pasadas muy suaves en lija de grano 600 para que entre suave en la ranura sin forzar la madera del puente."
+      ]
+    },
+    {
+      "id": "cuando-acudir-al-luthier",
+      "heading": "Cuándo parar y acudir a un luthier profesional",
+      "paragraphs": [
+        "Si al bajar la acción notas que la 3ª o 4ª cuerda empieza a cerdear (trastear) contra algún traste concreto al tocar suave, detente al instante. Puede deberse a que el mástil tiene un ligero relieve cóncavo o convexo irreversible sin alma ajustable, a un traste ligeramente levantado o a una deformación de la tapa por falta de humedad.",
+        "En esos casos, intentar compensarlo lijando más solo empeorará el problema. Un luthier puede nivelar los trastes puntualmente, rehidratar la caja o tallar una selleta nueva de hueso compensada en menos de una hora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué hago si me he pasado lijando y ahora el ukelele trastea?",
+      "answer": "La solución rápida y reversible es colocar una tira fina de chapa de madera dura (arce o palosanto de 0,5 mm) o plástico rígido debajo de la selleta dentro de la ranura del puente, o bien comprar una selleta nueva de repuesto por unos pocos euros."
+    },
+    {
+      "question": "¿Puedo lijar la selleta de plástico ABS igual que una de hueso?",
+      "answer": "Sí, el procedimiento es idéntico, aunque el plástico ABS se lija mucho más rápido que el hueso natural o el Graph Tech NuBone; da menos pasadas entre comprobación y comprobación."
+    },
+    {
+      "question": "¿Qué lija necesito exactamente?",
+      "answer": "Lija de agua o carburo de silicio de grano 220 o 320 para rebajar el material base, y grano 400 o 600 para dejar la superficie inferior pulida y plana."
+    },
+    {
+      "question": "¿Cómo sé si el puente es demasiado bajo y ya no tiene margen?",
+      "answer": "Una selleta sana debe sobresalir al menos 1,5 mm a 2 mm por encima de la madera del puente para que las cuerdas formen un ángulo de quiebre adecuado y transmitan vibración a la tapa. Si la selleta queda casi a ras del puente, es señal de que el instrumento necesita un ajuste estructural."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

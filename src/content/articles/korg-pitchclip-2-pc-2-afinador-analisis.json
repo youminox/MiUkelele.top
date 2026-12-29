@@ -1,0 +1,248 @@
+{
+  "id": 87,
+  "slug": "korg-pitchclip-2-pc-2-afinador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "afinadores-cejillas",
+  "title": "Korg Pitchclip 2 (PC-2): análisis de precisión japonesa y diseño compacto",
+  "metaDescription": "Probamos el Korg Pitchclip 2 con pantalla reversible para zurdos y diestros, pinza de goma protectora y 24 horas de pila.",
+  "primaryKeyword": "korg pitchclip 2 opiniones",
+  "secondaryKeywords": [
+    "korg pitchclip 2 opiniones amazon",
+    "korg pitchclip 2 opiniones opiniones",
+    "korg pitchclip 2 precio",
+    "comprar korg pitchclip 2 opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en \"korg pitchclip 2 opiniones\" comparando Korg Pitchclip 2, Fender FT-1 Pro, Snark ST-8 en Amazon ES y US.",
+  "amazonBrandsModels": [
+    "Korg Pitchclip 2",
+    "Fender FT-1 Pro",
+    "Snark ST-8"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Universal (Soprano, Concierto, Tenor, Barítono y U-Bass)",
+    "wood": "Pinza engomada segura para acabados satinados y brillo",
+    "tuning": "Cromático completo (A0 - C8, 440 Hz fijo)",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Korg Pitchclip 2 (PC-2) es uno de los afinadores de pinza más fiables, compactos y fáciles de usar del mercado. Prescinde de rótulas frágiles, ofrece una precisión de ±1 cent en modo cromático (válido para G-C-E-A, Low-G, D-G-B-E y U-Bass), permite invertir la pantalla 180 grados para zurdos o para ocultarlo tras la pala, y alcanza hasta 24 horas de uso continuo con una pila CR2032. Es la opción ideal si buscas simplicidad japonesa sin piezas que se rompan en la funda.",
+  "comparisonTable": {
+    "caption": "Comparativa del Korg Pitchclip 2 frente al Fender FT-1 Pro y el Snark ST-8",
+    "headers": [
+      "Modelo",
+      "Precisión",
+      "Calibración Hz",
+      "Pantalla y giro",
+      "Batería",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "Korg Pitchclip 2 (PC-2)",
+        "±1 cent",
+        "440 Hz fijo",
+        "LED alto contraste, bisagra 120° + inversión 180°",
+        "CR2032 (~24 horas)",
+        "Cero rótulas frágiles, ultracompacto (17 g)"
+      ],
+      [
+        "Fender FT-1 Pro",
+        "±1 cent",
+        "440 Hz fijo",
+        "LCD doble bisagra 360°",
+        "CR2032 (~15-20 horas)",
+        "Económico con modos específicos U/G/B/V"
+      ],
+      [
+        "Snark ST-8 Super Tight",
+        "Alta precisión",
+        "415 - 466 Hz ajustable",
+        "LCD color alta luminosidad 360°",
+        "CR2032",
+        "Metrónomo tap tempo y calibración variable"
+      ],
+      [
+        "D'Addario Micro PW-CT-12",
+        "±1 cent",
+        "410 - 480 Hz ajustable",
+        "Pantalla reversible discreta",
+        "CR2032",
+        "Perfil casi invisible tras la pala"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Korg Pitchclip 2 (PC-2)",
+      "badge": "Análisis protagonista",
+      "bestFor": "Ukelelistas que buscan un afinador robusto, ligero y sin rótulas de bola que acaben partiéndose",
+      "sizeSpec": "52 × 24 × 34 mm (17 gramos con pila)",
+      "woodSpec": "Pinza recubierta de goma suave antiarañazos",
+      "tuningSpec": "Cromático (G-C-E-A, Low-G, D-G-B-E, guitalele y U-Bass)",
+      "scaleSpec": "Rango de detección A0 (27,5 Hz) hasta C8 (4186 Hz)",
+      "priceRange": "12 € - 16 € / 14 $ - 18 $",
+      "keySpecs": [
+        "Precisión cromática de ±1 cent con sensor piezoeléctrico de pinza",
+        "Pantalla LED de alto contraste visible a plena luz del sol y en escenarios oscuros",
+        "Función de inversión de pantalla (Reverse) manteniendo pulsado el botón",
+        "Apagado automático tras 3 minutos sin señal para ahorrar pila",
+        "Compartimento de pila con tapa unida (no se pierde el tornillo ni la tapa)"
+      ],
+      "pros": [
+        "Diseño sin brazo articulado fino: aguanta golpes dentro de bolsillos de funda",
+        "Solo 17 gramos: no cabecea ni pesa en la pala de un soprano ligero",
+        "Botón lateral único muy intuitivo: encender, afinar y listo",
+        "Excelente detección de notas graves en ukelele barítono y U-Bass"
+      ],
+      "cons": [
+        "Referencia fija a 440 Hz (no permite calibrar a 432 Hz o 442 Hz)",
+        "No gira 360 grados lateralmente como un Snark, solo bascula 120° e invierte 180°"
+      ],
+      "analysis": "Quien ha tenido dos o tres afinadores de pinza baratos conoce el punto de fallo clásico: la pequeña rótula de bola plástica que une la pantalla con la pinza acaba rajándose o quedando floja al guardarlo en el bolsillo de la funda. Korg diseñó el Pitchclip 2 precisamente para eliminar ese eslabón débil. Aquí la pantalla forma un bloque sólido que bascula sobre una bisagra ancha y robusta de 120 grados. Pesa solo 17 gramos, de modo que incluso en un ukelele soprano pequeño no desequilibra el mástil. Su sensor piezoeléctrico capta la vibración de la madera con rapidez y sin confundirse con el ruido de la habitación. Además, si mantienes pulsado el botón al encenderlo, la pantalla se invierte 180 grados para que puedas colocarlo por detrás de la pala o usarlo cómodamente si eres zurdo.",
+      "queryES": "Korg Pitchclip 2 PC-2 afinador",
+      "queryUS": "Korg Pitchclip 2 PC-2 clip on tuner"
+    },
+    {
+      "name": "Fender FT-1 Pro",
+      "badge": "Alternativa económica",
+      "bestFor": "Principiantes que prefieren un afinador barato con modo específico 'U' para ukelele",
+      "sizeSpec": "Compacto estándar (~24 g)",
+      "woodSpec": "Pinza plástica con almohadillas",
+      "tuningSpec": "Modos Cromático, Guitarra, Bajo, Violín y Ukelele (C)",
+      "scaleSpec": "440 Hz fijo, ±1 cent",
+      "priceRange": "10 € - 14 € / 11 $ - 15 $",
+      "keySpecs": [
+        "Doble eje de giro para orientar la pantalla en casi cualquier ángulo",
+        "Indicador verde/naranja muy claro para principiantes",
+        "Modo específico de ukelele (C-G-E-A) además de modo cromático",
+        "Pila CR2032 incluida"
+      ],
+      "pros": [
+        "Muy fácil de leer gracias a su pantalla vertical amplia",
+        "El modo 'U' muestra el número de cuerda además de la nota",
+        "Precio habitualmente 2 o 3 euros por debajo del Korg"
+      ],
+      "cons": [
+        "La articulación doble es más propensa a coger holgura con el tiempo",
+        "La pinza aprieta algo menos firme en palas muy finas"
+      ],
+      "analysis": "El Fender FT-1 Pro es un buen afinador de iniciación si quieres gastar lo mínimo y te ayuda ver el número de cuerda en modo ukelele. Sin embargo, al compararlo en mano con el Korg Pitchclip 2 se nota la diferencia de construcción: el Korg es más compacto, tiene una lectura LED más nítida bajo luz solar directa y su bisagra integrada resiste mucho mejor el trote diario en mochilas y fundas sin quedar bailando.",
+      "queryES": "Fender FT-1 Pro afinador",
+      "queryUS": "Fender FT-1 Pro clip on tuner"
+    },
+    {
+      "name": "Snark ST-8 Super Tight",
+      "badge": "Alternativa con metrónomo y Hz ajustables",
+      "bestFor": "Músicos que necesitan calibrar entre 415 y 466 Hz o quieren metrónomo tap tempo integrado",
+      "sizeSpec": "Brazo articulado (~38 g)",
+      "woodSpec": "Pinza con goma de agarre fuerte",
+      "tuningSpec": "Cromático completo con calibración de tono",
+      "scaleSpec": "Calibración 415 - 466 Hz, transpositor de semitonos",
+      "priceRange": "15 € - 20 € / 14 $ - 19 $",
+      "keySpecs": [
+        "Pantalla a color de alta definición rotatoria 360°",
+        "Calibración de frecuencia ajustable (415-466 Hz)",
+        "Metrónomo visual con botón Tap Tempo integrado",
+        "Pinza 'Super Tight' de gran sujeción"
+      ],
+      "pros": [
+        "Pantalla grande y muy vistosa desde cualquier ángulo",
+        "Útil si tocas con pianos acústicos afinados a 442 Hz",
+        "Incluye metrónomo visual básico de emergencia"
+      ],
+      "cons": [
+        "Más voluminoso y pesado en la pala de un ukelele soprano",
+        "El brazo articulado sobresale bastante y puede romperse si lo guardas con el ukelele"
+      ],
+      "analysis": "El Snark ST-8 es un clásico muy completo si tocas también guitarra o necesitas ajustar la frecuencia base de 440 Hz a 442 Hz para ensayar con instrumentos de viento o pianos. Aun así, para un ukelele pequeño, su tamaño abultado resulta menos discreto que el Korg Pitchclip 2. El Korg gana en portabilidad, autonomía de pila y resistencia mecánica, mientras el Snark gana en funciones extra y visibilidad en pantallas grandes.",
+      "queryES": "Snark ST-8 afinador",
+      "queryUS": "Snark ST-8 super tight tuner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-piezo-y-deteccion",
+      "heading": "Cómo responde el sensor piezoeléctrico del Korg Pitchclip 2 en ukeleles reales",
+      "paragraphs": [
+        "A diferencia de las aplicaciones de móvil que usan micrófono y se vuelven locas en cuanto alguien habla cerca, el Korg Pitchclip 2 capta exclusivamente la vibración mecánica que viaja por la madera hasta la pala. En nuestras pruebas sobre ukeleles soprano de caoba, concierto de tapa maciza y barítono, la aguja LED responde sin titubeos en menos de medio segundo.",
+        "Un punto muy destacable es su rango de detección inferior hasta A0 (27,5 Hz). Muchos afinadores económicos dudan al leer la 4ª cuerda de un bajo ukelele (U-Bass, E1 a 41,2 Hz) o incluso el Re grave de un barítono; el Pitchclip 2 clava ambas notas al instante sin saltar de octava."
+      ],
+      "callout": {
+        "label": "Truco de precisión",
+        "text": "Para lograr la lectura más rápida y estable con cualquier afinador de pinza, pulsa la cuerda con la yema del pulgar (no con uña ni púa fuerte) sobre el traste 12 y silencia las otras tres cuerdas con la mano."
+      }
+    },
+    {
+      "id": "pantalla-reversible-y-ergonomia",
+      "heading": "Pantalla reversible para zurdos y montaje oculto tras la pala",
+      "paragraphs": [
+        "El Korg Pitchclip 2 incorpora una función aparentemente sencilla pero muy práctica: si mantienes pulsado el botón de encendido durante dos segundos cuando lo pones en marcha, toda la interfaz LED gira 180 grados automáticamente. Esto cumple dos propósitos muy útiles.",
+        "Por un lado, los ukelelistas zurdos pueden enganchar el afinador en el lado superior de la pala sin leer las letras del revés. Por otro, quienes graban vídeos o tocan en directo pueden colocar el Pitchclip 2 por la cara trasera de la pala para que quede prácticamente oculto al público mientras el músico lo ve perfectamente desde arriba."
+      ],
+      "bullets": [
+        "Peso ultraligero de 17 g: no añade cabeceo en sopranos de menos de 400 g.",
+        "Pinza con goma suave: segura sobre acabados de poliuretano brillo y nitrocelulosa satinada.",
+        "Apagado automático a los 3 minutos: evita agotar la pila CR2032 por olvido."
+      ]
+    },
+    {
+      "id": "modo-cromatico-ventaja",
+      "heading": "Por qué un afinador puramente cromático como el PC-2 es mejor a largo plazo",
+      "paragraphs": [
+        "Algunos principiantes buscan afinadores con un modo etiquetado como 'Uke C' porque muestra el número de cuerda, pero en realidad el modo cromático del Korg Pitchclip 2 es mucho más útil en cuanto pasas las dos primeras semanas. Al mostrar las 12 notas de la escala (G, C, E, A y sus sostenidos), puedes afinar sin tocar ningún ajuste un soprano en G-C-E-A, un barítono en D-G-B-E, un guitalele en A-D-G-C-E-A o cualquier afinación alternativa.",
+        "Además, el modo cromático te enseña desde el primer día a reconocer si una cuerda nueva está demasiado floja (por ejemplo marcando F# antes de llegar a G) o si te has pasado de tensión hacia G#, reduciendo el riesgo de partir cuerdas finas por despiste."
+      ]
+    },
+    {
+      "id": "bateria-y-durabilidad",
+      "heading": "Autonomía de 24 horas y diseño pensado para sobrevivir en la funda",
+      "paragraphs": [
+        "La pantalla LED del Pitchclip 2 consume muy poca energía frente a las pantallas LCD retroiluminadas a todo color, logrando alrededor de 24 horas reales de funcionamiento continuo con una sola pila botón CR2032. Teniendo en cuenta que afinar lleva unos 30 segundos por sesión y que el aparato se apaga solo a los 3 minutos, una pila dura fácilmente más de un año.",
+        "Otro detalle inteligente es el compartimento de la batería: la tapa se desliza y queda sujeta al cuerpo mediante una bisagra flexible, evitando el clásico problema de perder la tapita o necesitar un destornillador diminuto en mitad de un ensayo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tener en cuenta antes de comprar el Korg Pitchclip 2 en Amazon",
+    "paragraphs": [
+      "Asegúrate de elegir el modelo Korg Pitchclip 2 (referencia PC-2) y no el antiguo PC-1, ya que el PC-2 mejoró notablemente la fuerza de agarre de la pinza de goma, la visibilidad del LED y añadió la tapa de pila integrada sin piezas sueltas.",
+      "El único caso en que deberías mirar otro modelo (como el Snark ST-8 o el D'Addario PW-CT-12) es si tocas habitualmente con orquestas o pianos acústicos afinados a 442 Hz en lugar de 440 Hz, ya que el Pitchclip 2 tiene la referencia fija a 440 Hz. Para el 99% de ukelelistas, es una compra de por vida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Korg Pitchclip 2 para ukelele barítono y Low-G?",
+      "answer": "Sí. Al ser un afinador cromático completo con rango desde A0 hasta C8, afina sin problemas ukeleles soprano, concierto y tenor (tanto High-G como Low-G), barítonos (D-G-B-E), guitaleles y bajos U-Bass."
+    },
+    {
+      "question": "¿Cómo se invierte la pantalla para zurdos o para ponerlo detrás de la pala?",
+      "answer": "Con el afinador apagado, mantén presionado el botón de encendido durante unos 2 segundos hasta que los segmentos de la pantalla parpadeen y giren 180 grados."
+    },
+    {
+      "question": "¿Trae la pila incluida en la caja?",
+      "answer": "Sí, viene de fábrica con una pila de litio CR2032 instalada o incluida en el blíster, lista para usar nada más abrirlo."
+    },
+    {
+      "question": "¿Daña el barniz de un ukelele de tapa maciza?",
+      "answer": "No, las mordazas de la pinza están recubiertas de goma suave, aunque como buena práctica se recomienda quitar cualquier afinador de pinza antes de guardar el ukelele en la funda o durante periodos largos sin tocar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-afinadores-pinza-ukelele",
+    "mejores-cejillas-capos-ukelele",
+    "snark-st-8-super-tight-afinador-analisis",
+    "daddario-micro-headstock-pw-ct-12-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

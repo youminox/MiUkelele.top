@@ -1,0 +1,177 @@
+{
+  "id": 106,
+  "slug": "como-limpiar-diapason-trastes-cuerpo-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-sonorizacion",
+  "title": "Cómo limpiar el diapasón, los trastes y el cuerpo de tu ukelele sin dañarlo",
+  "metaDescription": "Productos seguros según el acabado (satinado poro abierto, barniz brillante o fibra de carbono) y errores con limpiamuebles con silicona.",
+  "primaryKeyword": "como limpiar un ukelele",
+  "secondaryKeywords": [
+    "como limpiar un ukelele paso a paso",
+    "como limpiar un ukelele principiantes",
+    "guia como limpiar un ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"como limpiar un ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [
+    "Dunlop 65 Kit Mantenimiento Guitarra/Ukelele",
+    "MusicNomad F-ONE Oil"
+  ],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Satinado, Brillante (Gloss) o Fibra de Carbono",
+    "tuning": "Compatible con todos los modelos",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar un ukelele sin dañar la madera ni el barniz, pasa un paño de microfibra seco tras cada sesión sobre cuerdas y caja. Cada cambio de cuerdas (4-6 meses), limpia el diapasón de palisandro o nogal con un paño ligeramente humedecido y aplica 2 gotas de aceite hidratante específico (como F-ONE o aceite de limón sin silicona). Nunca uses limpiamuebles domésticos, alcohol ni ceras con silicona sobre madera.",
+  "comparisonTable": {
+    "caption": "Productos seguros e ingredientes prohibidos según el acabado de tu ukelele",
+    "headers": [
+      "Zona o tipo de acabado",
+      "Limpieza habitual",
+      "Limpieza profunda (cada 6 meses)",
+      "Qué NO usar jamás"
+    ],
+    "rows": [
+      [
+        "Cuerpo barniz brillante (Gloss)",
+        "Paño microfibra seco",
+        "Limpiador específico instrumentos (sin silicona)",
+        "Limpiamuebles (Pronto/Ocedar), alcohol o limpiacristales"
+      ],
+      [
+        "Cuerpo satinado / poro abierto",
+        "Paño microfibra seco",
+        "Paño casi seco muy escurrido + secar al instante",
+        "Ceras pulidoras (dejan manchas blancas en poros)"
+      ],
+      [
+        "Cuerpo fibra carbono / ABS",
+        "Paño microfibra seco o húmedo",
+        "Agua tibia con gota de jabón neutro",
+        "Disolventes agresivos o acetona"
+      ],
+      [
+        "Diapasón natural (palisandro/ébano/nogal)",
+        "Paño seco entre cuerdas",
+        "Aceite F-ONE o aceite de limón específico (2 gotas)",
+        "Aceite de oliva/cocina (se enrancia) o exceso de agua"
+      ],
+      [
+        "Diapasón arce barnizado o Richlite",
+        "Paño microfibra seco",
+        "Paño ligeramente húmedo bien escurrido",
+        "Aceite de limón (solo mancha y no penetra)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MusicNomad F-ONE Oil (Aceite natural para diapasón)",
+      "badge": "Hidratación segura sin silicona",
+      "bestFor": "Limpiar y nutrir diapasones de palisandro, nogal o ébano cada vez que cambias las cuerdas sin riesgo de dañar el pegamento de los trastes",
+      "sizeSpec": "Bote de 60 ml (dura varios años en ukelele)",
+      "woodSpec": "100 % aceites naturales de semillas (sin derivados del petróleo ni siliconas)",
+      "tuningSpec": "Apto para cualquier instrumento de cuerda",
+      "scaleSpec": "Libre de cera, agua y destilados agresivos",
+      "priceRange": "11 – 15 € / $10 – $14",
+      "keySpecs": [
+        "Fórmula 100 % natural sin aceite de limón cítrico ácido ni destilados de petróleo",
+        "Limpia la grasa acumulada de los dedos y devuelve el tono oscuro natural a la madera",
+        "No deja película pegajosa ni atrae polvo tras secar",
+        "Seguro para el encolado del puente y las incrustaciones de los trastes"
+      ],
+      "pros": [
+        "Mucho más suave y respetuoso con la madera que los aceites de limón baratos con base petroquímica",
+        "Un bote de 60 ml dura literalmente años aplicando 2 o 3 gotas por cambio de cuerdas",
+        "Se seca rápido dejando un tacto sedoso en el diapasón"
+      ],
+      "cons": [
+        "Algo más caro que un aceite básico genérico",
+        "No debe aplicarse en diapasones de arce barnizado ni en fibra de carbono"
+      ],
+      "analysis": "Muchos productos etiquetados como 'aceite de limón' para guitarra contienen en realidad más de un 95 % de destilados de petróleo y fragancias ácidas que, si se usan en exceso, pueden resecar a largo plazo o debilitar el pegamento de las cejuelas. El MusicNomad F-ONE utiliza únicamente aceites vegetales refinados sin siliconas ni ceras, siendo la opción preferida de lutieres para mantener hidratado el diapasón de un ukelele con apenas dos gotas cada seis meses.",
+      "queryES": "MusicNomad F-ONE aceite diapason",
+      "queryUS": "MusicNomad F-ONE fretboard oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-prohibido-limpiamuebles",
+      "heading": "Por qué jamás debes usar limpiamuebles domésticos ni alcohol",
+      "paragraphs": [
+        "El error doméstico más destructivo al limpiar un ukelele es rociarlo con un spray limpiamuebles de supermercado o con limpiacristales. Casi todos los limpiamuebles contienen siliconas y ceras sintéticas diseñadas para crear brillo artificial sobre mesas de melanina o muebles lacados.",
+        "En un instrumento musical, esas siliconas penetran en los microporos de la madera (especialmente en acabados satinados de poro abierto) y crean una película impermeable que apaga levemente la vibración y, lo que es peor, hace imposible que un lutier pueda barnizar o reparar una grieta en el futuro. El alcohol y las toallitas desinfectantes, por su parte, pueden disolver acabados clásicos de goma laca o resecar gravemente el diapasón."
+      ],
+      "callout": {
+        "label": "Regla de los 10 segundos",
+        "text": "Pasar un paño de microfibra limpio y seco por el mástil, las cuerdas y la zona donde apoyas el antebrazo nada más terminar de tocar previene el 90 % de la suciedad incrustada."
+      }
+    },
+    {
+      "id": "limpiar-diapason-y-trastes",
+      "heading": "Cómo limpiar el diapasón y devolver el brillo a los trastes",
+      "paragraphs": [
+        "Con las semanas de práctica, el sudor y las células muertas de las yemas forman una costra grisácea pegada justo a los lados de cada traste metálico, especialmente entre los trastes 1 y 5. El mejor momento para limpiarlo es cuando quitas las cuerdas viejas.",
+        "Primero, retira la suciedad sólida pasando un paño de microfibra seco o un cepillo de dientes suave y seco en sentido paralelo a los trastes. Si quedan restos incrustados en madera natural sin barnizar (palisandro, ébano o nogal), pon una gota de aceite para diapasón en el paño, frota suavemente cada espacio, deja actuar 2 minutos y retira absolutamente todo el exceso con un trapo limpio y seco. Para los trastes oxidados, puedes proteger la madera con cinta de carrocero y frotar el metal suavemente con goma abrasiva especial para trastes o lana de acero ultrafina 0000 (tapando antes la boca si hay pastilla magnética)."
+      ],
+      "bullets": [
+        "No eches nunca el aceite directamente sobre la madera: pon siempre 2 gotas en el paño.",
+        "Si tu ukelele tiene diapasón de Richlite, plástico ABS o arce barnizado, NO necesita aceite hidratante; basta un paño ligeramente humedecido en agua y secado al instante.",
+        "Limpia también la parte trasera de las cuerdas nuevas antes de tensar o tras cada sesión para evitar que el óxido manche los trastes."
+      ]
+    },
+    {
+      "id": "limpiar-cuerpo-satinado-vs-brillante",
+      "heading": "Limpieza del cuerpo: diferencias entre satinado, brillante y fibra de carbono",
+      "paragraphs": [
+        "En un ukelele con acabado brillante (gloss), las huellas dactilares y el polvo se notan enseguida. Utiliza un paño de microfibra específico para óptica o instrumentos; si hay manchas de sudor secas, echa simplemente el vaho de tu aliento sobre la zona (o una gotita mínima de limpiador específico sin silicona en el paño) y pule en círculos suaves.",
+        "En un ukelele satinado de poro abierto (muy habitual en gamas de caoba como Kala KA-15S o Enya 25D), nunca apliques ceras ni pulidores líquidos brillantes, porque rellenarán el poro de la madera con manchas blanquecinas y crearán brillos desiguales donde apoyas la mano. Limítate a un paño seco o apenas húmedo y seca enseguida. En modelos 100 % fibra de carbono o ABS (como Enya Nova U o Waterman), puedes limpiar con un paño humedecido en agua y una gota de jabón neutro sin miedo."
+      ]
+    },
+    {
+      "id": "mantenimiento-clavijeros-y-humedad",
+      "heading": "Cuidado de clavijeros, cejuela y almacenamiento",
+      "paragraphs": [
+        "Mientras cambias las cuerdas, comprueba con un destornillador pequeño que los tornillos de las clavijas no se hayan aflojado por las vibraciones (sin apretar en exceso para no pasar la rosca en la madera). Si un clavijero abierto va duro, una gota minúscula de lubricante seco o grasa de grafito en el engranaje devuelve la suavidad.",
+        "Por último, recuerda que la limpieza superficial no sustituye al control ambiental: guarda el ukelele dentro de su funda lejos de radiadores y ventanas soleadas para que la madera mantenga su estabilidad año tras año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceite de oliva o aceite corporal para hidratar el diapasón?",
+      "answer": "No, jamás uses aceites de cocina (oliva, girasol, coco sin refinar) porque con el tiempo se enrancian, atraen bacterias, dejan la madera pegajosa y huelen mal. Usa solo aceites minerales o vegetales formulados para instrumentos como el F-ONE."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que echar aceite al diapasón del ukelele?",
+      "answer": "Como máximo una o dos veces al año (por ejemplo, cada dos cambios de cuerdas). Hidratar el diapasón todas las semanas satura la madera y puede aflojar la sujeción de los trastes metálicos."
+    },
+    {
+      "question": "¿Cómo quito el polvo acumulado dentro de la caja por la boca?",
+      "answer": "Usa un pincel largo de cerdas suaves o aire comprimido a baja presión inclinando la boca hacia abajo. No metas trapos húmedos ni aspiradoras potentes que puedan golpear el varetaje interno."
+    },
+    {
+      "question": "¿Sirve el paño de limpiar gafas para el ukelele?",
+      "answer": "Sí, los paños de microfibra fina para gafas o lentes de cámara son excelentes para quitar huellas en cuerpos brillantes sin producir microarañazos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-humidificadores-kits-mantenimiento-ukelele",
+    "mejores-kits-limpieza-aceite-diapason-ukelele",
+    "oasis-oh-18-humidificador-ukelele-analisis",
+    "humedad-ideal-ukelele-45-55-proteger-madera",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

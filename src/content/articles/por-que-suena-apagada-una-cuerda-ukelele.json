@@ -1,0 +1,164 @@
+{
+  "id": 200,
+  "slug": "por-que-suena-apagada-una-cuerda-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuerdas-ukelele",
+  "title": "Qué hacer si una cuerda del ukelele suena apagada o sorda respecto a las otras",
+  "metaDescription": "Diagnóstico paso a paso: cuerda defectuosa, ranura de cejuela demasiado estrecha, selleta mal asentada o contacto con un traste alto.",
+  "primaryKeyword": "cuerda ukelele suena apagada",
+  "secondaryKeywords": [
+    "cuerda ukelele suena apagada paso a paso",
+    "cuerda ukelele suena apagada principiantes",
+    "guia cuerda ukelele suena apagada"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"cuerda ukelele suena apagada\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano (21\"), Concierto (23\"), Tenor (26\") y Barítono (30\")",
+    "wood": "Diagnóstico válido para cualquier madera o carbono",
+    "tuning": "G-C-E-A / D-G-B-E",
+    "level": "Todos los niveles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si una sola cuerda del ukelele suena apagada, sorda o sin sustain respecto a las otras tres, las cuatro causas más frecuentes son: una cuerda vieja o con defecto de extrusión (muy común en la 3ª cuerda Do), una ranura de cejuela demasiado estrecha o sucia que pellizca la cuerda, una selleta mal asentada en el puente (especialmente si lleva pastilla piezoeléctrica debajo) o un leve roce con un traste ligeramente alto.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: cómo identificar por qué suena apagada una cuerda concreta",
+    "headers": [
+      "Prueba de comprobación",
+      "Resultado observado",
+      "Causa probable",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Suena apagada al aire, pero limpia al pisar el traste 1",
+        "El problema desaparece al pisar",
+        "Ranura de la cejuela demasiado baja, estrecha o con rebabas",
+        "Limpiar ranura o ensanchar suavemente con lija fina doblada"
+      ],
+      [
+        "Suena apagada al aire y también en todos los trastes",
+        "Falta de brillo y sustain en todo el mástil",
+        "Cuerda defectuosa/desgastada o selleta mal apoyada en el puente",
+        "Cambiar la cuerda y revisar que la selleta asiente plana"
+      ],
+      [
+        "Suena apagada solo en un traste concreto (ej. traste 3)",
+        "Nota muerta o con chasquido en 1–2 trastes",
+        "Traste siguiente ligeramente levantado (traste alto)",
+        "Asentar el traste o acudir a lutier para nivelado puntual"
+      ],
+      [
+        "Suena apagada solo al enchufar el electroacústico",
+        "En acústico suena bien, pero floja por ampli",
+        "Selleta inclinada sobre el piezo bajo puente",
+        "Aflojar cuerdas, limpiar ranura del puente y alinear selleta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aquila New Nylgut Juego Completo (4U Soprano / 7U Concierto / 10U Tenor)",
+      "badge": "Solución Rápida si la Cuerda Está Muerta",
+      "bestFor": "Reemplazar juegos de fábrica desgastados o cuerdas de nailon barato que suenan sordas y sin proyección",
+      "sizeSpec": "Referencias específicas: 4U (Soprano), 7U (Concierto) y 10U (Tenor)",
+      "woodSpec": "Equilibrio ideal en caoba, sapeli, abeto y laminados",
+      "tuningSpec": "G-C-E-A (High G reentrante)",
+      "scaleSpec": "Compuesto sintético Nylgut de densidad uniforme y gran proyección",
+      "priceRange": "9 – 13 € / $9 – $13",
+      "keySpecs": [
+        "Material Nylgut que imita la riqueza armónica de la tripa natural con estabilidad moderna",
+        "Calibre optimizado para igualar el volumen de la 3ª cuerda Do frente a la 1ª y 2ª",
+        "Fácil instalación con códigos de color en las puntas",
+        "Compatible con la inmensa mayoría de cejuelas estándar de fábrica"
+      ],
+      "pros": [
+        "Devuelve al instante el brillo y volumen a ukeleles apagados de fábrica",
+        "Excelente equilibrio entre las cuatro cuerdas",
+        "Precio económico y disponibilidad inmediata"
+      ],
+      "cons": [
+        "Tardan entre 4 y 6 días en asentar la afinación por completo",
+        "La 3ª cuerda Do es algo más gruesa; si tu cejuela es muy estrecha puede requerir un repaso mínimo"
+      ],
+      "analysis": "En más de la mitad de los casos en que un ukelele recién comprado o con unos meses de uso presenta una cuerda sorda —casi siempre la tercera cuerda (Do) o la cuarta—, el culpable directo es una cuerda defectuosa o envejecida. Instalar un juego nuevo de Aquila New Nylgut (4U para soprano, 7U para concierto o 10U para tenor) resuelve el problema de raíz en quince minutos y sirve como prueba definitiva: si tras cambiar la cuerda el timbre vuelve a ser cristalino y equilibrado, ya tienes el diagnóstico confirmado sin tocar nada de la madera.",
+      "queryES": "Aquila New Nylgut cuerdas ukelele",
+      "queryUS": "Aquila New Nylgut ukulele strings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-del-traste-uno-cejuela",
+      "heading": "La prueba del traste 1: cómo saber en 10 segundos si el fallo está en la cejuela",
+      "paragraphs": [
+        "Antes de comprar cuerdas nuevas o tocar el puente, haz una comprobación sencilla. Pulsa al aire la cuerda que suena apagada (por ejemplo la tercera, Do) y escucha cuánto dura la nota. Ahora pisa esa misma cuerda con firmeza en el traste 1 y vuelve a pulsarla.",
+        "Si al pisar el traste 1 la cuerda cobra vida de golpe y suena tan clara y larga como las demás, el problema está en la cejuela. Al pisar el traste 1 eliminas la cejuela de la ecuación acústica. Esto suele ocurrir cuando la ranura de la cejuela es demasiado estrecha y pellizca la cuerda, cuando está tallada demasiado plana en lugar de tener inclinación hacia el clavijero, o cuando queda una rebaba de plástico que amortigua la vibración."
+      ],
+      "callout": {
+        "label": "Solución casera segura para la cejuela",
+        "text": "Afloja la cuerda y sácala de la ranura. Pasa un trozo doblado de lija muy fina (grano 600 u 800) apenas dos o tres pasadas suaves por las paredes laterales de la ranura (sin profundizar hacia abajo) y limpia el polvo con un pincel seco."
+      }
+    },
+    {
+      "id": "cuerda-defectuosa-o-vieja",
+      "heading": "Cuerdas muertas, aplastadas o con calibre irregular",
+      "paragraphs": [
+        "Si la cuerda suena igual de apagada al aire y en todos los trastes, lo más probable es que esté dañada. Las cuerdas sintéticas se deterioran por el sudor ácido de las manos, por pequeños golpes contra los trastes metálicos que las aplastan por debajo creando zonas planas, o simplemente por un defecto de fábrica en la extrusión del polímero.",
+        "Pasa las yemas por debajo de la cuerda a la altura de los trastes 2, 3 y 5: si notas pequeñas muescas o irregularidades, la cuerda ya no vibra de forma uniforme y pierde sus armónicos agudos. En ukeleles electroacústicos o Low G con 4ª cuerda entorchada en metal, la acumulación de grasa y suciedad entre las espiras apaga el sonido en cuestión de semanas."
+      ]
+    },
+    {
+      "id": "selleta-mal-asentada-y-piezo",
+      "heading": "El problema oculto en el puente: selleta torcida o cable de pastilla",
+      "paragraphs": [
+        "En el extremo opuesto del mástil, la selleta (saddle) es la pieza blanca que transmite toda la energía de la cuerda hacia la tapa armónica. Si cambiaste las cuerdas recientemente quitando las cuatro a la vez, la selleta pudo quedar ligeramente inclinada o con una mota de polvo o astilla de madera debajo, impidiendo un contacto sólido en un lado.",
+        "Este fallo es todavía más común en ukeleles electroacústicos con pastilla piezoeléctrica bajo la selleta: si la tira metálica del piezo está mal centrada o la base de la selleta no es perfectamente plana, una de las cuerdas exteriores (la 1ª La o la 4ª Sol) pierde presión acústica y suena sorda tanto desenchufada como por amplificador."
+      ],
+      "bullets": [
+        "Revisa que la selleta esté completamente vertical respecto a la tapa.",
+        "Comprueba que el ángulo de salida de la cuerda tras la selleta no sea demasiado plano.",
+        "En ukeleles sin pastilla, puedes lijar la base de la selleta sobre una superficie plana si está combada."
+      ]
+    },
+    {
+      "id": "traste-alto-o-tecnica-mano-izquierda",
+      "heading": "Cuándo es un traste alto o un error de postura de los dedos",
+      "paragraphs": [
+        "Si la cuerda suena perfecta al aire pero se apaga únicamente cuando pisas un traste concreto (por ejemplo el traste 4), es señal de que el traste siguiente (el 5) está ligeramente levantado y roza la cuerda impidiendo que vibre libremente. Si el roce es leve, suena un chasquido metálico; si es fuerte, la nota muere en seco.",
+        "Por último, no descartes un detalle técnico en acordes concretos: si una cuerda suena apagada solo dentro de un acorde como Sol mayor (G) o Re mayor (D), revisa frente a un espejo si la parte carnosa de tu dedo vecino está rozando suavemente esa cuerda por debajo y actuando como sordina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué suele ser la tercera cuerda (Do) la que suena más apagada?",
+      "answer": "En la afinación estándar G-C-E-A, la tercera cuerda (Do) es la nota más grave del ukelele y la cuerda de mayor grosor. Al tener menos tensión relativa y más masa, acusa antes el envejecimiento del nailon o el roce en cejuelas estrechas."
+    },
+    {
+      "question": "¿Puedo cambiar solo la cuerda que suena mal en lugar de las cuatro?",
+      "answer": "Sí, si el juego es casi nuevo y sabes exactamente qué modelo y calibre lleva montado. Sin embargo, si las cuerdas tienen más de tres meses, cambiar el juego completo garantiza que las cuatro tengan el mismo brillo y envejecimiento."
+    },
+    {
+      "question": "¿Poner un poco de grafito de lápiz en la cejuela ayuda si la cuerda suena sorda?",
+      "answer": "El grafito lubrica la ranura para evitar que la cuerda se enganche y dé saltos al afinar, pero si la ranura es demasiado estrecha y presiona los lados de la cuerda, necesitarás aliviarla muy suavemente antes de lubricar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuerdas-ukelele-nylgut-fluorocarbono",
+    "cuerdas-aquila-new-nylgut-analisis-calibres",
+    "mejores-cuerdas-low-g-ukelele",
+    "aquila-red-series-cuerdas-ukelele-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": 222,
+  "slug": "circulo-de-quintas-aplicado-al-ukelele",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ukeleles-concierto",
+  "title": "Círculo de quintas aplicado al ukelele: guía visual sin solfeo",
+  "metaDescription": "Herramienta práctica para saber qué acordes mayores y menores pertenecen a cada tonalidad y cambiar de tono en segundos.",
+  "primaryKeyword": "circulo de quintas ukelele",
+  "secondaryKeywords": [
+    "circulo de quintas ukelele paso a paso",
+    "circulo de quintas ukelele principiantes",
+    "guia circulo de quintas ukelele"
+  ],
+  "searchIntentSummary": "Intención informativa educativa en español para resolver \"circulo de quintas ukelele\" con tabla práctica y recomendación contextual en Amazon.",
+  "amazonBrandsModels": [],
+  "ukuleleSpecBadge": {
+    "size": "Soprano, Concierto, Tenor y Barítono",
+    "wood": "Teoría práctica sin partituras",
+    "tuning": "Afinación estándar G-C-E-A",
+    "level": "Principiante a Intermedio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El círculo de quintas es un mapa armónico con forma de reloj que ordena las 12 tonalidades musicales por saltos de quinta justa (7 semitonos hacia la derecha) y muestra al instante qué acordes suenan bien juntos sin necesidad de leer solfeo. En el ukelele sirve para dos tareas inmediatas: encontrar la familia de 6 acordes (3 mayores y 3 menores) de cualquier canción y transportar una progresión de un tono difícil a uno más cómodo en segundos.",
+  "comparisonTable": {
+    "caption": "Mapa rápido del círculo de quintas aplicado a las tonalidades más usadas en ukelele",
+    "headers": [
+      "Tonalidad principal (I)",
+      "Acordes mayores vecinos (IV y V)",
+      "Relativos menores (vi, ii, iii)",
+      "Nivel de dificultad en ukelele"
+    ],
+    "rows": [
+      [
+        "C (Do mayor)",
+        "F (Fa) y G (Sol)",
+        "Am (Lam), Dm (Rem), Em (Mim)",
+        "Muy fácil (tonalidad natural del ukelele)"
+      ],
+      [
+        "G (Sol mayor)",
+        "C (Do) y D (Re)",
+        "Em (Mim), Am (Lam), Bm (Sim)",
+        "Fácil (solo Bm requiere cejilla parcial)"
+      ],
+      [
+        "F (Fa mayor)",
+        "Bb (Sib) y C (Do)",
+        "Dm (Rem), Gm (Solm), Am (Lam)",
+        "Media-fácil (práctica de Bb en traste 1)"
+      ],
+      [
+        "D (Re mayor)",
+        "G (Sol) y A (La)",
+        "Bm (Sim), Em (Mim), F#m (Fa#m)",
+        "Media (requiere cejilla en traste 2)"
+      ],
+      [
+        "A (La mayor)",
+        "D (Re) y E (Mi)",
+        "F#m (Fa#m), Bm (Sim), C#m (Do#m)",
+        "Intermedia (ideal para pop y rock)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rueda de Acordes y Círculo de Quintas Giratorio / Póster para Ukelele",
+      "badge": "Herramienta Visual",
+      "bestFor": "Tener siempre a la vista las familias de acordes y transportar canciones sin usar el móvil",
+      "sizeSpec": "Formato disco portátil de 12–16 cm o lámina de estudio",
+      "woodSpec": "Aluminio anodizado o cartulina plastificada resistente",
+      "tuningSpec": "Válido para cifrado americano (C-D-E-F-G-A-B)",
+      "scaleSpec": "Compatible con ukelele, guitarra y piano",
+      "priceRange": "12 € – 22 €",
+      "keySpecs": [
+        "Ventana giratoria que aísla al instante los 6 acordes diatónicos de cada tono",
+        "Indica claramente el relativo menor de cada tonalidad mayor",
+        "Cabe en el bolsillo delantero de cualquier funda de ukelele",
+        "Evita distracciones con pantallas mientras practicas o compones"
+      ],
+      "pros": [
+        "Aprendizaje visual inmediato sin memorizar escalas complejas",
+        "Muy útil para improvisar o sacar canciones de oído"
+      ],
+      "cons": [
+        "La mayoría vienen en cifrado americano (letras), aunque se aprende en diez minutos"
+      ],
+      "analysis": "Aunque puedes consultar el círculo de quintas en internet, tener una rueda física giratoria junto al atril acelera enormemente la comprensión armónica. Al girar el disco hacia la tonalidad que quieres tocar (por ejemplo, G / Sol mayor), la ventana te muestra exactamente qué otros acordes encajan con naturalidad (C, D, Em, Am, Bm). Es un recurso didáctico excelente tanto para principiantes que empiezan a componer como para profesores de música.",
+      "queryES": "rueda circulo de quintas musica",
+      "queryUS": "circle of fifths wheel tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-reloj-musical",
+      "heading": "El reloj musical: cómo se lee en 30 segundos sin saber solfeo",
+      "paragraphs": [
+        "Imagina la esfera de un reloj con 12 horas. En la posición de las 12 en punto colocamos el acorde de C (Do mayor), porque es la tonalidad más limpia: no tiene ningún sostenido ni bemol. Si avanzamos en el sentido de las agujas del reloj dando saltos de quinta justa (contando cinco notas desde Do: Do-Re-Mi-Fa-Sol), a la 1 en punto aparece G (Sol mayor), a las 2 aparece D (Re mayor), a las 3 está A (La mayor), y así sucesivamente.",
+        "Si en cambio retrocedemos hacia la izquierda (en sentido antihorario, dando saltos de cuarta), a las 11 en punto encontramos F (Fa mayor) y a las 10 está Bb (Si bemol). En el anillo interior del reloj, justo debajo de cada acorde mayor, vive su 'relativo menor': debajo de C está Am (La menor), debajo de G está Em (Mi menor) y debajo de F está Dm (Re menor)."
+      ]
+    },
+    {
+      "id": "regla-vecinos-6-acordes",
+      "heading": "La regla de los vecinos: encuentra los 6 acordes de cualquier canción",
+      "paragraphs": [
+        "Este es el truco mágico que convierte el círculo de quintas en un superpoder práctico. Elige cualquier acorde mayor del anillo exterior como tu centro (por ejemplo, C a las 12 en punto). Mira inmediatamente a su izquierda (F, a las 11) y a su derecha (G, a la 1). Esos tres acordes mayores (F - C - G) forman la columna vertebral de miles de canciones pop, folk y rock.",
+        "Ahora mira justo debajo de esos tres acordes en el anillo interior: encontrarás sus tres relativos menores (Dm debajo de F, Am debajo de C y Em debajo de G). Ese bloque compacto de seis acordes contiguos (3 mayores arriba + 3 menores abajo) constituye el 95% de la armonía que necesitas para sacar canciones de oído o componer tus propios temas en ukelele."
+      ],
+      "callout": {
+        "label": "Aplicación instantánea en C (Do mayor)",
+        "text": "Toma C (arriba) + sus dos vecinos F y G + los tres menores de abajo (Dm, Am, Em). Con esos 6 acordes puedes tocar desde 'Let It Be' hasta 'La Bamba' o 'Riptide'."
+      }
+    },
+    {
+      "id": "como-transportar-canciones",
+      "heading": "Cómo cambiar una canción de tono cuando te queda alta o difícil",
+      "paragraphs": [
+        "Muchas veces buscas los acordes de una canción en internet y te encuentras con cejillas incómodas como E (Mi mayor), B (Si mayor) o F#m (Fa sostenido menor), o simplemente notas que la melodía queda demasiado aguda para tu voz. El círculo de quintas te permite 'transportar' toda la canción manteniendo intacta la relación entre los acordes.",
+        "Supongamos que la canción usa E - A - B - C#m (posiciones a las 4, 3, 5 en punto y su menor). Si giras mentalmente todo ese bloque 4 pasos hacia la izquierda hasta centrar el tono en C (Do), el patrón equivalente se transforma exactamente en C - F - G - Am. La canción sonará con la misma emoción y estructura, pero ahora con acordes facilísimos en los primeros tres trastes del ukelele."
+      ]
+    },
+    {
+      "id": "combinacion-cejilla-capo",
+      "heading": "Círculo de quintas + cejilla (capo): la pareja perfecta",
+      "paragraphs": [
+        "Si ya has simplificado una canción a la familia de C (C - F - G - Am) pero al cantarla sientes que te falta brillo o que te queda un poco grave para tu registro vocal, no hace falta volver a aprender acordes difíciles. Basta con colocar una cejilla (capotasto) en el traste 2 y seguir tocando exactamente las mismas formas de C, F, G y Am: en realidad estarás sonando en D (Re mayor).",
+        "Con la cejilla en el traste 4 tocando formas de Do estarás sonando en E (Mi mayor) con total soltura. Combinar la familia cómoda de C y G con el círculo de quintas y un capo te abre las 12 tonalidades sin sufrir con cejillas imposibles."
+      ],
+      "bullets": [
+        "Capo en traste 2 tocando formas de C = Tonalidad real de D (Re mayor).",
+        "Capo en traste 3 tocando formas de C = Tonalidad real de Eb (Mi bemol).",
+        "Capo en traste 5 tocando formas de C = Tonalidad real de F (Fa mayor) con timbre más agudo y dulce."
+      ]
+    },
+    {
+      "id": "ejercicios-diarios-5-minutos",
+      "heading": "Ejercicio de 5 minutos para dominar el círculo en tu ukelele",
+      "paragraphs": [
+        "Para que el círculo de quintas pase de la teoría a tus dedos, dedica cinco minutos al día a encadenar acordes siguiendo el sentido horario: empieza tocando cuatro rasgueos en C, pasa a G, luego a D, después a A. Al principio te detendrás en D o A, pero en pocos días tu oído empezará a anticipar ese movimiento natural de quinta que da sensación de avance musical.",
+        "Después haz el recorrido inverso (antihorario, por cuartas): C -> F -> Bb -> Eb. Esta secuencia es la base de muchísimos estándares de jazz, bossa nova y boleros latinoamericanos, y te ayudará a soltar la mano izquierda en acordes con barra en los primeros trastes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito saber leer partituras para usar el círculo de quintas?",
+      "answer": "En absoluto. Solo necesitas conocer el cifrado americano básico (C=Do, D=Re, E=Mi, F=Fa, G=Sol, A=La, B=Si) y saber colocar los acordes básicos en el ukelele."
+    },
+    {
+      "question": "¿Por qué se llama círculo de quintas si también sirve para contar cuartas?",
+      "answer": "Porque si lo lees en sentido horario avanzas por quintas justas (C a G, G a D), mientras que en sentido antihorario avanzas por cuartas justas (C a F, F a Bb). Es el mismo mapa leído en dos direcciones."
+    },
+    {
+      "question": "¿Sirve el mismo círculo de quintas para ukelele barítono?",
+      "answer": "Sí, la teoría armónica es universal para cualquier instrumento. La única diferencia en el barítono (D-G-B-E) es que las digitaciones de los acordes cambian respecto al ukelele estándar (G-C-E-A), pero la relación entre tonalidades es idéntica."
+    },
+    {
+      "question": "¿Qué tonalidad es la más fácil en el ukelele según el círculo?",
+      "answer": "La tonalidad de C (Do mayor), seguida muy de cerca por G (Sol mayor) y F (Fa mayor), porque aprovechan al máximo las cuerdas al aire del ukelele."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ukeleles-concierto-calidad-precio",
+    "cordoba-15cm-ukelele-concierto-analisis-opiniones",
+    "enya-nova-u-ukelele-fibra-carbono-analisis",
+    "donner-duc-1-ukelele-concierto-kit-analisis",
+    "mejores-ukeleles-soprano-calidad-precio"
+  ]
+}
