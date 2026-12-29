@@ -135,6 +135,9 @@ for (const file of files) {
   if (!p.requiresImage && art.image) {
     errors.push(`${art.slug}: requiresImage=false article MUST NOT have image`);
   }
+  if (art.seoStatus !== p.seoStatus || art.releaseAt !== p.releaseAt) {
+    errors.push(`${art.slug}: seoStatus/releaseAt mismatch (${art.seoStatus}/${art.releaseAt} vs plan ${p.seoStatus}/${p.releaseAt})`);
+  }
   for (const rel of art.relatedSlugs || []) {
     const target = planMap.get(rel);
     if (target && target.releaseAt > p.releaseAt) {
