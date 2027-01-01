@@ -10,6 +10,7 @@ import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelUkuleleScrollFilm from "@/components/home/RavelUkuleleScrollFilm";
 import RavelUkuleleShowcaseSection from "@/components/home/RavelUkuleleShowcaseSection";
 import UkuleleToolsSuite from "@/components/UkuleleToolsSuite";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Suite: Recommender + Live Mic Tuner + Audio Chord Finder */}
       <UkuleleToolsSuite publishedSlugs={publishedSlugs} />
+
+      {/* 3.5. Live Amazon ES Showcase (Strict Hybrid Mode, 4 Flagship Ukuleles) */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

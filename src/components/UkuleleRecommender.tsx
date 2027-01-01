@@ -101,17 +101,17 @@ export default function UkuleleRecommender({
 
         <div>
           <label className="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#100d0c]/65">
-            4. Presupuesto
+            4. Gama
           </label>
           <select
             value={budgetFilter}
             onChange={(e) => setBudgetFilter(e.target.value as UkuleleBudget | "todos")}
             className="mt-1.5 w-full rounded-2xl border border-[#100d0c]/20 bg-[#faf6f3] px-3.5 py-2.5 text-sm font-bold text-[#100d0c]"
           >
-            <option value="todos">Todos los presupuestos</option>
-            <option value="economico">Económico (&lt; 80 € / $80)</option>
-            <option value="medio">Calidad-Precio (80–140 € / $)</option>
-            <option value="pro">Gama Media-Alta (&gt; 140 € / $)</option>
+            <option value="todos">Todas las gamas</option>
+            <option value="economico">Gama de entrada (Iniciación)</option>
+            <option value="medio">Gama media (Calidad-Precio)</option>
+            <option value="pro">Gama media-alta / Profesional</option>
           </select>
         </div>
       </div>
@@ -161,7 +161,7 @@ export default function UkuleleRecommender({
                     {m.sizeLabel}
                   </span>
                   <span className="rounded-full bg-[#c8101a]/12 px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#c8101a]">
-                    {m.priceRangeES} · {m.priceRangeUS}
+                    {m.brand}
                   </span>
                   {m.includesKit && (
                     <span className="rounded-full bg-[#0a2a9c]/10 px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#0a2a9c]">
