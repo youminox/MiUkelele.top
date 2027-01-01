@@ -170,7 +170,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             }`}
           >
             <div className={hasPhoto ? "grid items-center gap-8 lg:grid-cols-12" : "max-w-4xl"}>
-              <div className={hasPhoto ? "lg:col-span-7" : ""}>
+              <div className={hasPhoto ? "min-w-0 lg:col-span-7" : ""}>
                 <div className="flex flex-wrap items-center gap-2">
                   {cluster && (
                     <Link
@@ -243,7 +243,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
               </div>
 
               {hasPhoto && article.image && (
-                <div className="lg:col-span-5">
+                <div className="min-w-0 lg:col-span-5">
                   <div className="overflow-hidden rounded-3xl border border-[#100d0c]/15 bg-[#ece0d8] shadow-lg">
                     <img
                       src={article.image}
@@ -271,7 +271,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
 
           <div className="mt-10 grid gap-10 lg:grid-cols-12">
             {/* Main Editorial Column */}
-            <div className="space-y-10 lg:col-span-8">
+            <div className="min-w-0 space-y-10 lg:col-span-8">
               <section
                 aria-label="Resumen y respuesta directa"
                 className="rounded-3xl border-l-4 border-[#c8101a] bg-white p-6 shadow-sm sm:p-8"
@@ -489,7 +489,7 @@ export default function ArticleLayout({ article, related }: ArticleLayoutProps) 
             </div>
 
             {/* Sidebar: TOC + Interactive Tools CTA + Related Published Articles */}
-            <aside className="space-y-6 lg:col-span-4">
+            <aside className="min-w-0 space-y-6 lg:col-span-4">
               <div className="sticky top-24 space-y-6">
                 {tocItems.length > 0 && (
                   <div className="rounded-3xl border border-[#100d0c]/15 bg-white/90 p-6">
